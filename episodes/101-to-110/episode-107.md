@@ -19,2190 +19,466 @@ Logic X seems to potentially be a great tool for audio sweetening in FCPX and au
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+
+---
+
 ## Transcription
 
-**`00:00.001:`** I'm hitting the record button.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** Or anything actually edited.
+**[`00:00.000`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=0.00)** Hey, good morning, good afternoon, good evening. Whatever time it is. You're watching this or watching, listening to this. Welcome to another episode of Final Cut Grill. This is episode 107 with a repeat guest, my good friend Sam Mestman. If you haven't heard Sam talk before, he's an extremely passionate guy. He's already been on the grill 4 times.
 
-**`00:00.001:`** Let's talk about that a little bit.
+**[`00:22.860`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=22.86)** He's even been on an episode of Digital Cinema Cafe, where all he talked about was we make movies, which is really the guy's main passion, but I tell you, Sam is an amazing evangelist for the platform. He travels all over the world, training people how to use Final Cut Pro and doing system integration with the company that he works with called FCP works.
 
-**`00:00.001:`** It's not going to take away, you know, if your audio sucks, it's still going to suck.
+**[`00:44.880`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=44.88)** And if you listen to, um, a couple episodes ago with Ben Broadbeck, I want to say it's like one episode 104, I believe, um, there was a discussion in there where we started talking about system integration and training and whatnot. And I, and I, you know, it sounded like I was given an ad for FCP works, but it wasn't.
 
-**`00:00.001:`** You're just not going to know.
+**[`01:03.900`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=63.90)** It was just me giving an honest assessment of, you know, what they do and what Sam does. And Sam is an extremely brilliant guy. And in this episode, you know, it's funny, you know, Sam just got back from a vacation. And he was like, yeah, man, let's talk.
 
-**`00:00.001:`** You're going to go to the South Hall or you go to the Renaissance.
+**[`01:18.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=78.12)** do an episode and we literally did not plan anything. We chatted for a few minutes before I hit record and we came up with a great topic. And it's something that I've been wanting to learn more about. And as is the case quite often in recording these shows, I learn new things.
 
-**`00:00.001:`** Chris and Sam Show.
+**[`01:34.920`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=94.92)** So it was great talking to Sam and you're going to enjoy that. Before we get started, please, I implore you, as a favor to me. Go support the people at premium beat. Go check out their website. Time and time again. I am finding exactly the music that I need, and very editable and very, you know, it's a curated collection of great music.
 
-**`00:00.080:`** Hey, good morning, good afternoon, good evening, whatever time it is you're watching this or watching, listening to this.
+**[`01:59.160`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=119.16)** So you're gonna sift through. You're not going to be sifting through, you know, 1000s and 1000s of crap tracks. You're going to get the good stuff and it's just, it's a pleasure and they've been extremely supportive of what we're doing here and I tell you, premium beat is, it's absolutely my go-to source for music to cut to.
 
-**`00:00.080:`** Yeah, it's like a website from like 1978 or something.
+**[`02:21.420`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=141.42)** So go check them out at premiumbeat.com. Don't forget, there's the whole blog section with tutorials and whatnot. Um, and it's it's just, it is a destination site on the web. So go check out premiumbeat.com. They also have their new user interface, which makes it a dream to not only search for music, but I tell you, one of the things that's really cool is as you're checking out, there's a cell where you can actually put like the name of the client or the job number.
 
-**`00:00.160:`** We chatted for a few minutes before I hit record and we came up with a great topic.
+**[`02:48.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=168.30)** So it's like, it's like for you to keep track of what you're doing. So they've just thought about so many great things. go check out premiumbeat.com. Let's go now to the interview with Sam Mestman, fresh back from his vacation from Mexico, and he's excited about getting back to work.
 
-**`00:00.160:`** That means you're not a total moron when you're talking.
+**[`03:06.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=186.84)** I'm hitting the record button. Hey, so this is, I have Sam Mestman on the line here, and I got to, I got to warn you, you know, as you, as everybody knows, on a typical show, I, um, I hit the record button like before I call, and, uh, Sam and I have been chatting for the last, like, probably, uh, what is it now, about 15 minutes.
 
-**`00:00.160:`** You know, actually, the thing that I noticed that drives me crazy is um uh uh um uh uh um uh oh my goodness I wish I could I wish I could filter that out of my my uh
+**[`03:25.920`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=205.92)** Oh, jeez, almost 30 minutes. And so there might be things where we go, wait, did we talk about that? So I apologize. I like to keep it fresh, but we were doing some other business. But so anyway, Sam, welcome to the little podcast.
 
-**`00:00.160:`** I mean, seriously, Jeff, Jeff has like a magical ear.
+**[`03:39.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=219.12)** Oh, well, thank you, Chris. It's a pleasure to be back. Do you want me to give them the long and short of what we were talking about? Not yet. First of all, 1st of all, I just want to say, I got to be like, I think I was like the 1st guest on your show.
 
-**`00:00.160:`** Digital to analog converters are not the same.
+**[`03:52.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=232.08)** You were the 1st guest on my show for so many reasons, um, that I don't even know where to start, but it was it was a pleasure. I really appreciated it, man. You know, as as narcissistic as it sounds, I got to say, it was a great show.
 
-**`00:00.160:`** and make that determina uh determination of what you need to do to fix it.
+**[`04:06.360`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=246.36)** I listened to it. And there's nothing more narcissistic than listening to a podcast that you're on. Yeah, it's hard, isn't it? No, it's not hard. are you talking about? awesome. love it.
 
-**`00:00.160:`** And it sounds better, you can tell the difference, right?
+**[`04:19.500`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=259.50)** Well, the best is when you can forget that it's you. That means you're not a total moron when you're talking, is like if you can hit a point where like at a certain point you're like, oh, that's a reasonable point. Oh, wait, I said that.
 
-**`00:00.160:`** But there's not a process for the most part unless you get a detailed script on w how this thing is going to come together.
+**[`04:30.180`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=270.18)** You know, then it's. Actually, the thing that I noticed that drives me crazy is, um, uh, uh, uh, uh, uh, uh, uh, oh, my goodness, I wish I could, I wish I could filter that out of my, my, uh... That's the other problem is when you listen yourself and you realize you can't talk and then you realize it's probably how you sound to most people you talk to.
 
-**`00:00.160:`** Want to start with a feature.
+**[`04:49.920`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=289.92)** Well, I was, um, I just did it again. This evening I was talking briefly with Paul Coblick, my boss, and he was saying we had a client showing up late, and he was saying that he recently drove to LA. And during the trip, he found a bunch of the podcasts, both the grill and also DCC episodes.
 
-**`00:00.160:`** because he didn't have another tool that made sense to him.
+**[`05:12.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=312.72)** And he said, yeah, I listen to Chris for like 6 hours on the way to LA, which is kind of like a normal day working with Chris.
 
-**`00:00.160:`** But one of the advantages of working on Final Cut 10 is you can keep that stuff linked up more easily.
+**[`05:22.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=322.38)** Yeah, I mean, if you're like, you are a, if you like the way you are on the podcast. don't know how you get anything done or anything actually edited. There are people that would definitely agree with that assessment. It's like, turn around, click, or actually the line that Paul uses all the time and you hear him from down the hall, you hear him yelling, less yapping, more tapping.
 
-**`00:00.160:`** So essentially what we're talking about, and this is something that actually comes up in the show quite a bit, a lot of people have said that they wish that there was some sort of roles-based
+**[`05:42.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=342.84)** Yeah, well, you know, you must be really fast or either that or you need to like fill out all those hours you're charging for, I guess. No, no, no, no. We get a lot of work done and we're using a very powerful tool.
 
-**`00:00.160:`** It's going to put everything in there, and you can either reference the audio or it'll basically media manage your audio to bring it in in certain handling.
+**[`05:52.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=352.80)** So, um, prior to uh, chatting, you know, basically, Sam, you you're, this is, I think, the 4th time you've been on the show. So if people are sick of you, I apologize, but you basically have an open invitation. We always have great conversations and and it was funny.
 
-**`00:00.160:`** It says uh he says, uh I'm afraid we have a slight apocalypse instead of a slight change.
+**[`06:10.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=370.20)** We said, so you want to do an episode, yeah, and we didn't even discuss what we were going to talk about, but prior to hitting record, you told me a really interesting story that you, we were talking about learning. Like, what's the best way to learn?
 
-**`00:00.160:`** But it's a similar mixed thing, which is why, Chris, long term, this should all just happen in Final Cut.
+**[`06:25.680`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=385.68)** And I had told you a story about a woman that I met over the Christmas season. It was at one of our clients' Christmas party and the executive producer's assistant was chatting with me and she said, yeah, I really want to learn how to edit.
 
-**`00:00.160:`** that I'm tired of going to these goddamn applications.
+**[`06:40.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=400.08)** you know, do you have any pointers? What should you do? And I said, yeah, I'll tell you the best thing that you can do. If you want to learn how to edit, you don't know anything about editing. I said, look, you're standing there holding your iPhone for 499 by the iMovie app from the App Store.
 
-**`00:00.160:`** That it's still a manual process.
+**[`06:56.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=416.46)** Okay? And for 499, you can just shoot and edit one story a week. Just tell one, and it doesn't have to be epic. It could be like, this is how I brush my teeth. This is how I make a cup of coffee.
 
-**`00:00.160:`** And I also want to point out that Philip has been on the show.
+**[`07:12.180`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=432.18)** This is how I pump a tank of gas. Be careful with the whole sparking and everything. But, um, you know, just tell a story every week. And so then you said, yeah, that's how I learned logic. And I'm like, oh, I've been dying to learn logic.
 
-**`00:00.160:`** And assign a role to each one of those.
+**[`07:28.440`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=448.44)** So you said that you've been, you have some kind of non-standard views about, you know, using logic for sound design and stuff. Let's talk about that little bit. All right, so here's the deal, right? So I had a, uh, Well, I guess the backstory to this is, uh, way back when, and maybe you're familiar with some of this, is you have lots of people who will tell you that you can't use logic for sound design, right?
 
-**`00:00.160:`** Clips in your timeline, expand audio components, and you can just shift-select across all of these different clicks or clips based on the names of the components.
+**[`07:57.000`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=477.00)** Right. And for the most part, you will typically believe them. And because you don't, you're not a sound designer, right? The sound design is like this mythical thing that you hear about, that these geniuses and elves do. It's similar to editing, you know, where like, uh, and and magically you you send an AAF or an OMF out and then you get handed back this beautiful mix and you're like, how did this happen?
 
-**`00:00.160:`** What he was talking about, and I'm like, oh, yeah, sure, totally.
+**[`08:21.000`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=501.00)** I don't know. the elves did it, you know, and, um, and all you know is that the elves are really demanding and they want a lot of things from the editor. Um, Yes. But you don't, the sound, sound and picture people don't talk very well together.
 
-**`00:00.160:`** You know, you put some cross fades in, and that's a mix.
+**[`08:35.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=515.52)** I mean, is that a fair assessment? You know, I got to say the thing, it's very interesting because when I look at something visually, I think it's because I am, you know, you hear this all the time in this business, well, I'm a very visual person.
 
-**`00:00.160:`** But now here's another subtle thing that you may have come across, and if you haven't yet, you probably will at some point.
+**[`08:51.960`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=531.96)** So can you describe that to me again? I'm like, really? If you were really visual, you don't understand what I just said. You're just not listening. Exactly. And I think that it's easier for me to register visual things. And I think that there's a lot of, um, that a lot of visual people have a hard time hearing that the differences between things.
 
-**`00:00.160:`** What does a mixing board do?
+**[`09:18.360`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=558.36)** Like, for example, you know, um, I've had my friend, um, Jeff Dykows on the show. I can't remember what episode. He was on several episodes ago. And Jeff is one of these guys that has a magical ear. You know, he's a, he's a composer.
 
-**`00:00.160:`** Call recorder is pretty magical, I will say.
+**[`09:32.280`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=572.28)** He does sound design. He does all of the sound effects that you hear on the grill. Those are things that he and I composed and or he composed, but we created together just via the phone. And so, I mean, seriously, Jeff Jeff has like a magical ear.
 
-**`00:00.160:`** Probably going to make a little more sense to your brain than Pro Tools is going to make.
+**[`09:49.440`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=589.44)** I can remember in the days of like DVD players going to the store with him when he'd take headphones. I go, what are you doing? He goes, well, I'm going to buy a DVD player. I go, yeah, it's a DVD player. It's like takes digital, makes noise out of it.
 
-**`00:00.160:`** The point is, when people tell you that you can't use logic, just know that lots of people say that about Final Cut 10 as well, that you can't use Final Cut 10 for certain things, and they're wrong about that too.
+**[`10:01.920`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=601.92)** And he goes, yeah, but all digital to analog converters are not the same. I'm like, seriously, you can hear the difference. He goes, 0 yeah. Like, a good grief. But anyway, so like when you talk to a sound designer, they're hearing things, subtleties and nuances and texture that I think a lot of times we don't register.
 
-**`00:00.160:`** Oh, that's not a setup.
+**[`10:22.260`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=622.26)** We hear it when we hear the before and the after, but you can't listen to the before and make that determination of what you need to do to fix it. Okay, I hear you except for this. When you mix something in Final Cut and you're like, this sucks, I need to get it to a sound designer and it comes back and it sounds better.
 
-**`00:00.160:`** That negotiation still remains to be said.
+**[`10:45.240`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=645.24)** You can tell the difference, right? Yeah, absolutely. And that's the point. That was the last sentence I said. It's like, you hear the difference. But when you're at the start of that journey, you, quite often, we cannot tell what it is that we need to do to get there.
 
-**`00:00.160:`** And I'm going to tell you that my thing is the greatest, whether it's the greatest or not.
+**[`11:03.660`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=663.66)** But you know why that is? Because we're we're idiots, according to Jeff. Yeah. Well, no, it's because we haven't been trained to fix dialogue the same way that, like, actually, I feel like, you know, and having been through this process a little bit now.
 
-**`00:00.160:`** But you know what the hardest part about it is, is the peop if you have to set up the shuttle to get the people over there, trust me, it's not fun.
+**[`11:20.880`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=680.88)** Once I framed, um, sound the way that I framed color correction, things started to make a lot more sense to me. Explain framing. What do you mean? So when I looked at, you know, in terms of sound, in terms of picture editing, you're dealing with, you know, pieces of things, right?
 
-**`00:00.160:`** Convention, okay.
+**[`11:41.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=701.10)** You're dealing with, uh, you know, you're dealing with like there's this chunk that I'm going to move here. And then there's this chunk that I'm going to move here, right? And stuff can move all around. Everything's got its own, you know, core elements and all of this stuff.
 
-**`00:00.160:`** Let's just say that if you were at the suite last year, we thought we did some interesting things.
+**[`11:57.180`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=717.18)** However, in color correction and in sound design, you're being handled a finished thing that you're going to improve. So you're not doing editing so much as you're finessing and like you're taking something and breaking it down to its core elements for the most part and addressing those.
 
-**`00:00.160:`** Or hear anything I have to say, click on blog, and that's you're going to see a whole bunch of stuff.
+**[`12:16.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=736.80)** And and color correction, I come from a colorist background, like editor colorist is my thing. So when I come in and color correct, I have a very specific process that I follow that is going to get me 85% of the way there in terms of getting a shot right.
 
-**`00:00.160:`** Sam's kind of new to this whole podcasting thing.
+**[`12:33.060`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=753.06)** And then from there, you go mess around. But I know where I'm going to start, how I'm going to progress, and I'm going to get boom, boom, boom, boom, boom, on down the line and get to, you know, something that's no matter what I've done, probably going to be significantly improved than what I started with.
 
-**`00:00.160:`** on iTunes.
+**[`12:48.480`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=768.48)** Right. So, so like in a color standpoint, it's like, well, 1st I'm going to fix overall exposure, I'm going to, you know, just. there's a there's a process. There's there's a basic process that is going to get you 70 to 80% of the way.
 
-**`00:00.160:`** Well, you I think now we're tied for a number of podcasts.
+**[`13:03.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=783.30)** in a way that that isn't the case for editing, editing, you're creating that cut. There's lots of things, like there's a process that's going to allow you to organize things and maybe find some things, but there's not a process for the most part unless you get a detailed script on how this thing is going to come together.
 
-**`00:00.160:`** we makemovies.
+**[`13:24.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=804.30)** You know what I mean? Right. Whereas with color and audio, you're taking something that's already done. And you're improving specific parts of it. Right. So on the audio side, once if you are trained, the basic process for fixing audio, even if you're not, even if you don't have a genius ear, and I'm not going to pretend to, you're not going to see me mixing the next Star Wars, right?
 
-**`00:00.240:`** My good friend Sam Messman.
+**[`13:52.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=832.20)** I can take something and mix and get 90% of the way there if it's going to go on the internet. And do it myself now because I learned how to make something better on the audio side. And what that basic process was.
 
-**`00:00.240:`** in recording these shows, I I learned new things.
+**[`14:07.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=847.20)** And as I continue to do it more, I'm getting better and better. So, in terms of learning and how that applies to, to what, you know, you were saying earlier with, with the girl and the phone, you know, the basic thing is like, start with something, start it, finish it.
 
-**`00:00.240:`** you know, what they do and what Sam does.
+**[`14:24.180`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=864.18)** and have it be simple and achievable so that it doesn't feel impossible, you know? Exactly right. Like, a lot of people, like, I run, we make movies, right? And a lot of people want to start with a feature. And I'm like, are you out of your mind?
 
-**`00:00.240:`** makes it a dream to not only search for music, but I tell you, one of the things that's really cool is as you're checking out, there's a cell where you can actually put like the name of the client or the job number.
+**[`14:40.740`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=880.74)** Take everything that's difficult about making a short film or a commercial and then multiply it by a 1000 and jump in. If you can't make something that's any good that's 30 seconds long. How the hell are you going to keep people entertained for 90 minutes?
 
-**`00:00.240:`** They've just thought about so many great things.
+**[`14:56.760`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=896.76)** Exactly. So start with something small, right? So I remember, at a certain point, I got this idea in my head. I was like, you know what?
 
-**`00:00.240:`** I hit the record button like before I call and Sam and I have been chatting for the last like probably what is it now about 15 minutes.
+**[`15:08.220`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=908.22)** I really feel like a big weakness in my arsenal is sound, right? You know, I know the basics of it. I know what a compressor does. I know what, you know, the basics of EQ and some of these other things, but I don't really know how this stuff works, and I don't really know what I'm supposed to do.
 
-**`00:00.240:`** Oh, well, thank you, Chris.
+**[`15:26.340`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=926.34)** Um, and logic is this audio tool that I have that I already used check AAFs that I'm going to do, deliver to a sound designer.
 
-**`00:00.240:`** You were the first guest on my show for so many reasons that I don't even know where to start, but it was a pleasure.
+**[`15:37.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=937.38)** Maybe there's actually a way for me to, you know, do some sound editing in there and see how the hell that goes. So you had the tool for other reasons. And it's just one of those things that's like, yeah, I don't really open it enough.
 
-**`00:00.240:`** That's the other problem is when you lose yourself and you realize you can't talk, and then you realize it's probably how you sound to most people you talk to.
+**[`15:52.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=952.20)** Yeah, and then you just never learn it. And also, there's part of you that, like, the same thing. Well, I'm a picture guy. Like, I'm not supposed to know how to do that. Exactly. That's not my thing. But like, it's really, that's not actually true.
 
-**`00:00.240:`** and he was saying that he recently drove to LA.
+**[`16:06.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=966.12)** I mean, anyone can learn the process. that can get you 80% and then it's repetition. And then it's like learning the deeper things and what all the filters do and all, it's the same thing as editing. It's like, it's just you continue to improve your skills.
 
-**`00:00.240:`** Less yapping, more tapping.
+**[`16:20.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=980.58)** But there's a basic way to approach dialogue. There's a basic way to approach building a mix that many people even know in video editing how to do something basic, right? So why is this so impossible for video editors to go the next mile?
 
-**`00:00.240:`** You basically have an open invitation.
+**[`16:36.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=996.84)** It's because no one, they don't talk to the people who are doing the sound. They like to keep their own little like silos, you know? And so for me, I was like, well, if I did a podcast. This is the perfect excuse for me to do something simple that I can bang my head against the wall and actually make something that it's going to be usable later and then start applying some of that stuff out.
 
-**`00:00.240:`** But prior to hitting record, you told me a really interesting story that you we were talking about learning.
+**[`17:01.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1021.38)** And then I ran into some really great tutorials, but I also ran into somebody who was was kind of really inspirational in terms of like making me do it in the 1st place. And I'm actually going to have him on a podcast.
 
-**`00:00.240:`** You know, I got to say the thing it's very interesting because when I look at something visually, I think it's because I am, you know, you hear this all the time in this business.
+**[`17:15.960`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1035.96)** He just confirmed with me the other day and he's a DJ. Um, who comes from a music background, right? And he wanted to make a film based around his new album. Oh very cool. So what he did is, well, he's he's approaching it from the sound.
 
-**`00:00.240:`** Subtleties and nuances and texture that I think a lot of times we don't register.
+**[`17:34.860`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1054.86)** he's like, he's got the album already, so he's going to do this and he's going to make this film and he's just going to do it and he used Final Cut 10 because he didn't have another tool that made sense to him.
 
-**`00:00.240:`** Right, and stuff can move all around, everything's got its own, you know, core elements and all of this stuff.
+**[`17:44.040`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1064.04)** And then I got pulled in by somebody down the line to come help him sort it out so he could get back out to logic.
 
-**`00:00.240:`** So, you're not doing editing so much as you're finessing.
+**[`17:52.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1072.08)** So he could mix in logic. And he's like, yeah, there's once I'm in logic, I'm good. And like, and I'm like, oh, wait a minute. The reason you say that is because you're a musician, and I'm afraid of logic, because I don't know any better, because I just stay in my video editing software, and he's telling me that you can't do things in Final Cut 10, the same way I would probably tell him that I can't do certain things in logic, and I'm sitting around.
 
-**`00:00.240:`** on down the line and get to something that's no matter what I've done, probably going to be significantly improved than what I started with.
+**[`18:12.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1092.72)** like, yeah, no, you just do this, this and this, and you're good. And he's like, 0 my god. And I'm like, all right, we're going to make a deal. I'm going to show you this and you're going to show me logic and we're going to meet in the middle here.
 
-**`00:00.240:`** 70 to 80% of the way, in a way that that isn't the case for editing.
+**[`18:26.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1106.10)** And then he took the time and walked me through the basics of how to approach dialogue and and voice and some of these other things and do some BQ, and it's a really simple process, and then it's just a matter of like getting better, knowing what to listen for.
 
-**`00:00.240:`** You know, I know the basics of it.
+**[`18:39.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1119.84)** Um, But once you realize what logic does, and you realize what you can do with X to Pro and an AF, you're like, oh, I can do all my own mixes now. What do I need anything? Like, unless it's like something serious with a major budget.
 
-**`00:00.240:`** Oh, very cool.
+**[`18:55.680`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1135.68)** This has completely demystified the process for me. Okay, so let me ask you a couple of very practical questions because this is Final Cut 10 Grill. So at what stage, I do, I would say 95% of the time, all the audio that I deal with, we do right inside Final Cut.
 
-**`00:00.240:`** The same way I would probably tell him that I can't do certain things in logic.
+**[`19:17.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1157.40)** At what point, do you get to the point where you go, yep, got to go outside. So when it comes down. What's that tipping point for you? When you've got a lot of different, when you're dealing with multichannel audio, it becomes really useful.
 
-**`00:00.240:`** Took the time and walked me through the basics of how to approach dialogue and voice and some of these other things in Duce and BQ.
+**[`19:33.780`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1173.78)** Because what you multi-channel off the cameras? Yeah. Okay. So when you have multiple people miked up, a lot of different lab mikes flying around on different channels that you want to be able to manipulate independently.
 
-**`00:00.240:`** where you see a little thumbnail of your audio portion of your your clip.
+**[`19:48.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1188.72)** Okay, now, I'm going to ask the silly question. reveal audio components. Why can't I just do that? Well, here's the thing. And actually, let me back that off. So I'm just going to give like a little bit of just audio tutorial here for people that don't know.
 
-**`00:00.240:`** You have a four-channel audio camera, but you've only plugged in two mics, maybe a boom and a love on an interview.
+**[`20:08.160`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1208.16)** When you select a clip or a file that has audio in Final Cut Pro. In your inspector, which is in the upper right-hand corner of the screen, you have your info, you have your video tab and your audio tab. Now, when you click that audio tab, you're gonna see a few, you're gonna see a region for your audio effects, and you probably won't have any installed yet.
 
-**`00:00.240:`** It's important to remember that when you import audio or when you import your files into Final Cut, there's actually a checkbox where you can say, if there's no audio on the clip, on the channel, don't bother importing it.
+**[`20:32.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1232.58)** And then you're going to have the audio enhancement section, and there's a volume and pan section. And then below that is the channel configuration. And channel configuration is really, really important. And that's the part where you see a little thumbnail of your audio portion of your your clip.
 
-**`00:00.240:`** Pre-muted for you.
+**[`20:50.160`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1250.16)** And it's really important there because most files will come in, there's a certain amount of logic as stuff comes in. If it's coming from a camera with like 4 and good grief, I've seen cameras with 8 audio tracks, it seems like. Um, That stuff, it might, it might find it as 4 stereos.
 
-**`00:00.240:`** that you want to be careful when you're when you're messing with these things because there's another item called detach audio.
+**[`21:09.480`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1269.48)** It might find it as 4 monos. But you can, you can begin to manipulate your audio right there. So like, let's say, for example, you have a four-channel audio camera, but you've only plugged in 2 mics, maybe a boom and a lob on an interview.
 
-**`00:00.240:`** All of the filters in Final Cut are present or come from logic, right?
+**[`21:25.020`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1285.02)** Now, it's important to remember that when you import audio, or when you import your files into Final Cut. There's actually a checkbox where you can say, if there's no audio on the clip, on the on the channel, don't bother importing it. And that's actually kind of a cool thing to add because it saves the things you have to mute or deal with here.
 
-**`00:00.240:`** It used to be RX3 Advanced was the one that had the dialogue denoiser.
+**[`21:44.280`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1304.28)** But then you can actually, you know, mute channels that you don't need right there at the, at the browser level. So every time you bring that clip into your timeline. If you don't need that channel, it's premuted for you. So that's kind of a powerful thing.
 
-**`00:00.240:`** That's a major, major thing.
+**[`22:02.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1322.40)** And then the other thing that you can do is if you right click on a clip and you say, it's called expand audio components, what it will do is it will break your file. It actually doesn't break it, but it expands it to the point where, like, say, your video clip will now have, you will see an audio component for each portion of for each track of audio.
 
-**`00:00.240:`** And then one sound blanket on the left and right side of the frame, and then make a frame like a 12x with a bunch of packing blankets, sound blankets, whatever.
+**[`22:25.980`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1345.98)** And that's the best way to go in, let's say, I just want to, like, the host coughed on his love, cleared his throat. And I want to kill that, right? So I can actually reveal that audio component, go in there, mute that out a bit.
 
-**`00:00.240:`** and put it right outside of the frame, right just right above his forehead or whatever, or you know, right above the frame.
+**[`22:41.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1361.46)** And so those are things that are capable inside final cut. Now, I'll also say before I let Sam have his microphone back. Um, that you want to be careful when you're, when you're messing with these things because there's another, there's another item called detach audio, and detach audio at 1st looks very much like expand audio components, um, or expand audio and video, but it actually separates the link to the video file, which might be okay, but one of the advantages of working in Final Cut 10, as you can keep that stuff linked up, uh, more easily.
 
-**`00:00.240:`** It's literally, it's just like a make it better button.
+**[`23:16.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1396.38)** So just be careful when you go to detach audio. So that's that's the way I deal with audio. Like I said, 95% of the time. So back to Sam then. Sam, what are the times when you decide I need to go outside?
 
-**`00:00.240:`** that the export sort of cha cha cha meant that I was not if you know what you're doing
+**[`23:31.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1411.38)** So for the record, um, there's not really much that you're going to do in logic that you can't do in Final Cut. Okay. Good to know. So all of the filters in final cut are present or come from logic, right? So the EQ, the, you know, and then there's certain other things that come really in handy that'll work in both, like isotope is like a must own.
 
-**`00:00.240:`** You can get an AAF that's going to shoot all of those individual channels on the components out into a single strip in logic that you're then going to put all of your stuff on, and it's set it and forget it, and you're pretty much good to go, and you're on to the next thing.
+**[`23:56.280`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1436.28)** Um, and there's there's lots of different things that like, it's all going to basically work in both programs. Isotope is a series of plug-ins that are very high end, very costy, but I agree. Well, this is interesting too. So now with the latest version of RX, um, RX four.
 
-**`00:00.240:`** Filters where I could say, I want to apply a filter to a role as though it were a track.
+**[`24:16.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1456.80)** It used to be RX3 Advanced was the one that had the dialogue De Noiser. Yep. They moved the dialogue de Noiser into the regular version of RX, which is like $7,800 cheaper. Oh, snap. That's awesome That's a major, major thing. And I use the dialogue, you know, is pretty much on fucking everything.
 
-**`00:00.240:`** But you can also, if you use X to Pro correctly, shoot out these components and have it just place the individual pieces of dialogue
+**[`24:36.480`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1476.48)** And it's, it literally is like my make it better button. It really is. It's so the dialogue denoiser, I describe it to people like this. Basically, if you have a guy and he's like, under a boom and he's in a room and you're doing a little chit chat, whatever.
 
-**`00:00.240:`** I've already here's what you're going to need to do.
+**[`24:57.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1497.72)** If you had the ability to walk into that room with a bunch of C stands and a bunch of packing blankets, and you could put one packing blanket behind him, and then one sound blanket on the left and right side of the frame, and then make a frame, like a 12 buy, with a bunch of, you know, packing blankets, sound blankets, whatever, and put it right outside of the frame, right just right above, you know, his forehead or whatever, or, you know, right above the frame.
 
-**`00:00.240:`** Do I have please oh yeah, it's called renderplease.
+**[`25:25.320`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1525.32)** And so he was in like a little box of packing blankets. That's what the dialogue noise makes it sound like. It's like, wow, all that noise is gone. Now it's not going to take away trucks. It's not going to take away, you know.
 
-**`00:00.240:`** How to lay everything out so that if you have changes, you can quickly add something into a project.
+**[`25:40.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1540.08)** If your audio sucks, it's still gonna suck. But if it's good, it's gonna make it great. Yeah. And that's that's literally the best way to describe it, or if there's a little bit of a hum or some other thing in the background.
 
-**`00:00.240:`** In terms of like keeping track of things and making spreadsheets of all of the clips that are being used and whatnot.
+**[`25:50.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1550.58)** It's literally, it's just like a make it better button. Right. Um, so anyway, that's now part of the RX4 suite. Um, which is a huge for video editors. It makes the purchase pretty much a no-brainer. Yeah, I, you know, I did not realize they had moved dialogue de Noiser.
 
-**`00:00.240:`** Let's face it, I mean, Philip has been a giant friend of Final Cut 10 from the very beginning.
+**[`26:10.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1570.08)** That is a huge, huge plus. So, um, anyway, a little bit beside the point. But, you know, the what I was saying is that, yeah, the the tools and final cut, there's there's nothing. It's, It depends on what you need to do because if you're, if you're, here's where you save lots of time and logic.
 
-**`00:00.240:`** Avie Foundation and and you know meditated this.
+**[`26:34.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1594.62)** You're like, I have a whole bunch of people talking in a scene. They're all in one mic, right? Instead of having and putting a series of filters and all of this stuff on a single component and then copying and pasting and making sure you've got all these components managed, right?
 
-**`00:00.240:`** Even remotely, his most innovative things.
+**[`26:53.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1613.94)** If you use roles in a certain way, you can get an AF that's going to shoot all of those individual channels on the components out into a single strip in logic that you're then going to put all of your stuff on and it's set it and forget it and you're pretty much good to go and you're onto the next thing.
 
-**`00:00.240:`** And the reason for that is because it hasn't really clicked for them how much time it really saves.
+**[`27:09.900`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1629.90)** So essentially what we're talking about. And this is something that actually comes up in the show quite a bit. A lot of people have said that they wish that there was some sort of roles-based filters where I could say, I want to apply a filter to a role as though it were a track.
 
-**`00:00.240:`** And so you'd you'd have like the Bob role you'd be assigning sub-roles.
+**[`27:25.500`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1645.50)** And so until we get something like that, if you can kick all these things out as individual roles into logic, that's your kind of, you know, workaround. And Frank, go ahead. Yeah. And and not only that, but there's there's ways to do it, um, where you're going to get your original media coming in on that thing.
 
-**`00:00.240:`** Very cool.
+**[`27:45.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1665.30)** So it's not like you're going to kick out the quick time as roles, which you can do and will work very well. But you can also, if you use X to Pro correctly, shoot out these components and have it just place the individual pieces of dialogue in sync, um, in a role-based track, but it's only the piece of the media and then you have silence in the other places, but it's not just one clip coming in.
 
-**`00:00.240:`** Mike, if you're listening, hi.
+**[`28:07.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1687.62)** Um, That's I, that's kind of blowing my mind. Now, is it generating new media or is it referencing the original media? No, it's it's referencing your sound. So basically it's just like an OMF, but it's like you're getting the world's most, uh, organized AAF if you set your roles correctly in Final Cut.
 
-**`00:00.240:`** Capable sound editor.
+**[`28:30.060`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1710.06)** Okay, that's kind of blowing my mind. That's very cool. I did not realize you did that. I always thought that the that the export sort of cha-cha-cha meant that I was... Not if you know what you're doing. It's knowledge, that knowledge thing.
 
-**`00:00.240:`** And there's a couple of reasons why this is better.
+**[`28:46.500`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1726.50)** It eludes me. most of the time Well, it's just like you don't even know until you need to know. Sam, is it dynamic? do you mean? Or, or, um, okay, so like, I export, I create my roles, and I use, what's it called, X to pro?
 
-**`00:00.240:`** Currently, we are still missing a very important feature that I wish Apple would give us back, and that would be remove attributes.
+**[`29:04.260`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1744.26)** And that makes what? an OMF file? It's going to make an AAF that you can import into logic. And then AAF is kind of like an OMF, but it's different. On steroids. similar type of. It's instead of having the 2 gigabyte limit.
 
-**`00:00.240:`** Well, and hey, not only that, but you've also got to go through and select all of those SAM components.
+**[`29:18.540`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1758.54)** It's going to put everything in there and you can either reference the audio or it'll basically media manage your audio to bring it in in certain handle links. Okay, and so that is a snapshot in time. So let's say I do that at 2 o'clock in the afternoon. And I bring that into logic. And then I start laying out my stuff on a track-based system instead of a clip-based system.
 
-**`00:00.240:`** So a lot of times what we're doing is we're doing various types of compression or noise reduction.
+**[`29:43.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1783.62)** And then I get edit notes from the client and at 3 o'clock. I got to make some changes. I've already. Here's what you're gonna need to do. You're going to make, you're going to need to save your channel strip settings based on your different tracks.
 
-**`00:00.240:`** So that's one reason.
+**[`29:58.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1798.20)** Okay. And then you're going to... You're going to redo your AF and you're basically going to need to reapply your channel strip settings. And this is this is part of the problem in the sound and picture world is that it doesn't work the way that resolve works, where you just bring in a new XML and place it on top of it.
 
-**`00:00.240:`** in a dedicated digital audio workstation.
+**[`30:18.780`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1818.78)** That's not how sound works. It's why audio engineers wet their pants every time. You're like, well, we just we just shaved a couple frames off. What's the big deal? Yeah. It's not a bit. I saw a great thing. Have you ever seen, hold on.
 
-**`00:00.240:`** The major difference why video editors don't know how to edit sound is video editors approach things based on the clip level.
+**[`30:36.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1836.30)** I got to look this up because I had never heard of this before. It's called RenderPlease.com, I think. Please. Oh, yeah. It's called renderplease.com. And I think they also have a Tumblr account. And it's basically a bunch of gifts where people have put funny, you know, things that only editors would really understand.
 
-**`00:00.240:`** I had someone take the time to show me, and then I found some really good tutorials that filled in a lot of the technical blanks for me.
+**[`30:55.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1855.08)** And one of the guys that was working here today, John Lewis, he pointed this out to me, he goes, oh, you're going to love this. And here's, and so one of them, uh, says the guy, it's, it's some clip from a movie and you can't hear it, but... It says, uh, he says, uh, I'm afraid we have a slight apocalypse.
 
-**`00:00.240:`** You can watch them all until you get tired of it.
+**[`31:17.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1877.58)** instead of a slight change. I'm afraid we have a slight apocalypse.
 
-**`00:00.240:`** But what you're not going to understand is how to use the tools and logic, you know, to do some of the like how to use logic.
+**[`31:23.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1883.46)** But anyway, so yeah, I mean, that's that's, yeah. I mean, we we've all had had it. Yeah, I only want to change one thing, the music. So, uh, yeah. Yeah, and it, say you move like one piece of dialogue later, it's gonna, it's gonna, they're gonna have to go basically by hand and they use these things called changeless. And, and basically, it's, there's a whole lot of money for someone, cough cough, Mark Marquis broadcast, um, who makes X to Pro, to come up with, with something that does what, uh, resolve does with XMLs, which is basically handling a media pool, and it's, it's just going to read based on your media that'
 
-**`00:00.240:`** Cool.
+**[`32:04.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1924.80)** how to lay everything out so that if you have changes, you can quickly add something into a project. Uh, that's what I would love to see someday. But that is not, uh, how things have been that is not how the sound industry has been set up.
 
-**`00:00.240:`** figure it out.
+**[`32:19.860`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1939.86)** So it's still the similar situation of like, there's ways to get around it, but it's a pain in the ass. Uh, it is dynamic in the sense that you can just restart up a new logic project and you can, you can slap your, um, channel strip settings that you've already done your EQs and and compressors and all that stuff and you can place those on there.
 
-**`00:00.240:`** I bring it in, I click on this, this, this, and this, and now I'm ready to make my show.
+**[`32:38.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1958.46)** But it's a similar mix thing, which is why, Chris. Long term, this should all just happen in Final Cut. That's what I want. Yeah. Because, and I want the same for color, because what I'm finding more and more is that I'm tired of going to these goddamn applications.
 
-**`00:00.240:`** Because if you follow up with me and you're like, you said you were going to do this for me, and I'll be like, I did say that.
+**[`32:53.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1973.52)** It doesn't save me time. The amount of time I save in some of these applications by going to them is lost by my conform back and forth. Right. So if I just had a couple of the tools that I had, you have in logic or I haven't resolved, and those were present inside final cut, I would never need to leave.
 
-**`00:00.240:`** Yeah, that was an accident.
+**[`33:14.340`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=1994.34)** Right. totally agree. Hey, so along the lines of what you're talking about here. I also want to point out that Philip Hodges has made a couple of utilities that are actually very useful. One of them is called Change List X. Oh yeah.
 
-**`00:00.240:`** Well, we have the sketch show, and I don't have a deadline on that.
+**[`33:30.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2010.12)** And Change List allows you to take an XML from like version 5, and an XML from version 6, and it will kick out, um, a change list. And it'll show all the things that are different. And that's like a hugely useful thing if you're the person.
 
-**`00:00.240:`** you know, it's a great program.
+**[`33:47.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2027.94)** Except that it's still a manual process. It's so stupid. This is 2015. It's very manual, but thanks to Philip, we actually do have something like that. And then the other thing is a producer's best friend that does a lot of this type of stuff in terms of like keeping track of things and making spreadsheets of all of the clips that are being used and whatnot.
 
-**`00:00.240:`** Oh, this went really well.
+**[`34:08.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2048.40)** So. And I love, thank God for intelligent assistance. I don't want that to take what I just said as a knock on them. It is not. It is this industry that thinks that that's a good way to do things. Well, yeah, you know, let's face it.
 
-**`00:00.240:`** I had not heard of Patreon until like a month ago.
+**[`34:24.780`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2064.78)** There's a lot of things wrong with this industry, but, you know, let's face it. I mean, Philip has been a giant friend of Final Cut 10 from the very beginning. Oh, yeah. You know, I remember when he 1st going, it started going on and on about AV Foundation and and, you know, meditated this.
 
-**`00:00.240:`** We're now into this rollover thing.
+**[`34:42.480`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2082.48)** I was like, ah, Philip, give it a break and now here I am, you know, with 107 episodes of basically things that Philip Hodges was saying years ago. No, he's one of those people who is so smart. Yeah, it's scary. That just isn't appreciated. And he's just so far ahead of us that like, it's, you don't even appreciate it.
 
-**`00:00.240:`** what we're doing so that because that's a whole other thing.
+**[`35:03.660`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2103.66)** Like, you appreciate, you know, something a few years later and like, oh, that's what he was talking about. He's not crazy. He's from the future. Yeah. I mean, it's, it's, I mean, like, talk about a, like, you know, I, those tools are just things that, like, um, those guys, like, turned out because that's what the industry needed.
 
-**`00:00.240:`** People interact with workflow and vendors.
+**[`35:23.280`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2123.28)** Uh, I don't think those are his most, even remotely his most innovated things. are just necessary. The thing that's really innovative that no one is really using out there because they haven't grasped it fully is lumberjack. Right. And you want to talk about something that, like, should be a no-brainer, but like, I have to sit there and show people and like, they're like, oh, that's amazing.
 
-**`00:00.240:`** trying to say, hey, look at me, look at my product.
+**[`35:47.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2147.10)** And then they go off about their business and don't use it. You know? And the reason for that is because it hasn't really clicked for them how much time it really saves. And it's such, it's such a breakthrough. And I think part of it is because I don't think they've messaged it right, and I don't think they've messaged it to the right industries.
 
-**`00:00.240:`** And you were like you were like peeling the walls back on your booth to show me like stuff and hardware that was inside, you know, kind of the the back
+**[`36:05.040`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2165.04)** And, um, that thing should be blowing up college sports. Right. And I also want to point out that Philip has been on the show. He was on episode 71. So if you want to go back, I think as I recall, he went onto a whole big, long discussion about Lumberjack.
 
-**`00:00.240:`** You know, when I met you, it was two almost two years ago now, and it was at NAB, whatever it was, 2012, whatever, 13, I don't know.
+**[`36:22.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2182.80)** So, episode 71 of the show. It is. Anyway, I'm thinking the rest of the world's going to catch up with him over the next couple years. It's possible, but he's got a huge head start.
 
-**`00:00.240:`** Well, I'm not going to get into the whole format, but let's just say we're going to have all kinds of things set up where people can come in and they're interested in a topic and they're interested in how certain things
+**[`36:35.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2195.94)** So, or at least is going to be ready to start really taking advantage of, hopefully, some of the things he's built because he can save your average college, 100s of 1000s of dollars, because that's how much they pay this other company to come do the stuff that his software does much better.
 
-**`00:00.240:`** Fit together across a thing, or what certain types of people are approaching.
+**[`36:49.260`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2209.26)** Wow. Very cool. All right, so back to our little project of taking a timeline. We make our, um, we make our roles proper, and, you know, to be clear, uh, the roles is something that you can set either in the browser, um, if you fit, which is the smart place.
 
-**`00:00.240:`** and maybe get a sense of solutions that are going to be right for them in a comprehensive sense, as opposed to nine million booths where you're overwhelmed by the paralysis of choice.
+**[`37:08.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2228.10)** Now what you're going to do, though, Chris. This is important. Is you're going to need, if you have, if you're dealing with something that has like five, um, microphones or 5 lab mics on it, right? You're going to need to expand out the components and a couple strategies, right?
 
-**`00:00.240:`** I mean, I got to go to your suite.
+**[`37:21.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2241.30)** Because usually your sound is, this is where like if you have an integrated approach to workflow, you can make this really easy on yourself. Very few people do, though. Um, but you could have your sound designer, label all of your individual components according to who's talking, right?
 
-**`00:00.240:`** You're going to be at what's it?
+**[`37:40.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2260.38)** Okay. And then all you would need to do is shift select all of your clips in your timeline, expand audio components, and you can just shift select across all of these different clicks, or clips based on the names of the components, and assign a role to each one of those.
 
-**`00:00.240:`** Over at the Renaissance this year.
+**[`38:01.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2281.08)** So you can actually assign a role to one component in the clip. Oh yeah. Oh, cool. Okay. And so you'd you'd have like the bob roll. You'd be assigning sub-rolls. So it'd be a subroll within dialogue. I got it. Yeah, I've heard, um, I remember Michael Matzdorf was talking about subrolls and...
 
-**`00:00.240:`** It was one of the c big color grading companies.
+**[`38:20.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2300.52)** Mike and I, we, you'll feel more about that later, bro. I played it off like I knew what I was what he was talking about. I'm like, oh, yeah, sure, totally. Sub rules. I have no idea what he meant. No, Mike and I have been down the rabbit hole on that one.
 
-**`00:00.240:`** We've got a really good game plan.
+**[`38:33.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2313.30)** Um, so, and there's, there's more that I'd like to see Final Cut do, uh, with, with sub-rolls. I mean, some of it is just isn't very elegant at this point, but it does enough where you can do what you need to do.
 
-**`00:00.240:`** Be willing to participate.
+**[`38:44.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2324.52)** And what it's going to do is, it's going to send out, if you send out, uh, an XML that's going to come into X to Pro. Extra Pro is going to allow you to arrange the subrolls so that it comes into logic or pro tools as tracks based on your components that you assign to each individual subroll.
 
-**`00:00.240:`** And FCP Works on online?
+**[`39:04.920`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2344.92)** Okay. So you can have literally the world's most OCD. Michael Garber did a fantastic video on this too, way back when. Wonder whatever happened to him. I don't know. I miss Michael Garber. Yeah. Mike, if you're listening. Hi. Keep up the good work, Mike.
 
-**`00:00.240:`** and you think you maybe want to become a member, we're going to have some digital stuff longer term.
+**[`39:25.980`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2365.98)** So, anyway, um, inside baseball with Chris Benwick and Sam Mestman. Anyway, um, he did a fantastic video back when he did that sort of thing. And, uh, basically illustrating this whole process, you can still find it somewhere, go to garber shop, and it illustrates what's going to happen in logic.
 
-**`00:00.240:`** So, like to the south.
+**[`39:47.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2387.52)** Now he doesn't, he never did any sound design and logic, but it turns out you actually, it's a very capable sound editor. And, um, but what you can do is have the world's literally most OCD AAF come in based on components and have all of your similar types of audio basically get laid out on a single track in logic named after the role that you named it.
 
-**`00:00.240:`** That's Noah.
+**[`40:09.240`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2409.24)** So named after a character. And then you just go and you put all of the EQ and compression and uh, noise reduction and, you know, any filters you want to put on it, you're going to put it on each of those channel strips or tracks.
 
-**`00:00.240:`** By all means, let me know.
+**[`40:22.020`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2422.02)** And you're pretty much good to go and then you're gonna, you're gonna use automation to affect your your levels and, you know, you put some crossfades in and that's a mix. So I want to point out one of the reasons why this is better than setting your, setting your filters in final cut and then pasting it across, you know, selecting all and then paste the attribute across.
 
-**`00:00.320:`** passion.
+**[`40:48.660`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2448.66)** And there's a couple of reasons why this is better. First of all, um, currently, and this is, we're recording this when uh, 10 point uh, one. is the current version. Currently, we are still missing a very important feature that I wish Apple would give us back, and that would be remove attributes.
 
-**`00:00.320:`** Go support the people at Premium Beat.
+**[`41:08.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2468.94)** It's very easy to paste a bunch of attributes onto a bunch of clips, and it's very hard to get them off once you've pasted them on. We used to have it in Final Cut 7. I think we really need to get that back.
 
-**`00:00.320:`** With uh called FCP Works.
+**[`41:21.960`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2481.96)** So that's one reason. So like you could say, oh yeah, I'm going to EQ, you know, Sam's voice here and make him sound more awesome. And then I do that and I pasted across the all the clips. And then, you know, the note comes back from the client.
 
-**`00:00.320:`** And it's just it's a pleasure.
+**[`41:37.500`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2497.50)** They're like, yes, Sam sounds a little fake and bassy. And I'm like, yeah, but I was trying to make him sound awesome and they're like, yeah, too much. Well, and hey, not only that, but you've also got to go through and select all of those Sam components.
 
-**`00:00.320:`** It's absolutely my go-to source for music to cut to.
+**[`41:50.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2510.52)** Right, exactly. So so I'm I'm not even touching that. You're totally right about that. But now here's another subtle thing that you may have come across. And if you haven't yet, you probably will at some point. So a lot of times what we're doing is we're doing various types of compression or noise reduction.
 
-**`00:00.320:`** And so there might be things where we go, wait, did we talk about that?
+**[`42:09.900`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2529.90)** And a lot of times that compression is triggering off of the actual footage that is in the clip, okay? So, it's listening to the audio level. It has a threshold set and it's doing certain stuff to that clip based on that threshold.
 
-**`00:00.320:`** As narcissistic as it sounds, I gotta say, it was a great show.
+**[`42:30.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2550.12)** I remember the 1st time this happened to me and I didn't catch it and it was really embarrassing. So I had copied it, um, an attribute and I pasted it across all of the selected um, components. But the problem was, is there was one short little clip that was completely innocuous where Sam actually wasn't speaking at all for about 2 or 3 seconds, but it was its own clip.
 
-**`00:00.320:`** So prior to chatting, basically, Sam, this is, I think, the fourth time you've been on the show, so if people are sick of you, I apologize.
+**[`43:00.600`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2580.60)** It wasn't part of a larger clip where there was already threshold set. there was speaking set, and so it was compressing a certain way, but it was a 32nd clip where there was no voice. And so what it was trying to do was to auto gain that little section up.
 
-**`00:00.320:`** And I said, Yeah, I'll tell you the best thing that you can do if you want to learn how to edit, and you don't know anything about editing.
+**[`43:21.540`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2601.54)** And because there was actually no voice, and I'm probably getting this wrong. Maybe it wasn't compression that I was doing, but I had applied a setting to a passage of audio that had no dialogue. And so for this short, there was this massive, like, fear shattering, just background noise.
 
-**`00:00.320:`** Just tell one, and it doesn't have to be epic.
+**[`43:43.440`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2623.44)** Okay? And so like, that would not have happened had there been some audio in that clip. And it's just, it's a simple thing. It's really easy to miss something like that. And it would never happen in a dedicated digital audio workstation. It would not because you're dealing with things at the track level and not the clip level.
 
-**`00:00.320:`** You know, just tell a story every week.
+**[`44:05.340`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2645.34)** And that is the biggest, that is literally the major difference why video editors don't know how to edit sound is video editors approach things based on the clip level. Audio editors approach things on the track level. Right. And both, both, uh, processes are valid, but it was the hardest thing I used, uh, my, I thought logic sucked.
 
-**`00:00.320:`** Geniuses and elves do.
+**[`44:33.420`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2673.42)** Initially, the same way a lot of people think Final Cut 10 sucks with the magnetic timeline because I'm trying to use it the way I use Final Cut 10, and that's not how it's designed to work. And it's it's a similar thing.
 
-**`00:00.320:`** Hearing the differences between things.
+**[`44:47.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2687.40)** And here's, I'm going to unravel another mystery that had plagued me forever until I, like, had this, like, you know, I have invented. I will show you the wheel, you know, and like I have reinvented it. And, and basically, this has plagued me trying to figure out how these sound designers do the echo.
 
-**`00:00.320:`** And Jeff is one of these guys that has a magical ear.
+**[`45:10.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2710.08)** Because I would throw the echo filter on a clip. But as soon as the clip is over, yeah, you can't get the echo. You don't take a long tail. There's no more space on the clip and then you extend out the clip and you bring down the automation and it doesn't work because you brought down, you know, you use key frames and then there's no audio.
 
-**`00:00.320:`** But when you're at the start of that journey, you quite often we cannot tell
+**[`45:30.000`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2730.00)** So how the hell did they do that? Did they make a nest or what did they do? You know? doing it on a track, not on a clip. And that's it. It's on a track. Yep.
 
-**`00:00.320:`** You're dealing with, you know, you're dealing like there's this chunk that I'm going to move here, and then there's this chunk that I'm going to move here.
+**[`45:40.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2740.08)** And it's that type of thing. And it's just because video and audio editors work differently, but I think what's been the most interesting thing for me is now that I had someone take the time to show me, and then I found some really good tutorials that filled in a lot of the technical blanks for me.
 
-**`00:00.320:`** Even if you're not, even if you don't have a genius ear, and I'm not going to pretend to, you're not going to see me mixing the next Star Wars, right?
+**[`45:55.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2755.62)** Uh, Mac Pro video, by the way, if you want to learn logic, get a, get a couple months membership or, or, you know, download some of the, the tutorials. They got like 9000000 of them dedicated to basic things, but if you just pay for the monthly, you can watch them all until you get tired of it.
 
-**`00:00.320:`** And mix and get 90% of the way there if it's going to go on the internet and do it myself now because I learned
+**[`46:11.760`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2771.76)** And they're great. And if you have someone else kind of show you some of the stuff, like, once it clicks for you, then you're like, Oh, what was I so afraid of, you know, and then you can look at it with like, and start really evaluating what you're doing and start getting better.
 
-**`00:00.320:`** If you can't make something that's any good that's 30 seconds long, how the hell are you going to keep people entertained for 90 minutes?
+**[`46:29.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2789.46)** So yeah, I'm looking at the Mac Pro video site here. So if you just search for logic, There's Logic Pro X 100, 101, 102, 103, 104. It doesn't look like there's anything specifically for video, is there? Uh, not as much, but it's not important.
 
-**`00:00.320:`** How to make something better on the audio side, and what that basic process was.
+**[`46:46.020`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2806.02)** You don't need it. Okay. And by the way, Linda, believe it or not, has an old logic tutorial, because I've been down the, the, because here's the thing, if you already know how to edit video, you're going to understand how you want to approach your mix.
 
-**`00:00.320:`** And have it be simple and achievable so that it doesn't feel impossible.
+**[`46:58.140`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2818.14)** Right. But what you're not going to understand is how to use the tools and logic, you know, to do some of the, like how to use logic. You're just not gonna know. Because there 102, I think, is a signal flow. And that one's really important because that explains how a mixing board works, which, to be honest, I didn't know.
 
-**`00:00.320:`** And logic is this audio tool that I have that I already used to check AAFs that I'm going to deliver to a sound designer.
+**[`47:20.760`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2840.76)** Oh, Sam. Yeah, well, you know, I could talk to you all day about nodes and color correction and all that other stuff, but like, what does the mixing board do? I know you push faders, but, like, I don't know how the, I didn't know how the signal feeds and what order it went down and around and back up and out to the outputs and all that.
 
-**`00:00.320:`** the next mile.
+**[`47:39.180`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2859.18)** you know I didn't know. Cool. So anyway, it's it's been, it's been kind of like I, I feel like I, I broke down the final frontier or something for myself just, just by like deciding that I wanted to do a podcast, you know?
 
-**`00:00.320:`** And then I ran into some really great tutorials, but I also ran into somebody who was kind of really
+**[`47:55.080`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2875.08)** And, uh, and, and that's kind of what I'm talking is like just wanting to do something small and achievable to teach myself a new program and go down the rabbit hole and like something that wasn't critical and I wasn't going to have a huge deadline for, um, and just allow myself to like figure it out.
 
-**`00:00.320:`** And I'm afraid of logic because I don't know any better because I just stay in my video editing software.
+**[`48:14.220`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2894.22)** And that's how you learn and you get better. If you have a deadline and you need to learn something. It's not going to go well. Hey, so one last thing or not one last thing. But another thing I want to ask you, are you actually using logic to record your podcasts or are you still recording in the, what's it called?
 
-**`00:00.320:`** This has completely demystified the process for me.
+**[`48:31.320`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2911.32)** Call recorder. Skype call recorder. But what I am doing is I'm bringing that into logic and it splits out into split track audio. Does logic do that for you? Yeah. Oh, gee. Okay, so can you do me a favor? Would you be willing to do Chris Fenwick and therefore the whole show a favor?
 
-**`00:00.320:`** Yeah.
+**[`48:50.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2930.58)** Would you do? Because I know you know screen flow. You used the screen flow. Would you do like a 2 minute? Here's my file coming out of call recorder, I bring it in, I click on this, this, this, and this, and now I'm ready to make my show.
 
-**`00:00.320:`** Well, here's the thing.
+**[`49:06.120`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2946.12)** I have, I got it. I feel stupid saying this, but I've tried this. I've spent probably a total of maybe an hour and a half over the last couple months just going, I don't get it. I'd like, I couldn't figure out at the most basic level.
 
-**`00:00.320:`** I'm going to show you this, and you're going to show me logic, and we're going to meet in the middle here.
+**[`49:23.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2963.10)** Would you make that video for me? Yes, I will do that, especially because you told me about call recorder in the 1st place. Call recorder is pretty magical, I will say. The only thing that I'm going to need from you is a couple reminders.
 
-**`00:00.320:`** When you've got a lot of different when you're dealing with multi-channel audio, it becomes really useful because what you multi-channel off the cameras
+**[`49:35.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2975.94)** to sit down and actually do it. But I promise you I will do it. Okay cool. So if you follow up with me and you're like, you said you were going to do this for me. And I'll be like, I did say that.
 
-**`00:00.320:`** you have your info, you have your video tab and your audio tab.
+**[`49:46.440`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=2986.44)** Okay, I'm going to do it now. And that's how it's going to go. Oh, that's funny. Yeah. That's great. Um, so, so you're, so you're doing the podcast and you're actually doing, uh, you have a fair amount of, uh, production value on your show.
 
-**`00:00.320:`** And that's actually kind of a cool thing to add because it saves the things you have to mute or deal with here.
+**[`50:00.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3000.72)** certainly a lot more than I do. You have a little introy thing and some music and bits and bobs, yeah? Yeah, that was an accident, and that's a loop from logic that I threw in under my girlfriend's voice.
 
-**`00:00.320:`** For each track of audio.
+**[`50:13.740`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3013.74)** I was wondering whose voice that was. It's it's cute. It's like, you know, if you're offended by stuff, you should probably be listening to something else. I don't know, like for me, this was just like an experiment. I just was like, we're, I was just trying things. And, uh, and that's how I do anything.
 
-**`00:00.320:`** Right.
+**[`50:28.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3028.62)** I mean, the other thing is like, I'm, I have the luxury now where like I get to edit for free and and I only edit the things I like, you know, because a lot of what I do informs, what I do for clients, you know?
 
-**`00:00.320:`** There's not really much that you're gonna do in logic that you can't do in Final Cut.
+**[`50:44.280`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3044.28)** Um, so this is one of those things where I just get to kind of go play and test things and see what works and what doesn't. And it's the same thing with the We Make movie stuff. So I did the podcast, and then I was like, oh, well, we have the sketch show, and I don't have a deadline on that.
 
-**`00:00.320:`** Are very high end, very costy, but I agree.
+**[`50:58.440`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3058.44)** So I'm going to now take a sketch and I'm going to make Sasketchian logic and see how that goes. And I was like, oh, this went really well. And then we did our Patreon video for we make movies, and I mixed that in logic, and it sounded way better than it would have sounded had I done it normally.
 
-**`00:00.320:`** It really is.
+**[`51:14.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3074.94)** And I was like, okay, I'm onto something here. This isn't, and it's like, it's demystifying the idea that you can only mix in Pro Tools or any of this other stuff. It's a pretty straightforward workflow. There's a lot of stuff that I would do to improve it.
 
-**`00:00.320:`** I have a whole bunch of people talking in a scene.
+**[`51:31.320`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3091.32)** But, it would, I would also improve it in pro tools as well. It's just as messed up in the Pro Tools world. So, you know, it's a great program. It's significantly cheaper, um, and it's also an Apple product, which means that it's probably going to make a little more sense to your brain than pro tools is going to make, because I tried learning pro tools multiple times and it was an epic disaster and I gave up and so. The point is, when people tell you that you can't use logic, um, just know that lots of people say that about Final Cut 10, as well, that you can't use Final Cut 10 for certain things and
 
-**`00:00.320:`** where you're going to get your original media coming in on that thing.
+**[`52:08.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3128.40)** They're wrong about that too. So, um, tell me a little bit. And I know that we make movies as a huge passion for you. I want to give you a couple minutes here. So you mentioned this Patreon thing. First of all, I had not heard of Patreon until like a month ago.
 
-**`00:00.320:`** In sync in a role-based track, but it's only the piece of the media, and then you have silence in the other places, but it's not just one clip coming in.
+**[`52:23.340`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3143.34)** Oh dude, it's amazing. So tell me what Patreon Patreon is and tell me how we make movies is using it. What are you doing? Well, basically, so here's the problem with Kickstarter, right? Is that people can only give for one thing. And then you only really get to make one thing.
 
-**`00:00.320:`** On a single component and then copying and pasting and making sure you've got all these components managed, right?
+**[`52:40.980`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3160.98)** There's no way to get recurring revenue. Oh, I get it. So Patreon allows you to pledge over time. Or do a monthly pledge. So you can basically do your own subscriber base system.
 
-**`00:00.320:`** That's your kind of you know workaround.
+**[`52:57.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3177.72)** Oh, okay, I totally get, you know what? This makes perfect sense now. And now I see the big giant orange button that says become a patron, give $3 per month. Okay. Oh, okay, so and is this what you're doing in terms of helping fund what we make movies is doing?
 
-**`00:00.320:`** It's knowledge, that knowledge thing.
+**[`53:19.140`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3199.14)** So this has allowed us to be, as far as I'm aware, become the world's 1st community funded production company. That's cool. Um, like, literally, our members are our community, and it's their money. They are allowing us to keep the lights on and do our weekly events, but also, now that our memberships have paid for making sure that our lights stay on for all of our weekly events, like that's already, we've already hit those goals 3 months ahead of when we thought we would.
 
-**`00:00.320:`** What do you mean?
+**[`53:51.060`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3231.06)** It took less than a month and we already hit all of our milestones. awesome. We're now into this rollover thing. We call this rollover funds where like all money that comes in from members on Patreon that goes over our last workshop goal.
 
-**`00:00.320:`** But anyway, so yeah, I mean, that's that's yeah, I mean, we we've all had had it.
+**[`54:06.540`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3246.54)** Um,
 
-**`00:00.320:`** There's a whole lot of money for someone, Cough Cough, Mark Wiz Broadcast, who makes X to Pro to come up with something that does what
+**[`54:08.940`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3248.94)** And this is a monthly thing, which we set that to 1600 a month. All the money that goes in over that goes into a community production fund. Uh, where basically the members of women make movies are going to get to decide whether we're going to put that money into a community funded short pilot feature if they want to, depending on how much money comes in, you know, and and where that money's going to go and we're going to hold a contest that's members only.
 
-**`00:00.320:`** But that is not how things have been that is not how the sound industry has been set up.
+**[`54:35.640`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3275.64)** where the community is going to decide what we go make. You know? Very cool. And and it's all going to be like, you're not going to have to go through all of the fundraising, all this other stuff, and we're building a distribution platform around what we're doing so that, because that's a whole other thing.
 
-**`00:00.320:`** Inside Final Cut, I would never need to leave.
+**[`54:54.600`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3294.60)** You should listen to next week's podcast where I talk to the CEO from Yecra that's coming out Friday or Monday, um, about what creators should be doing on the distribution side of things, um, where they can incentivize actors or people that have the audience you're trying to reach, for instance, final cut users, where you can incentivize, I guess, Malcolm Gladwell's connectors to promote your movie and, and, and there's a really smart affiliate system built around it.
 
-**`00:00.320:`** And ChangeList allows you to take an XML from like version five and an XML from version six, and it will kick out
+**[`55:27.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3327.72)** So the bottom line is what we're trying to do with we make movies is, uh, create a place where, um, filmmakers can come, and if the work is good, build an audience around it and distribute it and actually profit from it as opposed to, you know, what the regular industry does, which is basically rape filmmakers.
 
-**`00:00.320:`** You know, I those tools are just things that like those guys like turned out because that's what the industry needed.
+**[`55:52.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3352.80)** Okay. I gotcha. Yeah. We'll have that discussion offline too. And then and then the last thing I want to ask you about, um, we're recording this on January 12th, uh, this year 2015, and we're just a couple of months away from NAB.
 
-**`00:00.320:`** So, or at least is going to be ready to start really taking advantage of hopefully some of the things he's built because he can save your average college hundreds of thousands of dollars because that's how much they pay this other company to come do the stuff that his software does much better.
+**[`56:11.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3371.52)** What do you and what is FCP works? What do you guys have in store for everybody at NAB? Well, Chris. Funny you should mention that. Oh, that's not a setup. I've never heard one Well, hopefully we're going to have some further announcements about that involving a certain podcast host, but that negotiation still remains to be seen.
 
-**`00:00.320:`** You can make this really easy on yourself.
+**[`56:34.380`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3394.38)** is pretty busy. I don't know that he's got a lot of spare time. Well, we may have to look for someone else then, Chris. Let me know if you have any ideas. But, uh, we have, what we're going to try and do at NAB this year is change the way people interact with workflow and vendors.
 
-**`00:00.320:`** Yeah, I've heard I remember Michael Matsdorf was talking about sub-roles.
+**[`56:56.100`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3416.10)** Um, you know, if you you've been to the show, so you know what this is, which is basically you have 9000000 vendors who are all trying to say, hey, look at me, look at my product. It does this thing and it's better than all the other products, but I'm not going to show you anyone else's product at my booth.
 
-**`00:00.320:`** OCD.
+**[`57:10.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3430.80)** Right. And I'm not going to have a platform for that to show how this integrates in a larger picture workflow, you know? It's very rare that you find people that even want to acknowledge that there's any other technology in their booth. You know, I remember, you know, when I met you, it was 2 almost 2 years ago now, and it was at NAB, whatever it was, 2012, whatever, 13, I don't know.
 
-**`00:00.320:`** Anyway, he did a fantastic video back when he did that sort of thing.
+**[`57:37.260`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3457.26)** And I was walking through one of the back halls and you were there working with a drive vendor, I think it was. Accusis. I was at the Accusus. Right. And so I walked by and I looked over and I'm like, hey, what the hell was that?
 
-**`00:00.320:`** As tracks based on your components that you assign to each individual subroll.
+**[`57:51.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3471.30)** That's fun, that's fun, I'll cut 10 on that display. And I was like, hmm, I want to talk to this guy. I walked up to you and I think we talked there for like 45 minutes or an hour. And you were like, you were like peeling the walls back on your booth to show me like stuff and hardware that was inside, you know, kind of the back, the backstage, if you will, of your booth. And I'm like, oh, this is cool.
 
-**`00:00.320:`** Basically, illustrating this whole process, you can still find it somewhere.
+**[`58:14.700`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3494.70)** This guy knows his stuff. So anyway, so no, you're right. Very few people want to discuss integration because it might mean you have to talk about either A, somebody else's product or B, possibly shortcomings in your own product. Yeah, or, you know, it's just all about, well, these are my marketing talking points.
 
-**`00:00.320:`** And it's very hard to get them off once you've pasted them on.
+**[`58:36.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3516.84)** I'm going to tell these over and over and over again, and I'm going to tell you that my thing is the greatest, whether it's the greatest or not. I know I have to sell this many things and we paid this amount of money for the booth and I need this to be worth my while.
 
-**`00:00.320:`** And then, you know, the the note comes back from the client.
+**[`58:50.820`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3530.82)** So you're at my booth so I can only talk about my thing.
 
-**`00:00.320:`** It's listening to the audio level.
+**[`58:54.960`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3534.96)** And we're less interested in that. We're more interested in creating our, well, I'm not going to get into the whole format, but let's just say we're going to have all kinds of things set up where people can come in, and they're interested in. And they're interested in how certain things fit together across the thing or what certain types of people are approaching, and we're going to make it easy for people with certain interests to come in and maybe get a sense of solutions that are going to be right for them in a comprehens
 
-**`00:00.320:`** Where there was already threshold set, there was speaking set, and so it was compressing a certain way.
+**[`59:28.560`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3568.56)** sense as opposed to 9000000 booths where you're overwhelmed by the paralysis of choice. Right. Now, can you can you mention where you're going to be? Uh, we are going to be adjacent to, um, the show floor. So we were at the win last year.
 
-**`00:00.320:`** I remember the first time this happened to me and I didn't catch it, and it was really embarrassing.
+**[`59:50.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3590.58)** We're going to be significantly closer this year. Yeah, so the Win Hotel is really beautiful and it's really wonderful. And I got to say it, I mean, I got to go to your suite. I got the invite and it's kind of it's kind of a little bit elitist because you actually have to leave the convention center and like take a shuttle and ugh.
 
-**`00:00.320:`** There was this massive, like ear-shattering, just background noise.
+**[`1:00:08.580`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3608.58)** But you know what the hardest part about it is, is the people, if you have to set up the shuttle to get the people over there. Trust me, it's not fun. Oh, really? Coordinating like, oh, you're people with this giant convention. Okay, find this one car that's going to shuttle you over.
 
-**`00:00.320:`** That would not have happened had there been some audio in that clip.
+**[`1:00:22.680`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3622.68)** Yeah, good point.
 
-**`00:00.320:`** You know, I have invented.
+**[`1:00:25.200`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3625.20)** It's hard. We're fixing that this year. So, so you're gonna be at, um, you're gonna be at, what, what's the name of the place you're gonna be at? Uh, well, I guess I don't think it's it needs to be a surprise. It's, I'm fairly certain it's official.
 
-**`00:00.320:`** Trying to figure out how these sound designers do the echo.
+**[`1:00:40.680`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3640.68)** We should be over at the Renaissance this year. There's going to be a lot more info coming about this. Uh, and there's going to be a lot more stuff for me to talk about on this side of things, but let's just say that if you were at the suite last year, uh, we thought, We did some interesting things.
 
-**`00:00.320:`** Audio editors approach things on the track level.
+**[`1:01:02.640`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3662.64)** Um, but we're going to completely change our approach this year and I think try and target something that, you know, regardless of what you're doing, there's going to be something for you at a given time in a suite and you're going to know a good time for you to come in advance.
 
-**`00:00.320:`** Doesn't look like there's anything specifically for video, is there?
+**[`1:01:19.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3679.80)** Very cool. So yeah, I mean, I think, I think, uh, it sounds very cool. And the Renaissance is just, I think it's just to the south of the convention center, but literally, it's a walk. You walk across the driveway. It's just like going to another building.
 
-**`00:00.320:`** And go down the rabbit hole and like something that wasn't critical and I wasn't going to have a huge deadline for.
+**[`1:01:35.520`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3695.52)** It's like, you know, if you're going to go to the North Hall, or you're going to go to the South Hall, or you go to the Renaissance, it's the same type of thing. Right. And so and so that's really significant because of the whole shuttle thing.
 
-**`00:00.320:`** Or are you still recording in the what's it called?
+**[`1:01:46.560`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3706.56)** And I went to somebody else's booth there last year. I was with Alex MacLean from Digital Cinema Cafe. And he was, you know, I can't remember. I think it was like, uh, it was one of the big color grading companies. I can't remember who it was, but it was actually very nice and it was close. And, you know, you take the normal shuttle and so it, I think that's an awesome location to be in.
 
-**`00:00.320:`** Yeah.
+**[`1:02:08.760`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3728.76)** And I think it's cool you get to be you get to be there. So, yeah, and, you know, there's, there's, we are still finalizing some things. As always, things are subject to change, but, um, we've got a really good game plan. Uh, we're hoping uh, that uh, we'll be able to make some other announcements about certain participants relatively soon.
 
-**`00:00.320:`** Okay, I'm onto something here.
+**[`1:02:29.040`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3749.04)** What Sam is talking about is he has asked if I would be willing to participate. And I said, yeah, let's talk about the money and, you know, I'm not. I'm not the cheapest guy, whatever. I get one offer for Chris and we'll see whether he says yay or nay.
 
-**`00:00.320:`** And then you only really get to make one thing.
+**[`1:02:47.460`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3767.46)** And, uh, you know, we're going to see what happens. So listeners, stay tuned. If I stop talking to Chris. you'll know why.
 
-**`00:00.320:`** And now I see the big giant orange button that says become a patron, give $3 per month.
+**[`1:02:57.300`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3777.30)** No, that won't be the case. whether you do or not, I mean, this is always fun, man. Well, I got to say, it sounds really exciting, and I hope we can make a workout. So, um, well, that's awesome, Sam. If people want to find, you're involved in a lot of different stuff.
 
-**`00:00.320:`** Pilot feature if they want to, depending on how much money comes in, you know, and where that money is going to go.
+**[`1:03:11.640`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3791.64)** How did we find Sam Mestman? How do we find we make movies? How do we find the Patreon thing? Okay, well, here's the long and short of it. First of all, Patreon, let me just say. First of all, Patreon is already in the show notes.
 
-**`00:00.320:`** I gotcha.
+**[`1:03:24.720`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3804.72)** I actually found that. So that's going to be in the show notes, but how do we how do we follow Sam and we make movies and FCP works on online? Well, number one, if this is FCPX Grill, so if you're interested in Final Cut workflow, come check us out at fcpworks.com, and then if you want to see or hear anything I have to say, click on blog, and that's, you're going to see a whole bunch of stuff, whatever I've got going on, um, is going to be in there.
 
-**`00:00.320:`** And I was walking through one of the back halls and you were there working with a drive vendor, I think it was.
+**[`1:03:51.900`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3831.90)** There's a whole giant list of random stuff for you to look at. Uh, if you're interested in the we make movies side of things, go to we make movies.org, do not go to dot com. is not us and you will be disappointed.
 
-**`00:00.320:`** Hey, what the hell was that?
+**[`1:04:04.740`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3844.74)** Go to die. It's like a website for like 1978 or something. I don't know what's going on there. It's crazy, but we make movies.org, and that is my Los Angeles and Canada-based Film Collective, and we're trying to change the way movies get made.
 
-**`00:00.320:`** the backstage, if you will, of your booth.
+**[`1:04:20.400`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3860.40)** Uh, so uh, come check us out over there. We got all kinds of free filmmaking resources and really cool stuff. And if you're interested and you're in the LA area, and you think you maybe want to become a member. We're going to have some digital stuff longer term, but if you're interested in and you want some a live community experience.
 
-**`00:00.320:`** discuss integration because it might mean you have to talk about either A, somebody else's product or B, possibly shortcomings in your own product.
+**[`1:04:39.000`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3879.00)** Go to weMakeMovies.org and click on the thing that says go to our Patreon thing or whatever or just go to patreon.com slash we make movies and you'll see exactly what it is that we have going on. And, um, you know, otherwise, uh, I'm at FCP Works or at Sam Mestman or at, we make movies with a Z on Twitter, um, because the S was taken.
 
-**`00:00.320:`** Right.
+**[`1:05:03.780`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3903.78)** But, uh, yeah, uh, thanks, Chris, and hopefully I'll be able to get you back on, uh, against Sam's kind of new to this whole podcasting thing. He hasn't learned that he should mention that too. Oh yeah, yeah, yeah. The podcast the podcast is Film Central.
 
-**`00:00.320:`** There's going to be something for you at a given time in a suite, and you're going to know a good time for you to come in advance.
+**[`1:05:19.860`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3919.86)** And if you search for Film Central on the iTunes, We make movies, Film Central, and the 1st guest, there's one episode at the moment that's going to change, it's going to be weekly. Um, I've got, uh, as I mentioned, the guy from Yekra coming up this week and then Alex 4D is going to be really interesting.
 
-**`00:00.320:`** And I went to somebody else's booth there last year.
+**[`1:05:39.540`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3939.54)** So for you guys up there, that's in 2 weeks. Check back for Alex 4D. It is we make movies, Film Central, on iTunes, and if you are interested in whether or not you should pursue a career in freelance editing. That's pretty much all Chris and I talk about.
 
-**`00:00.320:`** No, that won't be the case.
+**[`1:05:55.260`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3955.26)** for an hour. Yeah, it was a lot of fun. So this Alex Gollner, you say, or Alex 40, who is that? Yeah, exactly. He's, well, he, I think now we're tied for number of podcasts. You and I, the 2 of you are pretty prolific on this show, but you're also, you know, huge, huge minds in the business.
 
-**`00:00.320:`** And if you search for Film Central on the iTunes, we make movies, Film Central, and the first guess, there's one episode at the moment that's going to change.
+**[`1:06:13.560`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3973.56)** So thanks again for being here and I don't even know if I need to sit, but I'm sure we'll do it again sometime, okay, Sam? We'll just, which podcast is it going to be, man? I think just once a week we should get together and chat and post it.
 
-**`00:00.320:`** Go to iTunes, leave the comments, give the show stars.
+**[`1:06:27.840`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=3987.84)** It'll be the Chris and I, Chris and the Sand show. We'll call that the self-indulgent podcast. Yeah. Great. All right. Take care. All right, thanks, man. So that was kind of funny at the end there, Sam actually was forgetting to promote his new podcast.
 
-**`00:00.320:`** Exactly what it is that we have going on.
+**[`1:06:43.680`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4003.68)** He'll learn. He'll learn. I don't know, but my mouth without mentioning Final Cut Grill and Digital Cinema Cafe. Anyway, so, um, I will tell you that after the recording, uh, we talked, um, for a fair amount of time, and we haven't negotiated, uh, you know, all of the, um, all of the details, you know, uh, money wise and compensation, but, um, uh, There is a very good chance I will be a part of what, um, uh, uh, FCP works is doing at at NEB this year.
 
-**`00:00.320:`** Sam was really enthusiastic.
+**[`1:07:21.360`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4041.36)** Um, We don't know exactly what it is, but Sam was really enthusiastic, and I think that, um, I think I think there's a good chance we're going to see, uh, a connection there. And I will tell you that the location that they're going to be at this year, I can't remember the name of the hotel, but it's literally, it's like across the driveway.
 
-**`00:00.320:`** I can't remember the name of the hotel, but it's literally it's like across the driveway from the L V C C.
+**[`1:07:42.900`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4062.90)** from the LVCC. Now, not where the old Hilton used to be, which is now called something else, but, um, on the, I believe it's the south end. So like to the south. Anyway, looking forward to that. And uh, we'll see. I got to talk with the people in the office at FCP Works. That's Noah.
 
-**`00:00.400:`** Okay?
+**[`1:08:04.740`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4084.74)** Anyway, excited about that. Thanks again for listening. We'll be back next week with another episode of The Grill. And as always, go to iTunes. Leave the comments, give the show stars. It helps other people find it. And if you have a topic that you think I should be covering.
 
-**`00:00.400:`** You said that you've been you have some kind of non-standard views about using logic for sound design and stuff.
+**[`1:08:22.800`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4102.80)** By all means, let me know. And if you have a guest that you think should be on the show, Hook me up. You can do that. The best way to do it is through Twitter, through a direct message or just mention, and I guess it's called a mention on Twitter.
 
-**`00:00.400:`** When he'd take headphones, I go, What are you doing?
-
-**`00:00.400:`** what it is that we need to do to get there.
-
-**`00:00.400:`** The same way that, like, actually, I feel like, you know, having been through this process a little bit now, once I framed sound the way that I framed color correction,
-
-**`00:00.400:`** Things started to make a lot more sense to me.
-
-**`00:00.400:`** Right.
-
-**`00:00.400:`** You know what I mean?
-
-**`00:00.400:`** Learning the deeper things and what all the filters do, and all this.
-
-**`00:00.400:`** way to approach dialogue.
-
-**`00:00.400:`** I do I would say 95% of the time all the audio that I deal with we do right inside Final Cut.
-
-**`00:00.400:`** Once you realize what logic does, and you realize what you can do with X to Pro and an AAF, you're like, oh, I can do all my own mixes now.
-
-**`00:00.400:`** There's a certain amount of logic as stuff comes in.
-
-**`00:00.400:`** What it will do is it will break your file.
-
-**`00:00.400:`** Under a boom, and he's in a room, and you're doing a little chit chat, whatever.
-
-**`00:00.400:`** To walk into that room with a bunch of sea stands and a bunch of packing blankets.
-
-**`00:00.400:`** Most organized AAF if you set your roles correctly in Final Cut.
-
-**`00:00.400:`** And I bring that into logic, and then I start laying out my stuff on a track-based system instead of a clip-based system.
-
-**`00:00.400:`** Basically, things that Philip Hodges was saying years ago.
-
-**`00:00.400:`** It is.
-
-**`00:00.400:`** Label all of your individual components according to who's talking, right?
-
-**`00:00.400:`** Is it's going to send out if you send out an XML that's going to come into X2Pro, X2Pro is going to allow you to arrange the sub roles so that it comes into Logic or Pro Tools.
-
-**`00:00.400:`** In logic, named after the role that you named it, so named after a character, and then you just go and you put all of the EQ and compression and
-
-**`00:00.400:`** Mac Pro Video, by the way, if you want to learn logic, get a couple months' membership or download some of the tutorials.
-
-**`00:00.400:`** You know, and that's kind of what I'm talking about: is like just wanting to do something small and achievable to teach myself a new program.
-
-**`00:00.400:`** Well, basically, so here's the problem with Kickstarter, right?
-
-**`00:00.400:`** a community funded production company.
-
-**`00:00.400:`** That we have, what we're gonna try and do at NAB this year is change the way
-
-**`00:00.400:`** It sounds very cool.
-
-**`00:00.400:`** And, you know, we're going to see what happens.
-
-**`00:00.480:`** Yeah, it's hard, isn't it?
-
-**`00:00.480:`** And I think that there's a lot of that a lot of visual people have a hard time
-
-**`00:00.480:`** All of the sound effects that you hear on the the grille, those are things that he and I composed and or he composed it, but we created together just via the phone.
-
-**`00:00.480:`** When you mix something in Final Cut and you're like, this sucks, I need to get it to a sound designer, and it comes back
-
-**`00:00.480:`** That is going to get me 85% of the way there in terms of getting a shot right.
-
-**`00:00.480:`** So on the audio side, once if you are trained, the basic process for fixing audio
-
-**`00:00.480:`** You know, mute channels that you don't need right there at the browser level.
-
-**`00:00.480:`** That's what the dialogue denoiser makes it sound like.
-
-**`00:00.480:`** And then you're going to write a re-review.
-
-**`00:00.480:`** It is dynamic in the sense that you can just restart up a new Logic project and you can slap your channel strip settings that you've already done your EQs and compressors and all that stuff, and you can place those on there.
-
-**`00:00.480:`** It is this industry that thinks that that's a good way to do things.
-
-**`00:00.480:`** It's you don't even appreciate it.
-
-**`00:00.480:`** Should be a no-brainer, but like I have to sit there and show people, and like they're like, oh, that's amazing.
-
-**`00:00.480:`** Was to auto-gain that little section up, and because there was actually no
-
-**`00:00.480:`** Because you brought down, you know, you use keyframes and then there's no audio.
-
-**`00:00.480:`** Oh, what was I so afraid of?
-
-**`00:00.480:`** Does Logic do that for you?
-
-**`00:00.480:`** What I do for clients, you know?
-
-**`00:00.480:`** So tell me a little bit, and I know that we make movies is a huge passion for you.
-
-**`00:00.480:`** And this is a monthly thing, which we set that to $1,600 a month.
-
-**`00:00.480:`** Now that our memberships have paid for making sure that our lights stay on for all of our weekly events, like that's already, we've already hit those goals three months ahead of when we thought we would.
-
-**`00:00.480:`** People that have the audience you're trying to reach.
-
-**`00:00.480:`** To promote your movie, and there's a really smart affiliate system built around it.
-
-**`00:00.480:`** You know, what the regular industry does, which is basically rape filmmakers.
-
-**`00:00.480:`** I think that's an awesome location to be in.
-
-**`00:00.480:`** If you're interested in the We Make Movies side of things, go to we makemovies.
-
-**`00:00.480:`** Twitter.
-
-**`00:00.480:`** uh you know, all of the um all of the details, you know, uh money wise and compensation.
-
-**`00:00.560:`** Way back when, and maybe you're familiar with some of this, is you have lots of people who will tell you that you can't use logic for sound design, right?
-
-**`00:00.560:`** And all you know is that the elves are really demanding and they want a lot of things from the editor.
-
-**`00:00.560:`** That I can bang my head against the wall and actually make something that's going to be usable later and then start applying some of that stuff out.
-
-**`00:00.560:`** Inspirational in terms of like making me do it in the first place.
-
-**`00:00.560:`** When you select a clip or a file that has audio in Final Cut Pro, in your Inspector, which is in the upper right-hand corner of the screen,
-
-**`00:00.560:`** So so back to Sam then.
-
-**`00:00.560:`** That's I that's kind of blowing my mind.
-
-**`00:00.560:`** audio engineers wet their pants every time you're like, well, we just we just shaved a couple of frames off.
-
-**`00:00.560:`** It's not a bit.
-
-**`00:00.560:`** Yeah, you can't get the echo because there's no more space on the clip.
-
-**`00:00.560:`** And by the way, Linda, believe it or not, has an old logic tutorial because I've been down the because here's the thing: if you already know how to edit video, you're going to understand how you want to approach your mix.
-
-**`00:00.560:`** You know?
-
-**`00:00.560:`** Well, that's awesome, Sam.
-
-**`00:00.560:`** He'll learn.
-
-**`00:00.560:`** For an hour.
-
-**`00:00.640:`** The Grill four times.
-
-**`00:00.640:`** There was a discussion in there where we started talking about system integration and training and whatnot.
-
-**`00:00.640:`** This evening I was talking briefly with Paul Koblik, my boss, and he was saying we had a client showing up late.
-
-**`00:00.640:`** And in color correction, I come from a colorist background, like editor colorist is my thing.
-
-**`00:00.640:`** And so for me, I was like, well, if I did a podcast, this is the perfect excuse for me to do something simple.
-
-**`00:00.640:`** Four stereos.
-
-**`00:00.640:`** pretty much a no-brainer.
-
-**`00:00.640:`** And that makes what, like an OMF file?
-
-**`00:00.640:`** So, if I just had a couple of the tools that you have in Logic or I have in Resolve and those were present.
-
-**`00:00.640:`** And that thing should be blowing up college sports.
-
-**`00:00.640:`** noise reduction and any filters you want to put on it, you're going to put it on each of those channel strips or tracks.
-
-**`00:00.640:`** But the problem was, is there was one short little clip that was completely innocuous.
-
-**`00:00.640:`** Just going, I don't get it.
-
-**`00:00.640:`** We're recording this on January 12th, this year, 2015, and we're just a couple of months away from NAB.
-
-**`00:00.640:`** Yeah, or you know, it's just all about, well, these are my marketing talking points.
-
-**`00:00.640:`** But we're going to completely change our approach this year and I think try and target something that, regardless of what you're doing,
-
-**`00:00.640:`** As I mentioned, the guy from Yecker coming up this week.
-
-**`00:00.720:`** LA, which is kind of like a normal day working with Chris.
-
-**`00:00.720:`** So, can you describe that to me again?
-
-**`00:00.720:`** Maybe there's actually a way for me to, you know, do some sound editing in there and see how the hell that goes.
-
-**`00:00.720:`** But, like, it's really, that's not actually true.
-
-**`00:00.720:`** At what point do you get to the point where you go, yep, got to go outside?
-
-**`00:00.720:`** And then you're going to have the audio enhancement section, and there's a volume and pan section.
-
-**`00:00.720:`** or expand audio and video, but it actually separates the link to the video file, which might be okay.
-
-**`00:00.720:`** Where Sam actually wasn't speaking at all for about two or three seconds, but it was its own clip.
-
-**`00:00.720:`** So yeah, I'm looking at the Mac Pro video site here.
-
-**`00:00.720:`** I don't know.
-
-**`00:00.720:`** I have the luxury now where, like, I get to edit for free and I only edit the things I like, you know, because a lot of what I do informs
-
-**`00:00.720:`** The show floor.
-
-**`00:00.720:`** Because the S was taken.
-
-**`00:00.720:`** I don't even know if I need to sit, but I'm sure we'll do it again sometime.
-
-**`00:00.800:`** And for the most part, you will typically believe them.
-
-**`00:00.800:`** So, start with something small, right?
-
-**`00:00.800:`** So he could mix in logic.
-
-**`00:00.800:`** So I can actually reveal that audio component, go in there, mute that out a bit.
-
-**`00:00.800:`** Reapply your channel strip settings.
-
-**`00:00.800:`** So, yeah.
-
-**`00:00.800:`** Resolve does with XMLs, which is basically handling a media pool.
-
-**`00:00.800:`** If you fit, which is the same thing.
-
-**`00:00.800:`** With sub roles.
-
-**`00:00.800:`** Is triggering off of the actual footage that is in the clip, okay?
-
-**`00:00.800:`** And I'm probably getting this wrong.
-
-**`00:00.800:`** It's a similar thing.
-
-**`00:00.800:`** But it would, I would also improve it in Pro Tools as well.
-
-**`00:00.800:`** To show how this integrates in a larger picture workflow.
-
-**`00:00.800:`** Okay, well, here's the long and short of it.
-
-**`00:00.880:`** But I tell you, Sam is an amazing evangelist for the platform.
-
-**`00:00.880:`** Okay.
-
-**`00:00.880:`** And one of the guys that was working here today, John Lewis, he pointed this out to me.
-
-**`00:00.880:`** I also want to point out that Philip Hodgetts has made a couple of utilities that are actually very useful.
-
-**`00:00.880:`** A change list, and it'll show all the things that are different.
-
-**`00:00.880:`** Would you do 'cause I know you know Screenflow, you use the ScreenFlow.
-
-**`00:00.880:`** where basically the members of We Make Movies are going to get to decide whether we're going to put that money into a community funded short
-
-**`00:00.880:`** Now, can you can you mention where you're going to be?
-
-**`00:00.960:`** And it's just it is a destination site on the web.
-
-**`00:00.960:`** And very editable and very you know, it's a curated collection of great music.
-
-**`00:00.960:`** So, in terms of learning and how that applies to what you were saying earlier with the girl and the phone, the basic thing is like: start with something, start it, finish it.
-
-**`00:00.960:`** I really feel like a big weakness in my arsenal is sound, right?
-
-**`00:00.960:`** Okay, now I'm going to ask the silly question reveal audio components.
-
-**`00:00.960:`** So, anyway, a little bit beside the point, but you know, what I was saying is that, yeah, the tools in Final Cut, there's nothing
-
-**`00:00.960:`** And then I get edit notes from the client, and at three o'clock, I got to make some changes.
-
-**`00:00.960:`** And it's that type of thing.
-
-**`00:00.960:`** Okay.
-
-**`00:00.960:`** about what creators should be doing on the distribution side of things where they can incentivize actors or
-
-**`00:00.960:`** And we're less interested in that.
-
-**`00:00.960:`** FCP Works is doing at NAB this year.
-
-**`00:01.040:`** Yeah, and then you just never learn it.
-
-**`00:01.040:`** Initially, the same way a lot of people think Final Cut 10 sucks with the magnetic timeline because I'm trying to use it the way I use Final Cut 10, and that's not how it's designed to work.
-
-**`00:01.040:`** Or do a monthly pledge.
-
-**`00:01.040:`** And we're trying to change the way movies get made.
-
-**`00:01.040:`** I always see those things.
-
-**`00:01.120:`** So like in a color standpoint, it's like, well, first I'm going to fix overall exposure.
-
-**`00:01.120:`** I will tell you that after the recording, we talked for a fair amount of time, and we haven't negotiated
-
-**`00:01.200:`** Hey, so this is I have Sam Messman on the line here.
-
-**`00:01.200:`** A woman that I met over the Christmas season, it was at one of our clients' Christmas party, and the executive producer's assistant was chatting with me and she said, Yeah, I really want to learn how to edit.
-
-**`00:01.200:`** Anyway, I'm thinking the rest of the world's going to catch up with him over the next couple of years.
-
-**`00:01.200:`** All right, so back to back to our our little project of taking a timeline.
-
-**`00:01.200:`** Right.
-
-**`00:01.200:`** Find this one car that's going to shuttle you over.
-
-**`00:01.200:`** org and click on the thing that says go to our Patreon thing or whatever, or just go to patreon.
-
-**`00:01.280:`** Uh there are people that would definitely agree with that assessment.
-
-**`00:01.280:`** And for $4.
-
-**`00:01.280:`** And I'm like, are you out of your mind?
-
-**`00:01.280:`** So when you have multiple people mic'd up, a lot of different lab mics flying around on different channels that you want to be able to manipulate independently.
-
-**`00:01.280:`** And there's lots of different things that like, it's all going to basically work in both programs.
-
-**`00:01.280:`** Michael Garber did a fantastic video on this too, way back when.
-
-**`00:01.280:`** I know you push faders, but like I don't know how the sig I didn't know how the signal feeds and in what order it went down and around and back up and out to the outputs and all that.
-
-**`00:01.280:`** And that's how you learn and you get better.
-
-**`00:01.280:`** Very cool.
-
-**`00:01.280:`** Create a place where filmmakers can come and, if the work is good, build an audience around it and distribute it and actually profit from it as opposed to
-
-**`00:01.280:`** Yeah.
-
-**`00:01.280:`** What's the name of the place you're going to be at?
-
-**`00:01.280:`** He'll learn.
-
-**`00:01.360:`** It's because no one they don't talk to the people who are doing the sound.
-
-**`00:01.360:`** So you're doing the podcast and you're actually doing you have a fair amount of production value on your show, certainly a lot more than I do.
-
-**`00:01.440:`** Microphones or five lab mics on it, right?
-
-**`00:01.440:`** Like, for me, this was just like an experiment.
-
-**`00:01.520:`** Right.
-
-**`00:01.520:`** So that's kind of a powerful thing.
-
-**`00:01.520:`** So like you could say, Oh, yeah, I'm going to EQ, you know, Sam's voice here and make him sound more awesome.
-
-**`00:01.600:`** It's similar to editing, you know, where like, and magically you send an AAF or an OMF out, and then you get handed back this beautiful mix, and you're like, How did this happen?
-
-**`00:01.600:`** So, what he did is, well, he's approaching it from the side.
-
-**`00:01.600:`** So the do the dialogue denoiser, I describe it to people like this.
-
-**`00:01.600:`** And then we did our Patreon video for We Make Movies, and I mixed that in Logic, and it sounded way better than it would have sounded had I done it normally.
-
-**`00:01.600:`** I got the invite, and it's kind of a little bit elitist because you actually have to leave the convention center and like take a shuttle.
-
-**`00:01.600:`** And if you are interested in whether or not you should pursue a career in freelance editing, that's pretty much all Chris and I talk about.
-
-**`00:01.600:`** Yeah, it was a lot of fun.
-
-**`00:01.680:`** All right.
-
-**`00:01.680:`** Because then.
-
-**`00:01.680:`** What are you and what is FCP works?
-
-**`00:01.680:`** Anyway, excited about that.
-
-**`00:01.760:`** It's a pleasure to be back.
-
-**`00:01.760:`** Setting your filters in Final Cut and then pasting it across all you know, selecting all and then paste the attribute across.
-
-**`00:01.760:`** Because 102, I think, is signal flow.
-
-**`00:01.760:`** It's significantly cheaper and it's also an Apple product, which means that it's
-
-**`00:01.760:`** Whether you do or not, I mean, this is always fun, man.
-
-**`00:01.840:`** Like, I did it.
-
-**`00:01.840:`** So anyway, it's been kind of like I feel like I broke down the final frontier or something for myself just by deciding that I wanted to do a podcast.
-
-**`00:01.840:`** And that's a loop from logic that I threw in under my girlfriend's voice.
-
-**`00:01.840:`** This isn't, and it's like it's demystifying the idea that you can only mix in Pro Tools or any of this other stuff.
-
-**`00:01.840:`** And the Renaissance is just, I think it's just to the south of the convention center.
-
-**`00:01.920:`** So go check out PremiumBeat.
-
-**`00:01.920:`** There's a basic way to approach building a mix that many people even know in video editing how to do something basic, right?
-
-**`00:01.920:`** I know what a compressor does.
-
-**`00:01.920:`** Who comes from a music background, right?
-
-**`00:01.920:`** We'll call that the self-indulgent podcast.
-
-**`00:02.000:`** It depends on what you need to do.
-
-**`00:02.000:`** Yeah, and say you move like one piece of dialogue later, they're going to have to go basically by hand, and they use these things called changeless.
-
-**`00:02.000:`** It's the same type of thing, choice.
-
-**`00:02.080:`** They're just necessary.
-
-**`00:02.080:`** I mean, some of it just isn't very elegant at this point, but it does enough where you can do what you need to do.
-
-**`00:02.080:`** Yeah, well, you know, I could talk to you all day about nodes and color correction and all that other stuff, but like
-
-**`00:02.080:`** Well, number one, if this is FCPX Grill.
-
-**`00:02.160:`** We always have great conversations.
-
-**`00:02.160:`** So here's the deal, right?
-
-**`00:02.160:`** And that's the best way to go in.
-
-**`00:02.160:`** Yeah.
-
-**`00:02.160:`** Let me, I will show you the wheel, you know, and like I have reinvented it.
-
-**`00:02.160:`** Okay.
-
-**`00:02.160:`** That's about put 10 on that display.
-
-**`00:02.160:`** I don't open my mouth without mentioning Final Cut Grill and Digital Cinema Cafe.
-
-**`00:02.160:`** Anyway, looking forward to that, and we'll see.
-
-**`00:02.240:`** I saw a great thing.
-
-**`00:02.240:`** It's so stupid.
-
-**`00:02.240:`** So you can actually assign a role to one component in the clip.
-
-**`00:02.240:`** And but what you can do is have the world's literally most OCD AAF come in based on components and have all of your similar types of audio basically get laid out on a single track.
-
-**`00:02.240:`** Maybe it wasn't compression that I was doing, but I had applied a setting to a passage of audio that had no dialogue.
-
-**`00:02.240:`** He hasn't learned that he should mention that too.
-
-**`00:02.240:`** And if you have a guest that you think should be on the show, hook me up.
-
-**`00:02.320:`** He's even been on an episode of Digital Cinema Cafe where all he talked about was we make movies, which is really the guy's main
-
-**`00:02.320:`** 99, you can just just shoot and edit one story a week.
-
-**`00:02.320:`** And here's: I'm going to unravel another mystery that had plagued me forever until I had this
-
-**`00:02.320:`** So we were at the Wynn last year.
-
-**`00:02.320:`** There's going to be a lot more info coming about this.
-
-**`00:02.320:`** If people want to find you're involved in a lot of different stuff, how do we find Sam Miskman?
-
-**`00:02.400:`** And they've been extremely supportive of what we're doing here.
-
-**`00:02.400:`** I'm like, really?
-
-**`00:02.400:`** I'm like, seriously, you can hear the difference.
-
-**`00:02.400:`** Whereas with color and audio, you're taking something that's already done and you're improving specific parts of it.
-
-**`00:02.400:`** And he's like, yeah, once I'm in logic, I'm good.
-
-**`00:02.400:`** It might find it as four monos.
-
-**`00:02.400:`** We're hoping that we'll be able to make some other announcements about certain participants relatively soon.
-
-**`00:02.400:`** And I said, Yeah, let's talk about the money.
-
-**`00:02.400:`** But yeah, thanks, Chris.
-
-**`00:02.480:`** If you haven't heard Sam talk before, he's an extremely passionate guy.
-
-**`00:02.480:`** And Sam is an extremely brilliant guy.
-
-**`00:02.480:`** We call this rollover funds.
-
-**`00:02.480:`** So and is this what you're you're doing in terms of helping fund what We Make Movies is doing?
-
-**`00:02.480:`** And I think there's a good chance we're going to see a connection there.
-
-**`00:02.560:`** And I use the dialogue dinosaur pretty much unfucking everything.
-
-**`00:02.560:`** I you know, I did not realize they had moved Dialogue Denoiser.
-
-**`00:02.560:`** It eludes me most of the time.
-
-**`00:02.560:`** Okay, so like I export, I create my roles, and I use what's it called, X to Pro.
-
-**`00:02.560:`** And this is part of the problem in the sound and picture world: it doesn't work the way that Resolve works, where you just bring in a new XML and place it on top of it.
-
-**`00:02.560:`** So, I want to point out one of the reasons why this is better than
-
-**`00:02.560:`** It has a threshold set, and it's doing certain stuff to that clip based on that threshold.
-
-**`00:02.560:`** You know, and then you can look at it with like, and start really evaluating what you're doing and start getting better.
-
-**`00:02.640:`** So it was great talking to Sam and you're going to enjoy that.
-
-**`00:02.640:`** No, it's not hard.
-
-**`00:02.640:`** He goes, I'm going to buy a DVD player.
-
-**`00:02.640:`** Yeah, absolutely, and that's the point.
-
-**`00:02.640:`** Explain framing.
-
-**`00:02.640:`** I've never heard one.
-
-**`00:02.720:`** Like you appreciate something a few years later.
-
-**`00:02.720:`** Yeah.
-
-**`00:02.720:`** I can't.
-
-**`00:02.720:`** There's no way to get recurring revenue.
-
-**`00:02.720:`** It does this thing and it's better than all the other products, but I'm not going to show you anyone else's product at my booth.
-
-**`00:02.720:`** And I think it's cool.
-
-**`00:02.800:`** Sam, what are the times when you decide I need to go outside?
-
-**`00:02.800:`** Very few people do, though.
-
-**`00:02.800:`** And it's all going to be like, you're not going to have to go through all of the fundraising and all this other stuff.
-
-**`00:02.800:`** I can't remember who it was, but it was actually very nice and it was close and it you know, you take the normal shuttle and so
-
-**`00:02.800:`** And then Alex4D is going to be really interesting.
-
-**`00:02.800:`** And if you want, you can email me at the show email address, which is Chris at DigitalCinema Cafe.
-
-**`00:02.800:`** And, you know, otherwise, I'm at FCP Works or at Sam Mestman or at We Make Movies with a Z on Twitter.
-
-**`00:02.880:`** Go check out their website.
-
-**`00:02.880:`** It could be like, this is how I brush my teeth, this is how I make a cup of coffee, this is how I pump a tank of gas.
-
-**`00:02.880:`** And also, there's part of you that like the same thing.
-
-**`00:02.880:`** If it's coming from a camera with like four, and Good Grief, I've seen cameras with eight audio tracks, it seems like.
-
-**`00:02.880:`** He was on episode 71.
-
-**`00:02.880:`** The only thing that I'm going to need from you is a couple reminders to sit down and actually do it.
-
-**`00:02.960:`** And during the trip he found a bunch of um the podcasts, uh both the Grill and also um DCC episodes.
-
-**`00:02.960:`** And then I got pulled in by somebody down the line to come help him sort it out so he could get back out to logic.
-
-**`00:02.960:`** Sub Rolls.
-
-**`00:02.960:`** And it's just because video and audio editors work differently.
-
-**`00:03.040:`** If you were really visual, you'd understand what I had just said.
-
-**`00:03.040:`** And for go ahead.
-
-**`00:03.040:`** It doesn't save me time.
-
-**`00:03.040:`** It would not, because you're dealing with things at the track level and not the clip level.
-
-**`00:03.040:`** You should listen to next week's podcast where I talk to the CEO from Yekra that's coming out Friday or Monday.
-
-**`00:03.040:`** Is pretty busy.
-
-**`00:03.040:`** And I'm like, oh, this is cool.
-
-**`00:03.040:`** So, this Alex Golner, you say, or Alex Fordy, who is that?
-
-**`00:03.120:`** Um and if you listened to um a couple episodes ago with Ben Brodbeck, I want to say it's like one episode one oh four, I believe.
-
-**`00:03.120:`** Do you want me to give him the long and short of what we were talking about?
-
-**`00:03.120:`** Right.
-
-**`00:03.120:`** com.
-
-**`00:03.120:`** So if you just search for Logic, there's Logic Pro X 100, 101, 102, 103, 104.
-
-**`00:03.120:`** Oh, geez.
-
-**`00:03.120:`** I like, I couldn't figure out at the most basic level.
-
-**`00:03.120:`** Because I tried learning Pro Tools multiple times and it was an epic disaster, and I gave up.
-
-**`00:03.120:`** So you can basically do your own subscriber base system.
-
-**`00:03.120:`** First of all, Patreon, let me just say, first of all, Patreon is already in the show notes.
-
-**`00:03.200:`** And then the other thing that you can do is if you right-click on a clip and you say it's called expand audio components.
-
-**`00:03.200:`** What you're going to do, though, Chris, this is important, is you're going to need, if you have, if you're dealing with something that has like five
-
-**`00:03.200:`** Go to Garbershop, and it illustrates what's going to happen in logic.
-
-**`00:03.200:`** We'll have that discussion offline too.
-
-**`00:03.280:`** You're going to redo your AAF, and you're basically going to need to
-
-**`00:03.280:`** This is 2015.
-
-**`00:03.280:`** And they're great.
-
-**`00:03.280:`** You and I, the two of you are pretty prolific on this show, but you're also huge, huge minds in the business.
-
-**`00:03.280:`** Thanks again for listening.
-
-**`00:03.360:`** Okay, so let me ask you a couple of very practical questions because this is Final Cut 10 grill.
-
-**`00:03.360:`** And actually, let me back that up.
-
-**`00:03.360:`** Now is it generating new media or is it referencing the original media?
-
-**`00:03.360:`** Have you ever seen?
-
-**`00:03.360:`** For instance, Final Cut users, where you can incentivize, I guess, Malcolm Gladwell's connectors
-
-**`00:03.360:`** So stay tuned.
-
-**`00:03.440:`** com.
-
-**`00:03.440:`** What are you talking about?
-
-**`00:03.440:`** If you can hit a point where, like, at a certain point, you're like, oh, that's a reasonable point.
-
-**`00:03.440:`** What do you mean?
-
-**`00:03.440:`** They're all on one mic, right?
-
-**`00:03.440:`** They're like, Yeah, Sam sounds a little fake and bassy.
-
-**`00:03.440:`** So I'm going to now take a sketch and I'm going to make sketch and logic and see how that goes.
-
-**`00:03.440:`** Is that people can only give for one thing
-
-**`00:03.520:`** But do you know why that is?
-
-**`00:03.520:`** It's the same thing as editing.
-
-**`00:03.520:`** And I'm sitting around, I'm like, Yeah, no, you just do this, this, and this, and you're good.
-
-**`00:03.520:`** I just was like, I was just trying things.
-
-**`00:03.600:`** And so then you said, Yeah, that's how I learned logic.
-
-**`00:03.600:`** Let's say I just want to like, like the host coughed on his laugh or cleared his throat, and I want to kill that.
-
-**`00:03.600:`** I have no idea what he meant.
-
-**`00:03.600:`** Call recorder.
-
-**`00:03.600:`** I don't know what's going on there, it's crazy.
-
-**`00:03.600:`** Okay, Sam?
-
-**`00:03.680:`** Like, for example, you know, I've had my friend Jeff Dykaus on the show.
-
-**`00:03.680:`** I can remember in the days of like DVD players going to the store with him.
-
-**`00:03.680:`** You're going to need to save your channel strip settings based on your different tracks.
-
-**`00:03.680:`** Right.
-
-**`00:03.680:`** I was like, Ah, Philip, give it a break.
-
-**`00:03.680:`** You know, if you've been to the show, so you know what this is, which is basically you have 9 million vendors who are all
-
-**`00:03.680:`** Well, I guess I don't think it needs to be a surprise.
-
-**`00:03.760:`** You know, he's a composer.
-
-**`00:03.760:`** But if it's good, it's going to make it great.
-
-**`00:03.760:`** And I think they also have a Tumblr account.
-
-**`00:03.760:`** The thing that's really innovative that no one is really using out there because they haven't grasped it fully is Lumberjack.
-
-**`00:03.760:`** Keep up the good work, Mike.
-
-**`00:03.760:`** Okay, so he d can you do me a favor?
-
-**`00:03.840:`** So I apologize.
-
-**`00:03.840:`** I mean, anyone can learn the process that can get you 80%, and then it's repetition, and then it's like
-
-**`00:03.840:`** And that's like a hugely useful thing if you accept.
-
-**`00:03.840:`** No, he's one of those people who is so smart.
-
-**`00:03.840:`** First of all, currently, and this we're recording this when 10.
-
-**`00:03.840:`** If you have a deadline and you need to learn something, it's not going to go well.
-
-**`00:03.840:`** That's cool.
-
-**`00:03.920:`** And it was funny.
-
-**`00:03.920:`** And I'm actually going to have him on a podcast.
-
-**`00:03.920:`** It's going to make an AAF that you can import into Logic.
-
-**`00:03.920:`** All the money that goes in over that goes into a community production fund.
-
-**`00:03.920:`** We're more interested in creating our
-
-**`00:03.920:`** And so that's really significant because of the whole shuttle thing.
-
-**`00:03.920:`** Well, I got to say, it sounds really exciting, and I hope we can make it work out.
-
-**`00:04.000:`** Yeah, well, you know, you must be really fast, or either that, or you need to like fill out all those hours you're charging for, I guess.
-
-**`00:04.000:`** So I had a well, I guess the backstory to this is
-
-**`00:04.000:`** That was the last sentence I said.
-
-**`00:04.000:`** So, I remember at a certain point I got this idea in my head.
-
-**`00:04.000:`** I totally agree.
-
-**`00:04.000:`** You need to expand out the components and a couple strategies, right?
-
-**`00:04.000:`** Right.
-
-**`00:04.000:`** So, this is one of those things where I just get to kind of go play and test things and see what works and what doesn't.
-
-**`00:04.000:`** We're like all money that comes in from members on Patreon that goes over our last workshop goal.
-
-**`00:04.000:`** What do you guys have in store for everybody at NAB?
-
-**`00:04.080:`** It's awesome.
-
-**`00:04.080:`** He goes, Oh, yeah.
-
-**`00:04.080:`** And, like, you're taking something and breaking it down to its core elements for the most part and addressing those.
-
-**`00:04.080:`** I know the basics of EQ and some of these other things, but I don't really know how this stuff works.
-
-**`00:04.080:`** Yep.
-
-**`00:04.080:`** Oh, dude, it's amazing.
-
-**`00:04.080:`** Yeah, good point.
-
-**`00:04.160:`** So go check them out at premiumbeat.
-
-**`00:04.240:`** So anyway, that's now part of the RX4 suite, which is a huge for video editors, it makes the purchase.
-
-**`00:04.240:`** So it's not like you're going to kick out the QuickTime as roles, which you can do and will work very well.
-
-**`00:04.240:`** Hold on.
-
-**`00:04.240:`** He goes, Oh, you gotta, you're gonna love this.
-
-**`00:04.240:`** I don't know that he's got a lot of spare time.
-
-**`00:04.320:`** It's like, it t turn around, click.
-
-**`00:04.320:`** Editing, you're creating that cut.
-
-**`00:04.320:`** Now when you click that audio tab, you're going to see a few you're going to see a region for your audio effect
-
-**`00:04.320:`** Well, this is interesting too.
-
-**`00:04.320:`** It's like, wow, all that noise is gone.
-
-**`00:04.320:`** Skype call recorder.
-
-**`00:04.320:`** We're going to be significantly closer this year.
-
-**`00:04.320:`** But if you're interested in and you want some a live community experience, go to
-
-**`00:04.320:`** org.
-
-**`00:04.320:`** So come check us out over there.
-
-**`00:04.320:`** We'll be back next week with another episode of The Grill, and as always.
-
-**`00:04.400:`** So go check out PremiumBeat.
-
-**`00:04.400:`** So, when I looked at, you know, in terms of sound, in terms of picture editing, you're dealing with, you know, pieces of things, right?
-
-**`00:04.400:`** We used to have it in Final Cut 7.
-
-**`00:04.400:`** This guy knows his stuff.
-
-**`00:04.400:`** I know I have to sell this many things.
-
-**`00:04.400:`** So if you're interested in Final Cut Workflow, come check us out at fcpworks.
-
-**`00:04.480:`** Let's go now to the interview with Sam Esman, fresh back from his vacation from Mexico, and he's excited about getting back to work.
-
-**`00:04.480:`** And because you don't, you're not a sound designer, right?
-
-**`00:04.480:`** So if you want to go back, I think, as I recall, he went on to a whole big long discussion about Lumberjack.
-
-**`00:04.480:`** It helps other people find it.
-
-**`00:04.560:`** Take everything that's difficult about making a short film or a commercial and then multiply it by a thousand and jump in.
-
-**`00:04.560:`** So, how the hell did they do that?
-
-**`00:04.560:`** And if you have someone else kind of show you some of the stuff, like once it clicks for you, then you're like.
-
-**`00:04.560:`** It's just as messed up in the Pro Tools world.
-
-**`00:04.560:`** I was with Alex McLean from Digital Cinema Cafe, and he was I you know, I can't remember, I think it was like uh
-
-**`00:04.560:`** Yeah.
-
-**`00:04.640:`** Okay, I I hear you, except for this.
-
-**`00:04.640:`** It's like it's just you continue to improve your skills.
-
-**`00:04.640:`** It actually doesn't break it, but it expands it to the point where, like, say, your video clip will now have you will see an audio component for each portion of
-
-**`00:04.640:`** They moved the Dialogue Denoiser into the regular version of RX, which is like $700,080 cheaper.
-
-**`00:04.640:`** Because if you're, if you're here's where you save lots of time and logic.
-
-**`00:04.640:`** Yeah.
-
-**`00:04.640:`** It's very manual, but thanks to Philip, we actually do have something like that.
-
-**`00:04.640:`** Oh, yeah, Mike and I, we you'll feel more about that later.
-
-**`00:04.640:`** You get to be there.
-
-**`00:04.720:`** They like to keep their own little like silos, you know?
-
-**`00:04.720:`** So I'm just going to give a little bit of just an audio tutorial here for people that don't know.
-
-**`00:04.720:`** And that one's really important because that explains how a mixing board works, which, to be honest, I didn't know.
-
-**`00:04.800:`** I love it.
-
-**`00:04.800:`** It's very rare that you find people that even want to acknowledge that there's any other technology in their booth.
-
-**`00:04.800:`** Do not go to dot com.
-
-**`00:04.800:`** We'll just, which podcast is it going to be, man?
-
-**`00:04.880:`** And I gotta warn you: you know, as you, as everybody knows, on a typical show, I
-
-**`00:04.880:`** I'd like to keep it fresh, but we were doing some other business.
-
-**`00:04.880:`** I listened to it.
-
-**`00:04.880:`** I go, Yeah, it's a DVD player.
-
-**`00:04.880:`** And there, and not only that, but there's ways to do it.
-
-**`00:04.880:`** Well, it's just like you don't even know until you need to know.
-
-**`00:04.880:`** And both processes are valid, but it was the hardest thing.
-
-**`00:04.880:`** Uh not as much, but it's not important.
-
-**`00:04.880:`** Well, hopefully, we're going to have some further announcements about that involving a certain podcast host.
-
-**`00:04.880:`** And I was like, hmm, I want to talk to this guy.
-
-**`00:04.960:`** Time and time again, I am finding exactly the music that I need.
-
-**`00:04.960:`** And he wanted to make a film based around his new album.
-
-**`00:04.960:`** No, Mike, and I have been down the rabbit hole on that one.
-
-**`00:04.960:`** Because I would throw the echo filter on a clip, but as soon as the clip is over.
-
-**`00:04.960:`** And then you extend out the clip and you bring down the automation and it doesn't work.
-
-**`00:04.960:`** Oh, yeah, yeah, yeah.
-
-**`00:05.040:`** And I you know, it sounded like I was given an ad for FCP Works, but it it wasn't.
-
-**`00:05.040:`** Because we're we're videotes, according to Jeff.
-
-**`00:05.040:`** And like, and I'm like, oh, wait a minute.
-
-**`00:05.040:`** But you could have your sound designer
-
-**`00:05.040:`** I I have I gotta I feel stupid saying this, but I've tried this.
-
-**`00:05.120:`** Well, I'm a picture guy.
-
-**`00:05.120:`** And he's telling me that you can't do things in Final Cut 10.
-
-**`00:05.120:`** So just be careful when you go to detach audio.
-
-**`00:05.120:`** Hey, so along the lines of what you're talking about here.
-
-**`00:05.120:`** So tell me what Patreon is and tell me how we make movies is using it.
-
-**`00:05.120:`** And we're going to make it easy for people with certain interests to come in.
-
-**`00:05.120:`** And, you know, I'm not the cheapest guy.
-
-**`00:05.200:`** And as I continue to do it more, I'm getting better and better.
-
-**`00:05.200:`** Okay, good to know.
-
-**`00:05.200:`** Okay.
-
-**`00:05.200:`** I want to give you a couple of minutes here.
-
-**`00:05.280:`** But you can begin to manipulate your audio right there.
-
-**`00:05.280:`** Yeah, I only want to change one thing: the music.
-
-**`00:05.360:`** It's like you hear the difference
-
-**`00:05.360:`** The amount of time I save in some of these applications by going to them is lost by my conform back and forth.
-
-**`00:05.360:`** Wonder whatever happened to him.
-
-**`00:05.360:`** Would you do like a two-minute here's my file coming out of call recorder
-
-**`00:05.360:`** And then the last thing I want to ask you about.
-
-**`00:05.440:`** And it's something that I've been wanting to learn more about.
-
-**`00:05.440:`** And like, oh, that's what he was talking about.
-
-**`00:05.440:`** And
-
-**`00:05.440:`** Oh, I get it.
-
-**`00:05.520:`** He travels all over the world t training people how to use Final Cut Pro and doing system integration with the company that he works.
-
-**`00:05.520:`** I'm like, oh, good grief.
-
-**`00:05.520:`** So it'd be a sub-role within dialogue.
-
-**`00:05.520:`** If I stop talking to Chris, you'll know why.
-
-**`00:05.600:`** So, for you guys up there, that's in two weeks.
-
-**`00:05.680:`** And in this episode, you know, it's funny, you know, Sam just got back from a vacation and he was like, Yeah, man, let's talk, let's do an episode.
-
-**`00:05.680:`** He's like, he's got the album already, so he's going to do this, and he's going to make this film, and he's just going to do it.
-
-**`00:05.680:`** But we makemovies.
-
-**`00:05.680:`** Great.
-
-**`00:05.760:`** However, in color correction and in sound design, you're being handled a finished thing that you're going to improve.
-
-**`00:05.760:`** And then from there, you go mess around.
-
-**`00:05.760:`** And so those are things that are capable inside Final Cut.
-
-**`00:05.760:`** So now with the latest version of RX4, it's called RX4.
-
-**`00:05.760:`** I got to look this up because I had never heard of this before.
-
-**`00:05.760:`** And it's basically a bunch of gifs where people have put funny things that only editors would really understand.
-
-**`00:05.760:`** And it's such a breakthrough.
-
-**`00:05.760:`** Okay.
-
-**`00:05.840:`** Isotope is a series of plug-ins that.
-
-**`00:05.840:`** That's what I would love to see someday.
-
-**`00:05.840:`** But what I am doing is I'm bringing that into Logic and it splits out into split track audio.
-
-**`00:05.920:`** com.
-
-**`00:05.920:`** Yes.
-
-**`00:05.920:`** And you could put one packing blanket behind him
-
-**`00:05.920:`** Instead of having and putting a series of filters and all of this stuff.
-
-**`00:05.920:`** And here's and so one of them says, The guy, it's some clip from a movie, and you can't hear it, but
-
-**`00:05.920:`** And now here I am, you know, with a hundred and seven episodes of
-
-**`00:05.920:`** Did they make a nest or what did they do?
-
-**`00:05.920:`** So anyway, so no, you're right.
-
-**`00:06.000:`** You're just not listening.
-
-**`00:06.000:`** Whatever I've got going on is going to be in there.
-
-**`00:06.000:`** And hopefully, I'll be able to get you back on again soon.
-
-**`00:06.080:`** And there's nothing more narcissistic than listening to a podcast that you're on.
-
-**`00:06.080:`** And a lot of times that compression
-
-**`00:06.080:`** And if you have a topic that you think I should be covering.
-
-**`00:06.160:`** Before we get started, please, I implore you, as a as a favor to me.
-
-**`00:06.160:`** Well, not yet.
-
-**`00:06.160:`** We said, so you want to do an episode?
-
-**`00:06.160:`** So when I come in and color correct, I have a very specific process that I follow.
-
-**`00:06.160:`** I'm going to get a job.
-
-**`00:06.160:`** Yeah.
-
-**`00:06.160:`** That's what I want.
-
-**`00:06.160:`** Right.
-
-**`00:06.160:`** And then all you would need to do is shift select all of your
-
-**`00:06.160:`** Like literally, our members are our community and it's their money.
-
-**`00:06.160:`** All right.
-
-**`00:06.160:`** Now, not where the old um Hilton used to be, which is now called something else, but um on the s I believe it's the south end.
-
-**`00:06.240:`** They also have their new user interface, which it
-
-**`00:06.240:`** Exactly right.
-
-**`00:06.240:`** And it's really important there because most files will come in
-
-**`00:06.240:`** What's the big deal?
-
-**`00:06.240:`** One of them is called ChangeListX.
-
-**`00:06.240:`** Well, yeah, you know, let's face it, there's a lot of things wrong with this industry, but you know.
-
-**`00:06.240:`** It's possible, but he's got a huge head start.
-
-**`00:06.240:`** So I had copied an attribute and I pasted it across all of the selected components.
-
-**`00:06.240:`** But I think what's been the most interesting thing for me is now that
-
-**`00:06.240:`** And that's how I do anything.
-
-**`00:06.320:`** So you're going to sift through you're not going to be sifting through thousands and thousands of crap tracks.
-
-**`00:06.320:`** We hear it when we hear the before and the after, but you can't listen to the before.
-
-**`00:06.320:`** It's like takes digital, makes noise out of it.
-
-**`00:06.320:`** And then below that is the channel configuration.
-
-**`00:06.320:`** Okay, that's kind of blown my mind.
-
-**`00:06.320:`** And it's just going to read based on your media that's in there.
-
-**`00:06.320:`** Right.
-
-**`00:06.320:`** And we're going to hold a contest that's members only where the community is going to decide what we go make.
-
-**`00:06.320:`** So the bottom line is what we're trying to do with We Make Movies is
-
-**`00:06.320:`** So yeah.
-
-**`00:06.400:`** Welcome to another episode of Final Cut Grill.
-
-**`00:06.400:`** Like, I'm not supposed to know how to do that.
-
-**`00:06.400:`** And he's like, oh my God.
-
-**`00:06.400:`** But then you can actually.
-
-**`00:06.400:`** Oh, yeah.
-
-**`00:06.400:`** Right, exactly.
-
-**`00:06.400:`** I'm going to tell these over and over and over again.
-
-**`00:06.400:`** The Wynn Hotel is really beautiful and it's really wonderful.
-
-**`00:06.400:`** Oh, really?
-
-**`00:06.400:`** Very cool.
-
-**`00:06.400:`** We don't know exactly what it is, but
-
-**`00:06.480:`** And I tell you, premium beat is
-
-**`00:06.480:`** Or or actually the line that Paul uses all the time, and you hear him from down the hall, you hear him yelling
-
-**`00:06.480:`** If you use roles in a certain way
-
-**`00:06.480:`** And it's just a simple thing.
-
-**`00:06.480:`** Good point.
-
-**`00:06.480:`** com is not us, and you will be disappointed.
-
-**`00:06.560:`** I really appreciated it, man.
-
-**`00:06.560:`** I said, Look, you're standing there holding your iPhone for $4.
-
-**`00:06.560:`** And I'm like, Yeah, but I was trying to make him sound awesome.
-
-**`00:06.560:`** We are going to be adjacent to
-
-**`00:06.560:`** And there's going to be a lot more stuff for me to talk about on this side of things.
-
-**`00:06.560:`** com slash we make movies and you'll see
-
-**`00:06.640:`** That is a huge, huge plus.
-
-**`00:06.640:`** Yeah, it's scary.
-
-**`00:06.640:`** Now, he doesn't, he never did any sound design in logic, but it turns out you actually, it's a very
-
-**`00:06.640:`** Okay, I'm going to do it now.
-
-**`00:06.640:`** So you mentioned this Patreon thing.
-
-**`00:06.640:`** Take care.
-
-**`00:06.720:`** And it's it literally is like my make it better button.
-
-**`00:06.720:`** And what it's going to do
-
-**`00:06.720:`** And we paid this amount of money for the booth, and I need this to be worth my while.
-
-**`00:06.720:`** We got all kinds of free filmmaking resources and really cool stuff.
-
-**`00:06.800:`** com.
-
-**`00:06.800:`** But anyway, so like when you talk to a sound designer, they're hearing things.
-
-**`00:06.800:`** And that's literally the best way to describe it.
-
-**`00:06.800:`** And so until we get something like that, if you can kick all these things out as individual roles into logic.
-
-**`00:06.800:`** Well, Chris, funny you should mention that.
-
-**`00:06.800:`** Anyway, so um
-
-**`00:06.880:`** The reason you say that is because you're a musician.
-
-**`00:06.880:`** So the EQ, the you know, and then there's certain other things that come really in handy that'll work in both.
-
-**`00:06.880:`** And an AAF is kind of like an OMF, but it's different.
-
-**`00:06.880:`** And I love, thank God, for intelligent assistance.
-
-**`00:06.880:`** Oh, yeah.
-
-**`00:06.880:`** Oh, cool.
-
-**`00:06.880:`** I think we really need to get that back.
-
-**`00:06.880:`** The podcast is Film Central.
-
-**`00:06.960:`** Well, the best is when you can forget that it's you.
-
-**`00:06.960:`** Yeah.
-
-**`00:06.960:`** And I'm like, oh, I've been dying to learn logic.
-
-**`00:06.960:`** He does sound design.
-
-**`00:06.960:`** He just confirmed with me the other day.
-
-**`00:06.960:`** So, anyway, inside baseball with Chris Benwick and Sam Messman.
-
-**`00:07.040:`** He's already been on.
-
-**`00:07.040:`** Yeah.
-
-**`00:07.040:`** Because usually your sound is this is where, like, if you have an integrated approach to workflow.
-
-**`00:07.040:`** So
-
-**`00:07.040:`** I'm fairly certain it's official.
-
-**`00:07.040:`** Coordinating like, oh, you're people with this giant
-
-**`00:07.120:`** Well, I was, I just did it again.
-
-**`00:07.120:`** Exactly.
-
-**`00:07.120:`** And it's a really simple process.
-
-**`00:07.120:`** So every time you bring that clip into your timeline, if you don't need that channel, it's
-
-**`00:07.120:`** So
-
-**`00:07.120:`** Now it's not going to take away trucks.
-
-**`00:07.120:`** And I walked up to you, and I think we talked there for like 45 minutes or an hour.
-
-**`00:07.200:`** So there's a process.
-
-**`00:07.200:`** So you can have literally the world's most
-
-**`00:07.200:`** Would you make that video for me?
-
-**`00:07.200:`** Accusys.
-
-**`00:07.200:`** org, and that is my Los Angeles and Canada-based film collect.
-
-**`00:07.200:`** Exactly.
-
-**`00:07.280:`** Don't forget, there's the whole blog section with tutorials and whatnot.
-
-**`00:07.280:`** But there's a basic
-
-**`00:07.280:`** Now,
-
-**`00:07.280:`** Basically, if you have a guy and he's like
-
-**`00:07.280:`** And so he was in like a little box of packing blankets.
-
-**`00:07.280:`** And you're pretty much good to go.
-
-**`00:07.280:`** So I'm not even touching that.
-
-**`00:07.280:`** Would you be willing to do Chris Fenwick and therefore the whole show a favor?
-
-**`00:07.280:`** Hey, so one last thing or not one last thing, but another thing I want to ask you, are you actually using logic to record your podcasts?
-
-**`00:07.280:`** And we are still finalizing some things.
-
-**`00:07.360:`** But I know where I'm going to start, how I'm going to progress, and I'm going to get boom, boom, boom, boom, boom.
-
-**`00:07.360:`** Like a lot of people, like I run, we make movies, right?
-
-**`00:07.360:`** So when it comes down, what's that tipping point for you?
-
-**`00:07.360:`** If you had the ability
-
-**`00:07.360:`** No, it's it's referencing your sound.
-
-**`00:07.360:`** You know, I remember when he first going started going on and on about
-
-**`00:07.360:`** And then they go off about their business and don't use it.
-
-**`00:07.360:`** So, yeah, I mean, I think, I think
-
-**`00:07.360:`** All right.
-
-**`00:07.440:`** I mean, if you're like you are, if you're like the way you are on the podcast, I don't know how you get anything done.
-
-**`00:07.440:`** So that's the way I deal with audio.
-
-**`00:07.440:`** I don't know.
-
-**`00:07.440:`** Yeah.
-
-**`00:07.440:`** But literally, it's a walk.
-
-**`00:07.440:`** Check back for Alex4D.
-
-**`00:07.440:`** I got to talk with the people in the office at FCP Works.
-
-**`00:07.440:`** You can do that.
-
-**`00:07.520:`** Oh, wait, I said that.
-
-**`00:07.520:`** I was like, you know what?
-
-**`00:07.520:`** And detach audio at first looks very much like expand audio components.
-
-**`00:07.520:`** It's hard.
-
-**`00:07.600:`** But you don't the sound and picture people don't talk very well together.
-
-**`00:07.600:`** So it's still the similar situation of like there's ways to get around it, but it's a pain in the ass.
-
-**`00:07.600:`** Because and I want the same for color.
-
-**`00:07.600:`** He's not crazy.
-
-**`00:07.600:`** Okay.
-
-**`00:07.600:`** So
-
-**`00:07.600:`** And just allow myself to like
-
-**`00:07.600:`** Oh, okay.
-
-**`00:07.600:`** Thanks, man.
-
-**`00:07.680:`** First of all, I just want to say I got to be like, I think I was like the first guest on your show.
-
-**`00:07.680:`** There's lots of things like there's a process that's going to allow you to organize things and maybe find some things.
-
-**`00:07.680:`** And I'm like, all right, we're going to make a deal.
-
-**`00:07.680:`** Why can't I just do that?
-
-**`00:07.680:`** We make our roles proper.
-
-**`00:07.680:`** You don't need it.
-
-**`00:07.680:`** So,
-
-**`00:07.760:`** I can take something.
-
-**`00:07.760:`** And then he
-
-**`00:07.760:`** But it was a three-second clip where there was no voice.
-
-**`00:07.840:`** Oh, geez, almost 30 minutes.
-
-**`00:07.840:`** Okay.
-
-**`00:07.840:`** He just isn't appreciated, and he's just so far ahead of us that, like,
-
-**`00:07.840:`** It's very easy to paste a bunch of attributes onto a bunch of clips.
-
-**`00:07.840:`** You know, they're doing it on a track, not on a clip.
-
-**`00:07.920:`** I miss Michael Garber.
-
-**`00:07.920:`** Okay.
-
-**`00:07.920:`** So it this has allowed us to be, as far as I'm aware, become the world's first
-
-**`00:07.920:`** I was at the Accusys.
-
-**`00:08.000:`** You know, as
-
-**`00:08.000:`** So for the record, um
-
-**`00:08.000:`** It's really easy to miss something like that.
-
-**`00:08.080:`** The sound design is like this mythical thing that you hear about that these
-
-**`00:08.080:`** It's called renderplease.
-
-**`00:08.080:`** And that is the biggest that is literally
-
-**`00:08.080:`** They've got like 9 million of them dedicated to basic things.
-
-**`00:08.080:`** And that's how it's going to go.
-
-**`00:08.080:`** So Patreon allows you to pledge over time.
-
-**`00:08.080:`** Okay.
-
-**`00:08.080:`** Very few people want to
-
-**`00:08.080:`** The best way to do it is through Twitter, through a direct message, or just mention and I guess it's called a mention.
-
-**`00:08.160:`** Yeah.
-
-**`00:08.160:`** That's very cool.
-
-**`00:08.160:`** I got it.
-
-**`00:08.160:`** But I promise you, I will do it.
-
-**`00:08.160:`** But um uh there is a very good chance I will be a part of what um uh
-
-**`00:08.240:`** And he goes, Yeah, but all
-
-**`00:08.240:`** It wasn't part of a larger clip.
-
-**`00:08.240:`** How do we find We Make Movies?
-
-**`00:08.240:`** I actually found that.
-
-**`00:08.320:`** But so, anyway, Sam, welcome to the little podcast.
-
-**`00:08.320:`** Like what's the best way to learn?
-
-**`00:08.320:`** I can't remember what episode.
-
-**`00:08.320:`** Okay.
-
-**`00:08.320:`** I mean, the other thing is like.
-
-**`00:08.320:`** We're fixing that this year.
-
-**`00:08.400:`** This is episode 107 with a repeat guest.
-
-**`00:08.400:`** Sam, is it dynamic?
-
-**`00:08.480:`** And we didn't even discuss what we were going to talk about.
-
-**`00:08.480:`** And then it's just a matter of like getting better, knowing what to listen for.
-
-**`00:08.480:`** I played it off like I knew what I was
-
-**`00:08.480:`** And so, like,
-
-**`00:08.480:`** And basically, this had plagued me
-
-**`00:08.480:`** And I was like
-
-**`00:08.480:`** Well, we may have to look for someone else then, Chris.
-
-**`00:08.480:`** Right.
-
-**`00:08.560:`** I don't think those are his most
-
-**`00:08.560:`** And I think part of it is because I don't think they've messaged it right, and I don't think they've messaged it to the right industries.
-
-**`00:08.640:`** Right.
-
-**`00:08.640:`** Yes.
-
-**`00:08.640:`** I was wondering whose voice that was.
-
-**`00:08.640:`** First of all
-
-**`00:08.720:`** He does.
-
-**`00:08.720:`** And he's a DJ.
-
-**`00:08.720:`** And so that is a snapshot in time.
-
-**`00:08.720:`** And then I do that and I paste it across all the clips.
-
-**`00:08.720:`** I think just once a week we should get together and chat and post it.
-
-**`00:08.800:`** And I don't really know what I'm supposed to do.
-
-**`00:08.800:`** And channel configuration is really, really important.
-
-**`00:08.800:`** Oh, yeah.
-
-**`00:08.800:`** Okay.
-
-**`00:08.800:`** You walk across a driveway.
-
-**`00:08.880:`** And as is the case quite often
-
-**`00:08.880:`** So you have the tool for other reasons, and it's just one of those things that's like, yeah, I don't really open it enough.
-
-**`00:08.960:`** He's from the future.
-
-**`00:08.960:`** So, and there's more that I'd like to see Final Cut do.
-
-**`00:08.960:`** And then you're going to use automation to affect your levels.
-
-**`00:08.960:`** It is We Make Movies, Film Central.
-
-**`00:09.040:`** Yeah.
-
-**`00:09.040:`** Right.
-
-**`00:09.120:`** So at what stage
-
-**`00:09.120:`** I did not realize you did that.
-
-**`00:09.120:`** I totally get you know what?
-
-**`00:09.120:`** And I'm not going to have a platform for that
-
-**`00:09.120:`** We should be.
-
-**`00:09.120:`** And I got to say, it.
-
-**`00:09.120:`** I get one offer for Chris, and we'll see whether he says yay or nay.
-
-**`00:09.200:`** Yeah.
-
-**`00:09.200:`** And they're like, Yeah, too much.
-
-**`00:09.200:`** And we're building a distribution platform around
-
-**`00:09.280:`** Exactly.
-
-**`00:09.280:`** Or if there's a little bit of a hum or some other thing in the background.
-
-**`00:09.280:`** Yes, I will do that, especially because you told me about Call Recorder in the first place.
-
-**`00:09.360:`** And I think that it's easier for me to register visual things.
-
-**`00:09.360:`** He was on several episodes ago.
-
-**`00:09.360:`** So, like, let's say, for example,
-
-**`00:09.360:`** Yes.
-
-**`00:09.360:`** And so I walked by and I looked over and I'm like
-
-**`00:09.360:`** So that was kind of funny at the end there.
-
-**`00:09.440:`** What do I need anything?
-
-**`00:09.440:`** Oh, that's funny.
-
-**`00:09.440:`** There's a whole giant list of random stuff for you to look at.
-
-**`00:09.520:`** There's a basic process that is going to get you.
-
-**`00:09.520:`** So basically, it's just like an an OMF, but it's like you're you're getting the world's
-
-**`00:09.520:`** Yeah.
-
-**`00:09.520:`** Okay, cool.
-
-**`00:09.520:`** And what Sam is talking about is he has asked if I would
-
-**`00:09.520:`** And I will tell you that the location that they're going to be at this year
-
-**`00:09.600:`** Be careful with the whole sparking and everything.
-
-**`00:09.600:`** Well, no, it's because we haven't been trained to fix dialogue.
-
-**`00:09.600:`** Exactly.
-
-**`00:09.600:`** And to be clear, the roles is something that you can set either in the browser
-
-**`00:09.680:`** So why is this so impossible for video editors to go
-
-**`00:09.680:`** Because what I'm finding more and more is
-
-**`00:09.680:`** And then the other thing is a producer's best friend that does a lot of this type of stuff.
-
-**`00:09.680:`** You have a little intro-y thing and some music and bits and bobs, yeah?
-
-**`00:09.680:`** How do we find the Patreon thing?
-
-**`00:09.680:`** So that's going to be in the show notes.
-
-**`00:09.760:`** 99.
-
-**`00:09.760:`** It's a pretty straightforward workflow.
-
-**`00:09.760:`** com.
-
-**`00:09.840:`** 1.
-
-**`00:09.920:`** And I had told you a story about
-
-**`00:09.920:`** I've spent probably a total of maybe an hour and a half over the last couple of months
-
-**`00:09.920:`** So, so you're going to be at um
-
-**`00:10.000:`** That stuff, it might find it as.
-
-**`00:10.000:`** Like I said, 95% of the time.
-
-**`00:10.000:`** And it's the same thing with the We Make Movie stuff.
-
-**`00:10.080:`** Um
-
-**`00:10.080:`** Now I'll also say before I let Sam have his microphone back,
-
-**`00:10.080:`** You're like.
-
-**`00:10.080:`** I don't want that to take what I just said as a knock on them.
-
-**`00:10.080:`** And so for this short
-
-**`00:10.080:`** What are you doing?
-
-**`00:10.160:`** No, no, no, no.
-
-**`00:10.160:`** And so
-
-**`00:10.160:`** You're totally right about that.
-
-**`00:10.160:`** You know, I didn't know.
-
-**`00:10.160:`** It's just like going to another building.
-
-**`00:10.160:`** com.
-
-**`00:10.240:`** You know.
-
-**`00:10.320:`** That's not my thing.
-
-**`00:10.320:`** I'm afraid we have a slight apocalypse.
-
-**`00:10.320:`** And then if you want to see
-
-**`00:10.400:`** So
-
-**`00:10.400:`** Right.
-
-**`00:10.400:`** And it would never happen.
-
-**`00:10.400:`** Yeah, that's great.
-
-**`00:10.480:`** And basically, it's
-
-**`00:10.480:`** So episode 71 of the show.
-
-**`00:10.480:`** Ugh.
-
-**`00:10.560:`** And he used Final Cut 10.
-
-**`00:10.640:`** And a lot of people
-
-**`00:10.640:`** Like, unless it's like something serious with a major budget.
-
-**`00:10.640:`** I always thought that the
-
-**`00:10.640:`** 4 is the current version.
-
-**`00:10.640:`** They are allowing us to keep the lights on and do our weekly events, but also
-
-**`00:10.640:`** So thanks again for being here.
-
-**`00:10.720:`** Oh, snap.
-
-**`00:10.720:`** It's a similar type of thing.
-
-**`00:10.720:`** Yeah.
-
-**`00:10.720:`** It's cute.
-
-**`00:10.800:`** So it's like it's like for you to keep track of what you're doing.
-
-**`00:10.800:`** Buy the iMovie app from the App Store.
-
-**`00:10.800:`** Let me know if you have any ideas.
-
-**`00:10.880:`** And that's it, it's on a track.
-
-**`00:10.880:`** But if you just pay for the monthly,
-
-**`00:10.880:`** So thanks again for listening.
-
-**`00:10.960:`** We get a lot of work done, and we're using a very powerful tool.
-
-**`00:10.960:`** And I was like
-
-**`00:10.960:`** This makes perfect sense now.
-
-**`00:10.960:`** But how do we follow Sam and we make movies?
-
-**`00:11.040:`** Right.
-
-**`00:11.040:`** com, I think.
-
-**`00:11.040:`** It took less than a month, and we already hit all of our milestones.
-
-**`00:11.040:`** So you're at my booth, so I can only talk about my thing.
-
-**`00:11.040:`** As always, things are subject to change.
-
-**`00:11.040:`** Sam actually was forgetting to promote his new podcast.
-
-**`00:11.120:`** And so what it was trying to do
-
-**`00:11.280:`** I mean, it's, it's, that's, I mean, like, talk about a, like,
-
-**`00:11.280:`** It's like, you know, if you're offended by stuff, you should probably be listening to something else.
-
-**`00:11.280:`** It'll be the Chris and I
-
-**`00:11.360:`** It was just me giving an honest assessment of
-
-**`00:11.360:`** And that's the part
-
-**`00:11.360:`** And you want to talk about something that like.
-
-**`00:11.520:`** I don't know.
-
-**`00:11.600:`** Right.
-
-**`00:11.600:`** It's going to be weekly.
-
-**`00:11.680:`** You know, do you have any pointers?
-
-**`00:11.680:`** And if you're interested and you're in the LA area,
-
-**`00:11.760:`** And he said, Yeah, I listened to Chris for like six hours on the way to
-
-**`00:11.760:`** But
-
-**`00:11.760:`** And you'll probably won't have any installed yet
-
-**`00:11.840:`** Well, I'm a very visual person.
-
-**`00:11.920:`** The elves did it, you know?
-
-**`00:11.920:`** I thought logic sucked.
-
-**`00:12.000:`** And we literally did not plan anything.
-
-**`00:12.000:`** I mean, is that a fair assessment?
-
-**`00:12.000:`** It's like, you know, if you're going to go to the North Hall or you.
-
-**`00:12.080:`** So let's say I do that at two o'clock in the afternoon.
-
-**`00:12.080:`** That's not how sound works.
-
-**`00:12.080:`** So, I did the podcast, and then I was like, oh.
-
-**`00:12.080:`** We'll talk to you next week.
-
-**`00:12.160:`** That's awesome.
-
-**`00:12.160:`** There's a lot of stuff that I would do to improve it.
-
-**`00:12.320:`** You're going to get the good stuff.
-
-**`00:12.400:`** It's instead of having the two gigabyte limit,
-
-**`00:12.480:`** And
-
-**`00:12.560:`** But.
-
-**`00:12.720:`** Like Isotope is like a must-own.
-
-**`00:12.800:`** Yep.
-
-**`00:12.960:`** What should you do?
-
-**`00:13.120:`** And
-
-**`00:13.120:`** I remember
-
-**`00:13.200:`** But
-
-**`00:13.200:`** I've got
-
-**`00:13.200:`** Later, later.
-
-**`00:13.440:`** It is not.
-
-**`00:13.680:`** And
-
-**`00:13.760:`** But
-
-**`00:13.840:`** That's awesome.
-
-**`00:13.920:`** It's why.
-
-**`00:13.920:`** Wow.
-
-**`00:14.080:`** So
+**[`1:08:37.620`](https://cdn.fcp.cafe/grill/FCG107-Sam-Mestman.mp3#t=4117.62)** I always see those things and uh, if you want, you can email me at the show, uh, email address, which is Chris at digitalcinemacafe.com. So thanks again for listening. We'll talk to you next week. Later, later.

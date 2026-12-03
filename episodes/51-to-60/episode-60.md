@@ -19,1866 +19,418 @@
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+
+---
+
 ## Transcription
 
-**`00:00.001:`** I mean the important the important thing is understanding that spatial conform because I think to most people that's just this mystery tab that I don't know what that means.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** I mean, this has the monitor built in, and you just go set up, and you can do whatever tests you need.
+**[`00:00.420`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=0.42)** Hello, hello.
 
-**`00:00.001:`** I think at this point.
+**[`00:04.620`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=4.62)** Okay, welcome to another episode of Final Cut Grill 060. Good grief. Channel 60 Actually it was the 1st TV show I ever worked at. Um, this is uh, Sam Mestman. The return, again, of Sam Mestman. I considered calling it Sam Mestman 3D, but now that'd be confusing.
 
-**`00:00.001:`** Because we use tangent elements and it's a product that we like at FCP Works and all of that.
+**[`00:21.900`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=21.90)** So, uh, this is the 1st episode kind of post, uh, 10.one.2, where I actually, I actually know a little bit about what's going on, um, and I'm now record, and this intro I'm recording actually a few days after I recorded the uh, interview with Sam.
 
-**`00:00.080:`** So Sam, good morning.
+**[`00:38.940`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=38.94)** And, you know, I'm excited. I think of 10-12 is running much smoother, much more stable than 10-11 ever did. I mean, I can remember even day one. It was like, uh, little hanging and rolling and stuff. So, um, but but mostly today, what we're going to talk about is, um, uh, Sam, what he's been up to, we're going to get into talking about their, um, FCP works, new DIT, um, station in a box, which is really quite fascinating, what they're doing with that.
 
-**`00:00.160:`** uh we get into a little bit of like the spatial conform and some some some chat about 10.
+**[`01:14.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=74.76)** We get into a little bit of like the spatial conform and some some chat about 1012. and some of the great new XML and features there. So, um, before we get going, I want to, um, encourage you to go take a look at premiumbeat.com.
 
-**`00:00.160:`** I mean, I talked to a lot of people, you know, that were at N and B and they were like, Well, how come any you know, how come Vote Cut didn't make a better showing?
+**[`01:33.000`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=93.00)** I just solved a big problem with a client just yesterday. And it was great. You know, we had a good transition. I was like, yeah, we need a different cut of music at this little point because look, the story's taking a whole different turn.
 
-**`00:00.160:`** I don't even know how you find out about those things.
+**[`01:43.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=103.92)** And we were able to just in a few minutes, go find some good bits on premium beat. So check out their stuff. Don't forget to take a close look at the loop packs, the audio Legos, as I call them. And also those shorts give you alternate opens and closes and stings and stuff.
 
-**`00:00.160:`** What the DIT station basically allows you to do is, you know, I know if you've been on some of these sets, they have this cart there, and they like, you know, you roll this thing on, and then people are like, well, what does that guy do?
+**[`02:00.780`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=120.78)** At this point, we should go to our interview with Sam and he's going to talk about FCP works. There we go.
 
-**`00:00.160:`** What?
+**[`02:08.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=128.76)** So, Sam, good morning. How are you today? I'm waking up here, Chris. You're you're you're back again. I can't keep you off of this show. impossible.
 
-**`00:00.160:`** Premium Beat, and they have been awesome at uh supporting this show.
+**[`02:21.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=141.24)** So today is Monday, July, Tuesday, July first, and we chatted last Friday, like probably, I don't know, maybe a few minutes after the 10.one. release. Yeah, we chatted on the phone for a bit. Yeah, we probably should have just recorded that one.
 
-**`00:00.160:`** Um, yeah, you mentioned red bar.
+**[`02:39.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=159.96)** It was a good chat. The problem was I was driving to Southern California. And I will tell you, there's been multiple times where I've thought, if only I could figure out how to record conversations while I drive, it'd be awesome.
 
-**`00:00.160:`** Yeah, it's not nearly as disastrous or potentially disastrous as it was from going from 10.
+**[`02:55.020`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=175.02)** As a matter of fact, there's a long lost episode that I recorded about probably 8 years ago, and I had an idea. This is when I used to commute a long ways, and I had an idea for, um, I think I was going to call it commute chat or something, and I figured out a way to really, really horribly record conversations, but you'll probably never hear that.
 
-**`00:00.160:`** Let's say, for example, I wanted to send an XML to another machine of everything in this library.
+**[`03:19.080`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=199.08)** There's got to be a way to do it. Oh, there's ways to do it. Actually, that's part of the reason why I bought the zoom H6 because, one, it's got a lot of knobs and I thought that was cool. And and I thought it, um, I thought there'd be an easy way to do it.
 
-**`00:00.160:`** And I might as well just break the news.
+**[`03:32.520`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=212.52)** I mean, it's basically some cell phone, you know, plugging in and stuff like that, whatnot. Anyway, nobody wants to hear about that. How you been? What you been up to? Oh, uh, I've been I've been good. It's been hectic. Um, I guess, uh, Yes, 2 weeks ago, um, some of you guys may have seen.
 
-**`00:00.160:`** I type in tangent element and everything on the first page is actually the tangent element.
+**[`03:56.040`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=236.04)** Well, I know you saw, and we've got to get you on there. Uh, we did the, the user group um, for Pixel Corp. It was great. That was, I think, actually a really interesting way to do some of this thing, and hopefully we're going to, we're going to be able to get you on.
 
-**`00:00.160:`** And then he went in and showed me the tangent mapper, which you can do this for any application basically based on key presses and you just map the individual buttons on the control surface.
+**[`04:15.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=255.24)** People didn't see that. That was, that was, um, Pixel Core is Alex Lindsay's group, and they basically built a magic desk with 5 monitors and mice around it where everybody could talk to the same timeline. Then they surrounded the room with a bunch of cameras. And, you know, Alex Lindsay has been, um, I think he actually has Google as a client, but he's a, he's the Google hangout on Air Master, and he's always talking about various things.
 
-**`00:00.160:`** I went through and I had a basically pretty standard mapping that was really pretty cool.
+**[`04:42.660`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=282.66)** And actually, if you follow Alex on his YouTube channel, about 80% of the videos he, quote unquote, posts are him testing another feature of hangouts on air in the middle of the night, the guess like a mad scientist. But, yeah, the user group was awesome.
 
-**`00:00.160:`** For them.
+**[`04:59.880`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=299.88)** I was listening. I was actually using the the questioning tool. almost like it was a chat window. I was like, hey guys. Oh shit, they're not reading. Yeah, you still, you owe a few of us a $1000, Chris. I think technically that was $1000 worth of Taco Bell lunches. and so just come on by and we'll... I feel like you just added the Taco Bell thing.
 
-**`00:00.160:`** Very cool.
+**[`05:21.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=321.24)** pretty sure it was a bad connection on the cell phone.
 
-**`00:00.160:`** But I gotta say, I'm very intrigued by having you know the extra buttons and the shuttle thing.
+**[`05:27.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=327.06)** Um, so there was, there was that and and actually, I think one of the things that was really interesting about it was, you know, um, being able to sort of add on top of each other's things. I've done some of these other user groups, which are, which are fun, but generally it involves, you know, single person getting, getting up and giving a very prepared presentation and and all of that and in this scenario, you were actually able to interact with your other presenters.
 
-**`00:00.160:`** So, anyway, that's this episode of Final Cut Grill.
+**[`05:54.360`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=354.36)** And interact with their timeline because you guys were all on the same computer very conveniently. I mean, there's nothing worse. I mean, we deal with this around the office. There's nothing worse than having people like huddled over your shoulder trying to read a menu item or something like that.
 
-**`00:00.160:`** You know what I'm talking about.
+**[`06:10.380`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=370.38)** And when you get rid of, I mean, it sounds silly, but when you get rid of all of that kind of technical stuff and just make it feel like, oh, I'm sitting here reading my computer because, you know, the Google, the hangouts on air technology works quite well and Alex is very good at it.
 
-**`00:00.240:`** If only I could figure out how to record conversations while I drive, it'd be awesome.
+**[`06:28.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=388.74)** So he does some extra mystery stuff to make it go better, I think. But to have full access to your display. And, I mean, to be honest, I don't have any idea how they did that. Yeah, it's pretty cool. He's a wizard.
 
-**`00:00.240:`** They basically built a magic desk with five monitors and mice around it where everybody could talk to the same time line.
+**[`06:43.200`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=403.20)** I just showed up there and Mike and I, we ran into some travel problems to get down there. So literally the reason the show started is because we weren't there yet. Um, and, uh, we just barely made it. We had like literally every possible thing go wrong.
 
-**`00:00.240:`** Are him testing another feature of Hangouts on Air in the middle of the night?
+**[`06:58.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=418.26)** It was like planes, trains and automobiles and we walk in and they have these like 5 monitors set up and we just sit down and we start going and it all worked, which was a bit of a miracle. Um, But yeah, so that was that was one thing.
 
-**`00:00.240:`** I mean, we deal with this in around the office.
+**[`07:13.080`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=433.08)** And then I immediately went, um, out to New Mexico, which is why I had to leave the show early. And, um, Or, well, not early, but I had to leave during the, uh, I guess, exit interview because I had to jump on a plane to get out to Albuquerque.
 
-**`00:00.240:`** Yeah, it's pretty cool.
+**[`07:28.620`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=448.62)** Um, Because, uh, that Saturday I went and did a presentation for the, uh, New Mexico Post Alliance and, um, that was, uh, also really interesting. And I did the whole thing from a little bit of a new piece of gear that we have available at FCP works, which is, uh, the DIT station, Rogue Pro.
 
-**`00:00.240:`** There was great information because, like, the stuff you guys were showing in your suite was crazy cool.
+**[`07:56.940`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=476.94)** Yeah, let's talk about that for a little bit because you guys had that at any B in the Uber Super Secret FCP Works suite, which was at the win. I didn't want it to be a secret. I know, just that's the problem when you're off site, it just kind of ends up being that way.
 
-**`00:00.240:`** a producer will come back and they'll just say, yeah, we they told us we'd just be able to fix this and post.
+**[`08:14.700`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=494.70)** I mean, I talked to a lot of people, you know, that were at NEB and they're like, well, hook them any, you know, hook them photo cut didn't make a better showing. I was like, well, you know, if you were looking, there was great information because like the stuff you guys were showing in your suite was crazy cool.
 
-**`00:00.240:`** I don't know if you've ever heard me tell the story, but literally one time in an edit, a woman was sitting behind me and I said,
+**[`08:29.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=509.16)** Michael's demo with all of the sink and link was insane. And then, you know, literally right down the hall from you, Apple had a suite. And the problem is, is like, I don't even know how you find out about those things because I was there like last year, uh, 2 years ago.
 
-**`00:00.240:`** For us, what this product opens up is basically you're allowed, you put a new Mac Pro inside of it.
+**[`08:48.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=528.24)** Wait. Yeah, 2 years ago. At 13, and I didn't find out about the Apple Suite until, like, the day I was leaving, and I, and there was no way to get in. They don't really have it. Well, they want it kind of to be a secret.
 
-**`00:00.240:`** Which is kind of the same thing.
+**[`09:03.360`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=543.36)** Yeah, I wish I wish, hello, Apple, you should probably get even a small booth.
 
-**`00:00.240:`** So based on that, is going to decide how much more powerful your machine is based on the number of cores that are in there.
+**[`09:09.480`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=549.48)** We publicized, and actually, it was very well attended. We were we were actually a bit surprised that that we had that it worked as well as it did. Cool. Um, and, you know, we actually, for what it was, we got some really good press, uh, press out of it, but the, uh, one of the big things we had in there was this, uh, Rogue Pro, which was this, essentially it's a mobile edit system.
 
-**`00:00.240:`** But there's also a certain amount of overhead that is tied up when you take a process and divvy it up into 12 little bits and send it out to the 12 cores.
+**[`09:33.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=573.06)** And that's, that's basically what I tell people, because one of the big things that we'd like to see is see, more people, um, be doing post on set, and we'd like to see posts get more, you know, because I'm sure this has never happened to you, where, you know, a producer will come back and they'll just say, yeah, we, they told us we'd just be able to fix this and post and, you know, you guys can do this, right?
 
-**`00:00.240:`** So like for straight math, you know, for the way someone was talking to me about it was based on math problems, right?
+**[`10:01.080`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=601.08)** No, I've never heard that. like, if only I had been there. Uh, you know, yeah, we can do a handheld green screen shot with no tracking marks. I don't know if you've ever heard me tell the story, but literally one time, in an edit, a woman was sitting behind me.
 
-**`00:00.240:`** the less exact the science, I guess.
+**[`10:18.600`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=618.60)** And I said, um, well, how do you want to deal with with this thing? Um, and she's like, oh, well, I thought we'd just fix that in post. I said, yep, and now you're in post. Oh, that's what that means.
 
-**`00:00.240:`** I guess the more impurities or something in terms of pure processing power that are then being introduced in terms of the way the computer thinks, and you have those resources splitting out to other places.
+**[`10:33.720`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=633.72)** You know, this is the day it has to get fixed. South Park where they're like, um, you know, magic, they're trying to figure out how Magic Johnson found his cure for AIDS. And, uh, sorry, this may get, you know, slightly politically incorrect, depending on on how you feel about it.
 
-**`00:00.240:`** You're going to see, based on your processor speed and your graphics cards and the amount of RAM that you have, a cache for how much you can watch before you're going to need it to cache again, right?
+**[`10:50.100`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=650.10)** But, um, their cure for for AIDS, which in many cases is like the cure for post-production problems. It was to light money on fire.
 
-**`00:00.240:`** And then you're going to have to wait before you can continue playing back.
+**[`10:59.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=659.76)** \[Laughter\]
 
-**`00:00.240:`** And then you add processor speed on top of that.
+**[`11:11.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=671.76)** I love it. Yeah. Yeah, it'd be nice to have some money to light on fire sometimes. Yeah, and, you know, I think that's that's the way it is if, you know, you're not planning both correctly. It's like, you can, Yeah, you can do pretty much anything, but like, you know, there goes your budget.
 
-**`00:00.240:`** That Foldy Bayer playback is now practical, if that makes sense.
+**[`11:28.440`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=688.44)** And, um, If, uh, You, and a team of people and a lot of finger pointing and anger, um, but, you know, the, the, the whole idea is that there, it doesn't really need to be that way and posts should be more involved on production and you should be able to check your work a lot faster.
 
-**`00:00.240:`** You know, cut some of that stuff into the timeline, and it's going to be a 6K timeline, but it's actually really going to be a 3K timeline because the proxies are a half-size.
+**[`11:48.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=708.12)** And, uh, What the DIT station basically allows you to do is, you know, I know if you've been on some of these sets, they have this cart there and they like, you know, you roll this thing on and then people are like, well, what does that guy do?
 
-**`00:00.240:`** I might have to launch the software.
+**[`12:01.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=721.26)** And they're like, oh, they copies files. And, um, you know, when really what they're actually doing is in a lot of cases, they're setting up Luts, which is questionable how much you should be doing that anyway, depending on what camera you're using and all of this other stuff.
 
-**`00:00.240:`** Now, there's some interesting stuff in there, by the way, which so basically there's a couple tricks I can tell you about spatial conform.
+**[`12:15.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=735.06)** But for us, what this product opens up is basically you're allowed, you know, you put a new Mac Pro inside of it. And, um, There's multiple PCI slots and and so there's all kinds of different configurations that actually we're even looking into on our end. that are going to open some doors for broadcast, but the but the big, you know, intended use case that that at least I figure out at this point is to have one plug into one system where you can put this in a pelican place case and take it on a plane or, you know, have possibly even bring it on the plane and have them, you know, have it waiting for you when you come off it.
 
-**`00:00.240:`** Well, if you look at their inspectors, they're practically identical on OCAT 10.
+**[`12:56.280`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=776.28)** And, um, The general idea is that, uh, you know, it's it's one plug and you have storage, your computer, um, and your, um, You have any video? Display IO video. displaying it also, right? Yeah, and a display, it's like a fully portable computer.
 
-**`00:00.240:`** Or actually, Final Cut to Da Vinci Resolve video where I literally tested the different things that were and weren't going to work, and I just kind of run the same test every time.
+**[`13:19.320`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=799.32)** Okay, so let me just ask you a couple questions about this because I'm going to just play devil's advocate. For a couple years now, they've been selling a thing called a laptop, which is kind of the same thing. It's got a computer and a display.
 
-**`00:00.240:`** Does that make sense?
+**[`13:33.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=813.06)** What is technology you speak of, Chris?
 
-**`00:00.240:`** When you put it at fill, it's actually no, I think it's always going to be letterbox.
+**[`13:36.840`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=816.84)** Exactly. Um, and uh, so how much do you really gain at the DIT level by using, you know, a Monster Mac Pro? and I believe me, I get it. You know, you want the more stuff, but how much do you really gain at the DIT level by using a Mac Pro versus, you know, a retina or, you know, a great laptop?
 
-**`00:00.240:`** Go check out their site.
+**[`13:59.820`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=839.82)** No, I think it's a really good question. And, you know, and for certain productions, I mean, look, this is designed for larger productions. And the big thing that you get with the Mac Pro, I think the number one selling point on set is the 3 Thunderbolt buses.
 
-**`00:00.240:`** So, anyway, Sam, you back yet?
+**[`14:15.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=855.12)** So, you have 3 Thunderbolt buses built into the Mac Pro, which are all capable of 20 gig a second, you know, coming out of there. So if you have one bus for storage, and then you've got multiple cards on another one, and then you've got a 3rd one for video IO, you can be running Video Village and some of these other things direct out of there as like a breakout box. And, you know, in terms of the amount that you can provide to set right from this little device and you can power stuff for directors, you can do review, you can be editing.
 
-**`00:00.240:`** You know, at 1920 by 1080, and you're like, you know, 2K by 1080, or you're at like 2048 by 1152, and you know that you're finis
+**[`14:48.840`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=888.84)** And by the way, also with the Mac Pro, if you're on a red chute, you can be doing uh, without a red rocket. Uh, if you have the 12 core, um, a full 6K dragon debayer, uh, right within Red SiniX. So you can be watching stuff at the highest quality with pretty much no additional hardware, going out to black magic, video village, um, doing lots, doing resolve, uh, basically anything you would need to do.
 
-**`00:00.240:`** And it's just going to play the one-to-one from the pixels, and you can adjust your, you know, for the extra resolution that you had around it.
+**[`15:19.800`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=919.80)** There's no compromises on set. And you could have it going through the buses, which is going to allow for faster copying, depending on how many cards and readers. You hook those up to one bus and they go to your larger raid, which is on the other bus, which is built into the machine and all these things.
 
-**`00:00.240:`** Some people want the PCI cards versus the Ultra Studio 4K, for instance, which I can completely understand because the Ultra Studio 4K is deafeningly loud.
+**[`15:36.780`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=936.78)** So, to answer your question is, if you need that kind of functionality. Um, The Mac Pro allows you to do it uh, in a far more portable, far simpler, far easier way. You said something really interesting there. You said, you mentioned the 12 core doing 6K D-Bear.
 
-**`00:00.240:`** And the HDMI is on the same bus as the bottom two.
+**[`15:57.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=957.24)** Now, a lot of people, a lot of articles have been written and a lot of like speed testing has been done, and many people say that the 8 core is the most cost-effective machine to buy. We actually purchased a 12 core here at our office because, you know, we ordered it the day it was announced and we went, hmm, more, better, good.
 
-**`00:00.240:`** Tell me what you have discovered, found, find interesting with 10.
+**[`16:19.680`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=979.68)** I'll take that. Um, and didn't, you know, there was no, there was no benchmarks out there to really speak of. I mean, none. And, but, um, and I just, uh, my good friend Steve Miller just purchased one and he got an 8 Corps.
 
-**`00:00.240:`** what, the twenty seventh um of June.
+**[`16:34.680`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=994.68)** You're the, this is the 1st time I've actually heard somebody specifically say, now, but if you have the 12 core, this works better. So explain, so, um, explain for some people because I barely understand what the 6K D Bayer is doing and why the 12 core helps.
 
-**`00:00.240:`** Put your proxy and optimized media wherever you want.
+**[`16:52.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1012.74)** Okay, well, let me explain this. And to be honest, this is where it starts to get above my head, but I have done real world tests with this, which is, so I can speak on some cases to a potential reason why and like a way people explain the Big Bang theory.
 
-**`00:00.240:`** Go in, and you'd say, Oh, I want to put my audio waveforms here, and I want to put my renders here.
+**[`17:11.040`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1031.04)** Um, And then I can tell you what I've seen with my own eyes, which is, you know, um, why? So supposedly, the way this was explained to me is that, and I might be wrong. So if anyone out there wants to fill me in and I am, uh, you know, let me know because I'm somewhat curious if I actually am correct, but, uh, the way it was explained to me was basically, the way that multicores and work is, um, for applications is, um, you have processor speed and then you have additional cores, right?
 
-**`00:00.240:`** Which is because we've never really been able to work this way, where you've been able to
+**[`17:52.080`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1072.08)** So programs, uh, most programs are written for clock speed. So, you know, cores cores affect things, but not as much as, you know, the clock speed. So I think it's like, uh, the 4 core is like the 3.7 gigahertz and then the 8 is like, or the 6 is like 3.3 and then the 8 is 3 and then the 12, I think, is 2.7 or something, right, that in terms of clock speed.
 
-**`00:00.240:`** You know, for me, I'm thinking in terms of data asset management and that sort of thing.
+**[`18:19.380`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1099.38)** Um, But the way that, you know, but it, that doesn't mean that the 4 core is faster than the 12 core, cores still play a role in that, right? But at a certain point, the question becomes how well your application handles multi-threading, I believe.
 
-**`00:00.240:`** I'm sorry, here's what I'm actually thinking.
+**[`18:37.860`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1117.86)** And so based on that, is going to decide how much more powerful your machine is based on the number of cores that are in there. Gotcha. And, um, so that's, the theory, and a lot of, um, you know, and I think when a lot of people are talking about bang for the buck, you know, the 8 core is the sweet spot in terms of price and performance, I think, is what they're, they're referring to, because it is a big, I think it's like a $1,500 upgrade to go to.
 
-**`00:00.240:`** It's a very easy way to do that because you can just export it out, and like it's just going to bring in all of those events into a larger library.
+**[`19:09.300`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1149.30)** Oh, yeah. It's a it's a significant commitment to get those extra 4 cores. So when they're talking about that, yes, the 12 core is faster. There's no question. Um, and the question is, is that faster worth $1,500 or are you just good enough with the D700 upgrade and RAM and, you know, it's all like a balancing act based on your budget.
 
-**`00:00.240:`** Yes, I knew you were going to say that, and I'm going to one-up you one more thing.
+**[`19:37.020`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1177.02)** And in actuality, some of the speed tests that I've seen actually clock in the 8 core as doing certain things actually faster than the 12 core because because it's doing things that are more dependent on processor speed as opposed to its ability to multi-thread.
 
-**`00:00.240:`** And immediately, that was the first thing I did.
+**[`19:55.320`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1195.32)** And then I think the way you would say this, and clearly the 2 of us should get an expert on the show. But there's also a certain amount of overhead that is tied up when you take a process and divvy it up into 12 little bits and send it out to the 12 cores.
 
-**`00:00.240:`** Because that was one of the first things.
+**[`20:15.600`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1215.60)** Yeah, and then, you know, and some of that depends on, you know, who's doing the programming and the coding, you know? Right. So like for straight math, you know, for the way someone was talking to me about it was based on math problems, right?
 
-**`00:00.240:`** That stuff, and I was going through, and it was working great.
+**[`20:28.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1228.92)** Where, you know, if you're doing like something heavy math intensive, those cores and the multi-threading is going to be straight, really straightforward, and like, you're going to see blazing fast speed when you, the more cores that you add. However, things get more complicated when you start factoring in SSDs and uh, graphic overlays and the more parts that you're bringing into the mix, you know, I guess the more impurities or something in in terms of pure processing power that are then being introduced in the, you know, in terms of the way the computer thinks and you have those resources splitting out to other places.
 
-**`00:00.240:`** The tangent element comes in four parts.
+**[`21:04.980`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1264.98)** So the more complex the program, the less exact the science, I guess. Right. Um, so at any rate, the DIT, uh, case. So back to the original point. Um, which is versus the 8 versus the 12 core when it comes to uh, fully Bayer playback in terms of, um, the red raw, which by the way, this the same thing would apply, um, on the da Vinci side as well.
 
-**`00:00.240:`** At any rate, it's a four-part thing.
+**[`21:31.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1291.92)** And, um, basically, what I've seen with my own eyes is that in terms, you know, how familiar are we with Red CNX? Um, Red City X. Yeah, you know what? I've opened it a few times when I started to mess with it, and I am not an expert by any stretch of the imagination in the whole red workflow.
 
-**`00:00.240:`** Hold on.
+**[`21:53.580`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1313.58)** But I know that Red City X is, or has been the sort of conduit between stuff coming in, uh, you know, my, my, R3D files coming in and then getting it out to the point where I can actually cut it. I think.
 
-**`00:00.240:`** I had about 48 commands pretty much mapped with this thing.
+**[`22:11.100`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1331.10)** So here. okay. So here's what you need to know in terms of red playback and red CNX. When you click on it, double click on a clip, depending on what your debayer setting is, you're going to see based on your processor speed and the your graphics cards and the amount of RAM that you have, a cash for how much you can watch before you're going to need it to cash again, right?
 
-**`00:00.240:`** I created like 11 different modes for Final Cut.
+**[`22:34.200`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1354.20)** Okay. So, if you're on, um, before Corps, with, you know, a bunch of RAM and some of these things, and you set it to a Foldy Bayer, um, you're going to see a small amount of cash that's going to get taken up very quickly.
 
-**`00:00.240:`** Of the four modules, the f the one I'm looking at on the Tangent website, the far right one, which is the shuttle, it has twelve buttons and a fourth wheel, if you will, for shuttling.
+**[`22:55.860`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1375.86)** And then you're going to have to wait before you can continue playing back. So, you know, you can play back Foldy Bay, but it's going to be in really small chunks. And then you add processor speed on top of that. Um, and you get up to 6 core, and you get up to 8 core, and you can go a little bit longer.
 
-**`00:00.240:`** And it also has some shuttle buttons.
+**[`23:12.300`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1392.30)** When you get up to 12 cores with 64 gigs of RAM, And, um, the D700s, like basically the maxed out Mac Pro, you can play for minutes at a time, like a very long time, um, with 6K dragon footage, in a real debayer with no issues, no drop frames, any of that stuff.
 
-**`00:00.240:`** Yeah.
+**[`23:38.700`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1418.70)** Um, you know, and eat and and let in eat into that cash, and it's going to take a very long time. So that fully bare playback is now practical, if that makes sense. Gotcha. So, um, how much stuff is actually being shot at 6K?
 
-**`00:00.240:`** Yeah, so I'm working on it.
+**[`23:58.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1438.92)** Uh, pretty much anything on the dragon at this point, if you want to use the full sensor. Now, how much is being edited in 4K? or 6K? Um, probably, you know, if it were me, I'm, I'm going to bring that dragon footage in, uh, I will probably work with it in 6K in final cut for a minute, um, or that day while I'm doing prep, and I'm going to be transcoding down to proxy at some, you know, point along the line.
 
-**`00:00.240:`** Okay, and so how do people is this like a product you're selling?
+**[`24:30.000`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1470.00)** You're going to let Final Cut do that transcode to proxy? Yeah. Right. And I'm then going to, uh, you know, cut some of that stuff into the timeline, and it's going to be a 6K timeline, but it's actually really going to be a 3K timeline because the proxies are half size.
 
-**`00:00.240:`** give you I'm going to put out the mapping for free for this regardless.
+**[`24:49.140`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1489.14)** And I'm going to cut with, you know, in my 6K native timeline, 3K pro as because then, you know, I don't have any render issues or anything like that. Right. And I'll cut it that way while I'm offline, when I'm done. I'm going to drop it down to whatever my delivery is, which is probably going to start at 496 by, uh, 2160, which is the standard, uh, 4K DCI spec.
 
-**`00:00.240:`** All right.
+**[`25:16.200`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1516.20)** And then, you know, you'll work your, that's where you'll master from. And then you work your way down from there. You know, I was dealing with, with some of this a little bit the other day, not the 4K 6K, you know, stuff, but there's a, there's a feature that I want to mention here, because I like to, I like to talk about, you know, kind of the simple, small little things that people don't notice all the time.
 
-**`00:00.240:`** our little baby here, our Final Cloud ten, get more and more entrenched into more pro applications.
+**[`25:38.400`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1538.40)** Um, we used to do a lot of, and not used to. We still do a lot of, um, cutting at, shooting at 1080 and and cutting at 720. The little brother, if you will, to shooting at 4K and cutting at 1080, um, or 6K to 4K.
 
-**`00:00.320:`** And it was great.
+**[`25:55.380`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1555.38)** Um, And in olden days of Final Classic, you would start cutting in your timeline, and then you'd go, oh, I screwed up. I'm in my I made my timeline 1080. And the only way to change that sequence settings was to select all cut, take everything out of the timeline.
 
-**`00:00.320:`** and we were able to just in a few minutes go find some good bits on on Premium Beat.
+**[`26:16.440`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1576.44)** Go into the sequence settings, change it, diddle fiddle it down to what you actually want, then rewind the playhead to the beginning and paste all your stuff back in. Yep. It's better now. It's way better now because you don't have to do the cut and paste mystery thing.
 
-**`00:00.320:`** So today is Monday, July, Tuesday, July 1st.
+**[`26:31.860`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1591.86)** remember those days. Right, exactly. And so, um, perhaps you can, I, I've brought this question up a few times before in the past, and I don't want to totally get off, um, the 6K thing because what we're really talking about here is the DIT station, and I do want to come back to that.
 
-**`00:00.320:`** That was, I think, actually a really interesting way to do some of this thing.
+**[`26:49.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1609.74)** I'm just, this is what we do. I know. This how things go with us. We'll go 9 other places and then we'll be like, what were we talking about? I know. horrible at this, aren't I? I'm always trying to figure out the, I'm trying to hear the best explanation of, oh, now forget what it's, the dang thing's called.
 
-**`00:00.320:`** And he's always talking about various things.
+**[`27:09.180`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1629.18)** Uh, um, conform. No, no, not conform. What's it called? Dog gun it. I'm gonna have to launch the software.
 
-**`00:00.320:`** On the questioning tool, almost like it was a chat window.
+**[`27:22.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1642.26)** Well, well, when you're, um, spatial conform. Oh, yeah, yeah, yeah. Oh okay. Explain spatial conform to me. Okay. So in Final Cut, there's a little tab called Spatial Conform. And in the inspector. And, you know, when you when you show it, there's 3 settings in there, there's fit, fill, and none.
 
-**`00:00.320:`** Single person getting up and giving a very prepared presentation and all of that.
+**[`27:43.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1663.74)** Do you have any red clips on you, Chris? No, but I, uh, we don't, it also, it all, well, actually, I do somewhere. I just whatever. But I deal with it a lot with photos. You're bringing photos in, fit fill and none makes sense there too.
 
-**`00:00.320:`** Really horribly record conversations, but uh you'll probably never hear that.
+**[`27:58.080`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1678.08)** Yeah. Now, there's some interesting stuff in there, by the way, which, um, So, basically, there's there's a couple tricks I can tell you about spatial conform. And by the way, spatial conform now passes through over XML to Da Vinci Resolve. Which way...
 
-**`00:00.320:`** Yeah, you still uh you owe a few of us $1,000, Chris.
+**[`28:18.900`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1698.90)** Something's going on. There's some collusion going on. There's no way that black magic is just figuring this stuff out. Well, because back in the day when I, um... Well, if you look at their inspectors, they're practically identical. 10, um, mean, I'm not complaining.
 
-**`00:00.320:`** kind of technical stuff and just make it feel like, oh, I'm sitting here reading my computer because the Google the Hangouts on Air technology works quite well.
+**[`28:33.720`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1713.72)** it's cool. Yeah. And, you know, I mean, back, the reason I know this is because I periodically test this stuff when there's a big update because I'm like, because back in the day, I did a Da Vinci resolved, a Final Cut video, or actually Final Cut to Da Vinci Resolve video where I literally tested the different things that weren't weren't going to work, and I just kind of run the same test every time there's a new thing.
 
-**`00:00.320:`** And Alex is very good at it, so he does some extra mystery stuff to make it go better, I think.
+**[`28:55.200`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1735.20)** Int Okay. Spatial conform didn't work. It does now. Um, So, you know, and this is now with the new XML and 10.one. which we haven't even mentioned yet. Well, this was as of 10.one. Oh, 10.one.2. I think actually everything is now broken because I don't think da Vinci has released the new software.
 
-**`00:00.320:`** five monitors set up and we just sit down and we start going and it all worked, which was a bit of a miracle.
+**[`29:17.640`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1757.64)** So actually everything I'm talking about, I don't think works today. It will probably in a few days. Okay I mean, maybe I'll tell you about some great features that don't work anymore. Well, I think maybe in the Resolve 11 beta, you might get lucky.
 
-**`00:00.320:`** Really interesting.
+**[`29:32.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1772.16)** I haven't had time to test it yet. Right. I mean, the important thing is understanding that spatial conform because I think to most people, that's just this mystery tab, I don't know what that means. Yeah. So anyway, back to the point here.
 
-**`00:00.320:`** The DIT station Rogue Pro.
+**[`29:45.480`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1785.48)** So, uh, let's say that you have 4K red footage that, you know, the the full sensor off, you know, off the dragon or off the epic is at a different sort of weird resolution that is that is not uh, standard to a delivery resolution, right?
 
-**`00:00.320:`** Essentially, it's a mobile edit system.
+**[`30:07.440`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1807.44)** You're going to get some extra resolution on the top and bottom. Right. So when you cut that into a 1080 or a 2K, or a 4K timeline. Um, The default is going to be too, for your spatial conform to be at fill.
 
-**`00:00.320:`** Well, how do you want to deal with this thing?
+**[`30:23.520`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1823.52)** And what that's going to mean is that's why you're going to see the little letter boxing at the top and bottom. Right. If you then select that clip, and, um, you switch over to fill, your, those little black bars are going to go away, and it's basically going to crop the, uh, left and right side to compensate for that.
 
-**`00:00.320:`** for for AIDS, which in many cases is like the cure for post-production problems, it was to light money on fire.
+**[`30:46.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1846.92)** So it's gonna like, uh, what is it? Yeah, it's going to push it. It'll remove your pillar boxing or whatever. Or like it'll, you know, I guess, reverse pillar box your footage. Right, slightly. Based on whatever it is so that it can fill the screen on the top and bottom.
 
-**`00:00.320:`** But the whole idea is that there it doesn't really need to be that way.
+**[`31:02.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1862.76)** Right. And if you said it to none. Um, If you're, if you shot at 4K and you're in a 1080 timeline, it's going to show you, uh, center punched, what a one-to-one frame from your sequences versus the larger, you know, footage is.
 
-**`00:00.320:`** that are going to open some doors for broadcasts.
+**[`31:25.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1885.26)** Does that make sense? It makes perfect sense now. ask you one more question. Because regardless of which one of those 3 settings you have selected, fit, fill, or none. When you change between those 3 settings, fit, fill, and none. The size of your image changes.
 
-**`00:00.320:`** by using a Monster Mac Pro and I believe me, I get it.
+**[`31:49.320`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1909.32)** When it's unfit, it's squeezed down enough that it fits perfectly inside the frame, either letterbox door pillar depending on the aspect ratio of the thing that you're dropping into your frame. When you put it at fill, it... Actually, no, I think it's always going to be letterbox.
 
-**`00:00.320:`** by using a Mac Pro versus a Retina or a great laptop?
+**[`32:04.140`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1924.14)** No, what I'm saying is sometimes if you're dropping in a photo that's 3 to 2 aspect ratio, it will be it will be pillared. Really? Oh, yeah, yeah, yeah. Because if it's portrait, it doesn't fit... it doesn't even have to be a portrait photo.
 
-**`00:00.320:`** Larger productions.
+**[`32:20.040`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1940.04)** Even a, you know, something coming out of a DSLR that's a photograph is a, I believe it's a 3 to 2. Okay, so, and again, my experience of dealing with this is doing more Ken Burnsey crap. So anyway, it'll it'll be its smallest size, if it's at fit, it will be slightly larger if it's at fill, and depending on the resolution of it.
 
-**`00:00.320:`** You know, in terms of the amount that you can provide to set right from this little device, and you can power stuff for directors, you can do review, you can be editing.
+**[`32:38.040`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1958.04)** It might be quite a bit larger if it's at none. But here's my question.
 
-**`00:00.320:`** And by the way, also with the Mac Pro, if you're on a red chute, you can be doing without a Red Rocket, if you have the 12 core.
+**[`32:43.380`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1963.38)** Regardless of which one of those selections you have, when you scroll up to the transform scale little window, it always says 100%.
 
-**`00:00.320:`** Going out to Black Magic, Video Village, doing LUTS, doing Resolve, basically anything you would need to do.
+**[`32:54.900`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1974.90)** Now, in old Final Cut 7 days, when I would drop a 1080 into a 720 timeline, it would automatically scale it down to 67%.
 
-**`00:00.320:`** And you could have it going through the buses, which is going to allow for faster copying, depending on how many cards and readers you hook those up to one bus and they go to
+**[`33:05.700`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=1985.70)** Well, this, okay, can we take like a 12nd or a 102nd break here? I've got to remove my dog from the room. driving me nuts. And, uh, and I'm gonna get some more coffee. And then I have something interesting that that'll show you what's going on.
 
-**`00:00.320:`** Your larger RAID, which is on the other bus, which is built into the machine, and all these things.
+**[`33:21.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2001.06)** No problem, yeah. Ladies and gentlemen, I'm going to take this opportunity while Sam dedogs himself to mention premium beat, and they have been awesome at supporting this show, and I cannot tell you enough how much that means to me. There's stuff I wish I could tell you, but I can't yet.
 
-**`00:00.320:`** A lot of people, a lot of articles have been written and a lot of like speed testing has been done.
+**[`33:44.280`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2024.28)** And um, please, please, um, go check out their site. I don't even, you know, frankly, I don't even know why they sponsor this show because they get such monster traffic. I can't imagine the people here make that big a difference, but maybe I shouldn't say that.
 
-**`00:00.320:`** um and ha didn't you know, there was no there was no uh benchmarks out there to really speak of.
+**[`33:59.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2039.76)** Go check out their music, listen to the loop packs, and I've described them in the past as like little audio Legos to help you build your song the way you need it, and also take a look at the shorts, the 15s, 30s, and 60s, because it very, very well may be that that's exactly what you need.
 
-**`00:00.320:`** It starts to get above my head, but I have done real-world tests with this, which is so I can speak
+**[`34:18.360`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2058.36)** So anyway, Sam, you back yet? I'm back. Cool. I just got in a commercial break while you were away. You know, well played, sir. We're maximizing time.
 
-**`00:00.320:`** is that and I might be wrong, so if anyone out there wants to fill me in and I am, you know, let me know, because I'm somewhat curious if I actually am correct.
+**[`34:28.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2068.92)** Um, so what I was about to say is here's something that will kind of illustrate this, that we actually found, um, on a movie accidentally, uh, because we were trying to, uh, sometimes you're going to have a sequence where you've shot footage that's slightly different and, um, then what you know your mastering sequence is going to be.
 
-**`00:00.320:`** The way that multi-cores work is for applications is you have processor speed and then you have additional cores, right?
+**[`34:49.140`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2089.14)** So, for instance, 2K, right?
 
-**`00:00.320:`** So programs most programs are written for clock speed.
+**[`34:53.340`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2093.34)** Or, I mean, it could be something off of like a GoPro, POV camera, or, you know, somebody might whip out their, their whatever those ones that do the Uber fast, you know, frame rates or it could be anything these days. Let's face it.
 
-**`00:00.320:`** The eight core is the sweet spot in terms of price and performance, I think is what they're referring to because it is a big, I think it's like a $1,500 upgrade to go to.
+**[`35:06.660`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2106.66)** Exactly. So, no, you know how, um, you know, if you if you set your, uh, you know, by default, if you cut a piece of footage in, and it's set to fill, um, you're going to see the little bar orange bar on it.
 
-**`00:00.320:`** Upgrade and RAM, and you know, it's all like a balancing act based on your budget.
+**[`35:22.860`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2122.86)** Yeah. So, if you set it to none.
 
-**`00:00.320:`** actually clock in the eight core as doing certain things actually faster than the twelve core because because it's doing things that are more dependent on
+**[`35:32.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2132.76)** You should take a look and the orange bar goes away.
 
-**`00:00.320:`** processor speed as opposed to its ability to multithread.
+**[`35:38.040`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2138.04)** So what that means is that, like, if you've shot in like 2K in your, you know, at a certain, at 1920 by 1080 and you're like, you know, 2K by 1080, you're, you're at like 2048 by 1152 and you know that you're finishing at 2048 by 1080.
 
-**`00:00.320:`** Those cores and the multi-threading is going to be straight really straightforward and like you're going to see blazing fast speed when you the more cores that you add.
+**[`35:56.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2156.16)** And you set your spatial conform to none. Your red bar is going to go away. Which means that you can edit at your delivery resolution, using the spatial conform tab, and it's just going to play the one to one, you know, from the pixels, and you can adjust your, you know, for the extra resolution that you had around it, and not have to worry about rendering and playback issues because the spatial conform is just showing what's in the picture there.
 
-**`00:00.320:`** Yeah, and then, you know, and some of that depends on, you know, who's doing the programming and the coding, you know.
+**[`36:25.620`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2185.62)** Does it make sense?
 
-**`00:00.320:`** Things get more complicated when you start factoring in SSDs and graphic overlays, and the more parts that you're bringing into the mix, you know
+**[`36:28.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2188.74)** Yeah, hold on. Hold on. I had to, I had to walk away because I was close. I realized how loud the background noise was. I apologize for the last 37 minutes for having a road noise, so I was closing in the window.
 
-**`00:00.320:`** When you get up to 12 cores with 64 gigs of RAM and the D700s, like basically the maxed out Mac Pro.
+**[`36:38.940`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2198.94)** Yeah, you mentioned red bar. I think you mean orange bar in the orange bar. Orange bar. yeah used to the red barn. Exactly. Yeah, and the orange bar in Final Cut 10 is the, I kind of sort of need to render this, but it'll probably play back fine bar.
 
-**`00:00.320:`** you can play for minutes at a time, like a very long time, with 6k dragon footage.
+**[`36:53.340`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2213.34)** And as you start layering things on, you may see it more and more. And it's, you know, but if the orange bar will completely go away when your spatial conform is set to none.
 
-**`00:00.320:`** In a realty bayer with no issues, no drop frames, any of that stuff, you know, and eat in and let in eat into that cache.
+**[`37:04.800`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2224.80)** Um, yeah, I think that makes sense because it's not doing any scaling of it. It's just cropping it down. Here's an interesting little tidbit from the past. If you were getting red bars in Final Cut 7, with certain footage in certain instances, you could force it to play in real time. If you scaled the viewer window down to like one% smaller than it needs to be to play it, um, to, uh, how do you, how do I say this?
 
-**`00:00.320:`** Probably going to start at 4096 by 2160, which is the standard 4K DCI spec.
+**[`37:39.660`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2259.66)** So scale the player window down. So you just barely get the little scroll bar to like scroll left and right. Yeah. And it would, it would just do some magic thing or it's like, oh, yeah, I can play this now, which I never understood.
 
-**`00:00.320:`** You would start cutting in your timeline, and then you'd go, Oh, I screwed up.
+**[`37:52.560`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2272.56)** But anyway, there's a little tidbit tip from the past. If you're still editing in Final Cut 7 and listening to this show for some freakish reason. Torturing yourself. Yeah. Okay, so let's go back to the DIT station. Okay. So you have a you have a box.
 
-**`00:00.320:`** take everything out of the timeline, go into the sequence settings, change it, diddle-fiddle it down to what you actually want, then rewind the playhead to the beginning and paste all your stuff back in.
+**[`38:11.460`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2291.46)** It's got a place where the Mac Pro, you have some, uh, and I have a tip I wanna give you. You have a place for the Mac Pro in the middle. It's got, it's basically, almost what you've done is you've taken an old PC chassis and put a Mac Pro in it because you have slots in there that you're using some mystery breakout thing to get PCI slots, right?
 
-**`00:00.320:`** And then you'll work your that's where you'll master from, and then you'll work your way down from there.
+**[`38:32.220`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2312.22)** Yeah, I mean, basically, we've converted the new Mac Pro into being the old Mac Pro.
 
-**`00:00.320:`** you know, stuff.
+**[`38:39.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2319.12)** And, you know, or at least... Include a monitor to the side of it. I mean, basically just with that box, depending on how you can figure a couple things, uh, longer gym, that we're still testing and working out when it comes to just the new modifying the new Mac Pro itself, um, it opens up all kinds of possibilities because of certain things that you can do, um, in terms of breaking, you know, power out of certain parts of the Mac Pro.
 
-**`00:00.320:`** And by the way, Spatial Conform now passes through over XML to DaVinci Resolve.
+**[`39:05.400`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2345.40)** But, um, the basic idea is that, yeah, that's exactly it, is a lot of people complained about not having, you know, slots, like audio guys, they have all these sound cards, video guys, you know, that some people want the PCI cards versus the ultra studio 4K, for instance, which I can completely understand because the ultra studio 4K is deafeningly loud.
 
-**`00:00.320:`** And, you know, I mean, back the reason I know this is because I periodically test this stuff when there's a big update because I'm like, because back in the day I did a DaVinci Resolve the Final Cut video.
+**[`39:28.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2368.26)** Um, And there's there's all kinds of different reasons. But the big thing at the, the big thing is that, um, the reason you would have this is that it's a mobile edit suite, um, with, you know, you can get a bunch of storage in there. And there's only one thing that you need to plug in and only one thing that you need to carry.
 
-**`00:00.320:`** The default is going to be to for your spatial conform to be at fill.
+**[`39:51.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2391.24)** Right. Now, granted, you kind of need gorilla arms to carry it. But it is just one AC outlet and it's all built in. That's nice. So, for instance, basically the video that we're going to do for this is we're just going to, and really this product is not a competitor for the laptop model at all, you know, if like a laptop is good enough for what you're doing on set, which, in many cases, it is, you don't need this.
 
-**`00:00.320:`** If you then select that clip and you switch over to fill
+**[`40:18.180`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2418.18)** Right. However, if you're used to having a card on set, It's a simple test, right? Pull out the DIT station in the Rogue Pro, and there's 2 tests you can do. Um, put one in the chunk of a car and then get everything that's in the cart.
 
-**`00:00.320:`** So it's gonna like, what is it?
+**[`40:36.720`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2436.72)** Into a car, go to go to wherever you want to shoot. And then the simple test is get the DIT station set up and get your cart set up. And, you know, which one takes longer and what functionality do you lose between the two?
 
-**`00:00.320:`** I guess reverse pillar box your footage slightly based on whatever it is so that it can fill the screen on the top and bottom.
+**[`40:51.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2451.96)** Right. I think I think, you know, a lot of these carts, you know, if you're not on a truck with a ramp or a lift gate, um, it's kind of a pain. Here's another test you can do. It's a very simple test.
 
-**`00:00.320:`** Even something coming out of a DSLR that's a photograph is a I believe it's a 3D.
+**[`41:05.220`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2465.22)** Ship everything on that card.
 
-**`00:00.320:`** Here, make that big a difference, but maybe I shouldn't say that.
+**[`41:08.940`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2468.94)** And ship the DIT station. Right, because you fly you fly around with this thing, doing even just doing demos. you, right? Yep. So I paid an oversized baggage fee. It's slightly different if you're sending a card. Yeah. And let's face it. I mean, traveling with gear, it just gets harder and harder.
 
-**`00:00.320:`** And also take a look at the shorts, the fifteens, thirties and sixties, because it very well may be that that's exactly what you need.
+**[`41:28.860`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2488.86)** It's really a drag actually. So, and actually, the one that I'm using is a prototype. So, you know, at the end of the day, this is simplifying the cart process when you need to do some higher end, um, stuff with your footage and, you know, you can even put in the new red rocket in there.
 
-**`00:00.320:`** Exactly.
+**[`41:46.440`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2506.44)** Like, I don't think you need to, but you could, you know, like, it's got dual link slots. It's got single links, slots, there's like, you know, you're not limited. You can pretty much put anything you need to in there. And then there's a whole other, um, thing for broadcast ingest where I think this becomes really useful.
 
-**`00:00.320:`** your red bar is going to go away, which means that you can edit at your delivery resolution using the Spatial Conform tab
+**[`42:03.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2523.96)** And longer term, um, We're looking into ways to turn it into a sand in the box, and it's, so I think there's lots of applications for classrooms and some of these other things, and, um, you know, even on the medical side, uh, the way we look at it where, you know, if you need a high powered computer that you need, that you want to bring in to a home patient, for instance, I mean, this has the monitor built in and you just go set up and you can do whatever tests you need.
 
-**`00:00.320:`** and not have to worry about rendering and playback issues because the spatial conform is just showing what's in the picture there.
+**[`42:31.980`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2551.98)** So I think there's different applications that are even outside of the film world. Right. Okay, so now I'm going to give you my tip. So you mentioned earlier, excuse me. You mentioned earlier that, um, it has the 3 buses, okay? And I think this is something that a lot of people don't, until you like own the Mac Pro and go to start wiring it up.
 
-**`00:00.320:`** Testing and working out when it comes to just the new modifying the new Mac Pro itself, it opens up all kinds of possibilities.
+**[`42:58.920`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2578.92)** You never, and actually, I think a lot of people probably buy it and don't even realize that these 3 buses exist and you have to understand how they're mapped out. Exactly. So, yeah, the upper, so there's it, the, the ports are too wide and 3 high and the upper left 2, if you will.
 
-**`00:00.320:`** You know, you can get a bunch of storage in there, and there's only one thing that you need to plug in, and only one thing that you need to carry.
+**[`43:16.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2596.74)** So number, if you if you number them, one, two, next row, three, four, next row, five, six, one and three are one bus, 2 and 4 are one bus, and 5 and 6 are one bus. Yeah, so it's the top 2 on the left, the top 2 on the right.
 
-**`00:00.320:`** So, for instance, basically the video that we're going to do for this is we're just going to and really this product is not a competitor for the laptop model at all.
+**[`43:33.420`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2613.42)** There's a bottom of the way of saying it. And the HDMI is on the same bus as the bottom two. Yes. Okay, so it's important to know that as you're wiring your stuff together. But, um, the other thing is, like, I think you need a flow chart of how the DIT station works and how it optimizes all of that and and your flow chart should have like different color, um, or different weight lines that indicate what kind of speed you're getting from and to various items.
 
-**`00:00.320:`** You know, if like a laptop is good enough for what you're doing on set, which in many cases it is, you don't need this.
+**[`44:06.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2646.96)** Yes. So, well, you're somewhat in luck there as they're putting something when you flip the lid up on the inside. They're putting something very similar to that on there. And then as a value ad, we're going to be putting some additional documentation on top of things for that.
 
-**`00:00.320:`** And which one takes longer and what functionality do you lose between the two?
+**[`44:21.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2661.96)** So, yes, I couldn't agree more. Okay, so now in our, in our, in our last little bit of the show here, um, tell me uh, what you have discovered found, uh, find interesting with 1012. Okay, so the biggest thing, you know, in there is, um, something that they don't even list because, you know, it would be, I think, titled in every release, various performant issues and bug fixes.
 
-**`00:00.320:`** You know, you're not limited.
+**[`44:54.840`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2694.84)** I know where this is going. Okay. So this is a far more stable version, um, of the software, um, than 1011 or 101. I don't know if a lot of people were really comfortable saying it. I think I was pretty forthright was saying, hey, Apple, 1011 blows.
 
-**`00:00.320:`** Okay, so now I'm going to give you my tip.
+**[`45:18.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2718.12)** I mean, it was just really buggy and people were like, I don't understand. I keep I keep having to restart. I go, yeah. Sometimes it works great and I don't know what just happened. you know? Yeah. And to be honest, I literally, so, I mean, this is July first, so it came out, what, the 27th of June.
 
-**`00:00.320:`** You never and actually, I think a lot of people probably buy it and don't even realize that these three buses exist, and you have to understand how they're mapped out.
+**[`45:36.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2736.06)** Oh, wait, 27 June. I think that's the day that the iPhone was 1st released back in 2007. I might be wrong about that. Anyway, um, and why do I know that? Why is my brain filling this crap?
 
-**`00:00.320:`** It the ports are two wide and three high, and the upper left two, if you will.
+**[`45:53.640`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2753.64)** Uh, so I just installed it on all the machines in the office last night. And yes, we have projects that are mid-project and I don't care. I'm still doing it.
 
-**`00:00.320:`** But the other thing is like I think you need a flowchart of how the DIT station works and how it optimizes all of that.
+**[`46:05.280`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2765.28)** But I did notice that when you open a 1011 project, it says, hey, I'm going to make this a 10-12 and you're like, okay, yeah, it's not nearly as disastrous or potentially disastrous as it was from going from 10 9 to 10-one.
 
-**`00:00.320:`** Putting some additional documentation on top of things for that.
+**[`46:18.840`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2778.84)** Oh, yeah. I would, I, 1009. Yeah, no, of course not. It's the same library structure. So, more stable. We got that covered. What other things have you noticed? Uh, so the other really huge thing, especially for higher end workflows is the ability to, um, delete, move, put your proxy and optimized media wherever you want.
 
-**`00:00.320:`** It's the same library structure.
+**[`46:45.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2805.12)** It doesn't have to live in the bundle. So, um, basically, and also be able to consolidate that stuff after the fact, you can have it start one place and move it outside because what this really gives you back is that, and actually adds to this functionality.
 
-**`00:00.320:`** you know, gone back to a lot of the concepts in Final Cut VII, but they now work and are much better thought through and are far more elegant.
+**[`47:02.700`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2822.70)** what you had in Final Cut 7, where you would just have the project file. And then everything else lived outside and, you know, you could... Right. There was that mystery screen where you would go in and you'd say, oh, I want to put my audio waveforms here and I want to put my renders here. and I mean, you could choose where everything was stored.
 
-**`00:00.320:`** And then you just select which ones you want to get.
+**[`47:20.580`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2840.58)** So they largely duplicated this just in a far, I think, simpler, better laid out, more efficient way than it was done in Final Cut 7, which is, I think, what they've basically done with Final Cut 10 at this point is they've, you know, gone back to a lot of the concepts in Final Cut 7, but they now work and are much better thought through and are far more elegant, I think, at this point.
 
-**`00:00.320:`** And apparently the XML is all is all new because um back in 10.
+**[`47:47.280`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2867.28)** Where is the um, and again, I've spent so little time in this? Where is the new, um, like, I want to delete my optimized files that they kind of borrowed from Arctic whiteness? So, uh, if you select your library and you go to file delete generated library files.
 
-**`00:00.320:`** So I can step up one more purple icon.
+**[`48:09.720`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2889.72)** And then you just select which ones you want to get there. Ah, there it is. Okay. Very cool. Delete unused render files. Oh, that's cute. Oh, that's really smart. Delete optimized media and delete proxy media. Awesome. That's pretty straightforward, right? Very, very much so.
 
-**`00:00.320:`** In Final Cut 10, being able to just send an entire library into a data asset manager that is fully like, you know, and if you want to archive and things along those lines, becomes
+**[`48:30.180`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2910.18)** And apparently the XML is all new because back in 1011, if you wanted to XML, let's say, for example, I wanted to send an XML to another machine of everything in this library. I basically had to do I had to do one XML for the event and one XML for the for each project or timeline.
 
-**`00:00.320:`** At being able to do it from the project level, then at the event level, which I often think about as the bin level, and then at the larger project level.
+**[`48:57.900`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2937.90)** Right? Yeah. And now it's all in one XML. Yes. So you now have the ability to select a library and go export XML from that library. So I can step up one more purple icon. So, and this opens up, I think, some doors that, like, we haven't even considered, you know, which is because we've never really been able to work this way, where you've been able to, um, I don't know.
 
-**`00:00.320:`** That you're not using for archival purposes.
+**[`49:30.120`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2970.12)** I mean, because there's so much more going on, I think, in the final cut 10 XML now where, like, being able to do that at a library level, like, uh, you know, you're not gonna do that, like, probably for color correction, but, you know, where, like, what are the new use cases for this?
 
-**`00:00.320:`** Well, hey, look, you know, it's different strokes for different folks and different different people have different budgets.
+**[`49:47.640`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=2987.64)** At this point, if you're dealing with a large catalog, for instance, of stock footage, right? you, you know, for me, I'm like, I'm thinking in terms of data asset management. and that sort of thing. Right. Um, being able to, because of all of the additional functionalities, In final cut 10, being able to just send an entire library into a data asset manager.
 
-**`00:00.320:`** Ah, so if you're a DaVinci person, you know what it is, which is basically it is one of those magic keyboards for color correcting.
+**[`50:07.740`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3007.74)** Um, that is fully like, you know, and if you want to archive and things along those lines. Here's what I'm sorry, here's what I'm actually thinking. I'm sorry, totally cut you off. Here's what it seems like to me, that exporting that library XML almost feels like that becomes the old project file.
 
-**`00:00.320:`** That, like, you know, blew my mind because I had a tangent element, and I'm like, well, I can't just have this sit here now and not take advantage of this.
+**[`50:30.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3030.96)** You know, that's the project file of Final Cut 7. Because it's everything. It's my bin structure, it's my keywords. It's my timelines. That's what the project file used to be. Well, and one other use for it, by the way, it, I mean, I think you're totally right, is, um, one interesting thing about this is that you can use this library XML and import it into another library.
 
-**`00:00.320:`** where I had these two parts of the tangent element that have twelve buttons on them apiece, and then there's the play, stop, you know, shuttle log, and you can put in a modifier on those and all
+**[`50:59.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3059.16)** So if you want to merge libraries, it's a very easy way to do that because you can just export it out and like it's just going to bring in, you know, all of those events into a larger libraries. So if you're cutting, for instance, an episode of a TV show.
 
-**`00:00.320:`** It yeah, it's got well the so yeah, I think the MF is the one that's just got the 12 buttons.
+**[`51:15.180`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3075.18)** And, um, you basically export a library XML, and you want to bring it into a master archive library of a TV show, you just export the library XML, and then you have a larger library that you're not using for archival purposes. And you just import that right in there.
 
-**`00:00.320:`** For functions, for views and window modes, and all of that stuff.
+**[`51:34.020`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3094.02)** Very cool. Sorry, to sneeze. And you are, you know, so there's so many different ways that, and it's so new that at a certain point, I think there's going to be people smarter than me that come up with even more interesting ways of using it, but being able to do it from the project level, then at the, uh, event level, which I often think about as the bin level, and then at the larger project level.
 
-**`00:00.320:`** Moving forward, if you have problems with it or anything along those lines, and if you have
+**[`51:58.500`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3118.50)** Um, with all of the different associated metadata that you throw in within final cut on top of it. I mean, it just opens up a lot of doors, flexibility wise. Now, we still have a vet XMLs and project XMLs, right? Yeah. And it looks like we can even export the XML of a of a compound clip.
 
-**`00:00.320:`** or if I make modifications to it and add additional features, people who buy it through us are going to get the updated stuff.
+**[`52:24.420`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3144.42)** Oh, no? Well, I've never even actually tried that. Yeah, I'm it seems like it's doing it. It wouldn't surprise me because they're basically treated as projects. Right, exactly. So that's very cool. very powerful. There's also, you want to know what my favorite thing?
 
-**`00:00.320:`** Now, if you're using Resolve, you should buy all four.
+**[`52:41.280`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3161.28)** The whole thing is? Of course. Uh, The adjust relative and adjust absolute volume. Yes, I know, I knew you were going to say that, and I, and I'm going to one-up you one more thing. Remap command option L to relative volume because that's what it used to be in Final Cut 7.
 
-**`00:00.320:`** You're a busy dude.
+**[`53:04.620`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3184.62)** I actually tweeted this a few days ago. Because that was one of the 1st things because, you know, we had talked last Friday and you said, whoa, did you see it's got relative and absolute audio? And I go, dude, I'm driving. I can't see anything.
 
-**`00:00.320:`** Or just email me at Sam at fcpworks.
+**[`53:17.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3197.16)** That's why I wanted to talk to you. But, um, so I, I thought about that. I was like, oh, what's the keyboard shortcut for that? Huh? None. Guess what? It's one of those dormant features that isn't keyboard mapped. And immediately that was the 1st thing I did.
 
-**`00:00.320:`** Gear, recommendations for a final cut system, what works well with what, what you should buy, and if you want to buy it directly from us, just reach out to me at Sam at fcpworks.
+**[`53:35.400`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3215.40)** So Chris, you're bringing up keyboard mapping here. I'm going to tell you about something else that I did. Okay. That's coming soon. And I might as well just break the news. So anyway, when I was at NAB, uh, I met with uh, Chris Rose from Tangent, because we use Tangent Elements, and it's a product that we we like at FCP works and all of that.
 
-**`00:00.320:`** I'm just asking the questions.
+**[`53:54.780`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3234.78)** Now, for those of us that don't know, what does tangent element mean? Ah, so if you're a da Vinci person, you know what it is, which is basically, it is the magic keyboards for color correcting. Yeah, it is the hybrid control surface for, um, final cut, or for Da Vinci resolved, if you don't want to spend the $30,000 on the Da Vinci resolve official control service.
 
-**`00:00.320:`** Clearly, this is a very power user type thing.
+**[`54:21.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3261.06)** It is the next best thing. And it's like 3000. Cheapskate. Well, hey, look, you know, it's different, but different strokes for different folks and different people have different budgets. I got to say, tangent element has serious Google juice because I type in tangent element and everything on the 1st page is actually the tangent element.
 
-**`00:00.320:`** That the tools were there, that Sam could create the keyboard mapping into Final Cut.
+**[`54:42.300`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3282.30)** Very very good. Okay. Sorry, keep going. So anyway, I'm sitting there meeting with him and I'm like, yeah, you know, um, what would be, uh, what would be really cool is if, you know, you guys would put out a keyboard mapping module for, uh, Final Cut, right?
 
-**`00:00.320:`** Classic, we'll call it developed over the years.
+**[`55:04.560`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3304.56)** Um, cause like, you know, you'd think you'd be able to do it. And he's like, well, yeah, you can. It's really easy. I'm like, what? Um, and then he went in and showed me the tangent mapper, which you can do this for any, um, you know, application, basically based on key presses, and and you just map the individual buttons on the control surface to, uh, whatever they do in the application, and you're going to be able to map all of these commands.
 
-**`00:00.400:`** And also, those shorts give you alternate opens and closes and stings and stuff.
+**[`55:33.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3333.96)** So, that like, you know, blew my mind because I had a tangent element. And I'm like, well, I can't just have this sit here now. Um, and not take advantage of this because as you said, there are all these commands in Final Cut that haven't even been matched.
 
-**`00:00.400:`** And Alex Lindsay has been I think he actually has Google as a client, but he's a he's the Google Hangout on Air Master.
+**[`55:48.420`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3348.42)** right? Right. So, I went through, and I started off just doing like a basic mapping, um, where, you know, I had these 2 parts of the tangent element that have 12 buttons on them apiece, and then there's the play, you stop, you know, shuttle log, and you can put in a modifier on those and all that stuff.
 
-**`00:00.400:`** Being able to sort of add on top of each other's things.
+**[`56:09.840`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3369.84)** And I was going through, and I was working great. And I was like, this is awesome. Yeah, just for a second. I just want to point out here. So the tangent element comes in 4 parts. They call it TK, MF, KB, and BT, or I don't know how you say that out loud, but at any rate, it's a four-part thing.
 
-**`00:00.400:`** Presentation for the New Mexico Post Alliance, and that was also
+**[`56:28.560`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3388.56)** Now, I think you can you can buy each module separately, can you not? Now, the ones that, if you just want this for final cut, you're just going to want the MF and BT modules. Okay. Um, because the currently, the color balls and the sliders on the other 2 aren't gonna work.
 
-**`00:00.400:`** Uber Super Secret Pic FCP Works suite, which was at the end of the day.
+**[`56:47.160`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3407.16)** Okay, and the... Hold on, the, what did you call it? The MF is the one that has 12 knobs. Uh, no. 12 buttons. Yeah, it's got, well, the, so yeah, I think the MF is the one that's just got the 12 buttons. And the BT has 12 more buttons, but it has also got the jog and shuttle wheel and all that stuff.
 
-**`00:00.400:`** to have one plug into one system where you can put this in a Pelican place case and take it on a plane or have possibly even bring it on the plane and have them have it waiting for you when you come off it.
+**[`57:08.460`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3428.46)** Right, right, right. Okay, cool. And playback controls? Um, So, I went through and I had a, basically, pretty cool, and I was, I had like a modifier, because if you hold down the A button, you could have it go to another set of commands.
 
-**`00:00.400:`** You have three Thunderbolt buses built into the Mac Pro, which are all capable of 20 giga second coming out of there.
+**[`57:25.500`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3445.50)** So I had about 48 commands pretty much mapped with this thing. And then I was going through and it was like, this is working great. I had all my standard stuff that like I ordinarily like, what is the keyboard shortcut for that map to?
 
-**`00:00.400:`** On another one, and then you've got a third one for video.
+**[`57:39.720`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3459.72)** Um, and then I saw that there was a modes button. Um, for, uh, or a mode mapper in the the element map or in the tangent map or application. And then uh, I went down a rabbit hole and, um, I created like 11 different modes.
 
-**`00:00.400:`** What the 6K D Bayer is doing and why the 12 core helps.
+**[`58:02.640`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3482.64)** Uh, for Final Cut and... Sam has no life. Yeah. Well, at a certain point, you know how it gets when like you just like become obsessive? I do. Yeah, of course. Of course. We all do. That's why we're here. I like, well, the other things I started finding some bugs with the keyboard mapping, um, in Final Cut, you know, certain things, like certain keyboard shortcuts don't work, and I'm like, I'm busy, you know, setting that feedback into, um, but the, uh, because I don't even think they've tested everything, you know, that, that's in there in the, in the keyboards that hasn't been mapped because like they're like, who's ever going to use this?
 
-**`00:00.400:`** On some cases, to a potential reason why, and like a way people explain the Big Bang theory.
+**[`58:40.140`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3520.14)** Well, I started to. Okay. Because I have a mode for prep, for edit, for color, for sound, for keywords, for markers, for auditions, for views and window modes, and all of that stuff. It's all been mapped. Okay, so just to be clear.
 
-**`00:00.400:`** commitment to get those extra four cores.
+**[`59:00.600`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3540.60)** Of the 4 modules, the one I'm looking at it on the tangent website, the far right one, which is the shuttle, it has 12 buttons and a 4th wheel, if you will, for shuttling. And it also has some shuttle buttons. And then I'm sorry, I totally forgot what you said.
 
-**`00:00.400:`** Full Debayer playback in terms of the Red Raw, which, by the way, the same thing would apply on the DaVinci side as well.
+**[`59:16.320`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3556.32)** Are you saying the 12 buttons or 12 knobs? buttons. Okay, so you were going to get a total of 24 buttons and the shuttle control. Yeah. Okay, so we're not using knobs yet. Maybe that will be a thing. I'm hoping the next step for me is going to be mapping, you know, as soon as I can, mapping the knobs to inspector controls, promotion stuff.
 
-**`00:00.400:`** Probably, you know, if it were me, I'm going to bring that dragon footage in.
+**[`59:35.880`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3575.88)** That'd be cool, wouldn't it? Yeah. So I'm working on it. Now, like now that I've got it in my system. I'm like, this needs to happen now, so I'm bothering people. Okay, and so how do people, now, is this is this like a product you're selling?
 
-**`00:00.400:`** you know, in my 6K native timeline, 3K Pro is because then I don't have any render issues or anything like that.
+**[`59:49.260`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3589.26)** What do you got here? Well, so we are a reseller for tangents. You know, if you if you buy it, uh, through FCP works, I will give you, uh, I'm gonna put out the mapping for free for this regardless. And actually, the mapping that I made is going to come out as a standard mapping for final cut in the next version of the tangent hub.
 
-**`00:00.400:`** And cutting at 1080 or 6K to 4K.
+**[`1:00:09.900`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3609.90)** I think hopefully I can say, I'm not under NDA for them. Um, so that's going to come out standard. So the one, literally my mapping, if you have an element, you will be able to get it. It's gonna come standard in the hub.
 
-**`00:00.400:`** Standard to a delivery resolution, right?
+**[`1:00:21.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3621.24)** However, moving forward, if you have problems with it, um, or anything along those lines, and if you have, um, or if I make modifications to it and add additional features, uh, people who buy it through us are going to get the updated stuff.
 
-**`00:00.400:`** And it's set to fill, you're going to see the little bar orange bar on it.
+**[`1:00:38.400`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3638.40)** Okay. Very cool And it looks like, like, for example, the MF, I think it's called. Now, what is it? Anyway, it's like 600 bucks for the little, and I got to say, if you just want your desk to look cool, this stuff looks great.
 
-**`00:00.400:`** Because of certain things that you can do in terms of breaking power out of certain parts of the Mac Pro.
+**[`1:00:55.200`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3655.20)** Um, but the, uh, the, uh, I believe the, well, the 12 button thing, whatever it's called. I'm looking at it on the BT, I think. Yeah. So how much do those things cost? The BT would be cheaper than the MF, I think.
 
-**`00:00.400:`** Right.
+**[`1:01:10.680`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3670.68)** Okay. And then the most expensive one you don't actually need, which is the... Now, if you're using resolve, you should buy all four, but if you just want it for final cut, it's going to be significantly cheaper. Cool. Very cool, man. You're a busy dude.
 
-**`00:00.400:`** So and actually the one that I'm using is a prototype.
+**[`1:01:25.320`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3685.32)** Hey, I don't want this to go on too much longer. And besides, you know, we got to save some stuff for Sam Mestman part four, which will happen eventually, I'm sure. Um, so how do people find out more about um, FCP works?
 
-**`00:00.400:`** One and three are one bus, two and four are one bus, and five and six are one bus.
+**[`1:01:39.600`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3699.60)** The best way is... Well, to go to the website, we're about to do a major overhaul on the website. So wait a few weeks and then go to the website or just email me at sam at fcpworks.com and we can, you know, email or have a phone conversation and if you need gear, recommendations for a Final Cut system, what works well with what, what you should buy, and, you know, if you want to buy it directly from us, uh, just reach out to me at sam at fcpworks.com and I'll take care of you.
 
-**`00:00.400:`** Yes.
+**[`1:02:09.240`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3729.24)** Very cool. It's always good to talk with the smart people before you spend your money. Yeah, I know. I like talking with you, Chris. Yeah, whatever. I'm just asking the questions. You're the one with all the answers. Cool. Well, Sam, thanks for being here and we will certainly, certainly do this again.
 
-**`00:00.400:`** than Ten One One or Ten One.
+**[`1:02:26.460`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3746.46)** Absolutely, man. Anytime you want. All right, thanks, Sam. Take care. Hi, buddy. So there you have it, Sam Mestman. Part three. Um, you know, after we talked, I took I took a close look at that tangent element thing that he was talking about where he was mapping.
 
-**`00:00.400:`** And actually adds to this functionality is what you had in Final Cut 7, where you would just have the project file.
+**[`1:02:42.600`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3762.60)** Very interesting. And, you know, I'm actually very comfortable with a computer keyboard. I've said in the past, look, I got 102 keys and I know what they all do. But I got to say, I'm very intrigued by having, you know, the extra buttons and the shuttle thing.
 
-**`00:00.400:`** Oh, that's really smart.
+**[`1:02:57.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3777.96)** I'm not so I'm not so crazy about that. But clearly, this is a very power user type thing. You know, it costs several 100 bucks to get into this, but I think it's fascinating that the, that the, um, tools were there, that Sam could create the keyboard mapping um, into Final Cut.
 
-**`00:00.400:`** to whatever they do in the application, and you're going to be able to map all of these commands.
+**[`1:03:17.820`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3797.82)** Now, I think that as we see our little baby here, our Final Cut 10, get more and more entrenched into more pro applications, I think we're going to see more and more companies like Tangent stepping up and giving us features like this.
 
-**`00:00.400:`** The jog and shuttle wheel and all that stuff.
+**[`1:03:33.960`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3813.96)** So anyway, that's this episode of Final Cut Grill. Coming up Monday, we're going to hear from another alum of the show, Alex Gollner. We're going to look into his little crystal ball, if you've ever heard one of Alex's episodes, you know what I'm talking about.
 
-**`00:00.400:`** Anyway, it's like $600 for the little and and I gotta say, if you just want your desk to look cool, this stuff looks great.
+**[`1:03:48.060`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3828.06)** So he has some interesting insight into what we are seeing now in Final Cut 10, 12, and comparing it to how Final Cut classic, we'll call it, developed over the years. So don't miss that. Check out Premium Beat. Thanks for listening. We'll be back Monday with another episode of The Grill.
 
-**`00:00.400:`** The uh I believe this well, the twelve button thing, whatever it's called, I'm looking at it on the B T, I think.
-
-**`00:00.480:`** Hello, hello.
-
-**`00:00.480:`** You know, I'm excited.
-
-**`00:00.480:`** So, but but mostly today, what we're going to talk about is Sam, what he's been up to.
-
-**`00:00.480:`** FCP Works new DIT station in a box, which is really quite fascinating what they're doing with that.
-
-**`00:00.480:`** And I thought there'd be a easy way to do it.
-
-**`00:00.480:`** And we just barely made it.
-
-**`00:00.480:`** Or, well, not early, but I had to leave during the I guess exit interview because I had to jump on a plane to get out to Albuquerque.
-
-**`00:00.480:`** Yeah, and you know, I think that's that's the way it is if you know you're not planning posts correctly.
-
-**`00:00.480:`** Okay, so l l let me just ask you a couple of questions about this because I'm going to just play devil's advocate.
-
-**`00:00.480:`** The Mac Pro allows you to do it in a far more portable, far simpler, far easier way.
-
-**`00:00.480:`** The 4 core is like the 3.
-
-**`00:00.480:`** The theory, and a lot of you know, and I think when a lot of people are talking about bang for the buck, you know
-
-**`00:00.480:`** is or has been the sort of conduit between stuff coming in, you know, my my R3D files coming in and then getting it out to the point where I can actually cut it.
-
-**`00:00.480:`** So if you're on a four core with a bunch of RAM and some of these things and you set it to a full D Bayer
-
-**`00:00.480:`** For a minute or that day while I'm doing prep, and I'm going to be transcoding down to proxy at some
-
-**`00:00.480:`** And I'll cut it that way while I'm offline.
-
-**`00:00.480:`** Okay, so in Final Cut there's a little tab called spatial conform and in the inspector.
-
-**`00:00.480:`** And when you show it, there's three settings in there.
-
-**`00:00.480:`** your those little black bars are going to go away, and it's basically going to crop the left and right side to compensate for that.
-
-**`00:00.480:`** Fill or none.
-
-**`00:00.480:`** It will be letter.
-
-**`00:00.480:`** And I'm going to get some more coffee.
-
-**`00:00.480:`** If you were getting red bars in Final Cut VII with certain footage in certain instances, you could force it to play in real time
-
-**`00:00.480:`** If you scaled the viewer window down to like one percent smaller than it needs to be to play it
-
-**`00:00.480:`** Okay, so let's go back to the DAT station.
-
-**`00:00.480:`** PCI slots, right?
-
-**`00:00.480:`** Basic idea is that, yeah, that's exactly it.
-
-**`00:00.480:`** And there's all kinds of different reasons.
-
-**`00:00.480:`** Into a car, go to wherever you want to shoot, and then the simple test is get the DIT station set up and get your cart set up.
-
-**`00:00.480:`** And ship the DIT station.
-
-**`00:00.480:`** And longer term, we're looking into ways to turn it into a sand in the box.
-
-**`00:00.480:`** it has the three buses, okay?
-
-**`00:00.480:`** I don't know.
-
-**`00:00.480:`** You can use this library XML and import it into another library.
-
-**`00:00.480:`** With all of the different associated metadata that you throw in within Final Cut on top of it, I mean, it just opens up a lot of doors flexibility-wise.
-
-**`00:00.480:`** Command option L to relative volume because that's what it used to be in Final Cut 7.
-
-**`00:00.480:`** Um and then I saw that there was a modes button um for
-
-**`00:00.480:`** But the 'cause I don't even think they've tested everything, you know, that that's in there in the in the keyboards that hasn't been mapped.
-
-**`00:00.480:`** Okay.
-
-**`00:00.560:`** ten point one point two, where I actually I actually know a little bit about what's going on.
-
-**`00:00.560:`** Before we get going, I want to encourage you to go take a look at PremiumBeat.
-
-**`00:00.560:`** And sorry, this may get slightly politically incorrect depending on how you feel about it, but their cure
-
-**`00:00.560:`** And if you and a team of people and a lot of finger pointing and anger.
-
-**`00:00.560:`** And when really what they're actually doing is in a lot of cases they're setting up LUTs, which is questionable how much you should be doing that anyway, depending on what camera you're using and all of this other stuff.
-
-**`00:00.560:`** The general idea is that it's one plug and you have storage, your computer.
-
-**`00:00.560:`** A full 6K Dragon Debayer right within Red CineX.
-
-**`00:00.560:`** Machine to buy.
-
-**`00:00.560:`** basically what I've seen with my own eyes is that in terms you know, how familiar are we with Red Cinex?
-
-**`00:00.560:`** Yep.
-
-**`00:00.560:`** Um uh conform.
-
-**`00:00.560:`** So, you know, and this is now with the new XML and 10.
-
-**`00:00.560:`** So let's say that you have 4K red footage that, you know, the full sensor off, you know
-
-**`00:00.560:`** Off the dragon or off the epic is at a different sort of weird resolution that is that is not
-
-**`00:00.560:`** The size of your image changes.
-
-**`00:00.560:`** Sometimes you're going to have a sequence where you've shot footage that's slightly different and then what you know your mastering sequence is going to be.
-
-**`00:00.560:`** It's a simple test, right?
-
-**`00:00.560:`** Right?
-
-**`00:00.560:`** Because it's everything.
-
-**`00:00.560:`** Well, and one other use for it, by the way, I mean, I think you're totally right, is one interesting thing about this is that
-
-**`00:00.560:`** So anyway, I'm sitting there meeting with him and I'm like yeah, you know um
-
-**`00:00.560:`** So how much do those things cost?
-
-**`00:00.560:`** Thanks, Sam.
-
-**`00:00.560:`** Very interesting.
-
-**`00:00.640:`** Yeah.
-
-**`00:00.640:`** Yes, two weeks ago, some of you guys may have seen well, I know you saw, and we've got to get you on there.
-
-**`00:00.640:`** And interact with their timeline because your guys were all on the same computer very conveniently.
-
-**`00:00.640:`** But yeah, so that was that was one thing.
-
-**`00:00.640:`** Yeah, I wish.
-
-**`00:00.640:`** There's multiple PCI slots, and so there's all kinds of different configurations that actually we're even looking into on our end.
-
-**`00:00.640:`** But at a certain point, the question becomes how well your application handles multithreading, I believe.
-
-**`00:00.640:`** You know, point along the line.
-
-**`00:00.640:`** No, but I it all gets it.
-
-**`00:00.640:`** Because I don't think DaVinci has released the new software.
-
-**`00:00.640:`** What a one-to-one frame from your sequence is versus the larger footage is.
-
-**`00:00.640:`** Regardless of which one of those selections you have, when you scroll up to the Transform Scale little window, it always says 100%.
-
-**`00:00.640:`** Which I never understood.
-
-**`00:00.640:`** Here's another test you can do.
-
-**`00:00.640:`** But I did notice that when you open a 10-1-1 project, it says, Hey, I'm going to make this a 10-1-2, and you're like, Okay.
-
-**`00:00.640:`** almost feels like that becomes the old project file.
-
-**`00:00.640:`** or a mode mapper in the element map or in the tangent mapper application.
-
-**`00:00.640:`** It's always good to s talk with the smart people before you spend your money.
-
-**`00:00.720:`** Exactly.
-
-**`00:00.720:`** Right.
-
-**`00:00.720:`** It's basically almost what you've done is you've taken an old PC chassis and put a Mac Pro in it because you have slots in there that you're using some break mystery breakout thing to get
-
-**`00:00.720:`** And you are, you know, so there's so many different ways that, and it's so new that at a certain point, I think there's going to be people smarter than me that come up with even more interesting ways of using it.
-
-**`00:00.720:`** But so I thought about that.
-
-**`00:00.720:`** Yeah.
-
-**`00:00.800:`** Oh, uh, I've been I've been good.
-
-**`00:00.800:`** And then, you know, literally right down the hall from you, Apple had a suite.
-
-**`00:00.800:`** This is the first time I've actually heard somebody specifically say, Now, but if you have the 12-core, this works better.
-
-**`00:00.800:`** You're going to see a small amount of cash that's going to get taken up very quickly.
-
-**`00:00.800:`** even on the medical side, the way we look at it, where if you need a high-powered computer that you want to bring in to a home patient, for instance.
-
-**`00:00.800:`** Something that they don't even list because you know it would be, I think, titled in every release, Various Performant Issues and Bug Fixes.
-
-**`00:00.800:`** I mean, it was just really buggy, and people were like, I don't understand.
-
-**`00:00.800:`** I might be wrong about that.
-
-**`00:00.800:`** And you basically export a library XML and you want to bring it into a master archive library of a TV show.
-
-**`00:00.800:`** Oh, really?
-
-**`00:00.800:`** The uh what did you call it?
-
-**`00:00.800:`** Okay, so we're not using knobs yet.
-
-**`00:00.880:`** So here, okay.
-
-**`00:00.880:`** We used to do a lot of and I not used to we still do a lot of cutting at shooting at 1080 and and cutting at 720.
-
-**`00:00.880:`** Okay.
-
-**`00:00.880:`** Now in old Final Cut 7 days, when I would drop a 1080 into a 720 timeline, it would automatically scale it down to 67%.
-
-**`00:00.880:`** to uh how do you how do I say this?
-
-**`00:00.880:`** So this is a far more stable version of the software.
-
-**`00:00.880:`** Basically, and also be able to consolidate that stuff after the fact.
-
-**`00:00.880:`** Event XMLs and project XMLs, right?
-
-**`00:00.880:`** Because, like, you know, you'd think you'd be able to do it.
-
-**`00:00.880:`** In Final Cut, you know, certain things like certain keyboard shortcuts don't work.
-
-**`00:00.880:`** So how do people find out more about FCP Works?
-
-**`00:00.960:`** This is Sam Messman, the return again of Sam Messman.
-
-**`00:00.960:`** How are you today?
-
-**`00:00.960:`** 13 and I didn't find out about the Apple Suite until like the day I was leaving.
-
-**`00:00.960:`** Be doing post on set.
-
-**`00:00.960:`** And then I can tell you what I've seen with my own eyes, which is, you know, why.
-
-**`00:00.960:`** Yeah, hold on.
-
-**`00:00.960:`** And you know, or at least I mean, basically, just with that box, depending on how you configure a couple of things longer term, that we're still
-
-**`00:00.960:`** So the other really huge thing, especially for higher end workflows, is the ability to delete, move.
-
-**`00:00.960:`** Because the currently the color balls and the sliders on the other two aren't going to work.
-
-**`00:01.040:`** Pretty much anything on the Dragon at this point, if you want to use the full sensor.
-
-**`00:01.040:`** Perhaps you can.
-
-**`00:01.040:`** So, what I was about to say is, here's something that will kind of illustrate this that we actually found on a movie accidentally.
-
-**`00:01.040:`** or different th weight lines that indicate what kind of speed you're getting from and to various items.
-
-**`00:01.040:`** So, well, you're somewhat in luck there as they're putting something when you flip the lid up on the inside, they're putting something very similar to that on there.
-
-**`00:01.040:`** I think simpler, better laid out, more efficient way than it was done in Final Cut 7, which is, I think, what they've basically done with Final Cut 10 at this point, is they've
-
-**`00:01.120:`** probably eight years ago and I had an idea this is when I used to commute a long ways and I had an idea for um com I think I was gonna call it commute chat or something and I figured out a way to really
-
-**`00:01.120:`** Or I mean, it could be something off of like a GoPro POV camera or somebody might whip out their cam their whatever those ones that do the Uber fast frame rates or it could be anything these days, let's face it.
-
-**`00:01.120:`** stuff with your footage and you know you can even put in the new Red Rocket in there like I don't think you need to but you could you know like it's got dual link slots it's got single link slots there's like
-
-**`00:01.120:`** Where is the um and again, I've spent so little time in this.
-
-**`00:01.120:`** So if you select your library and you go to File, Delete Generated Library Files.
-
-**`00:01.120:`** So I went through and I started off just doing like a basic mapping.
-
-**`00:01.200:`** We chatted on the phone for a bit.
-
-**`00:01.200:`** Something's going on.
-
-**`00:01.200:`** It makes perfect sense.
-
-**`00:01.200:`** It'll be its smallest size if it's at fit.
-
-**`00:01.200:`** And as you start layering things on, you may see it more and more.
-
-**`00:01.200:`** Take care.
-
-**`00:01.280:`** the six K thing because what we're really talking about here is the DIT station.
-
-**`00:01.280:`** Well, this okay, can we take like a one second or a ten second break here?
-
-**`00:01.280:`** It's slightly different if you're sending a card.
-
-**`00:01.280:`** What would be really cool is if you guys would put out a keyboard mapping module for Final Cut, right?
-
-**`00:01.280:`** Well, at a certain point, you know how it gets when like you just like become obsessed with course.
-
-**`00:01.360:`** You know, we had a good transition.
-
-**`00:01.360:`** And I did the whole thing from a little bit of a new piece of gear that we have available at FCP Works, which is
-
-**`00:01.360:`** And your display.
-
-**`00:01.360:`** Red Cinex, yeah, you know what?
-
-**`00:01.360:`** Yeah, it's better now.
-
-**`00:01.360:`** I mean, because there's so much more going on, I think, in the Final Cut 10 XML now, where like being able to do that at a library level, like
-
-**`00:01.360:`** Final cut or for DaVinci Resolve, if you don't want to spend the $30,000 on the DaVinci Resolve official control service, it is the next best thing.
-
-**`00:01.360:`** Because I have a mode for prep, for edit, for color, for sound, for keywords, for markers, for auditions.
-
-**`00:01.360:`** Very cool.
-
-**`00:01.440:`** And the question is, is that faster worth $1,500 or are you just good enough with the D700
-
-**`00:01.440:`** It will be pillared.
-
-**`00:01.440:`** Yeah.
-
-**`00:01.440:`** So he has some interesting insight into what we are seeing now in Final Cut 10.
-
-**`00:01.520:`** And the big thing that you get with the Mac Pro, I think the number one selling point on set is the three Thunderbolt buses.
-
-**`00:01.520:`** But there's a there's a feature that I want to mention here because I like to I like to talk about si you know, si kind of the simple, small little things that people don't notice all the time.
-
-**`00:01.520:`** So no you know how if you set your you know by default if you cut a piece of footage in
-
-**`00:01.520:`** you're not going to do that like probably for color correction, but where like what are the new use cases for this at this point?
-
-**`00:01.600:`** Yeah, I think that makes sense because it's not doing any scaling of it.
-
-**`00:01.600:`** So I just installed it on all the machines in the office last night.
-
-**`00:01.600:`** So, anyway, when I was at NAB, I met with Chris Rose from Tangent
-
-**`00:01.680:`** There's stuff I wish I could tell you, but I can't yet.
-
-**`00:01.680:`** you should take a look and the orange bar goes away.
-
-**`00:01.680:`** I think you mean orange bar.
-
-**`00:01.680:`** There's also, you want to know what my favorite thing?
-
-**`00:01.680:`** Hey, I don't want this to go on too much longer, and besides, you know, we got to save some stuff for Sam Messman Part 4, which will happen eventually, I'm sure.
-
-**`00:01.760:`** He's a wizard.
-
-**`00:01.760:`** And you know, we actually, for what it was, we got some really good press out of it.
-
-**`00:01.760:`** But anyway, there's a little tidbit tip from the past.
-
-**`00:01.760:`** Yeah, I mean, basically, we've converted the new Mac Pro into being the old Mac Pro.
-
-**`00:01.760:`** Now, granted, you'll kind of need guerrilla arms to carry it, but it is just one AC outlet and it's all built in.
-
-**`00:01.760:`** Bye, buddy.
-
-**`00:01.760:`** And you know, the I'm actually very comfortable with a computer keyboard.
-
-**`00:01.840:`** I think of 10.
-
-**`00:01.840:`** No, I've never heard that.
-
-**`00:01.840:`** You can pretty much put anything you need to in there.
-
-**`00:01.840:`** It's my bin structure, it's my keywords, it's my time lines.
-
-**`00:01.840:`** Because we had talked last Friday, and you said, Whoa, did you see it's got relative and absolute audio?
-
-**`00:01.920:`** But the way that, you know, but that doesn't mean that the 4 core is faster than the 12 core.
-
-**`00:01.920:`** I had to do one XML for the event and one XML for the for each project or timeline.
-
-**`00:01.920:`** I'm sorry, I totally cut you off.
-
-**`00:02.000:`** I don't even, you know, frankly, I don't even know why they sponsor this show because they get such monster traffic.
-
-**`00:02.000:`** I'm back.
-
-**`00:02.000:`** It's a very simple test.
-
-**`00:02.000:`** Now, I think you can buy each module separately, can you not?
-
-**`00:02.080:`** Now, I'm going to ask you one more question.
-
-**`00:02.080:`** Hold on.
-
-**`00:02.080:`** Anyway, and why do I know that?
-
-**`00:02.080:`** Delete optimized media and delete proxy media.
-
-**`00:02.080:`** And now it's all in one XML?
-
-**`00:02.080:`** Well, I've never even actually tried that.
-
-**`00:02.160:`** 7 gigahertz, and then the 8 is like, or the 6 is like 3.
-
-**`00:02.160:`** Right, because you fly you fly around with this thing doing even just doing demos.
-
-**`00:02.160:`** So that's going to come out standard.
-
-**`00:02.240:`** This is the day of South Park where they're like, you know, Magic they're trying to figure out how Magic Johnson found his cure for AIDS.
-
-**`00:02.240:`** And then I'm sorry, I totally forgot what you said, dude.
-
-**`00:02.320:`** Hello, Apple.
-
-**`00:02.320:`** So here's what you need to know in terms of red playback and red cinex.
-
-**`00:02.320:`** So, more stable, we got that covered.
-
-**`00:02.320:`** Right, right, right, okay, cool.
-
-**`00:02.320:`** And it looks like like, for example, the um uh the M F I think it's called.
-
-**`00:02.320:`** You're the one with all the answers.
-
-**`00:02.400:`** And that's basically what I tell people.
-
-**`00:02.400:`** You've got a computer and a display.
-
-**`00:02.400:`** We actually purchased a 12 core here at our office because we ordered it the day it was announced.
-
-**`00:02.400:`** And you're going to let Final Cut do that transcode to proxy?
-
-**`00:02.400:`** I mean, maybe I got some great features that don't work anymore.
-
-**`00:02.400:`** The M F is the one that has twelve knobs?
-
-**`00:02.400:`** Maybe that will be a thing.
-
-**`00:02.480:`** And we'd like to see post get more, you know, because I'm sure this has never happened to you, where, you know
-
-**`00:02.480:`** What do we uh well when you're um spatial conform.
-
-**`00:02.480:`** So, Chris, you're bringing up keyboard mapping here.
-
-**`00:02.560:`** Really?
-
-**`00:02.640:`** And actually, if you follow Alex on his YouTube channel, about 80% of the videos he quote unquote posts
-
-**`00:02.640:`** Right.
-
-**`00:02.640:`** There's some collusion going on.
-
-**`00:02.640:`** If you shot at 4K and you're in a 1080 timeline, it's going to show you center punched
-
-**`00:02.640:`** But if you just want it for Final Cut, it's going to be significantly cheaper.
-
-**`00:02.720:`** It's way better now because you don't have to do the cut and paste mystery thing.
-
-**`00:02.720:`** Oh, cool.
-
-**`00:02.720:`** And the orange bar, the orange bar, yeah.
-
-**`00:02.800:`** There's nothing worse than having people like huddled over your shoulder trying to read a menu item or something like that.
-
-**`00:02.800:`** And it's so how much do you really gain at the DIT level?
-
-**`00:02.800:`** I'm always trying to figure out the b I'm trying to hear the best explanation of oh now I forget what it's the dang thing's called uh
-
-**`00:02.800:`** And I think this is something that a lot of people don't until you like own the Mac Pro and go to start wiring it up
-
-**`00:02.800:`** So don't miss that.
-
-**`00:02.880:`** 1.
-
-**`00:02.880:`** Because I was there like last uh two years ago.
-
-**`00:02.880:`** Pull out the DIT station and the Rogue Pro, and there's two tests you can do.
-
-**`00:02.880:`** Now that I've got it in my system, I'm like, this needs to happen now.
-
-**`00:02.960:`** I was like, yeah, we need a different cut of music at this little point.
-
-**`00:02.960:`** And then I immediately went out to New Mexico, which is why I had to leave the show early.
-
-**`00:02.960:`** When it's on fit, it's squeezed down enough that it fits perfectly inside the frame, either letterboxed or pillar, depending on the aspect ratio of the thing that you're dropping into your frame.
-
-**`00:02.960:`** A lot of people complained about not having, you know, slots, like audio guys, they have all these sound cards, video guys, you know, that
-
-**`00:02.960:`** But the the big thing is that the reason you would have this is that it's a mobile edit suite with
-
-**`00:02.960:`** So you mentioned earlier, excuse me, you mentioned earlier that
-
-**`00:02.960:`** Coming up Monday, we're going to hear from another alum of the show, Alex Golner.
-
-**`00:03.040:`** We had like literally every possible thing go wrong.
-
-**`00:03.040:`** io.
-
-**`00:03.040:`** Oh, yeah, yeah, because if it's portrait, it doesn't fit.
-
-**`00:03.040:`** I had to walk away because I was cl I realized how loud the background noise was.
-
-**`00:03.120:`** 2 is running much smoother, much more stable than 10.
-
-**`00:03.120:`** Like, if only I had been there.
-
-**`00:03.120:`** I've opened it a few times when I started to mess with it, and I am not an expert by any stretch of the imagination in the whole Red Workflow, but I know that Red Cine X
-
-**`00:03.120:`** Ah, there it is.
-
-**`00:03.120:`** The BT will be cheaper than the MF, I think.
-
-**`00:03.200:`** When I'm done, I'm going to drop it down to whatever my delivery is, which is
-
-**`00:03.200:`** I just got in a commercial break while you were playing.
-
-**`00:03.200:`** I don't know if a lot of people real were really comfortable saying it.
-
-**`00:03.280:`** Yeah, we probably should have just recorded that one.
-
-**`00:03.280:`** You're going to get some extra resolution on the top and bottom.
-
-**`00:03.280:`** And he's like, well, yeah, you can.
-
-**`00:03.360:`** So, you know, you can play back fully bayer, but it's going to be in really small chunks.
-
-**`00:03.360:`** I've brought this question up a few times before in the past, and I don't want to totally get off
-
-**`00:03.360:`** And then I have something interesting that'll show you what's going on.
-
-**`00:03.360:`** So scale the player window down so you just barely get the little scroll bar to like scroll left and right.
-
-**`00:03.360:`** I was like, This is awesome!
-
-**`00:03.440:`** So actually everything I'm talking about, I don't think works today.
-
-**`00:03.440:`** Oh, yeah.
-
-**`00:03.440:`** And you just import that right in there.
-
-**`00:03.520:`** I just showed up there and Mike and I, we ran into some travel problems to get down there.
-
-**`00:03.520:`** Yeah, let's talk about that for a little bit because you guys had that at NEB in the
-
-**`00:03.520:`** You should probably get even a small booth.
-
-**`00:03.520:`** Okay.
-
-**`00:03.520:`** Yeah.
-
-**`00:03.520:`** They call it TK, MF, KB, and BT, or I don't know how you say that out loud, but.
-
-**`00:03.600:`** No, no, not conform.
-
-**`00:03.600:`** So the one, literally, my mapping: if you have an element, you will be able to get it.
-
-**`00:03.680:`** You can be running video village and some of these other things direct out of there as like a breakout box.
-
-**`00:03.680:`** Yeah, it's gonna push.
-
-**`00:03.680:`** It will be slightly larger if it's at fill.
-
-**`00:03.680:`** So at the end of the day, this is simplifying the cart process when you need to do some higher end
-
-**`00:03.760:`** So I've done some of these other user groups, which are fun, but generally it involves, you know.
-
-**`00:03.760:`** Yes.
-
-**`00:03.760:`** So there you have it, Sam Mestman, part three.
-
-**`00:03.840:`** I mean, it's basically some cell phone, you know, plugging in and stuff like that, whatnot.
-
-**`00:03.840:`** So there was that.
-
-**`00:03.840:`** I think technically that was $1,000 worth of Taco Bell lunches.
-
-**`00:03.840:`** Um so at any rate, the DIT uh so back to the original point, um, which is vers the eight versus the twelve core when it comes to uh
-
-**`00:03.840:`** Go check out their music.
-
-**`00:03.840:`** I'm hoping that the next step for me is going to be mapping, as soon as I can, mapping the knobs to inspector controls for motion stuff.
-
-**`00:03.840:`** com and we can, you know, email or have a phone conversation.
-
-**`00:03.920:`** So when they're talking about that, yes, the twelve core is faster.
-
-**`00:03.920:`** And then there's a whole other thing for broadcast ingest where I think this becomes really useful.
-
-**`00:03.920:`** And playback controls.
-
-**`00:04.000:`** And you get up to six core, and you get up to eight core, and you can go a little bit longer
-
-**`00:04.000:`** So you have a box, it's got a place for the Mac Pro.
-
-**`00:04.000:`** Ship everything on that card.
-
-**`00:04.000:`** Yeah, I'm it seems like it's doing it.
-
-**`00:04.000:`** Check out Premium Beat.
-
-**`00:04.080:`** It's been hectic.
-
-**`00:04.080:`** But the big intended use case that at least I figured out at this point is
-
-**`00:04.080:`** Gotcha.
-
-**`00:04.080:`** So, yes, I couldn't agree more.
-
-**`00:04.080:`** Oh, wait, twenty seventh June?
-
-**`00:04.160:`** I'm waking up here, Chris.
-
-**`00:04.160:`** And she's like, oh, well, I thought we'd just fix that in post.
-
-**`00:04.160:`** There's no way the Black Magic is just figuring this stuff out.
-
-**`00:04.160:`** Okay.
-
-**`00:04.160:`** And actually the mapping that I made is going to come out as a standard mapping for Final Cut in the next version of the Tangent Hub.
-
-**`00:04.240:`** Because one of the big things that we'd like to see is see more people
-
-**`00:04.240:`** There's fit, fill, and none.
-
-**`00:04.240:`** I was like, oh, what's the keyboard shortcut for that?
-
-**`00:04.240:`** Cool.
-
-**`00:04.320:`** I'm used to the red bar and the red bar.
-
-**`00:04.320:`** Okay, so it's important to know that as you're wiring your stuff together.
-
-**`00:04.480:`** Okay, welcome to another episode of Final Cut Grill Zero Six Zero.
-
-**`00:04.480:`** 12 and uh some of the great new uh um uh XML and uh features uh there.
-
-**`00:04.480:`** There's gotta be a way to do it.
-
-**`00:04.560:`** I was like, hey guys, oh shit, they're not reading.
-
-**`00:04.560:`** And then I think the way you would say this, and clearly the two of us should get an expert on the show.
-
-**`00:04.560:`** And it's, you know, but if the orange bar will completely go away when your spatial conform is set to none.
-
-**`00:04.560:`** Why is my brain filled with this crap?
-
-**`00:04.560:`** You can have it start one place and move it outside.
-
-**`00:04.560:`** So and this opens up, I think, some doors that like we haven't even considered, you know
-
-**`00:04.560:`** Here's what it seems like to me: that exporting that library XML
-
-**`00:04.560:`** Yeah, now just for a second, just for a second, I just want to point out here so.
-
-**`00:04.560:`** What do you got here?
-
-**`00:04.640:`** I keep having to restart.
-
-**`00:04.640:`** It's really easy.
-
-**`00:04.640:`** Yeah, I know.
-
-**`00:04.640:`** Well, Sam, thanks for being here, and we will certainly, certainly do this again.
-
-**`00:04.720:`** Because, regardless of which one of those three settings you have selected, fit.
-
-**`00:04.720:`** Um when you change between those three settings, fit, fill, and none
-
-**`00:04.720:`** Right.
-
-**`00:04.800:`** I considered calling it Sam Messman 3D, but no, that'd be confusing.
-
-**`00:04.800:`** What is this technology you speak of, Chris?
-
-**`00:04.800:`** Okay, well, let me explain this.
-
-**`00:04.800:`** Of course.
-
-**`00:04.800:`** Are you saying the twelve buttons or twelve knobs?
-
-**`00:04.800:`** You know, it costs several hundred bucks to get into this, but I think it's fascinating that the
-
-**`00:04.880:`** The guy's like a mad scientist.
-
-**`00:04.880:`** I mean, I'm not complaining.
-
-**`00:04.880:`** It doesn't have to live in the bundle.
-
-**`00:04.880:`** Awesome.
-
-**`00:04.880:`** And I'm like, I'm busy setting that feedback into
-
-**`00:04.960:`** com.
-
-**`00:04.960:`** And many people say that the eight core is the most cost effective
-
-**`00:04.960:`** Right.
-
-**`00:04.960:`** Well, actually, I do somewhere.
-
-**`00:04.960:`** And please, please,
-
-**`00:04.960:`** So I think there's different applications that are even outside of the film world.
-
-**`00:04.960:`** And then I was going through, and it was like, this is working great.
-
-**`00:05.040:`** Yeah.
-
-**`00:05.120:`** It'll remove your pillar boxing or whatever.
-
-**`00:05.120:`** No, I what I'm saying is sometimes if you're dropping in a photo that's three to two aspect ratio.
-
-**`00:05.120:`** If you're still editing in Final Cut 7 and listening to this show for some freakish reason, torturing yourself.
-
-**`00:05.120:`** 11, if you wanted to XML
-
-**`00:05.120:`** Yeah.
-
-**`00:05.120:`** Now, for those of us that don't know, what does tangent element mean?
-
-**`00:05.120:`** And I was, I had like a modifier because if you hold down the A button, you could have it go to another set of commands.
-
-**`00:05.200:`** And we chatted last Friday, like probably, I don't know, maybe a few minutes after the 10.
-
-**`00:05.200:`** And I do want to come back to that.
-
-**`00:05.200:`** It's just propping it down.
-
-**`00:05.200:`** That's why I like talking with you, Chris.
-
-**`00:05.280:`** It was like planes, trains and automobiles.
-
-**`00:05.280:`** I love it.
-
-**`00:05.280:`** 1.
-
-**`00:05.280:`** Yes.
-
-**`00:05.280:`** Well, so we are a reseller for Tangent.
-
-**`00:05.360:`** I just solved a big problem with a client just yesterday.
-
-**`00:05.360:`** So check out their stuff.
-
-**`00:05.360:`** And posts should be more involved on production.
-
-**`00:05.360:`** And I cannot tell you enough how much that means to me.
-
-**`00:05.360:`** Listen to the loop packs, and I've described them in the past as like little audio Legos to help you build your song the way you need it.
-
-**`00:05.360:`** The best way is, well, to go to the website.
-
-**`00:05.440:`** Because, look, the story's taking a whole different turn.
-
-**`00:05.440:`** It was a good chat.
-
-**`00:05.440:`** You want the more s stuff, but how much do you really gain at the DIT level?
-
-**`00:05.440:`** Yeah.
-
-**`00:05.440:`** Right.
-
-**`00:05.440:`** 9 to 10.
-
-**`00:05.440:`** Very cool.
-
-**`00:05.440:`** Oh.
-
-**`00:05.440:`** I'm going to tell you about something else that I did.
-
-**`00:05.520:`** No, I think it's a really good question.
-
-**`00:05.520:`** And what that's going to mean is that's why you're going to see the little letter boxing at the top and bottom.
-
-**`00:05.520:`** And let's face it, I mean, traveling with gear, it just gets harder and harder.
-
-**`00:05.520:`** 2.
-
-**`00:05.520:`** And I mean, you could choose where everything was stored.
-
-**`00:05.520:`** And it looks like we can even export the XML of a compound clip.
-
-**`00:05.520:`** Thanks for listening.
-
-**`00:05.600:`** And actually, I think one of the things that was really interesting about it was, you know.
-
-**`00:05.600:`** Where is the new, um, like, I want to delete my optimized files that they kind of borrowed from Arctic Whiteness?
-
-**`00:05.600:`** Um so
-
-**`00:05.600:`** It's all been mapped.
-
-**`00:05.600:`** Okay.
-
-**`00:05.680:`** It's like you can yeah, you can do pretty much anything, but like, you know, there goes your budget.
-
-**`00:05.680:`** Now, how much is being edited in 4K or in 6K?
-
-**`00:05.680:`** I made my timeline 1080.
-
-**`00:05.680:`** And in olden days of Final Cut Classic,
-
-**`00:05.680:`** 1.
-
-**`00:05.680:`** And then I went down a rabbit hole and
-
-**`00:05.680:`** So I'm bothering people.
-
-**`00:05.760:`** I didn't want it to be a secret.
-
-**`00:05.760:`** So you can be watching stuff at the highest quality with pretty much no additional hardware.
-
-**`00:05.760:`** So, to answer your question, is if you need that kind of functionality,
-
-**`00:05.760:`** Um I mean, none.
-
-**`00:05.760:`** Yeah, it's not.
-
-**`00:05.760:`** And yes, we have projects that are mid-project, and I don't care.
-
-**`00:05.760:`** Being able to, because of all of the additional functionalities.
-
-**`00:05.760:`** Eh, I'm not so I'm not so crazy about that.
-
-**`00:05.840:`** At this point, we should go to our interview with Sam, and he's going to talk about FCP Works.
-
-**`00:05.840:`** Oh, there's there's ways to do it.
-
-**`00:05.840:`** And in actuality, some of the speed tests that I've seen
-
-**`00:05.840:`** So, um, how much stuff is actually being shot at 6K?
-
-**`00:05.840:`** You know, well played, sir.
-
-**`00:05.840:`** You right?
-
-**`00:05.840:`** I think I was pretty forthright with saying, hey, Apple, ten one one blows
-
-**`00:05.840:`** Yes.
-
-**`00:05.840:`** Okay.
-
-**`00:05.920:`** Um, I guess uh
-
-**`00:05.920:`** And hopefully, we're going to be able to get you on.
-
-**`00:05.920:`** Uh wait, yeah, two years ago.
-
-**`00:05.920:`** Okay.
-
-**`00:05.920:`** What's it called?
-
-**`00:05.920:`** I think it's cool.
-
-**`00:05.920:`** Okay, so and again, my experience of dealing with this is doing more Ken Bernsey crap.
-
-**`00:05.920:`** Yeah.
-
-**`00:05.920:`** I go, yeah.
-
-**`00:05.920:`** I'm like, what?
-
-**`00:05.920:`** Cool.
-
-**`00:05.920:`** I've said in the past, look, I've got 102 keys and I know what they all do.
-
-**`00:06.000:`** And in this scenario, you were actually able to interact with your other presenters.
-
-**`00:06.000:`** You know, I was dealing with some of this a little bit the other day, not the 4K, 6K
-
-**`00:06.000:`** 2, which we haven't even mentioned.
-
-**`00:06.000:`** And depending on the resolution of it, it might be quite a bit larger if it's at none.
-
-**`00:06.000:`** And it's so I think there's lots of applications for classrooms and some of these other things.
-
-**`00:06.000:`** 1.
-
-**`00:06.000:`** So if you want to merge libraries.
-
-**`00:06.080:`** I was like, Well, you know, if you were looking
-
-**`00:06.080:`** Michael's demo with all of the sync and link was insane.
-
-**`00:06.080:`** For a couple of years now, they've been selling a thing called a laptop.
-
-**`00:06.080:`** Where if you're doing like something heavy, math intensive.
-
-**`00:06.080:`** Right.
-
-**`00:06.160:`** And I and there was no way to get in.
-
-**`00:06.160:`** Right.
-
-**`00:06.160:`** What other things have you noticed?
-
-**`00:06.160:`** So you now have the ability to select a library and go export XML from that library.
-
-**`00:06.160:`** It wouldn't surprise me because they're basically treated as projects.
-
-**`00:06.160:`** Remap.
-
-**`00:06.160:`** And the BT has 12 more buttons, but it has also got
-
-**`00:06.240:`** 3, and then the 8 is 3, and then the 12 I think is 2.
-
-**`00:06.240:`** I will probably work with it in 6K in Final Cut.
-
-**`00:06.240:`** Very cool.
-
-**`00:06.240:`** Now, the ones that if you just want this for Final Cut, you're just going to want the MF and BT modules.
-
-**`00:06.320:`** When you click on it, double-click on a clip, depending on what your DBA or setting is.
-
-**`00:06.320:`** I just whatever.
-
-**`00:06.320:`** Well, I think maybe in the Resolve 11 beta you might get lucky.
-
-**`00:06.320:`** And then everything else lived outside, and you could.
-
-**`00:06.320:`** Uh no.
-
-**`00:06.400:`** You're back again.
-
-**`00:06.400:`** But yeah, the user group was awesome.
-
-**`00:06.400:`** But to have full access to your display and it's I mean to be honest, I don't have any idea how they did that.
-
-**`00:06.400:`** And the problem is, is like
-
-**`00:06.400:`** Yeah.
-
-**`00:06.400:`** And to be honest, this is where.
-
-**`00:06.400:`** It will probably in a few days.
-
-**`00:06.400:`** Right.
-
-**`00:06.400:`** I think, you know, the uh a lot of these carts, you know, if you're not on a truck with a ramp or a lift gate, um, it's kind of a pain.
-
-**`00:06.400:`** You know, that's the project file of Final Cut 7.
-
-**`00:06.400:`** Huh?
-
-**`00:06.400:`** Very good.
-
-**`00:06.480:`** The problem was I was driving to Southern California.
-
-**`00:06.480:`** But the one of the big things we had in there was this Rogue Pro, which was this
-
-**`00:06.480:`** And you guys can do this, right?
-
-**`00:06.480:`** No way.
-
-**`00:06.480:`** Oh, yeah.
-
-**`00:06.480:`** Very cool, man.
-
-**`00:06.480:`** 12 and comparing it to how Final Cut.
-
-**`00:06.560:`** But I'm just this is what we do.
-
-**`00:06.560:`** Okay.
-
-**`00:06.560:`** Sometimes it works great, and I don't know what just happened, you know?
-
-**`00:06.560:`** That's pretty straightforward, right?
-
-**`00:06.560:`** We'll be back Monday with another episode of The Grill.
-
-**`00:06.640:`** Don't forget to take a close look at the loop packs, the audio Legos as I call them.
-
-**`00:06.640:`** I mean, there's nothing worse
-
-**`00:06.640:`** No problem, yeah.
-
-**`00:06.640:`** That's what the project file used to be
-
-**`00:06.640:`** And then the most expensive one you don't actually need, which is the
-
-**`00:06.720:`** We publicized, and actually, it was very well attended.
-
-**`00:06.720:`** I remember those days.
-
-**`00:06.720:`** I'm going to remove my dog from the room because she's driving me nuts.
-
-**`00:06.720:`** I basically had to do
-
-**`00:06.800:`** Doggone it.
-
-**`00:06.800:`** So when you cut that into a 1080 or a 2K or a 4K timeline,
-
-**`00:06.800:`** Yeah, and the orange b
-
-**`00:06.800:`** Because what this really gives you back is that
-
-**`00:06.800:`** Ah, yeah, whatever.
-
-**`00:06.880:`** Display in it also, right?
-
-**`00:06.880:`** Yep.
-
-**`00:06.880:`** None.
-
-**`00:06.880:`** Okay, so just to be clear.
-
-**`00:06.960:`** And I'm now recor and this intro I'm recording actually a few days after I recorded the interview with Sam.
-
-**`00:06.960:`** I can't imagine the people.
-
-**`00:06.960:`** That's a we're maximizing time.
-
-**`00:06.960:`** I apologize for the last thirty-seven minutes for having a road noise, so I was closing the window.
-
-**`00:07.040:`** Actually, that's part of the reason why I bought the Zoom H6, because one, it's got a lot of knobs, and I thought that was cool.
-
-**`00:07.040:`** And we walk in and they have these like
-
-**`00:07.040:`** I said, yep.
-
-**`00:07.040:`** So, explain, explain for some people because I barely understand.
-
-**`00:07.040:`** Oh, yeah, yeah, yeah.
-
-**`00:07.040:`** Do you have any red clips on you, Chris?
-
-**`00:07.040:`** Yeah.
-
-**`00:07.040:`** So what that means is that like if you've shot in like 2K and you're at
-
-**`00:07.040:`** I would 10.
-
-**`00:07.040:`** The adjust relative and adjust absolute volume of
-
-**`00:07.040:`** Okay.
-
-**`00:07.120:`** As a matter of fact, there's a long lost episode that I recorded about
-
-**`00:07.120:`** Yeah, it it'd be nice to have some money to light on fire sometimes.
-
-**`00:07.120:`** And for certain productions, I mean, look, this is designed for
-
-**`00:07.120:`** And I'm then going to
-
-**`00:07.120:`** Or like, it'll, you know.
-
-**`00:07.120:`** However, if you're used to having a card on set,
-
-**`00:07.200:`** I don't know if you've heard that.
-
-**`00:07.200:`** So if you set it to none
-
-**`00:07.200:`** Sam has no life.
-
-**`00:07.200:`** Of course.
-
-**`00:07.280:`** And so just come on by.
-
-**`00:07.280:`** So cores affect things, but not as much as the clock speed.
-
-**`00:07.280:`** But I deal with it a lot with photos.
-
-**`00:07.280:`** It doesn't even have to be a portrait photo.
-
-**`00:07.280:`** Okay.
-
-**`00:07.280:`** Twelve buttons.
-
-**`00:07.280:`** So if you buy it through FCP Works, I will
-
-**`00:07.360:`** Gotcha.
-
-**`00:07.360:`** Well, because back in the day when I.
-
-**`00:07.360:`** So the biggest thing in there is
-
-**`00:07.360:`** Sorry, keep going.
-
-**`00:07.360:`** It's going to come standard in the hub.
-
-**`00:07.360:`** Yeah.
-
-**`00:07.440:`** I know, it's just that's the problem when you're off site.
-
-**`00:07.440:`** So number if you if you number them one, two, next row three, four, next row five, six.
-
-**`00:07.440:`** Delete unused render files.
-
-**`00:07.440:`** And I think that as we see
-
-**`00:07.520:`** I can't keep you off of this show.
-
-**`00:07.520:`** And s but um and I just uh my good friend Steve Miller just purchased one and he got an eight core.
-
-**`00:07.520:`** Yeah, so it's the top two on the left, the top two on the right.
-
-**`00:07.520:`** I think that's the day that the iPhone was first released back in two thousand seven.
-
-**`00:07.520:`** Sorry to sneeze.
-
-**`00:07.600:`** So I paid an oversized baggage fee.
-
-**`00:07.600:`** Okay, so now in our last little bit of the show here.
-
-**`00:07.600:`** You know, after we talked, I took a close look at that tangent element thing that he was talking about where he was mapping.
-
-**`00:07.680:`** Okay.
-
-**`00:07.680:`** So
-
-**`00:07.680:`** Guess what?
-
-**`00:07.680:`** I gotta say, Tangent Element has serious Google juice because.
-
-**`00:07.680:`** Twelve buttons.
-
-**`00:07.760:`** So if you have one bus for storage and then you've got multiple cards
-
-**`00:07.760:`** And the only way to change that sequence settings was to select all cut.
-
-**`00:07.760:`** Yeah.
-
-**`00:07.760:`** There's an interesting thing.
-
-**`00:07.760:`** Bar in Final Fat 10 is the, I kinda sorta need to render this, but it'll probably play back fine bar.
-
-**`00:07.760:`** That's coming soon.
-
-**`00:07.760:`** We all do.
-
-**`00:07.840:`** And now you're in post.
-
-**`00:07.840:`** So, supposedly, the way this was explained to me
-
-**`00:07.840:`** Here's an interesting little tidbit from the past.
-
-**`00:07.840:`** But the
-
-**`00:07.840:`** Okay, and the
-
-**`00:07.920:`** Yeah.
-
-**`00:07.920:`** This was as of 10.
-
-**`00:07.920:`** Now what is it?
-
-**`00:07.920:`** We're about to do a major overhaul on the website.
-
-**`00:08.000:`** We did the user group for PixelCorp.
-
-**`00:08.000:`** Oh, okay.
-
-**`00:08.000:`** Very, very much so.
-
-**`00:08.000:`** I actually tweeted this a few days ago
-
-**`00:08.000:`** We're going to look into his little crystal ball.
-
-**`00:08.080:`** You should be able to check your work a lot faster.
-
-**`00:08.080:`** There's no question.
-
-**`00:08.080:`** Right.
-
-**`00:08.080:`** 09.
-
-**`00:08.160:`** We can do a handheld green screen shot with no tracking marks.
-
-**`00:08.160:`** Because we were trying to
-
-**`00:08.240:`** 1.
-
-**`00:08.240:`** 'Cause like they're like, who's ever going to use this?
-
-**`00:08.320:`** Yeah.
-
-**`00:08.320:`** Right, exactly.
-
-**`00:08.320:`** Ladies and gentlemen, I'm going to take this opportunity while Sam de dogs himself to mention
-
-**`00:08.320:`** And I go, Dude, I'm driving.
-
-**`00:08.320:`** I had all my standard stuff that, like, I ordinarily, like, what is the keyboard shortcut for that mapped to?
-
-**`00:08.400:`** Then they surrounded the room with a bunch of cameras
-
-**`00:08.400:`** I know.
-
-**`00:08.400:`** You have some and I have a tip I want to give you.
-
-**`00:08.400:`** It's one of those dormant features that isn't keyboard mapped.
-
-**`00:08.400:`** Yeah, it is the hybrid control surface for
-
-**`00:08.480:`** Cores still play a role in that, right?
-
-**`00:08.480:`** Put one in the trunk of a car and then get everything that's in the cart.
-
-**`00:08.480:`** And then, as a value add, we're going to be
-
-**`00:08.560:`** 1 ever did.
-
-**`00:08.560:`** And so that's
-
-**`00:08.560:`** I think we're going to see more and more companies like Tangent stepping up and giving us features like this.
-
-**`00:08.640:`** So literally, the reason the sh the show started is because we weren't there yet.
-
-**`00:08.640:`** Yeah, no, of course not.
-
-**`00:08.640:`** Okay, so you're going to get a total of twenty four buttons and the shuttle control.
-
-**`00:08.640:`** And if you need
-
-**`00:08.720:`** We're going to get into talking about their
-
-**`00:08.720:`** Exactly.
-
-**`00:08.720:`** So they've largely duplicated this just in a far
-
-**`00:08.800:`** Good grief.
-
-**`00:08.800:`** They don't really have it.
-
-**`00:08.800:`** And a display.
-
-**`00:08.800:`** Yeah.
-
-**`00:08.880:`** I feel like you just added the Taco Bell thing.
-
-**`00:08.880:`** You said something really interesting there.
-
-**`00:08.880:`** Explain spatial conform to me.
-
-**`00:08.880:`** This is how things go with us.
-
-**`00:08.880:`** And if you set it to none.
-
-**`00:08.960:`** Anyway, nobody wants to hear about that.
-
-**`00:08.960:`** However,
-
-**`00:08.960:`** But the
-
-**`00:09.040:`** And when you get rid of I mean, it sounds silly, but when you get rid of all of that
-
-**`00:09.040:`** The little brother, if you will, to shooting at 4K and
-
-**`00:09.200:`** And I will tell you, there's been multiple times where I've thought.
-
-**`00:09.200:`** People didn't see that.
-
-**`00:09.200:`** You're bringing photos in, fit, fill, and none, makes sense there, too.
-
-**`00:09.200:`** Right, exactly.
-
-**`00:09.200:`** However,
-
-**`00:09.200:`** Later, later.
-
-**`00:09.280:`** So
-
-**`00:09.280:`** So anyway, back to the point here.
-
-**`00:09.280:`** So, yeah, the upper, so there's
-
-**`00:09.280:`** Absolutely, man.
-
-**`00:09.360:`** Oh, that's what that means.
-
-**`00:09.360:`** Now we still have
-
-**`00:09.440:`** And so
-
-**`00:09.440:`** Spatial conform didn't work, it does now.
-
-**`00:09.440:`** Right, there was that mystery screen where you would
-
-**`00:09.440:`** I can't see anything.
-
-**`00:09.440:`** Because, as you said, there are all these commands in Final Cut that haven't even been mapped, right?
-
-**`00:09.520:`** It's like a fully portable computer
-
-**`00:09.520:`** Yeah.
-
-**`00:09.520:`** I like well, the other things I started finding some bugs with the keyboard mapping.
-
-**`00:09.600:`** So this is the first episode kind of post
-
-**`00:09.600:`** I was listening.
-
-**`00:09.600:`** Well, they want it kind of to be a secret.
-
-**`00:09.600:`** 1.
-
-**`00:09.600:`** Yeah.
-
-**`00:09.600:`** So, if you're cutting, for instance, an episode of a TV show.
-
-**`00:09.760:`** Because that Saturday I went and did a
-
-**`00:09.760:`** Right.
-
-**`00:09.760:`** I'm still doing it.
-
-**`00:09.760:`** You just export the library XML and then you have a larger library.
-
-**`00:09.840:`** Channel 60 actually was the first TV show I ever worked at.
-
-**`00:09.840:`** We went, mmm, more, better, good, I'll take that.
-
-**`00:09.840:`** Does that make sense?
-
-**`00:09.920:`** It's impossible.
-
-**`00:09.920:`** There's no compromises on set.
-
-**`00:09.920:`** I haven't had time to test it yet.
-
-**`00:09.920:`** That's nice.
-
-**`00:10.000:`** It just kind of ends up being that way.
-
-**`00:10.000:`** At 2048 by 1080, and you set your spatial conform to none
-
-**`00:10.000:`** It's really a drag, actually.
-
-**`00:10.000:`** If you're dealing with a large catalog, for instance, of stock footage, right?
-
-**`00:10.080:`** I mean, I can remember even day one, it was like uh a little hanging and rolling and stuff.
-
-**`00:10.080:`** But here's my question.
-
-**`00:10.160:`** We'll go nine other places and then we'll be like, what were we talking about?
-
-**`00:10.160:`** So, anyway.
-
-**`00:10.160:`** So for instance, 2K, right?
-
-**`00:10.160:`** And it would f and I it would just do some magic thing.
-
-**`00:10.160:`** And to be honest, I literally, so I mean, this is July 1st, so it came out.
-
-**`00:10.160:`** Oh, that's cute.
-
-**`00:10.160:`** If you've ever heard one of Alex's episodes,
-
-**`00:10.240:`** We were actually a bit surprised that it worked as well as it did.
-
-**`00:10.240:`** So 10.
-
-**`00:10.240:`** That's why I wanted to talk to you.
-
-**`00:10.240:`** Cheapskate.
-
-**`00:10.320:`** So wait a few weeks and then go to the website.
-
-**`00:10.320:`** Anytime you want.
-
-**`00:10.400:`** But the way it was explained to me was basically
-
-**`00:10.400:`** Oh, yeah, it's a significant
-
-**`00:10.480:`** And your flowchart should have like different color
-
-**`00:10.640:`** I was actually using the.
-
-**`00:10.640:`** And
-
-**`00:10.640:`** And I'm going to cut with
-
-**`00:10.720:`** That was Pixel Core is Alex Lindsay's group.
-
-**`00:10.800:`** 7 or something
-
-**`00:10.800:`** And it's like $3,000.
-
-**`00:10.880:`** I know where this is going.
-
-**`00:10.960:`** I'm pretty sure it was a bad connection on the cell phone.
-
-**`00:10.960:`** There's a bottom of the way of saying it.
-
-**`00:10.960:`** So that's very cool, very powerful.
-
-**`00:11.040:`** You mentioned the 12 core doing 6K DBAR.
-
-**`00:11.040:`** 1.
-
-**`00:11.040:`** com and I'll take care of you.
-
-**`00:11.200:`** Here we go.
-
-**`00:11.200:`** Yeah.
-
-**`00:11.200:`** So the more complex the program.
-
-**`00:11.440:`** And it's going to take a very long time.
-
-**`00:11.520:`** And they're like, oh, he copies files.
-
-**`00:11.520:`** You have a place for the Mac Pro in the middle.
-
-**`00:11.520:`** Well, I started to.
-
-**`00:11.600:`** 2, I think actually everything is now broken.
-
-**`00:11.600:`** Oh, that'd be cool, wouldn't it?
-
-**`00:11.680:`** 1.
-
-**`00:11.760:`** How you been?
-
-**`00:11.840:`** Write that in terms of clock speed.
-
-**`00:11.920:`** But
-
-**`00:12.000:`** So um
-
-**`00:12.160:`** 2 release.
-
-**`00:12.240:`** Okay.
-
-**`00:12.240:`** I think I hopefully I can say I'm not under NDA.
-
-**`00:12.320:`** Okay.
-
-**`00:12.480:`** Cheapskate.
-
-**`00:12.560:`** Yeah.
-
-**`00:12.640:`** What you been up to?
-
-**`00:12.640:`** Yeah.
-
-**`00:12.640:`** But, um,
-
-**`00:12.720:`** I know.
-
-**`00:12.800:`** And
-
-**`00:12.800:`** It was like, oh, yeah, I can play this now.
-
-**`00:12.880:`** Yeah.
-
-**`00:13.040:`** So I think it's like
-
-**`00:13.040:`** I'm horrible at this, aren't I?
-
-**`00:13.200:`** It was great.
-
-**`00:13.280:`** It's got
-
-**`00:13.360:`** And you
-
-**`00:13.440:`** And
-
-**`00:13.520:`** Um.
-
-**`00:13.600:`** And
-
-**`00:14.000:`** So
-
-**`00:14.080:`** Okay.
-
-**`00:14.160:`** Cool.
-
-**`00:14.240:`** Right.
-
-**`00:14.320:`** Now
+**[`1:04:05.760`](https://cdn.fcp.cafe/grill/FCG060-Sam-Mestman.mp3#t=3845.76)** Later later.

@@ -19,1916 +19,420 @@ What happens when Apple takes your pro app, kills it and replaces it with a seem
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+
+---
+
 ## Transcription
 
-**`00:00.080:`** You know, Final Cut took a massive hit because of that.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.160:`** a funnel cut seven to funnel cut ten.
+**[`00:00.000`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=0.00)** Welcome to another episode of Final Cut Grill. This is 062 with my good friend Joseph Linaschke. My name's Chris Fenwick. I guess I should say that. I don't know, does everybody know that? I think they do. Anyway, I want to tell you a little bit about Joseph.
 
-**`00:00.160:`** Very welcome to another episode of Final Cut Grill.
+**[`00:13.980`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=13.98)** So, um, I met Joseph uh, many years ago when he still worked at Apple. And Joseph was one of, um, if not the, uh, head demo guy at Apple back in the early 2000s. And, um, I 1st met Joseph, when he was demoing Final Cut Studio 2, I believe, maybe even earlier than that, and we were shooting a seminar, they used to be called Apple seminars.
 
-**`00:00.160:`** faithful contributors to what we're doing here.
+**[`00:45.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=45.24)** They were at seminars.apple.com, long gone. And I was directing this thing and it was Joseph on stage with a couple of cameras and a, you know, screen back in those days it was a scan converter to record the screen. And, um, he was showing all these great features in Final Cut.
 
-**`00:00.160:`** There's various endings and closes and stings if you incorporate the what are called the shorts.
+**[`01:02.340`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=62.34)** Now, remember, I'm an editor. And I'm shooting this guy who's showing features and functionality in the tool that I used. And I got to tell you, I figured Joseph was an editor, just like me, he was he was well spoken. Well, he knew a lot of great things.
 
-**`00:00.160:`** So basically the long and the short of it is that Apple decided to cancel Aperture as a project on its own and put all energy into the development of something called Photos.
+**[`01:21.660`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=81.66)** I was learning tons of stuff from him. And it wasn't until years, a couple years later, when he 1st demoed aperture, when he 1st demoed aperture, when I said, wow, so they get you working on this photo thing, he goes, oh, no, I'm really a photographer.
 
-**`00:00.160:`** the photo editor on the Mac desktop and and iOS, so basically for OS 10 and for iOS.
+**[`01:39.600`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=99.60)** I'm like, I thought you were an editor. He goes, oh, no, I just I'm just the demo guy. And I'm like, good grief, man, you totally had me fooled. But anyway, I for years have teased Joseph about being, I call him the 2nd best demo artist I've ever met.
 
-**`00:00.160:`** That's all Apple cared about.
+**[`01:53.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=113.76)** Um, and that's another story. tell someday about David Barnes from IBM. But anyway, I tease Joseph all the time. So, um, back a couple of weeks ago, when Final Cut 10.1.2 came out, the very same day, Apple announced the death or the suspension of development of aperture.
 
-**`00:00.160:`** But no, the downside of it for the Apture community is that, number one, we've been waiting for a really long time for the next generation of Apure, whatever that's going to be, just a version four, version X version, whatever it's going to be.
+**[`02:14.460`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=134.46)** Now, Joseph runs a website called aperture expert, if you don't know. And I thought, wow, that's a really interesting parallel. The the evolution, if you will. Some people would still call it a devolution or devolution or whatever, you know, a downgrading, a Final Cut, 7 to final cut, 10, we all know it's not.
 
-**`00:00.160:`** We've been waiting for literally years for that.
+**[`02:36.420`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=156.42)** It's not a downgrade. And there's this parallel between aperture, the quote unquote pro app being supplanted by photos, which is, you know, presumably iPhoto, pro, or iPhoto on steroids or, you know, whatever. And so, you know, look at the 1st days of Final Cut when everybody was calling it iMovie Pro.
 
-**`00:00.160:`** But I think ScreenFlow was the first application that really took advantage of A V Foundation as opposed to the QuickTime structure in the OS.
+**[`02:59.340`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=179.34)** And I'm like, okay, this is a conversation that has to be had. Now, in addition to all of that. I just, I dig, Joseph, and he's a smart guy, and, you know, I really like talking with smart people. So I've been trying to find an excuse to get them on one of the shows for a long time, and this turned out to be a perfect excuse to chat with Joseph about aperture.
 
-**`00:00.160:`** It's the only reason to do all this, to give those third parties that kind of first-class citizen access to the core of the photo, which should be very, very interesting.
+**[`03:19.200`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=199.20)** So we're going to get to that. I want to thank the people at Premium Beats, Premium Beat for supporting this show and being a faithful contributors to what we're doing here. And I ask, uh, sincerely, from my heart, go check out premiumbeat.com, I use their website all the time, so much of the music that I cut to these days, it's from Premium Beat, and it's just, it's great.
 
-**`00:00.160:`** filters, multiple adjustments, really multiple apps on top of it that you can go through and turn on and off as you please, just as if they were built into the photos itself.
+**[`03:43.020`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=223.02)** It's, um, like I've said many times, it's easy to cut to. They give you all of the parts, they make it easier to extend and shorten the music to the appropriate length you need. There's various endings and closes and stings. If you incorporate the what are called the shorts.
 
-**`00:00.160:`** Plugins is still what they're being called, but I think that they will evolve beyond plugins.
+**[`03:59.700`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=239.70)** So, um, and, you know, frankly, it's it's very competitively priced. I think it's great. So go check out Premium B. Take a listen to some of their music and tell me if I'm wrong. So without any further ado, let's go to our interview now with Joseph Linaschke, the aperture expert.
 
-**`00:00.160:`** That's what I get out of it.
+**[`04:21.780`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=261.78)** Testing, testing, one, two, three, testing, testing, testing, one, two, three, testing, testing, cranking it up. Okay, now back it down 10%. Okay, there we go. How's that? A little more. Little more down. A little more down, a little more down. There we go.
 
-**`00:00.160:`** Yeah, yeah, it absolutely is.
+**[`04:35.700`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=275.70)** A little more down. Bingo. There we go. Cool. Yeah, the meters on my... Oh, actually works too. Yeah. You might want to bring it down just a little bit. You just you just peaked when you got excited. Me get excited? Whatever. What you mean?
 
-**`00:00.160:`** I like what it's done, or I don't like what it's done, but I think it needs to do this a little bit differently, and grab that one of five sliders that are combined in that one and make your change.
+**[`04:51.840`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=291.84)** Yeah. All right. What are you running through? Uh, duet. new to apogee duet. It's, I mean, not new new, but it's, I've had it for a couple months, but I'm still getting used to it. And it seems to store settings based off of apps.
 
-**`00:00.160:`** There's only one screenshot that even shows the audiometers open.
+**[`05:04.020`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=304.02)** It's very confusing because I'll have things set up and then fire up and everything changes, so I haven't quite figured this out yet. Yeah. So anyway, welcome to my little show. Excellent. Turn you up a little on my end. Yes, your little show.
 
-**`00:00.160:`** I need to feel good about myself, so I need a lot of knobs in front of me.
+**[`05:17.640`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=317.64)** Glad to finally be a part of it. I know. You know, we've always, I've known you for a long time, always enjoyed these great conversations and just the paths, you know, it's like, God, I mean, I can, I was thinking about this this morning.
 
-**`00:00.160:`** Oh, no, there are all the changes there.
+**[`05:31.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=331.92)** Um, do you remember the time we we got together like in San Jose and we had lunch and we were talking about what you were thinking of doing next and it's like those kind of conversations are like so um, invigorating and it's, and it kind of, it made me sort of want to do the podcast in and of itself.
 
-**`00:00.160:`** And now, for those who actually care, you can look at the sliders and say, oh, I see.
+**[`05:49.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=349.50)** You know, it's just I really enjoy sitting down with really smart people and getting their take on things. So welcome. Why thank you very much. So, Joseph, before we get going here, I just want to say a little bit about your site, aperture expert, so most of the people listening to the show are purely video editors, and most of them are using Final Cut 10, but a lot of people listen who are, you know, on the fence or they just want to look at me and laugh, you know, privately.
 
-**`00:00.160:`** And you see that beautiful high contrast saturated image for maybe half a second, and then it pops and it changes, and suddenly it's flat.
+**[`06:17.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=377.94)** And, uh, you know, I've used aperture. I probably know like 3% of what aperture can do. But what I find it useful for from a video standpoint is I go to these events a lot of times where I'll be given, you know, 1000s of photos and I'll want to pick my best 20 photos and then make a little slideshow out of it and make that one element in my larger project.
 
-**`00:00.160:`** but it is for the most part going to be what you get out of it.
+**[`06:41.640`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=401.64)** So I remember the 1st time I saw a U demo aperture and how quickly you could sort and star and like, okay, that's really cool. So that's basically what I use it for. Plus, you have non-destructive editing. Very cool. And then what I do is I kick out these little, you know, movies, these little slideshow movies and I drop them into my slideshow.
 
-**`00:00.160:`** and that's how they're shooting.
+**[`07:03.000`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=423.00)** So it sounds like a really great app. What happened? What's happening?
 
-**`00:00.160:`** Uh, you know, you paranoid people who are like, you know, they hate me.
+**[`07:08.820`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=428.82)** What, something's happened? That I missed something? Yeah, a couple weeks ago. Yeah, just over a week now, actually, a week ago yesterday. Right. So basically the long and the short of it is that Apple decided to cancel aperture as a project on its own and put all energy into the development of something called photos and photos is the next generation of the photo editor on the Mac desktop and iOS.
 
-**`00:00.160:`** I posted mine and immediately started getting comments saying, Oh, thank you for the thoughtful analysis.
+**[`07:35.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=455.58)** So basically for OS 10 and for iOS. And the great part about it is that everything old is discarded. We are starting anew. So all the 10 plus year old code that is an aperture all goes away and everything is the latest and greatest, taking advantage of the latest and greatest technologies.
 
-**`00:00.160:`** And that's fine.
+**[`07:52.980`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=472.98)** The downside of the whole process, and this is why it's been such a big deal, is... branding of your website.
 
-**`00:00.160:`** because they got plenty of other products to fatten the bottom line.
+**[`08:00.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=480.06)** That's all Apple cared about. I'm telling you, that was the only thing that mattered to them. Let's put Lenaski out of business.
 
-**`00:00.160:`** And the industry generally follows years later when they realize, well, they just say, okay, Apple took the brunt of this.
+**[`08:07.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=487.44)** No, no, Apple's actually been great through this, but no, the downside of it for the apture community is that, number one, we've been waiting for a really long time for the next generation of apture, whatever that's going to be, just, you know, a version 4 version X version, whatever it's going to be, we've been waiting for literally years for that.
 
-**`00:00.160:`** the way it is because they're trying to hold on to this legacy code.
+**[`08:25.560`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=505.56)** And to find out now that not only are we not going to get it, we what we are going to get will be called photos and it's not going to come until next year. And on top of that, it's not going to be everything that aperture was to begin with.
 
-**`00:00.160:`** If you need a DVD, just let me know.
+**[`08:37.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=517.92)** The long tale of this is that it will eventually do, well, at least, you know, it's the hope. Obviously, there's no, you know, no promises and nothing's guaranteed in life, but the hope and expectation is that photos will eventually do everything that aperture does today, but it's going to take time.
 
-**`00:00.160:`** PhotoStream or whatever it it is called.
+**[`08:52.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=532.68)** So it is very much like the Final Cut Pro 7, the Final Cut Pro 10 transition where the new version had great technology, based off of, you know, modern code based, a beautiful piece of work, but it just wasn't ready for prime time, at least as far as pros were concerned when it 1st came out of the gate.
 
-**`00:00.160:`** Pictures of the summer holiday with grandma and grandpa, that type of thing.
+**[`09:09.420`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=549.42)** And that's basically what we're looking at. It's a repeat of that. Yeah, so remember the 1st time we sat down and started playing with screen flow as a video editor? And like how, like, wow, this is awesome. And I think I think what we saw on the video side, not on the photo side, but as far as I know, screen flow was the 1st even remotely video editing application.
 
-**`00:00.160:`** There's outside of it.
+**[`09:31.380`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=571.38)** I mean, obviously it's a screen capture utility with a little editor built into it. But I think screen flow was the 1st application that really took advantage of AV Foundation, as opposed to the quick time structure in the OS. Okay. And I think that that's what gave screen flow, it's real-time capabilities, because, I mean, I remember just going, wow, this is amazing, because I was trying to do similar things in Quick Time 7, or now Quick Time 7, but Final Cut 7.
 
-**`00:00.160:`** And that's fine.
+**[`09:59.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=599.58)** I was like, ah, this just doesn't work, but why is this app so much better? And at that time, you know, we were seeing that this was the very first, you know, ground floor beginning of taking advantage of this whole new architecture and way of looking at video files.
 
-**`00:00.160:`** Pooh all of these features.
+**[`10:15.720`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=615.72)** So do you see similar, is there a similar thing in that in the aperture world or in the stills world, I should say? Well, there is for 3rd parties for sure. And that's a big part of what photos is and the promise of what photos could be.
 
-**`00:00.160:`** I've got full range of gamut, I can see my highlights and shadows.
+**[`10:30.660`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=630.66)** And when I say promise, I don't mean the Apple promise, but just the idea of what it could be. So there's a couple important things to point out a lot of what I talk about is speculation, but it's, it is what I'd call obvious speculation.
 
-**`00:00.160:`** The King demo guy.
+**[`10:43.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=643.08)** This is a clear path. Apple hasn't necessarily announced all of these paths, but it's pretty obvious where things are going. And if you look at iOS 8 and what was announced at WWDC, they announced this thing called PhotoKit, and PhotoKit is essentially the framework, like what you were talking about for video.
 
-**`00:00.160:`** When you came out demoing Aperture, I'm like, huh?
+**[`11:00.780`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=660.78)** It's a framework for the world of photos, and 3rd party apps will for the 1st time be able to access the photo library and all of the photo processing engine at a level as deep and as close to it, as close to the metal, I think is a term they used as Apple's own software can.
 
-**`00:00.160:`** A little bit farther than what the easy sliders did.
+**[`11:17.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=677.94)** So in the past, historically, we don't, well, I guess currently, as it is with iOS 7, any 3rd party app, you know, snap seed or even iPhoto, which is made by Apple, for the most part, sits on top of a OS layer, and it has to kind of ask permission to get to a photo, it can copy that photo out, do its work, and then put a finished copy of it back in again.
 
-**`00:00.160:`** But if you don't want to, don't have the time to, don't care to, don't have the chops to, whatever, if you're not going to go into the deep sliders, that's what these simple sliders, these power sliders, as you call them, will do.
+**[`11:38.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=698.76)** Whereas in the future, with iOS 8 and PhotoKit, apps will be able to be written such that they can, they have access to the photo library just as any Apple app would just as the native photos app would, which should mean that you can have things like non-destructive edits and all the instructions to create those edits saved at the base level.
 
-**`00:00.160:`** And I'm like, really?
+**[`11:59.280`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=719.28)** So you, in theory, should be able to have a photo that has multiple filters, multiple adjustments, really multiple apps on top of it, that you can go through internal on and off as you please, just as if they were built into the photos itself.
 
-**`00:00.160:`** But if you read the tea leaves, so to speak, much like we've done with Alex Golner talking about Final Cut X's evolution, but that obvious speculation where it's you know, it's pretty obvious where things are going.
+**[`12:11.520`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=731.52)** So that's what we're looking at with PhotoKit for iOS for iOS. What's the speculation, and again, is the obvious transition, is that is what we'll see with OS 10 as well. And that's what Yosemite or in whatever is next. Right. So other companies will be able to build an app for OS 10 that gives them basically system level access to the photos.
 
-**`00:00.160:`** That Aperture is one of the first Apple products that really sort of adopted this library model.
+**[`12:35.220`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=755.22)** That's the hope, the speculation. And frankly, it's the only it's the only reason to do all this to to give those 3rd parties that kind of 1st class citizen access to to the core of the photo, which should be very, very interesting.
 
-**`00:00.160:`** So, anyway, that's another episode of The Grill.
+**[`12:47.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=767.94)** Yeah, I like that. But it's going to take time to get there. Yeah, obviously. So I love what you're calling it obvious speculation. And I think that in hindsight when we look back at what happened in 2011 with Final Cut 10, we're kind of seeing the same thing.
 
-**`00:00.240:`** You know, whatever.
+**[`13:02.400`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=782.40)** But at the time, it was, you know, it was gut retching, you know, I mean, I remember talking to you, uh, um, it was much earlier. And, you know, we were talking about friends that you knew at Apple that were leaving or being let go or whatever.
 
-**`00:00.240:`** When I said, Wow, so they got you working on this photo thing.
+**[`13:19.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=799.68)** And you were like, yeah, you know, this doesn't bode well for Final Cut for Final Cut. And at the time that was still Final Cut seven. And, um, But in hindsight, we were realizing now, okay, so this was a literally a ground up.
 
-**`00:00.240:`** And I'm like, good grief, man, you h totally had me fooled.
+**[`13:33.480`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=813.48)** I think a lot of times companies, I don't want to point any fingers up, claim that, oh, it's all rewritten from the ground up and you look at it and you go, you know what? That's not true. Because, like, for example, there's bugs that were in Final Cut 7 that had still been there that had been there since Final Cut one.
 
-**`00:00.240:`** Now, in addition to all of that, I just dig Joseph, and he's a smart guy.
+**[`13:51.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=831.06)** I mean, I could walk you through it and show it to you. And yet, you know, if you remember back in like final cut, 5 or 6 or something or maybe four, five, whatever. Oh, it's been rewritten from the ground up. No, it hasn't.
 
-**`00:00.240:`** And this turned out to be a perfect excuse to chat with Joseph about Aperture.
+**[`14:04.800`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=844.80)** That's just malarkey. It's market hype. But, um, so anyway, uh, so PhotoKit is, is the, the future, and, and I'm sorry, I'm confused. Did you say, you think PhotoKit is going to be a part of Yosemite or whatever is following Yosemite? Um, that I'm assuming it is part of Yosemite.
 
-**`00:00.240:`** And it's just it's great.
+**[`14:27.960`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=867.96)** It's just not really there yet, not out there yet. It's the speculation, the assumption is that photos.app for OS 10 is written as part of that. And, and that people will be able, 3rd parties will be able to write apps that plug into photo plug into photos.app in this kind of photo kit way in this all the way to the metal way.
 
-**`00:00.240:`** So go check out Premium Beat, take a listen to some of their music and tell me if I'm wrong.
+**[`14:49.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=889.08)** And we know that photos.app will accept third-party plug-ins is still what they're being called, but I think that they will evolve beyond plug-ins. They'll probably still be called that just because it's easier to understand what they are, but it's more like a piece of, it's an app that sits on top of it or sits with us.
 
-**`00:00.240:`** Okay, there we go.
+**[`15:06.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=906.06)** It's next to it, not on top and not plugging into it. It actually just becomes a part of it in a sense. I'm hoping it'll be, and, you know, again, this is really, really out there speculation, but I'm hoping that we'll see it almost as like, uh, currently you would have adjustments.
 
-**`00:00.240:`** And it kind of it made me sort of want to do the podcast in and of itself.
+**[`15:19.200`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=919.20)** You know, you've got your curves levels and so on, all these different adjustments. I'm hoping that any other quote unquote plug-in will just sit as another adjustment there. So you'll have your Nick editing tools. It's just there as another plug-in. There is another adjustment brick.
 
-**`00:00.240:`** Why, thank you very much.
+**[`15:31.800`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=931.80)** That's the hope. That's that's really speculation of them. really out there speculation, but that is the hope of where that's going to go. So for quite some time. And by some time, I mean, you know, like since the beginning of OS 10.
 
-**`00:00.240:`** Most of the people listening to the show are purely video editors, and most of them are using Final Cut 10, but a lot of people listen who are on the fence or they just want to look at me and laugh, you know, privately.
+**[`15:43.260`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=943.26)** We've been seeing Apple periodically add more and more, I will call it. I don't know what to call it. Well, I think they started with like core audio, core video. And so and these, it was my understanding, these are system level, um, functionality that various apps could could plug into, if you will.
 
-**`00:00.240:`** The latest and greatest, taking advantage of the latest and greatest technologies.
+**[`16:11.340`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=971.34)** So for example, you know, we all know Photoshop, but we also have, and now I'm totally drawn a blank, um,
 
-**`00:00.240:`** And on top of that, it's not going to be everything that Aperture was to begin with.
+**[`16:22.260`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=982.26)** Pixelator? Yeah, pixel mater. Yes, yes, yes, yes. So Pixelmater is Photoshop, but using core image as the base as the tool to it. Like, so for example, and I always tell people this, especially younger people, when you go back to like, you know, 199, 1990 and sort of the beginning of Photoshop, and you realize that like even the code to make a Gaussian blur work, that was like proprietary, that was special.
 
-**`00:00.240:`** Well, at least the hope, obviously, there's no promises and nothing's guaranteed in life.
+**[`16:54.180`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1014.18)** That was like a crazy technology. And that's why I Photoshop. That's probably the reason why Photoshop was so expensive because it had this really amazing code in it. Well, somebody like pixel maker. Uh, excuse me, pixel mater. All they got to do is go, yep, turn the blur on and give me a knob and go.
 
-**`00:00.240:`** Yeah, so remember the first time we sat down and started playing with Screenflow as a video editor?
+**[`17:10.620`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1030.62)** So how is PhotoKit, to your knowledge, different than the core image functionality that like Pixel Mater's using? I'm not an engineer. So that's that's getting beyond my understanding of how things work and the differences. I really don't grasp the difference of that.
 
-**`00:00.240:`** the very first ground floor beginning of taking advantage of this whole new architecture and way of looking at video files.
+**[`17:28.140`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1048.14)** I just know that my understanding is it's closer to it. You have more access to deeper level access. And from watching one of the WWDC sessions, most, you know, 90% of which is just Greek to me, but watching that session, they talk about how 3rd parties will be able to write into the, uh, the raw decoder, and actually do things before the raw decoder hits.
 
-**`00:00.240:`** So that's what we're looking at with PhotoKit for iOS 10 for iOS.
+**[`17:51.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1071.24)** So to be able to kind of insert themselves before the raw decoder into the raw decode process. And that's historically not impossible, right? The OS 10 handles the raw decode. is part of the operating system. And once you've got this raw decode happening, now you can apply adjustments on top of that.
 
-**`00:00.240:`** It was, you know, it was gut-wrenching, you know.
+**[`18:06.780`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1086.78)** Apparently, you have access to that at a deeper level. Again, it's as deep as it can get. It's the same level that Apple, its own software has access to. So I wish I was more engineering, savvy on this so that I could explain it better.
 
-**`00:00.240:`** And yet, you know, if you remember back in like Final Cut five or six or something, or maybe four or five, whatever, oh, it's been rewritten from the ground up.
+**[`18:22.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1102.92)** I'm just trying to, I'm explaining it as I understand it as a lay person to the world of engineering from the user perspective, but that's what I, that's what I get out of it. I could be somewhat incorrect in here, but that is my understanding of it.
 
-**`00:00.240:`** kind of photo kit way in this all the way to the metal way.
+**[`18:35.040`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1115.04)** Well, let's look at the parallels then because it is, it is very similar. It feels at least very similar to the difference between Final Cut 7, Final Cut 10, aperture, and possibly photos. So, um, do you see photos being a melding of aperture and iFoto, if you will?
 
-**`00:00.240:`** Sits on top of it or sits with it, sits next to it, not on top of it, not plugging into it, but actually just becomes a part of it in a sense.
+**[`18:52.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1132.50)** Is iPhoto going to go away as well? Yeah, yeah. It absolutely is. Yes, that is essentially what it is. You've got a single tool that is designed to appeal to all levels. And that, that in itself is a scary thing for a lot of people.
 
-**`00:00.240:`** That's the hope.
+**[`19:06.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1146.12)** It can't possibly be as powerful as aperture if it's as easy to use as iPhone. Are you sure? Well, it's a very valid concern. I mean, absolutely it's a valid concern. Why would a consumer, your average. Why would grandma want to have 3 different sliders to adjust shadow and highlight detail or 5 different sliders?
 
-**`00:00.240:`** We'll see it almost as like currently you would have adjustments, you know, you've got your curves, levels, and so on, all these different adjustments.
+**[`19:27.660`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1167.66)** You know, they just need one slider to recover highlights and shadows. Why do they need five? And so you can't have 5 where there should be one. You can have one where there should be five. It doesn't work. But what we saw in WWDC and the demos was exactly that, giving both.
 
-**`00:00.240:`** any other quote unquote plug-in will just sit as another adjustment there.
+**[`19:43.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1183.92)** And it was a very, very interesting implementation of it. So there was, in the WWDC live demo of Photos app. They showed a single slider that I believe was called lightness. And you drag that slider in the left and right, make it lighter or darker. And the image gets brighter or darker.
 
-**`00:00.240:`** to your knowledge, different than the core image functionality that like Pixelmaters using?
+**[`19:59.460`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1199.46)** Okay, well, that's nice and it looks good, but that is clearly not enough for the professional. But if you toggle that open, you can watch, as you drag that lightness letter, you watch 5 other sliders that are moving and not all moving the same same amount, not even moving the same direction, but moving in a quote unquote, intelligent way to make the image, quote unquote, better, right?
 
-**`00:00.240:`** Things before the raw decoder hits.
+**[`20:20.160`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1220.16)** So you've got the single slider that moves all 5 sliders that you don't even have to look at. You don't toggle open that disclosure triangle and you never see it. You just drag the slide and your picture gets better, brighter or darker.
 
-**`00:00.240:`** its own software has access to.
+**[`20:30.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1230.12)** But you open it up and you can see exactly what's happening and if you want that level of control, it's right there for the taking. Just grab the slider and move it. that does really give you the best of both. A lot of pros, or I'm actually, I shouldn't even say a lot of pros.
 
-**`00:00.240:`** That in itself is a scary thing for a lot of people.
+**[`20:43.560`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1243.56)** I should say a lot of advanced amateurs or enthusiasts who want to believe that they need every last little ounce of control, complain that, well, this is stupid. If I have, if someone has access to the same things on a single slider, it can't possibly be as good and that means that everybody has access to the same tools I do, and so anybody can create an image like I can, you know, woe is me, um, that sucks.
 
-**`00:00.240:`** Three different sliders to adjust shadow and highlight detail or five different sliders.
+**[`21:05.280`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1265.28)** And that's a really short-sighted view of it because your, the ability to have a single slider that controls it doesn't mean that they can do all the same things you can. You can look at that image and analyze it from yourself and say, you know what?
 
-**`00:00.240:`** A single slider that I believe was called Lightness.
+**[`21:16.980`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1276.98)** I like what it's done or I don't like what it's done, but I think it needs to do this a little bit differently and grab that one of 5 sliders that are combined in that one and make your change. Right. And then there's this ridiculous idea that somehow it's not professional if you don't have to tweak 20 things that wants to get the image.
 
-**`00:00.240:`** but moving in a quote unquote intelligent way to make the image quote unquote better.
+**[`21:31.800`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1291.80)** And my argument to that is clearly you are not a working professional, if you feel that way. Because as a working professional, time is money. And if I can move one slider and get the image that I want in 5 seconds as opposed to 5 minutes, I'm happy. I don't care if every other person in the world can drag the same slider and get the same effect.
 
-**`00:00.240:`** But you open it up and you can see exactly what's happening.
+**[`21:53.820`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1313.82)** They're not working with my photo. It's my photo. I need to create that image to make it look the best it possibly can. And if I can do that in 5 seconds instead of 5 minutes. Count me in. Yeah, there's clearly a thing. And this is, again, interesting, the parallel.
 
-**`00:00.240:`** Amateurs or enthusiasts who want to believe that they need every last little ounce of control complain that
+**[`22:07.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1327.08)** There's a, there's a thing that I like to call pro snobbery where, you know, you just want to look down on people like, oh, that couldn't possibly be any good. And, and, you know, it, what's interesting is if you go to Final, the Final Cut 10 website on, um, the Apple.com, so Apple.com slash Final hyphencut hyphen Pro, and they don't even call it Final Cut 10.
 
-**`00:00.240:`** Well, this is stupid.
+**[`22:29.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1349.76)** And you look at every single screenshot. Every single screenshot. There is not a single screenshot that shows an inspector open. There's not a single screenshot that shows the effects tab open. There's not a single screenshot that shows the timeline inspector, which is one of the coolest tools in Final Catan open.
 
-**`00:00.240:`** And that's a really short-sighted view of it because your the ability to have a single slider that controls it doesn't mean that they can do all the same things you can.
+**[`22:50.220`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1370.22)** There's only one screenshot that even shows the audio meters open. And so there's this, the marketing of simplicity with power under the hood is what Final Cut 10 has been doing. Now, a lot of people don't bother looking under the hood because they don't want to be bothered or they've bought into the, you know, it's iMovie Pro.
 
-**`00:00.240:`** There is not a single screenshot that shows an inspector open.
+**[`23:15.300`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1395.30)** I mean, even with, as a matter of fact, even when you go, uh, what did I just click on top features? So you click on top features and you go, okay, and you scroll down, there's still not a single screenshot of any of those things I just rattled off.
 
-**`00:00.240:`** Ridiculous idea that somehow it's not professional if you don't have to tweak twenty things at once to get the image.
+**[`23:32.100`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1412.10)** There, it's extreme close-ups at the timeline and connecting clips and stuff, but none of those, you know, power windows, if you will, that give you that that, um, pro-level feature. So I think a lot of people look at that and they're just like, nah, you know, I need to, I need to feel good about myself so I need a lot of knobs in front of me.
 
-**`00:00.240:`** They're not working with my photo.
+**[`23:52.740`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1432.74)** And frankly, I think that, um, is do we have a name for those? Um, I'm going to call them power sliders until you give me a better, uh, better time? idea? I'm not sure I like that power slider. Yeah, it's not bad, right?
 
-**`00:00.240:`** And they don't even call it Final Cut 10.
+**[`24:07.980`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1447.98)** I think it's brilliant. When I saw that demo and when he twirled it down and then still pulled it and watched those, I'm like, I'm totally sold. I get that and I agree with what you're saying. You know, if you're a working professional at the time is money.
 
-**`00:00.240:`** And you scroll down, there's still not a single screenshot of any of those things I just rattled off.
+**[`24:23.100`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1463.10)** That massive. absolutely. Well, so even an aperture when, yeah, version 3.2 or 33 or something, one of the new features that was added in was a little magic wand. It's a little automatic button. You push that and it would do, oh boy, let's see.
 
-**`00:00.240:`** I'm going to call them power sliders until you give me a better term.
+**[`24:39.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1479.12)** auto exposure, auto-white balance, auto-levels, and auto highlights, and shadows, and maybe something else all at once. And it wasn't a cookie cutter, exposure change or anything. Of course, it was analyzing the image and making adjustments for you. And a lot of people complained, oh, that's just the dumbing down of aperture, this is stupid, that's the kind of thing iFhoto users need.
 
-**`00:00.240:`** Exposure change or anything.
+**[`24:59.160`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1499.16)** Why do we want that? Why do pros need that? And again, same argument. How ridiculous are you? If you can click one button and get an image 100% the way you want, or even 90% of the way that you want, and then you take another minute making little tweaks to get it to what is in your mind perfect, why would you complain about that?
 
-**`00:00.240:`** And again, the same argument.
+**[`25:15.720`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1515.72)** It just doesn't make sense. I want to do it quickly. I want to get on. I want to get back to shooting. You know, photography is about shooting. And obviously there's a huge part of shooting, a huge part of photography is the post-processing part, but I don't want to spend any more time doing that than I have to.
 
-**`00:00.240:`** Sells to Hollywood for you and you start collecting royalties and yeah.
+**[`25:30.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1530.24)** I'd frankly rather be taking pictures and sitting here at the computer tweaking all the knobs and buttons trying to get my vision, trying to get what I had in my head onto the screen. Right. Um, Question about that magic one thing. And because there's a similar button in Final Cut 10, but this is the critical element.
 
-**`00:00.240:`** 30 different options.
+**[`25:49.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1549.44)** When you click that, does it show you the changes that it's made in the normal inspector, or is it like a little bit of magic that just changes everything without the ability to readjust it? Oh no, there are all the changes are there.
 
-**`00:00.240:`** And at that point, the image that you get is going to be fairly close to the raw file.
+**[`26:04.320`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1564.32)** So you see all the sliders pop into that new position. That's so much better. Because like in Final Cut 10, there's a thing called like, I don't know, make magic or whatever. I don't know. There's a name for it. It edits it and sells to Hollywood for you and you start collecting royalties.
 
-**`00:00.240:`** But they've been reasonably civil on this one.
+**[`26:15.840`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1575.84)** Is that how it works? Yeah, the icon is just a dollar sign. Click this and start receiving money. No, um, but it, uh, it's, I should probably look it up. anyway, everybody knows what it is. It's a it's a button. And when you do it, you can turn it on or off.
 
-**`00:00.240:`** Wait, or you don't want to wait, or you don't want to take the risk, or you whatever, you just want to move on.
+**[`26:33.180`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1593.18)** But there's no visual representation of what changes it has actually made. Because sometimes you might want to go in and go, okay, yeah, I see why you've done that much change, but I want to actually back it off just a little. And if it would do, you know, a color correction panel and show you all the things it did, or I push the blue, I pulled the green, I blah, blah, whatever.
 
-**`00:00.240:`** Photos is as robust as Aperture was.
+**[`26:55.800`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1615.80)** Then I could go in and back it off a little, but it doesn't. It's all or nothing. And I personally would love it if it works like aperture did. Yeah, it's it's a great way to work and I have pointed out to many people that it's a great way to learn.
 
-**`00:00.240:`** But there's still plenty of people going on there saying that I'm an idiot and I've just drank the Kool-Aid and there's no way that anything I'm saying is true and so on and so on.
+**[`27:08.880`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1628.88)** Because if you don't know, you're looking at a raw image and keep in mind when you shoot raw stills. And it's the same with video. I know if you shoot raw video. a very flat image. What you get is, is generally doesn't look very good because it's designed to be manipulated.
 
-**`00:00.240:`** spouting about it on my site because there's plenty of supporters there who keep telling them to shut up, um, which is always interesting to watch.
+**[`27:22.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1642.92)** It needs to be pushed and pulled. And one of the very common questions that we would get on apertureexpert.com when people knew, especially new users to aperture, or just people who are new to DSLRs or nice cameras that shoot raw, they look at the image on the back of their camera, and they see a saturated, high contrast, beautiful image, and they import it into aperture, and you see that beautiful, high contrast, saturated image for maybe half a 2nd, and then it pops, and it changes, and some minutes flat. And people go, well, what just happened to my photo?
 
-**`00:00.240:`** Now, at least, after some of the hubbub has died down, the mass majority of the opinions are positive, and the feedback is positive, and people are really supporting what Apple's doing.
+**[`27:51.900`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1671.90)** How do I get that back? How do I keep that? And the difference, of course, is that what you're looking at on the back of the camera is the embedded JPEG, the JPEG that's inside of that raw file, which is processed based off of whatever settings you have in your camera, how much contrast, how much saturation and so on.
 
-**`00:00.240:`** and a few other lesser known people were really saying, Oh, no, yeah, this is good.
+**[`28:06.300`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1686.30)** And that embedded JPEG shows up in aperture for about half a second, then it disappears when it's replaced by the actual raw render. And a lot of people get, 1st of all, that startles them. They don't know what to do next. And if you don't know what to do next, you don't know what sliders to adjust.
 
-**`00:00.240:`** So obviously they're on the inside, and I have no problem with that.
+**[`28:19.560`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1699.56)** You're just looking at a muddy image going, but I know this was a great photo. What happened to it, I don't know what sliders to push. I'm looking at 30 different options. I have no idea what to do. Well, now that Magic Wand icon, That little auto adjust button.
 
-**`00:00.240:`** Sure.
+**[`28:33.180`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1713.18)** You click that once, 20 sliders move, and your image looks great again. And now for those who actually care, you can look at the sliders and say, oh, I see. Okay, look what it did with the levels. Okay, now I can understand it.
 
-**`00:00.240:`** Solves problems for editors that most editors don't even know they have yet.
+**[`28:42.960`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1722.96)** Okay, brought the saturation up. It did the it changed the black point. Now I get it. And it's a great learning tool. Does the does the magic wand adjust everything based on what the JPEG actually did look like? No, not at all.
 
-**`00:00.240:`** You know, building that wall.
+**[`28:56.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1736.76)** It's taking a new assessment of it. Right. Yeah, because that JPEG is, you know, if you're setting up the settings on your camera, you can say, I want it to be totally neutral, right? You can have totally neutral all your sliders, your color, your warmth, your sharpness, your contrast, and so on, all set at the 0 point.
 
-**`00:00.240:`** Apple threw that away.
+**[`29:13.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1753.68)** And at that point, the image that you get is going to be fairly close to the raw file. It still is generally going to have a little bit of a, a little bit higher contrast, maybe a little gamma shift to it, but it is for the most part going to be what you get out of it.
 
-**`00:00.240:`** now we're willing to do the same thing ourselves.
+**[`29:25.020`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1765.02)** But most people don't have their camera set that way. Your average enthusiast gets the camera and it's probably by default set to something like vivid mode. And that's how they're shooting. And if they find these controls, they go, oh, vivid, oh, landscape, oh, portrait, and they switch through those and they shoot them that way. And all those changes are made in camera and embedded to the JPEG.
 
-**`00:00.240:`** You know, they were very proud of the fact that in less than three years they had sold a hundred, no, excuse me, one million copies of Final Fatin.
+**[`29:44.820`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1784.82)** But then if that JPG is lost, then, you know, they're confused. Right. Yeah, I've always wished that the control on the final cut would be a bit different. So how is the aperture community that you're in contact with how are they taking this?
 
-**`00:00.240:`** And you know, that they did that with Final Cut 1, 2, 3.
+**[`30:01.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1801.50)** Do they see this as being stabbed in the back? Do they see it as a new future, a new horizon? Is it the natural progression or is it... So there's definitely a mix of both, and you know, every level in between. But fortunately, so when the news broke on Friday a week ago, um, I, well, it just goes to show you know, more techie guy, not not the brilliant marketer, get the clicks guy, I should have put something on the website immediately because I was fortunate, I was one of the 1st people to get a call.
 
-**`00:00.240:`** they could do better if they got rid of that.
+**[`30:30.420`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1830.42)** I know that. And I should have made the announcement immediately. But I didn't. I just tweeted major news, standby for more. And I spent what, I think, 4 hours crafting a very thought out, very cohesive analysis of it. By then the news had broken and, you know, the massive traffic was flying elsewhere.
 
-**`00:00.240:`** Yeah, yeah.
+**[`30:48.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1848.06)** Silly me. Uh, learn better next time I got to break the news and then worry about it analyzing it later. But I took my time to analyze it. And by the time that I posted my article. The web was already full of, uh, you know, screw Apple.
 
-**`00:00.240:`** And Boughepsie might still be using.
+**[`31:01.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1861.92)** They hated us. don't care about photography. They don't care about photographers. They're out to get me. You know, you paranoid people who was like, you know, they hate me. Yes, that's right, Bob, they hate you. That's right, Bob. They will tell you something.
 
-**`00:00.240:`** So that level of it on itself is obviously already out there.
+**[`31:13.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1873.68)** this morning and said, how can we screw Bob? How can we get him done today? So by the time my message hit, there was a lot of negative news out there already. So I posted mine and immediately started getting comments saying, oh, thank you for the thoughtful analysis.
 
-**`00:00.240:`** workflow you're sharing with clients via the Internet, right?
+**[`31:29.820`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1889.82)** You know, I feel better already. I was scared to death. Now it makes sense. But there's still plenty of people going on there saying that I'm an idiot, and I just drank the Kool-Aid, and there's no way that anything I'm saying is true, and so on and so on.
 
-**`00:00.240:`** So that's great.
+**[`31:39.720`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1899.72)** But those arguments are, those people are being less and less, they're either being convinced or they're just learning to stop spouting about it on my site because there's plenty of supporters there who keep telling them to shut up. Um, which is always interesting to watch.
 
-**`00:00.240:`** But to have the ability to create these online galleries that customers can look at, the clients can look at, that I can publish to
+**[`31:53.340`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1913.34)** You know, the comments can be vicious, but um, but they've been reasonably civil on this one. But there's definitely people with very strong opinions either direction. And certainly a fair number of those who just think that it's the end of the world.
 
-**`00:00.240:`** You can say, go on here and tell me what you like and don't like about these pictures and tell me which ones you want to have retouched or which ones you want printed and so on.
+**[`32:06.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1926.12)** And that's all there is to it and anybody thinks otherwise is a fool. And that's fine. You know, that's that's their opinion and a lot of those people are going to shift over to Lightroom, which is just fine as well. That's that's life.
 
-**`00:00.240:`** that's only going to grow.
+**[`32:17.100`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1937.10)** And you know what? For a lot of people, that is going to be the right decision to make because if you need all those tools today and you can't wait or you don't want to wait or you don't want to take the risk or whatever, you just want to move on.
 
-**`00:00.240:`** tool that's built in right now.
+**[`32:29.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1949.58)** You've already been thinking about moving the light room. That's fine. That may be the right thing to do because it is going to take some time before photos is as robust as aperture was. But, you know, that's life. So you can make your choice and go either way.
 
-**`00:00.240:`** So you're in a hotel somewhere, right?
+**[`32:42.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1962.06)** But yeah, we definitely have people on both sides of it. Fortunately, the vast majority, now at least after some of the hubbub has died down, the vast majority of the opinions are +and the feedback is +and people are really supporting what Apple's doing, at least on my site.
 
-**`00:00.240:`** And all of those images are still there and accessible and editable.
+**[`32:56.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1976.58)** I'm sure there's plenty of other objects. Oh, for sure. Yeah, one of the things that's been that's been very interesting to watch in the development of Final Cut 10 is that the, you know, we know, I mean, let's face it, Apple could use, you know, a voice out there.
 
-**`00:00.240:`** canary in a coal mine, if you will, or that barometer, because I've been noticing the way like the cl iCloud works in terms of like
+**[`33:11.700`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=1991.70)** They choose not to speak to the public except for with what they release. And there's there is nobody out there explaining or assuaging people's fears or whatever. Um, and, you know, final cut took a massive hit because of that because for for almost a year, nobody, except for like uh, Mark Spencer and Steve Martin from Ripple training, and a few other, you know, um, lesser known people, were were really saying, oh, no, yeah, this is good.
 
-**`00:00.240:`** syncing all of my podcasts, whether I'm listening to it on my phone or I go to the laptop, I open up the same episode and it syncs up perfectly.
+**[`33:46.200`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2026.20)** There was a few plug-in manufacturers. Um, uh, one in particular is um, Gabe, uh, I believe he prints his name, Shifitz, from Crumplepop, who wrote a really great kind of expose, uh, just probably 3 months after Final Cut was released, saying, we totally get it and we're on board.
 
-**`00:00.240:`** Sure.
+**[`34:06.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2046.06)** And he was like one of the 1st people, you know, other than, I mean, people are always a little suspect of Steve and Mark Spencer, just because, I mean, I will say, don't get me wrong, I dig their training. I dig their their model.
 
-**`00:00.240:`** uh photo editing app on your on your IOS device, that's crazy, considering what we've had.
+**[`34:22.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2062.50)** They do great stuff on MacBook Weekly, um, and I learn stuff from them all the time. But at the same time, on day one of Final Cut 10, they had like a 30 part video training series. Right. Okay. So obviously they're on the inside.
 
-**`00:00.240:`** Metadata files, if you will, or sidecar files, or however that data is stored, that says when you open this file, adjust all of these sliders and dare I say, power sliders.
+**[`34:39.960`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2079.96)** and I have no problem with that. I wish they would, you know, be a little bit more upfront about it, but whatever. we all get that. But when when more people started coming out of the cracks and actually like saying, yeah, I use it and I like it, you know?
 
-**`00:00.240:`** Those kind of problems of bandwidth, of being able to deliver the files back and forth in time, of being able to edit the raw file, being able to look at a screen that is good enough quality to say, yes, the proper colors are there.
+**[`34:56.400`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2096.40)** That's part of the reason why I started this show because I got tired of people like, you know, feeling, you know, uh, NLE shamed because they decided that they wanted to use this, this software. So I think what you're going to see is people who see not over this fence, but over the next fence as well.
 
-**`00:00.240:`** Anyway, I know I gotta let you go pretty quick.
+**[`35:21.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2121.06)** And I've been saying that Final Fit 10 solves problems for editors that most editors don't even know they have yet. Interesting. You know? And so when you think of it in terms of that, when you think of it in terms of what am I not looking at?
 
-**`00:00.240:`** Just slide this up and look at that.
+**[`35:39.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2139.12)** Because if I had the capability to throw the baby out with the bathwater and not take a gigantic financial hit from it because I'm selling a 10000000000 iPhones or whatever, what would I do? What would you do as a software developer, if your bottom line was not dependent on the next release?
 
-**`00:00.240:`** Go back and show look at what was done in here.
+**[`35:59.700`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2159.70)** Right. And that's where it gets really exciting. Because then you realize that there are people there. And, you know, I know you know people at Apple. You used to work there. And when I when I sit down and talk with my friends that are working on Final Cut 10, it's so encouraging because I know how passionate these people are about their about their work.
 
-**`00:00.240:`** And so at the beginning of my twenty minute I they only gave me twenty minutes, my twenty minute prezo, I took the card, I ingested it, I showed a handful of slides, I went into a time line and I cut a promo.
+**[`36:24.180`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2184.18)** And even though we, they, you know, there's never been a conversation, oh, wait, man, wait till you say next time. Yeah, it's gonna be really nice. You know, never. You guys at Apple are awesome at, you know, building that wall, and you were, when you were there, I never got squat out of you.
 
-**`00:00.240:`** Right, absolutely.
+**[`36:41.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2201.76)** I don't know how they train you guys, but it's amazing.
 
-**`00:00.240:`** On stage isn't because you were using Final Cut 10.
+**[`36:48.000`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2208.00)** But that's what I see. I see that Apple is taking this opportunity to say, hmm, let's rethink this from the ground up. And I liked what you wrote in one of your articles about, you know, that in today's day and age, people want to share their stuff immediately.
 
-**`00:00.240:`** talented, qualified, experienced editor who can do this, and you're just showing this is a tool that I can do it with.
+**[`37:05.220`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2225.22)** And the cloud, obviously, is a part of that. absolutely. So how does the cloud work at the pro level? How are you seeing it? I mean, I know you did your sinking with Dropbox and whatnot, but how do you see the cloud working at the pro level?
 
-**`00:00.240:`** And while no decision has been made yet, the most likely evolution of the site is going to be to something called thephotosexpert.
+**[`37:19.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2239.50)** Let me let me come back to that just real briefly. You were talking about the ability and the willingness to throw out the baby with the bathwater. And that's that is typically Apple, right? If you look at things like the floppy disk drive.
 
-**`00:00.240:`** and a pneumatic power hammer is a better hammer.
+**[`37:30.840`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2250.84)** Apple threw that away. Look at DVDs, right? DVD drives. They threw that away. They threw away the ability to have a swapable battery in your laptop because they could do better if they got rid of that. And they could give you things that would be better than a swappable battery.
 
-**`00:00.240:`** And that has to evolve.
+**[`37:44.700`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2264.70)** They'll give you a single battery that lasts for a lot longer because they don't have to make it into this little form factor. Right? There's a lot of things like that that only Apple is willing to do. And the industry generally follows years later when they realize, well, they just say, okay, Apple took the brunt of this.
 
-**`00:00.240:`** and that is a website that I've already registered that currently redirects to Aperture Expert.
+**[`37:58.560`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2278.56)** They took the hit. Thanks, buddy, you took the hit for all of us, and now that people are used to this idea of not having a floppy disk drive, not having a DVD drive. Now we're willing to do the same thing ourselves.
 
-**`00:00.240:`** you know, a Pro DSLR, a smaller little something camera, an iPad, a Mac, you know, and a couple of little film cameras.
+**[`38:08.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2288.58)** And that's something that kind of only Apple could do, and I think they can do it for the exact reason you stated, because they don't have to make all their revenue from that one product. They can afford to make no money on product X for the next year because they got plenty of other products to fatten the bottom line.
 
-**`00:00.240:`** But even that's not necessarily guaranteed.
+**[`38:23.280`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2303.28)** And yet at NAB in the Apple Suite, um, and since publicly, so I can say it, you know, they were very proud of the fact that in less than 3 years, they had sold a 100, uh, no, excuse me, 1000000 copies of Final Cut 10.
 
-**`00:00.240:`** And it's something it's going to take me some time to do, and I'm not creating this in a bubble.
+**[`38:39.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2319.24)** So at 300 bucks a pop, that's 300000000 bucks, nothing to sneeze at. And they were very candid with saying, and we know you guys are putting it on more than one machine. So that's a lot of that's a lot of final cut 10 user.
 
-**`00:00.240:`** My plan is to develop a as cohesive, as well assembled as they can possibly be, strategy for migrating from Aperture to Lightroom for those who decide that that's what they need to do.
+**[`38:51.420`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2331.42)** And, you know, they did that with Final Cut, one, two, three. I don't know when the copy protection got more protected with Final Cut. But somewhere along the way, they go, yep, yep, yep, party's over. Start paying. Yeah. Yeah, yeah. So it's Apple is the kind of company that can do that.
 
-**`00:00.240:`** I am going to continue in my role as the aperture expert and make that transition as painless as it can possibly be.
+**[`39:10.260`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2350.26)** And it's what the industry needs. Sometimes it's just, you have to take the hard knocks, but it will get you where you wish you could be and other software manufacturers that aren't willing to do that. They will try to patch in all these great features.
 
-**`00:00.240:`** Joseph, thanks for your time.
+**[`39:21.960`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2361.96)** It'll be slower, it'll be more cumbersome. The features won't work as well. And that's just the way it is because they're trying to hold onto this legacy code. You end up with, you know, Microsoft Word version 20 with 5000 palettes and dropdowns because they're not willing to throw away the button that one guy in in Poughkeepsie might still be using.
 
-**`00:00.240:`** Now I will say, I had a couple of tweets this afternoon with Philip Hodgetts, and he was saying that, yeah, it's a little bit more than that because according to Philip, a lot of stuff in Final Cut ten sort of drills past
+**[`39:39.900`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2379.90)** You know, it's... And was developed in 1992. Exactly. Exactly. So anyway. So to go back to your question, then. So the iCloud, how is iCloud used for pros? I mean, take the word iCloud out of it, replace it with internet. It's how's the internet used by principles?
 
-**`00:00.240:`** Like Final Cut 7 was.
+**[`39:55.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2395.44)** everything. I mean, absolutely everything. And when it comes to your image, image, workflow, you're sharing with clients via the internet, right? How, I don't know the last time I burned a DVD for a client. Clients take their images. I always offer it.
 
-**`00:00.240:`** You know, Joseph is a wicked, smart guy, and you know, it's interesting.
+**[`40:09.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2409.24)** If you need a DVD, just let me know, I'll burn one for you, no problem. But otherwise, here's your final delivery. Click this link, download them to your hard drive, and it's yours, and we're done. And so that's, that level of it on itself is obviously already out there.
 
-**`00:00.240:`** workflow for people that do want to leave the Apple ecosystem and go to the Adobe Lightroom.
+**[`40:22.260`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2422.26)** People use, I know a lot of photographers use Dropbox for that kind of delivery. So that's great. So iCloud, now you put iCloud back into the equation, and I can still do the same thing. I can, especially now that we know with Yosemite, the iCloud will be more dropbox like in the sense that you can have a file that you can share among computers.
 
-**`00:00.320:`** Anyway, I want to tell you a little bit about Joseph.
+**[`40:39.840`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2439.84)** that way. It's not this closed ecosystem that it is now. So we'll be able to do that. I'll be able to use that for client delivery. Maybe I'll still use Dropbox. Who knows? All right. But that ability is there. But to have the ability to create these online galleries that customers can look at, the clients can look at, that I can publish to photo stream or whatever it is called.
 
-**`00:00.320:`** And Joseph was one of, if not the, head demo guy at Apple back in the early 2000s.
+**[`40:58.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2458.44)** You know, we've got this cool photo stream. Feature now where you can publish a photo stream and people can look at it. People can comment on it. People can like it. There's no reason that couldn't be used as a client feedback method.
 
-**`00:00.320:`** And I got to tell you, I figured Joseph was an editor just like me.
+**[`41:09.960`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2469.96)** You can publish those pictures, send invite the client to that, and they can look at it, and they can comment on the photo. They can comment on the picture, they can like it. You can say, go on here and tell me what you like and don't like about these pictures and tell me which ones you want to have retouched or which ones you want printed and so on.
 
-**`00:00.320:`** The very same day, Apple announced the death or the suspension of development of Aperture.
+**[`41:23.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2483.94)** That can all be done. And so there's, that's only going to grow. So that's a huge part of what iCloud is, and there's no reason to think that we wouldn't continue to do that. It's a pretty, pretty awesome tool that's built in right now.
 
-**`00:00.320:`** Yeah, the meters on my actually work too.
+**[`41:36.240`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2496.24)** And I think that, I don't think a lot of people are using it that way, because it's really targeted, marketed more towards family stuff. I want to share these pictures of the summer holiday with grandma and grandpa, that type of thing, but there's no reason that it can't be used at the more pro level, and it may not have all the features that pros need, but a lot of them are there, and obviously more features are always coming.
 
-**`00:00.320:`** So, anyway, welcome to my little show.
+**[`41:53.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2513.94)** So, there's outside of it. And then there's just the simple sinking between your computers. That's that's huge. Now, I know that iCloud photo sharing in the sense of I'm going to store my entire library in the cloud is not a viable option for a lot of photographers either because they shoot way too much or because they don't have a fast enough bandwidth access.
 
-**`00:00.320:`** Glad to finally be a part of it.
+**[`42:14.520`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2534.52)** They live somewhere more rural and they just don't have that 20 megabit connection. And that's fine. It's not for everybody. But it is an option that's there for those who can take advantage of it. And there's no, Apple hasn't said anything yet about exactly how it'll be implemented.
 
-**`00:00.320:`** And then what I do is I kick out these little movies, these little slideshow movies, and I drop them into my slideshow.
+**[`42:27.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2547.12)** There's no reason to assume that your entire library will have to be there. There's no reason to assume it's an all or nothing. Why not decide to pay for, I don't know, 10 gigs of storage? And I'm going to keep my last, most recent 10 gigs in the cloud or I'm going to keep my 5 stars only in the cloud or the last years or the photos in the cloud or whatever.
 
-**`00:00.320:`** Everything old is discarded.
+**[`42:44.520`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2564.52)** There's no reason to think that we won't have those options. And so to have the ability to import, so you're in a hotel somewhere, right? You're on a shoot, you're on location. You're in a hotel, you import in your hotel room, and if your hotel has decent enough bandwidth, by the time you wake up in the morning, all those photos that you just imported have been uploaded to the clouds.
 
-**`00:00.320:`** Does today, but it's going to take time.
+**[`43:03.300`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2583.30)** So now when you get back to your desktop, your main system at home or your studio or whatever, your library is already there on your Mac Pro or on your iMac, whatever it may be. That bigger screen, more powerful computer has already got your library.
 
-**`00:00.320:`** But it just wasn't ready for prime time, at least as far as pros were concerned, when it first came out of the gate.
+**[`43:16.200`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2596.20)** It's already got your adjustments, and you can sit down at that screen and work on them, and then you grab your laptop or your iPad, and you run out the door, and all of those images are still there and accessible and editable.
 
-**`00:00.320:`** I talk about is speculation, but it is what I'd call obvious speculation.
+**[`43:27.120`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2607.12)** that is fantastic. If I want to go meet with a client, show them what I'm working on. I't have to create a gallery. I can just grab my iPad and show the actual library that I'm working on. And here's the select that I've got.
 
-**`00:00.320:`** it's pretty obvious where things are going.
+**[`43:38.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2618.76)** And if the client says, oh, you know what, I really like that image or I don't like that one. I can make changes on my iPad, go back to my studio and those exact same changes are already there on my desktop waiting for me.
 
-**`00:00.320:`** They announced this thing called PhotoKit, and PhotoKit is essentially the framework like what you were talking about for video.
+**[`43:47.460`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2627.46)** That's incredible. That's so cool. And so many, so many, but plenty of comments I've seen are saying, well, I'm a pro. I don't need the cloud. I'm sorry, what do you live in the 1980s? How can you not? 1980 called they want their, their, their Minolta camera back.
 
-**`00:00.320:`** processing engine at a level as deep and as close to it, as close to the metal, I think is a term they used, as Apple's own software can.
+**[`44:04.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2644.50)** I want their 1200 bob motorbike. I just I don't get it. It's there's so much possibility.
 
-**`00:00.320:`** Whereas in the future, with iOS 8 and PhotoKit, apps will be able to be written such that they can they have access to the photo library just as any Apple app would, just as the native Photos app would.
+**[`44:11.100`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2651.10)** Exactly. There's so much possibility. And just because the features there doesn't need, doesn't mean you have to use it. People who poo all of these features out. That's stupid. We don't need that. Pros don't need that. Well, okay, maybe you don't want it or you don't need it, but you know what?
 
-**`00:00.320:`** which should mean that you can have things like non-destructive edits and all the instructions to create those edits saved at the base level.
+**[`44:25.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2665.50)** I'm a pro. I shoot for a living. I make my living taking pictures. Guess what? I want these features, man. These are cool features. I'll figure out a way to use them. When you were still at Apple was when, um, what year did you leave like 0506?
 
-**`00:00.320:`** In hindsight, when we look back at what happened in 2011 with Funalca 10, we're kind of seeing the same thing.
+**[`44:40.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2680.08)** No, no, nine. Oh, wow. Okay, sorry. Actually, that does make sense. Yes. But I remember when they 1st opened the iTunes music store in 03, I believe. And there was a great little nugget from the keynote, where Steve said, we've been serving up movie trailers for the last X months to you for free as a test to check the bandwidth capability of the iTunes store.
 
-**`00:00.320:`** Companies, I don't want to point any fingers at Apple, claim that, oh, it's all rewritten from the ground up, and you look at it and you go, you know what, that's not true.
+**[`45:13.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2713.68)** And I was like, okay, really brilliant because they had basically been beta testing their data delivery for months. months and months, maybe a couple years even. And I think that when you look at iCloud implementation in anything like photos, a great way to sort of gauge how it's going to be used is by looking at iTunes as that sort of canary in a coal mine, if you will, or that barometer, because I've been noticing the way like the iCloud works in terms of like sinking all of my podcasts, whether I'm listening to it on my phone, or I go to the laptop, I open up the same
 
-**`00:00.320:`** there's bugs in f that were in Funnel Cut 7 that had still been there that had been there since Funnel Cut 1.
+**[`45:55.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2755.08)** episode and it syncs up perfectly. It's really cool, the way all of that is working. Sure. And I think that, um, and I'm assuming that photos is is non-destructive like aperture. Of course. Okay. So, so now you have a nondes- destructive photo editing app on your, on your iOS device.
 
-**`00:00.320:`** Um that I d I I'm assuming it is part of Yosemite.
+**[`46:14.820`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2774.82)** That's crazy, considering what we've had. And those little metadata files, if you will, or sidecar files, or however that data is stored, that says when you open this file, adjust all of these sliders, and dare I say, power sliders. the way I did on my phone or my iPad or my laptop when I get to my desktop.
 
-**`00:00.320:`** as part of that.
+**[`46:37.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2797.44)** I mean, that's really cool. Yeah, it is. It is. And keep in mind too, today with current, um, current iPads, current iOS devices, we don't have the power to process raw files. So what we're doing is looking at the JPEG file, but obviously that is just a case of processing power.
 
-**`00:00.320:`** And I always tell people this, especially younger people, when you go back to like, you know, 1989, 1990, and sort of the beginning of Photoshop.
+**[`46:53.160`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2813.16)** And obviously these laptops and I'm sorry, these tablets are getting more and more powerful. And obviously in the near future, we will be able to decode the raw file on there. So that's just that's just a case of technology advancing. So all of those, those kind of problems of bandwidth, of being able to deliver the files, uh, back and forth in time, of being able to edit the raw file, being able to look at a screen that is good enough quality to say, yes, the proper colors are there, have got full range of gamut.
 
-**`00:00.320:`** Proprietary.
+**[`47:22.200`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2842.20)** I can see my highlights and shadows. All of that is solvable by technology. That's just, that's all coming. Nothing there is insurmountable by any stretch of the imagination. Yeah. And I remember reading about the iPhone 5S that the processor in that phone is just barely being scratched.
 
-**`00:00.320:`** Apparently, you have access to that at a deeper level.
+**[`47:39.720`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2859.72)** Like nobody's really taking advantage of it. So maybe a lot of them, yeah, maybe a lot of that. Well, I think one of the best ones taking advantage of it right now is a thing called video VJ or VJ or something, and it's a real-time video mixing, switching feed it out through Airshare or AirPlay out to a display.
 
-**`00:00.320:`** Well, it's a very valid concern.
+**[`47:59.760`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2879.76)** Anyway, I know I got to let you go pretty quick. I'm going to ask you one last question. When you were at Apple, you were the, like, the king demo guy. I remember the 1st time I watched you demo Final Cut Pro.
 
-**`00:00.320:`** But if you toggle that open, you can watch, as you drag that lightness slider, you watch five other sliders that are moving and not all moving the same der same amount, not even moving the same direction.
+**[`48:10.860`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2890.86)** I thought you were an editor and you totally had me fooled. I mean, I literally, I was like, really? You just the demo guy? Oh my goodness. And I didn't figure that out for a couple of years when you came out demoing aperture.
 
-**`00:00.320:`** And if I can move one slider and get the image that I want in five seconds as opposed to five minutes, I'm happy.
+**[`48:20.460`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2900.46)** I'm like, huh? I thought you were the video editor. He goes, I'm not a video editor. So let me ask you this. as a demo artist. And clearly, I tease you all the time, 2nd best demo artist I've ever met. Um, how would you demo iFoto?
 
-**`00:00.320:`** It's iMovie Pro.
+**[`48:35.400`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2915.40)** What would you highlight in terms of what it does for everybody, but how would you, if you were the voice of Apple, how would you, in a, in the couple minutes we have left, assuage the fears on a stage, and what would you show?
 
-**`00:00.320:`** but none of those power windows, if you will, that give you that pro level feature.
+**[`48:51.000`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2931.00)** Photos, not iPhone. Oh, I'm sorry. Photos, photos, photos. Yeah, yeah, Correction, whatever, blah, blah. Yeah, the name generic name thing is a bit tough, but yeah. How would I do that? I would start by doing the simple thing, just showing those adjustment sliders to show just how great we can get that image to begin with and then reverse engineer it.
 
-**`00:00.320:`** When I saw that demo and when he twirled it down and then still pulled it and watched those, I'm like, I'm totally sold.
+**[`49:09.840`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2949.84)** go back and show, look, look at what was done in here. Let's back every little individual slider off and show what went into making this. And now that we're at zero, we're at the beginning again, now let's build it up by hand. And look how we can get a little bit farther than what the Easy Sliders did.
 
-**`00:00.320:`** It just doesn't make sense.
+**[`49:24.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2964.06)** And this is what you can do as a pro. If you're someone who really cares and really is that vested in it, you can take advantage of these sliders and using the exact same app, you can do this incredible thing. But if you don't want to, don't have the time to, don't care to, don't have the chops to, whatever, if you're not going to go into the deep sliders, that's what these simple sliders, these power sliders, as you call them, will do.
 
-**`00:00.320:`** but I don't want to spend any more time doing that than I have to.
+**[`49:46.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=2986.44)** Just slide this up and look at that. That is a pretty awesome result. Trademark 2014. Register, quick. A, a, a, an image processing device that can control multiple facets of software. Yeah, no, I think, I think that's clearly, and again, get back to the parallel.
 
-**`00:00.320:`** You know, if you're a working professional and time is money, that's massive.
+**[`50:08.520`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3008.52)** That's what we're seeing in Final Cut 10. There's a lot of people that still want to look down their nose at it like, oh, it's not pro. And I'm like, really? Okay, so while you're doing that, I just made money because I just pushed another product out the door quicker than I've ever been able to do in any other app that I can do.
 
-**`00:00.320:`** It's a m it's I should probably look it up.
+**[`50:26.160`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3026.16)** You know, a couple of years ago, I did a thing at SF Cutters here in San Francisco, and I cut a 32nd promo for SF cutters in front of an audience. And I did it in Final Cut 10 and I did it with footage I had never seen before because I had brought a camera guy along and I said, here, you just shoot me a bunch of B-roll.
 
-**`00:00.320:`** that much change, but I want to actually back it off just a little.
+**[`50:44.100`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3044.10)** And so at the beginning of my 20 minute, they only gave me 20 minutes, my 20 minute prezo, I took the card, I ingested it. I showed a handful of slides. I went into a timeline and I cut a promo. And at the beginning, at the Q and A section, and I've told the story before, but you haven't heard it.
 
-**`00:00.320:`** Yeah, it's a great way to work.
+**[`51:01.500`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3061.50)** The Q and A section, this guy stands up and he goes, I don't see what the big deal is. I can do all that stuff with my avid. And I said, yes, I know that. I would hope so. But the point of this is that you didn't think I could do it with Final Content.
 
-**`00:00.320:`** And one of the very common questions that we would get on ApertureExpert.
+**[`51:15.900`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3075.90)** You know, and I, and, and it's, it's that, you know, power under the hood, the marketed simplicity with that power under the hood that I think the, um, the aperture community will hopefully come to see that just because, yes, my mother might be using it doesn't mean that you can't.
 
-**`00:00.320:`** And the difference, of course, is that what you're looking at on the back of the camera is the embedded JPEG, the JPEG that's inside of that raw file, which is
+**[`51:35.580`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3095.58)** Right. You know? And I think I think that's what people will find out. If the parallel is anything like it's been with Final Cut 10, and I'm sure it will be. Right, absolutely. And people need to keep in mind too, just because the power is there and the abilities there, it doesn't suddenly make you a great editor, right?
 
-**`00:00.320:`** Processed based off of whatever settings you have in your camera, how much contrast, how much saturation, and so on.
+**[`51:51.360`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3111.36)** The reason that you could do that on stage isn't because you were using Final Cut 10. Like the other guy said, he can do the same thing on his tab. not because you're using pharma tennis. because you're a talented, qualified experienced editor who can do this and you're just showing this is a tool that I can do it with.
 
-**`00:00.320:`** You know, if you're setting up the settings on your camera, you can say, I want it to be totally neutral, right?
+**[`52:07.320`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3127.32)** Right. Exactly. Hammers a hammer and a pneumatic power hammer is a better hammer.
 
-**`00:00.320:`** And I should have made the announcement immediately, but I didn't.
+**[`52:14.460`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3134.46)** Anyway, I should let you go. I know you have a noon, a one o'clock interview. Joseph, thanks for taking the time to do this. Who, uh, how do people find you on the Twitters and everything if they don't know how to spell Linashki?
 
-**`00:00.320:`** A very thought-out, very cohesive analysis of it.
+**[`52:27.900`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3147.90)** I barely can spell it myself. That's actually a great question because so currently, of course, we're talking about aperture and my current website is apertureexpert.com, and that has to evolve. That is, without question, that cannot exist as it is today. So there's been a lot of discussion on the site.
 
-**`00:00.320:`** At least on my site.
+**[`52:43.440`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3163.44)** There's actually very active discussion going on right now about what the future of the site will be. And while no decision has been made yet, the most likely evolution of the site is going to be to something called the photosexpert.com. And that is a website that I've already registered, that currently redirects the aperture expert, but the most likely turn of events here will be a focus on the photos ecosystem.
 
-**`00:00.320:`** What would I do?
+**[`53:07.920`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3187.92)** So that would be what photos is on OS 10 and iOS and everything that can come with that with all the 3rd party tie-ins and everything else. Which actually makes perfect sense when you look at the front page of Apple expert today where you have, you know, a pro DSLR, a smaller little something camera, an iPad, a Mac, you know, and a couple of film cameras.
 
-**`00:00.320:`** protected with final cut.
+**[`53:27.060`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3207.06)** So, yeah. Yeah, perfect. Yeah, there's a whole go on there. It's a fun picture. So yeah, so that is the most likely progression of the site. So that decision doesn't have to be made immediately, but that is that's the most likely progression.
 
-**`00:00.320:`** you wish you could be and other software manufacturers that aren't willing to do that, that will try to patch in all these great features.
+**[`53:40.320`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3220.32)** And in the interim because clearly it's one of the big challenges, right, is that photos isn't going to come out for the desktop until early 2015. That's what Apple has said. Photos for iOS will be out sometime this fall, presumably, with iOS 8, but even that's not necessarily guaranteed.
 
-**`00:00.320:`** Is not a viable option for a lot of photographers, either because they shoot way too much or because they don't have fast enough bandwidth access.
+**[`53:57.300`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3237.30)** From what I understand, it's not in iOS 8 beta. So it may, what the developers have. So it may be that we don't even see that until later. So I'm not really, you know, I can't bank on any of that. So in the interim, because I know that a lot of users are going to make the transition to light room, my plan is to develop a as cohesive as as well assembled as they can possibly be strategy from migrating from aperture to light room for those who decide that that's what they need to do.
 
-**`00:00.320:`** why not decide to pay for, I don't know, 10 gigs of storage and I'm going to keep my last most recent 10 gigs in the cloud?
+**[`54:24.180`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3264.18)** And it's something it's going to take me some time to do. And I'm not creating this in a bubble. I'm talking to various people. just leave it at that to make sure that this is as accurate and as complete as it can possibly be.
 
-**`00:00.320:`** The last years or the photos in the cloud, or whatever.
+**[`54:37.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3277.08)** And this will be something that I sell. This is not going to be a giveaway because this is going to be a heck of a lot of work and um, a lot's going to go into it and it's not going to be an easy process for users to do.
 
-**`00:00.320:`** desktop, your main system at home or in your studio or whatever, your library is already there on your Mac Pro or on your iMac, whatever it may be.
+**[`54:46.080`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3286.08)** But for those who want to do it, I am going to continue my role as the aperture expert and make that transition as painless as it can possibly be. Very cool. Joseph, thanks for your time. Really appreciate it. It's great time. In two, one, and it's one o'clock.
 
-**`00:00.320:`** That bigger screen, more powerful computer, has already got your library.
+**[`55:02.940`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3302.94)** You can go do your other interview. Thanks, buddy. All right you soon. See you bye. Bye bye. Well, there you have it. Joseph Linaschke. So, I loved what he said about obvious speculation. And basically what he's saying is nobody's told him, but if you read the tea leaves, so to speak, much like we've done with Alex Gollner talking about Final Cut 10's evolution, but that obvious speculation where it's, you know, it's pretty obvious where things are going.
 
-**`00:00.320:`** How can you not 1980 called they want their their their Minolta camera back?
+**[`55:28.320`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3328.32)** And I thought it was very interesting, this whole kind of photo kit, you know, macOS thing. And it is very similar to what's going on with AV Foundation being the core engine underneath Final Cut. Now, I will say, um, I had a couple of tweets this afternoon with um, Philip Hodgetts, and he was saying that, yeah, it's a little bit more than that because according to Philip, a lot of stuff in Final Cut 10 sort of drills past through the AV Foundation and getting right at, um, I don't know how to describe it.
 
-**`00:00.320:`** I'll figure out a way to use them.
+**[`56:01.980`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3361.98)** But he implied it's a lot more than just, you know, a fancy final cut. Uh, excuse me, a quick time player, like, um, like final cut 7 was. At any rate, fascinating discussion. I hope you followed that. You know, if you are interested in how to manage your photo libraries and keep track of all your stuff and, you know, Joseph is a wicked smart guy.
 
-**`00:00.320:`** Um but I remember when they first opened the iTunes music store in 03, I believe, and there was a great little nugget from the keynote where Steve said
+**[`56:24.900`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3384.90)** And um, you know, it's interesting. I actually really like aperture. And I feel the same way that everybody else does. It's like, really? It's gone. And I will say this too, that aperture is one of the, um, one of the 1st Apple products that really sort of adopted this library model.
 
-**`00:00.320:`** Are getting more and more powerful.
+**[`56:43.320`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3403.32)** So if you're well entrenched into the Apple kind of library system. Ugh, you know, I mean, your whole photo libraries in there. And there are people that are really complaining that, you know, they say they have 10s of thousands, maybe 100s of 1000s of photos buried into their photo library.
 
-**`00:00.320:`** How would you demo iPhoto?
+**[`57:01.260`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3421.26)** But like Joseph said, he's currently working, and I thought this was really big of him, to be working on a conversion workflow for people that do want to leave the Apple ecosystem and go to the Adobe Light Room. So it's very interesting.
 
-**`00:00.320:`** And I did it in Final Cut 10 and I did it with footage I had never seen before because I had brought a camera guy along and I said, Here, you just shoot me a bunch of B-roll.
+**[`57:15.000`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3435.00)** You know, years ago, I went on a photo safari with Joseph being the cannon, aperture guy, and Frederick Van Johnson from Twip being the Nikon Lightroom guy. And it was, you know, endless ribbing back and forth between the two, which is all in good fun.
 
-**`00:00.320:`** And at the QA section, and I've told the story before, but you haven't heard it.
+**[`57:32.280`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3452.28)** I haven't spoken to Frederick lately and it'd be interesting to see what he says about all this. So anyway, that's another episode of The Grill. Thank you so much for listening. Uh, not sure what um, the Monday episode's gonna be, but I got a couple things in the works.
 
-**`00:00.320:`** And I said, yes, I know that.
-
-**`00:00.320:`** Who how do people find you on the Twitters and everything if they don't know how to spell Lanaski?
-
-**`00:00.320:`** So, I'm not really, you know, I can't bank on any of that.
-
-**`00:00.320:`** Ugh, you know, I mean, your whole photo library is in there.
-
-**`00:00.320:`** Canon aperture guy and Frederick Van Johnson from Twip being the Nikon Lightroom guy.
-
-**`00:00.400:`** Um but anyway, I tease Joseph all the time.
-
-**`00:00.400:`** being supplanted by photos, which is, you know, presumably iPhoto Pro or iPhoto on steroids or
-
-**`00:00.400:`** So do you see a similar is there a similar thing in that in the Aperture world or in the stills world, I should say?
-
-**`00:00.400:`** Right.
-
-**`00:00.400:`** that's historically not been possible, right?
-
-**`00:00.400:`** What you get is that generally doesn't look very good because it's designed to be manipulated and needs to be pushed and pulled.
-
-**`00:00.400:`** Right.
-
-**`00:00.400:`** brilliant marketer, get the clicks guy.
-
-**`00:00.400:`** Uh so by the time my message hit, there was a lot of negative news out there already.
-
-**`00:00.400:`** people like sh you know feeling you know NLE shamed because they decided that they wanted to use the this software.
-
-**`00:00.400:`** Have a file that you can share among computers.
-
-**`00:00.400:`** and show the actual library that I'm working on, and here's the select that I've got.
-
-**`00:00.400:`** Yeah, exactly.
-
-**`00:00.400:`** video VJ or VJ or something, and it's a it's a real-time video mixing, switching, feed it out through air share or airplay out to a display.
-
-**`00:00.400:`** that the processor in that phone is just barely being scratched.
-
-**`00:00.400:`** Yeah, no, I think that's clearly and again, get back to the parallel, that's what we're seeing in Final Pat 10.
-
-**`00:00.400:`** A couple of years ago I did a thing at SF Cutters here in San Francisco, and I cut a thirty second promo for SF Cutters in front of an audience.
-
-**`00:00.400:`** Right.
-
-**`00:00.400:`** and everything that can come with that, with all the third party tie-ins and everything.
-
-**`00:00.400:`** for the desktop until early twenty fifteen.
-
-**`00:00.400:`** So yes, so that is the most likely progression of the site.
-
-**`00:00.400:`** And as complete as it can possibly be.
-
-**`00:00.400:`** through the AV Foundation and getting right at I don't know how to describe it, but he he implied it's a lot more than just a fancy Final Cut excuse me, a QuickTime player like
-
-**`00:00.400:`** Buried into their photo library.
-
-**`00:00.400:`** Which is all in all in good fun.
-
-**`00:00.480:`** And it wasn't until years a couple of years later when he first demoed Aperture when he first demoed Aperture
-
-**`00:00.480:`** I first met Joseph when he was demoing Final Cut Studio 2, I believe.
-
-**`00:00.480:`** And um I thought, wow, that's a really interesting parallel.
-
-**`00:00.480:`** Yeah.
-
-**`00:00.480:`** And I'll want to pick my best 20 photos and then make a little slideshow out of it and make that one element in my larger project.
-
-**`00:00.480:`** So I remember the first time I saw U demo Aperture and how quickly you could sort and star and like, okay, that's really cool.
-
-**`00:00.480:`** I was like, God, this just doesn't work.
-
-**`00:00.480:`** And you realize that, like, even the code to make a Gaussian blur work, that was like.
-
-**`00:00.480:`** Excuse me, pick Pixelmater, all they got to do is go, Yep, turn the blur on and give me a knob and go.
-
-**`00:00.480:`** sessions, most 90% of which is just Greek to me.
-
-**`00:00.480:`** What's interesting is if you go to the Final Cut 10 website on the apple.
-
-**`00:00.480:`** But there's no visual representation of what changes it has actually made.
-
-**`00:00.480:`** They look at the image in the back of their camera and they see a saturated, high-contrast, beautiful image, and they import it into Aperture.
-
-**`00:00.480:`** And a lot of people get, first of all, that startles them.
-
-**`00:00.480:`** Saying, we totally get it and we're on board.
-
-**`00:00.480:`** What am I not looking at?
-
-**`00:00.480:`** Right.
-
-**`00:00.480:`** As a test to check the bandwidth capability of the iTunes Store.
-
-**`00:00.480:`** because they had basically been beta testing their data delivery for months, months and months, maybe a couple of years even.
-
-**`00:00.480:`** How would I do that?
-
-**`00:00.560:`** Apple Seminars.
-
-**`00:00.560:`** And it seems to store settings based off of apps.
-
-**`00:00.560:`** what photos is and the promise of what photos could be.
-
-**`00:00.560:`** that were leaving or being let go or whatever.
-
-**`00:00.560:`** But um so anyway, uh so Photo Kit is is the the future
-
-**`00:00.560:`** We've been seeing Apple periodically add more and more I will call it I don't know what to call it.
-
-**`00:00.560:`** grasp the difference of that.
-
-**`00:00.560:`** But what we saw in WWDC in the demos was exactly that, giving both.
-
-**`00:00.560:`** automatic button.
-
-**`00:00.560:`** So how is the Aperture community that you're in contact with, how are they taking this?
-
-**`00:00.560:`** And there is nobody out there explaining or assuaging people's fears or whatever.
-
-**`00:00.560:`** One in particular is Gabe I believe you pronounced his name Schifitz from Crumple Pop, who wrote a really great kind of expose just probably three months after Final Cut was released.
-
-**`00:00.560:`** I mean, I will say, don't get me wrong, I dig their training.
-
-**`00:00.560:`** And I learned stuff from them all the time.
-
-**`00:00.560:`** Absolutely.
-
-**`00:00.560:`** That's so cool.
-
-**`00:00.560:`** And I think that when you look at iCloud implementation in anything like photos, a great way to sort of gauge how it's going to be used is by looking at iTunes as that sort of
-
-**`00:00.640:`** And he was showing all these great features in Final Cut.
-
-**`00:00.640:`** As far as I know, Screenflow was the first even remotely video editing application.
-
-**`00:00.640:`** And I'm sorry, I'm confused.
-
-**`00:00.640:`** Funnel cut seven, final cut ten, aperture and possibly photos.
-
-**`00:00.640:`** Does it show you the changes that it's made in the normal inspector?
-
-**`00:00.640:`** because I know how passionate these people are about their work.
-
-**`00:00.640:`** We've been serving up movie trailers for the last X months to you for free.
-
-**`00:00.640:`** A a a video uh uh uh uh an image processing device that can control multiple facets of a software.
-
-**`00:00.640:`** We will be back in a couple of days.
-
-**`00:00.720:`** Do you remember the time we we got together like in San Jose and we had lunch and we were talking about what you were thinking of doing next?
-
-**`00:00.720:`** And I think that that's what gave Screenflow its real-time capabilities.
-
-**`00:00.720:`** And so, and these, it was my understanding, these are system-level
-
-**`00:00.720:`** There's definitely a mix of both and every level in between.
-
-**`00:00.720:`** You know, that's that's their opinion.
-
-**`00:00.720:`** So it's it's Apple is the kind of company that can do that, and it's what the industry needs.
-
-**`00:00.720:`** There's no reason that couldn't be used as a client feedback method.
-
-**`00:00.720:`** And I think that and I'm assuming that photos is is non-destructive like aperture?
-
-**`00:00.720:`** current iPads, current iOS devices, we don't have the power to process raw files.
-
-**`00:00.800:`** Testing, testing, one, two, three, testing, testing, testing, testing, one, two, three, testing, testing.
-
-**`00:00.800:`** functionality that various apps could plug into, if you will.
-
-**`00:00.800:`** There's a thing that I like to call pro-snobbery, where you just want to look down on people like, oh, that couldn't possibly be any good.
-
-**`00:00.800:`** Is what Final Cut 10 has been doing.
-
-**`00:00.800:`** People who see not over this fence, but over the next fence as well.
-
-**`00:00.800:`** It's not for everybody.
-
-**`00:00.800:`** Mac OS thing.
-
-**`00:00.880:`** So other companies will be able to build an app for OS X that gives them basically system level access to the photos.
-
-**`00:00.880:`** So at three hundred bucks a pop, that's three hundred million bucks, nothing to sneeze at.
-
-**`00:00.880:`** In the couple minutes we have left, assuage the fears on a stage.
-
-**`00:00.960:`** How's that?
-
-**`00:00.960:`** Snapseed or even iPhoto, which is made by Apple, for the most part sits on top of a OS layer and it has to kind of ask permission to get to a photo.
-
-**`00:00.960:`** But that's what I see.
-
-**`00:00.960:`** Let me come back to that just real briefly.
-
-**`00:00.960:`** And people need to keep in mind, too, just because the power is there and the ability is there doesn't suddenly make you a great editor.
-
-**`00:01.040:`** that in today's day and age, people want to share their stuff immediately.
-
-**`00:01.040:`** at Apple.
-
-**`00:01.040:`** I mean, take the word iCloud out of it, replace it with internet.
-
-**`00:01.120:`** I've used Aperture.
-
-**`00:01.120:`** And that people will be able third parties will be able to write apps that plug into photos.
-
-**`00:01.120:`** That was special.
-
-**`00:01.120:`** I I could be somewhat incorrect in here, but that is my understanding of it.
-
-**`00:01.120:`** Does the magic wand adjust everything based on what the JPEG actually did look like?
-
-**`00:01.120:`** But I took my time to analyze it.
-
-**`00:01.120:`** I'm sure there's plenty of other views on that.
-
-**`00:01.120:`** And that's where it gets really exciting.
-
-**`00:01.120:`** And then there's just the simple syncing between your computers.
-
-**`00:01.120:`** Oh, that's stupid.
-
-**`00:01.120:`** I remember the first time I watched you demo Final Cut Pro, I thought you were an editor, and you totally had me fooled.
-
-**`00:01.200:`** Question about that magic wand thing.
-
-**`00:01.200:`** we know, I mean, let's face it, Apple could use a voice out there.
-
-**`00:01.200:`** So iCloud, now you put iCloud back into the equation, and I can still do the same thing.
-
-**`00:01.200:`** the Aperture community will hopefully come to see that just because, yes, my mother might be using it doesn't mean that you can't.
-
-**`00:01.280:`** Then I could go in and back it off a little, but it doesn't.
-
-**`00:01.280:`** The way I did on my phone or my iPad or my laptop when I get to my desktop.
-
-**`00:01.280:`** Okay.
-
-**`00:01.360:`** And so, you know, look at the first days of Final Cut when everybody was calling it iMovie Pro, and I'm like, okay, this is a conversation that has to be had.
-
-**`00:01.360:`** I'm telling you, that was the only thing that mattered to them.
-
-**`00:01.360:`** Of course, it was analyzing the image and making the adjustments for you.
-
-**`00:01.360:`** And if they find these controls, they go, Oh, Vivid, oh, landscape, oh, portrait, and they switch through those and they shoot them that way and all those changes are made in camera and embedded to the JPEG.
-
-**`00:01.360:`** So how does the cloud work at the pro level?
-
-**`00:01.360:`** And I think that's what people will find out if the parallel is anything like it's been with Funnel Cut 10, and I'm sure it will be.
-
-**`00:01.440:`** I want to do it quickly.
-
-**`00:01.440:`** I have no idea what to do.
-
-**`00:01.440:`** And so many not so many, but plenty of comments I've seen are saying, well, I'm a pro, I don't need the cloud.
-
-**`00:01.520:`** A little more.
-
-**`00:01.520:`** That's really speculation of them, really out there speculation, but that is the hope of where that's going to go.
-
-**`00:01.520:`** You push that and it would do oh boy, let's see, I think it did auto exposure, auto white balance, auto levels and auto highlights and shadows and maybe something else all at once.
-
-**`00:01.520:`** What would you do as a software developer if your bottom line was not dependent on the next release?
-
-**`00:01.520:`** And I think that I don't think a lot of people are using it that way because it's really targeted marketed more towards family stuff.
-
-**`00:01.520:`** You're on a chute, you're on location.
-
-**`00:01.520:`** There is so much possibility.
-
-**`00:01.520:`** When you were still at Apple, was when what year did you leave?
-
-**`00:01.520:`** I would start by doing the simple thing, just showing those adjustment sliders to show just how great we can get that image to begin with, and then reverse engineer it.
-
-**`00:01.520:`** Well, there you have it.
-
-**`00:01.600:`** All right.
-
-**`00:01.600:`** So yes, that is essentially what it is.
-
-**`00:01.600:`** It's my photo.
-
-**`00:01.600:`** How ridiculous are you?
-
-**`00:01.600:`** So you see all the sliders pop into that.
-
-**`00:01.600:`** I'll burn one for you, no problem.
-
-**`00:01.680:`** That is, without question, that cannot exist as it is today.
-
-**`00:01.680:`** Really appreciate it.
-
-**`00:01.760:`** They were at seminars.
-
-**`00:01.760:`** I mean, even with as a matter of fact, even you when you go, what did I just click on?
-
-**`00:01.760:`** Yeah, um I'd I've always wished that the uh control on the final cut would be uh a bit different.
-
-**`00:01.760:`** But when more people started coming out of the the cracks and actually like saying, Yeah, I use it and I like it, you know that's part of the reason why I started this show because I got tired of
-
-**`00:01.760:`** At any rate, fascinating discussion.
-
-**`00:01.840:`** I just know that my understanding is it's it's closer to it.
-
-**`00:01.840:`** And you were when you were there.
-
-**`00:01.840:`** You used to work there.
-
-**`00:01.920:`** That was like crazy technology.
-
-**`00:01.920:`** I mean, absolutely it's a valid concern.
-
-**`00:01.920:`** We don't need that.
-
-**`00:01.920:`** So while you're doing that, I just made money because I just pushed another product out the door quicker than I've ever been able to do in any other app that I can do.
-
-**`00:02.000:`** So Joseph, before we get going here, I just want to say a little bit about your site, Aperture Expert.
-
-**`00:02.000:`** But why is this app so much better?
-
-**`00:02.000:`** So that's a huge part of what iCloud is.
-
-**`00:02.000:`** That is a pretty awesome result.
-
-**`00:02.080:`** It's um it like I've said many times, it's easy to cut to.
-
-**`00:02.080:`** What, something's happened?
-
-**`00:02.080:`** If someone has access to the same things on a single slider, it can't possibly be as good.
-
-**`00:02.080:`** Look at DVDs, right?
-
-**`00:02.080:`** And obviously, in the near future, we will be able to decode the raw file on there.
-
-**`00:02.160:`** We are starting anew.
-
-**`00:02.160:`** And I've pointed out to many people that it's a great way to learn.
-
-**`00:02.160:`** And they could give you things that would be better than a swappable battery.
-
-**`00:02.160:`** And it's that power under the hood, the marketed simplicity with that power under the hood that I think
-
-**`00:02.240:`** So it is very much like the Final Cut Pro 7 to Final Cut Pro 10 transition where the new version had great technology based off of a modern code base, a beautiful piece of work.
-
-**`00:02.240:`** Did you say you think PhotoKit is going to be a part of Yosemite or whatever is following Yosemite?
-
-**`00:02.240:`** And a lot of those people are going to shift over to Lightroom, which is just fine as well.
-
-**`00:02.240:`** From what I understand, it's not in IOS 8 beta, so it may what the developers have.
-
-**`00:02.240:`** And it is very similar to what's going on with AV Foundation being the core engine underneath Final Cut.
-
-**`00:02.320:`** I know.
-
-**`00:02.320:`** I probably know like 3% of what Aperture can do.
-
-**`00:02.320:`** And if you want that level of control, it's right there for the taking.
-
-**`00:02.320:`** I want to get on.
-
-**`00:02.320:`** I should have mm put something on the website immediately because I I was fortunate I was one of the first people to get a call.
-
-**`00:02.320:`** But it is an option that's there for those who can take advantage of it.
-
-**`00:02.320:`** I thought you were the video editor.
-
-**`00:02.320:`** Let's back every little individual slider off and show what went into making this.
-
-**`00:02.320:`** And this is what you can do as a pro.
-
-**`00:02.320:`** I would hope so.
-
-**`00:02.400:`** But in hindsight, we're realizing now, okay, so this was a literally a ground up.
-
-**`00:02.400:`** I'm gonna ask you one last question.
-
-**`00:02.400:`** And this will be something that I sell.
-
-**`00:02.400:`** Thank you so much for listening.
-
-**`00:02.480:`** But there's definitely people with very strong opinions either direction, and certainly a fair number of those who just think that it's the end of the world and that's all there is to it, and anybody who thinks otherwise is a fool.
-
-**`00:02.480:`** Pros don't need that.
-
-**`00:02.480:`** What would you highlight in terms of what it does for everybody?
-
-**`00:02.480:`** Joseph Lanaschke.
-
-**`00:02.480:`** Thanks for listening.
-
-**`00:02.560:`** But anyway, I for years have teased Joseph about being I call him the second best demo artist I've ever met.
-
-**`00:02.560:`** And to find out now that not only are we not going to get it, what we are going to get will be called photos, and it's not going to come until next year.
-
-**`00:02.560:`** Pixelmater?
-
-**`00:02.560:`** And by the time that I posted my article, the web was already full of screw Apple, they hate us, they don't care about photography, they don't care about photographers, they're out to get me.
-
-**`00:02.560:`** I see that Apple is taking this opportunity to say, hmm, let's rethink this from the ground up.
-
-**`00:02.560:`** We've got this cool PhotoStream feature now where you can publish a PhotoStream and people can look at it, people can comment on it, people can like it.
-
-**`00:02.560:`** There's no reason to think that we won't have those options.
-
-**`00:02.560:`** Looks like you're in two, one, and it's one o'clock.
-
-**`00:02.640:`** A little more down.
-
-**`00:02.640:`** What are you running through?
-
-**`00:02.640:`** OS X handles the raw decode.
-
-**`00:02.640:`** So I I wish I was more engineering savvy on this so that I could explain it better.
-
-**`00:02.640:`** I need to create that image to make it look the best it possibly can.
-
-**`00:02.640:`** Um and you look at every single screenshot, every single screenshot
-
-**`00:02.640:`** If you can click one button and get an image 100% the way you want, or even 90% of the way that you want, and then you take another minute making little tweaks to get it to what is in your mind perfect, why would you complain about that?
-
-**`00:02.640:`** You were talking about the ability and the willingness to throw out the baby with the bathwater.
-
-**`00:02.640:`** You end up with Microsoft Word version twenty with five thousand pallets and drop downs because they're not willing to throw away the button that one guy in
-
-**`00:02.720:`** So I met Joseph many years ago when he still worked at Apple.
-
-**`00:02.720:`** I mean, I remember talking to you it was much earlier, and you know, we were talking about friends that you knew at Apple.
-
-**`00:02.720:`** But most people don't have their camera set that way.
-
-**`00:02.720:`** Because if I had the capability to throw the baby out with the bathwater and not take a gigantic financial hit from it because I'm selling a trillion iPhones or whatever.
-
-**`00:02.800:`** Well, now that magic wand icon, that little auto adjust button, you click that once, 20 sliders move, and your image looks great again.
-
-**`00:02.800:`** Yes, that's right, Bob, they hate you.
-
-**`00:02.800:`** I haven't spoken to Frederick lately, and it'd be interesting to see what he says about all this.
-
-**`00:02.880:`** apple.
-
-**`00:02.880:`** It's very confusing because I'll have things set up and then fire up an app and everything changes.
-
-**`00:02.880:`** Anyway, everybody knows what it is.
-
-**`00:02.880:`** But somewhere along the way, they go, Yep, yep, yep.
-
-**`00:02.880:`** It's already got your adjustments.
-
-**`00:02.880:`** But like Joseph said, he's currently working, and I thought this was really big of him, to be working on a conversion.
-
-**`00:02.960:`** So, to be able to kind of insert themselves before the raw decoder into the raw decode process.
-
-**`00:02.960:`** Now, a lot of people don't bother looking under the hood because they don't want to be bothered or they've bought into the, you know
-
-**`00:02.960:`** And that's something that kind of only Apple can do.
-
-**`00:02.960:`** But otherwise, here's your final delivery.
-
-**`00:02.960:`** You're in a hotel.
-
-**`00:02.960:`** So, in the interim, because I know that a lot of users are going to make the transition to Lightroom.
-
-**`00:03.040:`** We all know it's not a downgrade.
-
-**`00:03.040:`** Let me say that.
-
-**`00:03.040:`** I want to get back to shooting.
-
-**`00:03.040:`** Because for almost a year, nobody except for like Mark Spencer and Steve Martin from Ripple Training.
-
-**`00:03.120:`** And you drag that slider left and right, make it lighter or darker, and the image gets brighter or darker.
-
-**`00:03.120:`** DVD drives, they threw that away.
-
-**`00:03.120:`** But there's no reason that it can't be used at the more pro level.
-
-**`00:03.120:`** That's what Apple has said.
-
-**`00:03.200:`** He goes, Oh, no, I'm really a photographer.
-
-**`00:03.200:`** Yeah, one of the things that's been very interesting to watch in the development of Funnel Cut X is that the
-
-**`00:03.200:`** It was developed in 1992, right?
-
-**`00:03.200:`** Well, okay, maybe you don't want it, or you don't need it.
-
-**`00:03.280:`** But watching that session, they talk about how third parties will be able to write into the raw decoder and actually do
-
-**`00:03.280:`** That way it's not this closed ecosystem that it is now.
-
-**`00:03.360:`** com, long gone.
-
-**`00:03.360:`** A little more down.
-
-**`00:03.360:`** We've always I've known you for a long time, always enjoyed these great conversations and just the paths.
-
-**`00:03.360:`** And you were like, yeah, you know, this doesn't bode well for Final Cut for Final Cut.
-
-**`00:03.360:`** I'd frankly rather be taking pictures than sitting here at the computer tweaking all the knobs and buttons, trying to get my vision, trying to get what I had in my head onto the screen.
-
-**`00:03.360:`** The icon is just a dollar sign.
-
-**`00:03.360:`** And if it would do a color correction panel and show you all the things it did, oh, I pushed the blue, I pulled the green, I blah, blah, blah, whatever.
-
-**`00:03.360:`** I just tweeted major news, stand by for more.
-
-**`00:03.360:`** And when I sit down and talk with my friends that are working on Final Fat 10, it's so encouraging.
-
-**`00:03.360:`** And yet at NAB in the Apple suite and since publicly, so I can say it.
-
-**`00:03.360:`** All of that is solvable by technology.
-
-**`00:03.360:`** We'll chat later.
-
-**`00:03.440:`** They don't know what to do next.
-
-**`00:03.440:`** By then, the news had broken and the massive traffic was flying elsewhere.
-
-**`00:03.440:`** Because I'm not a video editor.
-
-**`00:03.440:`** Like the other guy said, you could do the same thing on 7.
-
-**`00:03.520:`** Did I miss something?
-
-**`00:03.520:`** The downside of the whole process, and this is why it's been such a big deal, is the branding of your website.
-
-**`00:03.520:`** So you'll have your Nick editing tools is just there as another plug-in.
-
-**`00:03.520:`** It can't possibly be as powerful as Aperture if it's as easy to use as iPhoto.
-
-**`00:03.520:`** And just because the feature is there doesn't need doesn't mean you have to use it.
-
-**`00:03.600:`** It's just not really there yet, not out there yet.
-
-**`00:03.600:`** Yeah, Pixelmater, yes, yes, yes, yes.
-
-**`00:03.600:`** You've got a single tool that is designed to appeal to all levels.
-
-**`00:03.600:`** You import in your hotel room.
-
-**`00:03.680:`** And I ask sincerely from my heart, go check out PremiumBeat.
-
-**`00:03.680:`** And when I say promise, I don't mean the Apple promise, but just the idea of what it could be.
-
-**`00:03.680:`** That's so much better.
-
-**`00:03.680:`** But you know, that's life.
-
-**`00:03.680:`** This is not going to be a giveaway because this is going to be a heck of a lot of work.
-
-**`00:03.760:`** Why would a consumer, your average why would grandma want to have
-
-**`00:03.760:`** But the point of this is that you didn't think I could do it with Final Content.
-
-**`00:03.760:`** So, I loved what he said about obvious speculation.
-
-**`00:03.840:`** Excellent.
-
-**`00:03.840:`** But at the same time, on day one of Funnel Cut 10, they had like a 30-part video training series.
-
-**`00:03.840:`** I never got squat out of you.
-
-**`00:03.840:`** Because then you realize that there are people there.
-
-**`00:03.840:`** And there's no reason to think that we wouldn't continue to do that.
-
-**`00:03.920:`** Yeah, you might want to bring it down just a little bit.
-
-**`00:03.920:`** So all the ten plus year old code that is in Aperture all goes away and everything is
-
-**`00:03.920:`** Let's put Lenaski out of business.
-
-**`00:03.920:`** Okay, look what it did with the levels.
-
-**`00:04.000:`** So um back a couple of weeks ago when Final Cut 10.
-
-**`00:04.000:`** And he was like one of the first people, you know, other than I mean, people are always a little suspect of Steve and Mark Spencer just because
-
-**`00:04.080:`** But the hope and expectation is that photos will eventually do everything that Aperture.
-
-**`00:04.080:`** And if you look at IOS eight and what was announced at WWDC
-
-**`00:04.080:`** Absolutely.
-
-**`00:04.080:`** It's all or nothing.
-
-**`00:04.080:`** It still is generally going to have a little bit of a little bit of higher contrast, maybe a little gamma shift to it.
-
-**`00:04.080:`** And that is fantastic.
-
-**`00:04.080:`** And there are people that are really complaining that, you know, they say they have tens of thousands, maybe hundreds of thousands of photos.
-
-**`00:04.160:`** A duet, a new apogee duet.
-
-**`00:04.160:`** com when people new, especially new users to Aperture, or just people who are new to DSLRs or nice cameras that shoot raw
-
-**`00:04.160:`** I dig their model.
-
-**`00:04.160:`** I wish they would, you know, be a little bit more upfront about it, but whatever.
-
-**`00:04.240:`** This is Zero Six Two with my good friend Joseph Lanashki.
-
-**`00:04.240:`** A little more down.
-
-**`00:04.240:`** And a lot of people complained: oh, that's just the dumbing down of Aperture.
-
-**`00:04.240:`** You know, photography is about shooting.
-
-**`00:04.240:`** How I don't know the last time I burned a DVD for a client.
-
-**`00:04.240:`** I hope you followed that.
-
-**`00:04.320:`** And we know that photos.
-
-**`00:04.320:`** And because this there's a similar button in Final Cut 10, but this is the critical element.
-
-**`00:04.320:`** It's how's internet used by pros?
-
-**`00:04.320:`** Trademark, Chris Mark, 2014.
-
-**`00:04.400:`** And you know, I really like talking with smart people.
-
-**`00:04.400:`** The long tail of this is that it will eventually do
-
-**`00:04.400:`** But fortunately so when the news broke on Friday a week ago, I well, it just goes to show I'm more techie guy, not not the
-
-**`00:04.400:`** Where's the battery?
-
-**`00:04.400:`** Anyway, I should let you go.
-
-**`00:04.400:`** So that decision doesn't have to be made immediately, but that is that's the most likely progression.
-
-**`00:04.480:`** Let me turn you up a little on my end.
-
-**`00:04.480:`** It's a button.
-
-**`00:04.480:`** You can publish these pictures, send invite the client to that, and they can look at it and they can comment on the photo.
-
-**`00:04.480:`** And you can sit down at that screen and work on them.
-
-**`00:04.480:`** And if the client says, oh, you know what, I really like that image or I don't like that one, I can make changes on my iPad, go back to my studio and those exact same changes are already there on my desktop waiting for me, that's incredible.
-
-**`00:04.480:`** When you were at Apple, you were the like
-
-**`00:04.480:`** Later, later.
-
-**`00:04.560:`** And at that time, we were seeing that this was the
-
-**`00:04.560:`** So do you see photos being a melding of aperture and iPhoto, if you will?
-
-**`00:04.560:`** And so there's this the marketing of simplicity with power under the hood.
-
-**`00:04.560:`** Sometimes it's just you have to take the hard knocks, but it will get you where
-
-**`00:04.560:`** If you're someone who really cares and really is that vested in it, you can take advantage of these sliders and using the exact same app, you can do this incredible thing.
-
-**`00:04.640:`** There's not a single screenshot that shows the effects tab open.
-
-**`00:04.640:`** Click this link, download them to your hard drive, and it's yours, and we're done.
-
-**`00:04.640:`** People use, I know a lot of photographers use Dropbox for that kind of delivery.
-
-**`00:04.640:`** Which actually makes perfect sense when you look at the front page of Aperture Expert today, where you have
-
-**`00:04.640:`** Photos for iOS will be out sometime this fall, presumably, with iOS 8.
-
-**`00:04.640:`** I'm not sure what the Monday episode's going to be, but I got a couple things in the works.
-
-**`00:04.720:`** They'll probably still be called that just because it's easier to understand what they are.
-
-**`00:04.720:`** Well, let's look at the parallels then, because it is it is very similar it feels at least very similar to the difference between
-
-**`00:04.720:`** So you've got the single slider that moves all five sliders that you don't even have to look at.
-
-**`00:04.800:`** And I was directing this thing, and it was Joseph on stage with a couple of cameras and a screen.
-
-**`00:04.800:`** What's the speculation and again is the obvious transition is that is what we'll see with OS X as well.
-
-**`00:04.800:`** And that's why Photoshop, that's probably the reason why Photoshop was so expensive because it had this really amazing code in it.
-
-**`00:04.800:`** It's part of the operating system.
-
-**`00:04.800:`** Well, so even in Aperture, when version 3.
-
-**`00:04.880:`** Yeah.
-
-**`00:04.880:`** Because in Final Cut 10, there's a thing called, I don't know, Make Magic or whatever.
-
-**`00:04.880:`** And if you don't know what to do next, you don't know what sliders to adjust, you're just looking at a muddy image, going, but I know this was a great photo.
-
-**`00:04.880:`** They'll give you a single battery that lasts for a lot longer because they don't have to make it into this little form factor.
-
-**`00:04.880:`** Like nobody's really taking advantage of it.
-
-**`00:04.960:`** Now remember, I'm an editor, and I'm shooting this guy who's showing features and functionality in the tool that I used.
-
-**`00:04.960:`** Again, it's as deep as it can get.
-
-**`00:04.960:`** And that embedded JPEG shows up in aperture for about half a second, then it disappears when it's replaced by the actual raw render.
-
-**`00:04.960:`** They threw away the ability to have a swappable battery in your laptop because
-
-**`00:04.960:`** That's huge.
-
-**`00:04.960:`** And what would you show?
-
-**`00:04.960:`** So there's been a lot of discussion on the site.
-
-**`00:04.960:`** I'm talking to various people.
-
-**`00:05.040:`** Just grab the slider and move it.
-
-**`00:05.040:`** And I personally would love it if it works like Aperture did.
-
-**`00:05.040:`** I feel better already.
-
-**`00:05.040:`** So you can make your choice and go either way.
-
-**`00:05.040:`** How are you seeing it?
-
-**`00:05.040:`** So what we're doing is looking at the JPEG file.
-
-**`00:05.120:`** There we go.
-
-**`00:05.120:`** It's a framework for the world of photos, and third-party apps will, for the first time, be able to access the photo library and all of the photo
-
-**`00:05.120:`** Okay, now I can understand.
-
-**`00:05.120:`** And they were very candid with saying, and we know you guys are putting it on more than one machine, so that's a lot of Final Cut 10 user.
-
-**`00:05.120:`** At the QA section, this guy stands up and he goes, I don't see what the big deal is.
-
-**`00:05.200:`** He was he was well spoken, well he knew a lot of great things.
-
-**`00:05.200:`** You have more access, a deeper level access.
-
-**`00:05.200:`** And if I can do that in five seconds instead of five minutes, count me in.
-
-**`00:05.200:`** I don't know when the copy protection got more
-
-**`00:05.200:`** And it may not have all the features that pros need, but a lot of them are there.
-
-**`00:05.200:`** That's just that's all coming.
-
-**`00:05.200:`** But the most likely turn of events here will be a focus on the Photos ecosystem.
-
-**`00:05.280:`** They give you all of the parts that make it easier to extend and shorten the the music to the appropriate length you need.
-
-**`00:05.280:`** Yeah, a couple of weeks ago.
-
-**`00:05.280:`** And frankly, I think that is do we have a name for those
-
-**`00:05.280:`** That's right, Bob.
-
-**`00:05.280:`** And even though we they there's never been a conversation, oh, wait, oh man, wait till you see next time, it's going to be really hard.
-
-**`00:05.280:`** I can especially now that we know with Yosemite that iCloud will be more Dropbox-like in the sense that you can
-
-**`00:05.280:`** But you know what?
-
-**`00:05.360:`** So Pixelmater is Photoshop, but using core image as the base as the tool to it.
-
-**`00:05.360:`** Party's over, start paying.
-
-**`00:05.360:`** And there's no Apple hasn't said anything yet about exactly how it'll be implemented.
-
-**`00:05.440:`** You know, they just need one slider to recover highlights and shadows.
-
-**`00:05.440:`** Because if you don't know, you're looking at a raw image, and keep in mind, when you shoot raw stills, and it's the same with video, I know you shoot raw video, it's a very flat image.
-
-**`00:05.440:`** Sure.
-
-**`00:05.440:`** Exactly.
-
-**`00:05.440:`** So let me ask you this: as a demo artist, and clearly I tease you all the time, second best demo artist I've ever met.
-
-**`00:05.520:`** Cranking it up.
-
-**`00:05.520:`** This is a clear path.
-
-**`00:05.520:`** Or is it like a little bit of magic that just changes everything without the ability to readjust it?
-
-**`00:05.600:`** But what I find it useful for from a video standpoint is I go to these events a lot of times where I'll be given thousands of photos.
-
-**`00:05.600:`** And that means that everybody has access to the same tools I do.
-
-**`00:05.600:`** And when you do it, you can turn it on or off.
-
-**`00:05.600:`** Your average enthusiast gets the camera and it's probably by default set to something like vivid mode.
-
-**`00:05.600:`** It's not because you're using Final Cut 10.
-
-**`00:05.600:`** I know you have a noon or a one o'clock interview.
-
-**`00:05.680:`** So we're going to get to that.
-
-**`00:05.680:`** And the the great part about it is that
-
-**`00:05.680:`** And I think they can do it for the exact reason you stated, because they don't have to make all their revenue from that one product.
-
-**`00:05.680:`** They took the hit.
-
-**`00:05.680:`** Now, I know that iCloud photo sharing in the sense of I'm going to store my entire library in the cloud
-
-**`00:05.680:`** And so to have the ability to import
-
-**`00:05.680:`** And if your hotel has decent enough bandwidth, by the time you wake up in the morning, all those photos that you just imported have been uploaded to the cloud.
-
-**`00:05.680:`** If I want to go meet with a client and show them what I'm working on, I don't have to create a gallery.
-
-**`00:05.680:`** Like 05, 06?
-
-**`00:05.760:`** A little more down.
-
-**`00:05.760:`** And my argument to that is clearly you are not a working professional if you feel that way.
-
-**`00:05.760:`** Because sometimes you might want to go in and go, okay, yeah, I see why you've done
-
-**`00:05.760:`** You've already been thinking about moving to Lightroom, that's fine.
-
-**`00:05.840:`** Sure.
-
-**`00:05.840:`** com, so apple.
-
-**`00:05.840:`** You can have totally neutral all your sliders, your color, your warmth, your sharpness, your contrast, and so on, are all set up to zero point.
-
-**`00:05.840:`** Interesting.
-
-**`00:05.840:`** And the cloud obviously is a part of that.
-
-**`00:05.840:`** It's just everything.
-
-**`00:05.920:`** And I spent, what, I think, four hours crafting
-
-**`00:05.920:`** Of course.
-
-**`00:05.920:`** You can go do your other interview.
-
-**`00:06.000:`** And that's basically what we're looking at.
-
-**`00:06.000:`** Because I mean, I remember just going, wow, this is amazing.
-
-**`00:06.000:`** Do they see this as being stabbed in the back?
-
-**`00:06.000:`** You know, if you are interested in how to manage your photo libraries and keep track of all your stuff and
-
-**`00:06.000:`** I actually really like Aperture, and I feel the same way that everybody else does.
-
-**`00:06.080:`** The the the evolution, if you will, some people would still call it a devolution or devolution or whatever, you know, a downgrading.
-
-**`00:06.080:`** Okay.
-
-**`00:06.080:`** You know, it's just I really enjoy sitting down with really smart people and getting their take on things.
-
-**`00:06.080:`** It's the the speculation, the assumption is that photos.
-
-**`00:06.080:`** I was scared to death.
-
-**`00:06.080:`** They do great stuff on MacBrick Weekly.
-
-**`00:06.080:`** It'll be slower, it'll be more cumbersome, the features won't work as well.
-
-**`00:06.160:`** There you go, Dan.
-
-**`00:06.160:`** I'm hoping it'll be and you know again, this is really, really out there speculation, but I'm hoping that
-
-**`00:06.160:`** So for example, we all know Photoshop, but we also have and now I'm totally drawing a blank.
-
-**`00:06.240:`** I'm like, I thought you were an editor.
-
-**`00:06.240:`** And it's like those kind of conversations are like so invigorating
-
-**`00:06.240:`** I'm not an engineer.
-
-**`00:06.240:`** There was a few plug-in manufacturers
-
-**`00:06.240:`** I mean, I know you did your syncing with Dropbox and whatnot, but how do you see the cloud working at the pro level?
-
-**`00:06.240:`** Exactly.
-
-**`00:06.240:`** Want their 1200 baud motor back.
-
-**`00:06.240:`** I'm a pro.
-
-**`00:06.240:`** I barely can spell it myself.
-
-**`00:06.240:`** So it's very interesting.
-
-**`00:06.320:`** And like how like, wow, this is awesome.
-
-**`00:06.320:`** I mean, obviously, it's a screen capture utility with a little editor built into it.
-
-**`00:06.320:`** That can all be done.
-
-**`00:06.320:`** I mean, I literally I was like, Really?
-
-**`00:06.400:`** And there's this parallel between Aperture, the quote unquote pro app,
-
-**`00:06.400:`** So I haven't quite figured this out yet.
-
-**`00:06.400:`** Yes, your little show.
-
-**`00:06.400:`** So for quite some time, and by some time I mean like since the beginning of OS 10.
-
-**`00:06.400:`** And once you've got this raw decode happening, now you can apply adjustments on top of that.
-
-**`00:06.400:`** I'm sure I like that power slider.
-
-**`00:06.400:`** Okay, it brought the saturation up.
-
-**`00:06.400:`** And that is typically Apple, right?
-
-**`00:06.480:`** Now Joseph runs a website called Aperture Expert, if you don't know.
-
-**`00:06.480:`** Click this and start receiving money.
-
-**`00:06.480:`** No, no, not at all.
-
-**`00:06.480:`** So we'll be able to do that.
-
-**`00:06.480:`** It's a pretty awesome
-
-**`00:06.480:`** Okay.
-
-**`00:06.560:`** com slash final hyphen cut hyphen pro.
-
-**`00:06.560:`** You know, the comments can be vicious, but um
-
-**`00:06.560:`** You know?
-
-**`00:06.560:`** Or I'm going to keep my five stars only in the cloud?
-
-**`00:06.560:`** And then you grab your laptop or your iPad and you run out the door.
-
-**`00:06.560:`** So that's just a case of technology advancing.
-
-**`00:06.560:`** There's a lot of people that still want to look down their nose at it, like, oh, it's not pro.
-
-**`00:06.640:`** So, um and you know, frankly, it's it's very competitively priced.
-
-**`00:06.640:`** Right, exactly.
-
-**`00:06.640:`** So it may be that we don't even see that until later.
-
-**`00:06.720:`** Bingo.
-
-**`00:06.720:`** app will accept third party
-
-**`00:06.720:`** And that does really give you the best of both.
-
-**`00:06.720:`** That's life.
-
-**`00:06.720:`** Photos, not iPhoto.
-
-**`00:06.800:`** So I've been trying to find an excuse to get him on one of the shows for a long time.
-
-**`00:06.800:`** I mean, not new, new, but it's, I've had it for a couple of months, but I'm still getting used to it.
-
-**`00:06.800:`** I'm hoping that
-
-**`00:06.800:`** I mean, absolutely everything.
-
-**`00:06.800:`** So maybe a lot of that yeah, maybe a lot of that will I think one of the best ones taking advantage of it right now is a thing called
-
-**`00:06.880:`** Apple hasn't necessarily announced all of these paths, but
-
-**`00:06.880:`** They woke up this morning and said, How can we screw Bob?
-
-**`00:06.880:`** Thanks, buddy.
-
-**`00:06.880:`** I'm sorry, we live in the 1980s.
-
-**`00:06.880:`** And I was like, okay, really brilliant.
-
-**`00:06.880:`** Nothing there is insurmountable by any stretch of the imagination.
-
-**`00:06.880:`** And now that we're at zero, we're at the beginning again.
-
-**`00:06.880:`** The reason that you could do that
-
-**`00:06.880:`** It's because you're
-
-**`00:06.960:`** So without any further ado, let's go to our interview now with Joseph Lanaschke, the Aperture Expert.
-
-**`00:06.960:`** Okay, now back
-
-**`00:06.960:`** You just peaked when you got excited.
-
-**`00:06.960:`** They're j it's extreme close-ups at the timeline and connecting clips and stuff.
-
-**`00:06.960:`** There's actually very active discussion going on right now about what the future of the site will be.
-
-**`00:06.960:`** So yeah, it's perfect.
-
-**`00:07.040:`** Top features.
-
-**`00:07.040:`** And obviously, there's a huge part of shooting, a huge part of photography, is the post-processing part.
-
-**`00:07.040:`** Now it makes sense.
-
-**`00:07.040:`** They choose not to speak to the public except for with what they release.
-
-**`00:07.040:`** So anyway, so to go back to your question, then so the iCloud, how is iCloud used for Pros?
-
-**`00:07.040:`** So so now you have a non-destru destructive
-
-**`00:07.040:`** I mean, that's really cool.
-
-**`00:07.040:`** Register it quick.
-
-**`00:07.120:`** I want to thank the people at Premium Beat for supporting this show and being a
-
-**`00:07.120:`** And at the time, that was still Final Cut seven.
-
-**`00:07.120:`** So how is PhotoKit
-
-**`00:07.120:`** But yeah, we definitely have people on both sides of it.
-
-**`00:07.120:`** And and those little
-
-**`00:07.120:`** But obviously, that is just a case of processing power.
-
-**`00:07.200:`** There we go.
-
-**`00:07.200:`** I'm just trying to I'm explaining it as I understand it as a lay person to the world of engineering and from the user perspective, but that's what I
-
-**`00:07.200:`** And it was a very, very interesting implementation of it.
-
-**`00:07.200:`** So
-
-**`00:07.200:`** And you know what, for a lot of people, that is going to be the right decision to make.
-
-**`00:07.200:`** And so when you think of it in terms of that, when you think of it in terms of
-
-**`00:07.200:`** I shoot for a living.
-
-**`00:07.280:`** No, no, Apple's actually been great through this.
-
-**`00:07.280:`** So there's a couple important things to point out.
-
-**`00:07.280:`** There is another adjustment brick.
-
-**`00:07.280:`** I get that, and I agree with what you're saying.
-
-**`00:07.280:`** I want to share these.
-
-**`00:07.280:`** And a lot's going to go into it.
-
-**`00:07.360:`** So it sounds like a really great app.
-
-**`00:07.360:`** It's a repeat of that.
-
-**`00:07.360:`** It's the same level that Apple
-
-**`00:07.360:`** But those arguments are those people are being less and less.
-
-**`00:07.360:`** No, no, nine.
-
-**`00:07.360:`** But how would you if you were the voice of Apple, how would you
-
-**`00:07.440:`** My name is Chris Fenwick.
-
-**`00:07.440:`** Yeah, just over a week now, actually, a week ago yesterday.
-
-**`00:07.440:`** And from watching one of the WWE
-
-**`00:07.440:`** It's taking a new assessment of it.
-
-**`00:07.520:`** Maybe even earlier than that.
-
-**`00:07.520:`** I think a lot of times
-
-**`00:07.520:`** You took the hit for all of us.
-
-**`00:07.520:`** Yeah.
-
-**`00:07.520:`** I'll be able to use that for client delivery.
-
-**`00:07.600:`** A down f ten per cent
-
-**`00:07.600:`** I mean, I could walk you through it and show it to you.
-
-**`00:07.600:`** But it's more like a piece of it's an app that
-
-**`00:07.600:`** So I think a lot of people look at that and they're just like, meh, I need to
-
-**`00:07.600:`** And people go, well, what just happened to my photo?
-
-**`00:07.600:`** Clients take their images.
-
-**`00:07.600:`** And there was, you know, endless ribbing back and forth between the two.
-
-**`00:07.680:`** app in this
-
-**`00:07.680:`** Right.
-
-**`00:07.680:`** Silly me.
-
-**`00:07.680:`** I just I don't get it.
-
-**`00:07.680:`** Thanks, buddy.
-
-**`00:07.680:`** Years ago, I went on a photo safari with Joseph being the
-
-**`00:07.760:`** So that's getting beyond my understanding of how things work and the differences.
-
-**`00:07.760:`** I know that.
-
-**`00:07.760:`** And so there's.
-
-**`00:07.760:`** People who
-
-**`00:07.760:`** And basically, what he's saying is: nobody's told him.
-
-**`00:07.840:`** Cool.
-
-**`00:07.840:`** And so anybody can create an image like I can.
-
-**`00:07.840:`** This is stupid.
-
-**`00:07.840:`** Hammer's a hammer.
-
-**`00:07.840:`** So if you're well entrenched into the Apple kind of library system
-
-**`00:07.920:`** You're just the demo guy?
-
-**`00:07.920:`** Yeah, there's a whole good on there.
-
-**`00:08.000:`** Yeah.
-
-**`00:08.000:`** Yeah, it's not bad, right?
-
-**`00:08.000:`** That may be the right thing to do because it is going to take some time before
-
-**`00:08.000:`** And when it comes to your image
-
-**`00:08.000:`** Oh, I'm sorry.
-
-**`00:08.080:`** com.
-
-**`00:08.080:`** Because, like, for example
-
-**`00:08.080:`** And then there's this
-
-**`00:08.080:`** There's not a single screenshot that shows the
-
-**`00:08.080:`** And I've been saying that Final Cut 10
-
-**`00:08.080:`** Just leave it at that to make sure that this is as accurate.
-
-**`00:08.160:`** 1.
-
-**`00:08.160:`** Okay, well, that's nice and it looks good, but that is clearly not enough for the professional.
-
-**`00:08.160:`** It changed the black point.
-
-**`00:08.160:`** Do they see it as a new future, a new horizon?
-
-**`00:08.160:`** I mean, w we all get that.
-
-**`00:08.160:`** Never.
-
-**`00:08.160:`** Yeah.
-
-**`00:08.240:`** He goes, Oh, no, I'm just the demo guy.
-
-**`00:08.240:`** And I think what we saw on the video side, not on the photo side, but
-
-**`00:08.240:`** Talk to you soon.
-
-**`00:08.320:`** 2 or 3.
-
-**`00:08.400:`** Well, there is for third parties for sure, and that's a big part of
-
-**`00:08.400:`** So you click on top features and you go, okay.
-
-**`00:08.400:`** That's the kind of thing iFloot users need.
-
-**`00:08.480:`** Why do they need five?
-
-**`00:08.480:`** No, um, but it uh
-
-**`00:08.480:`** I make my living taking pictures.
-
-**`00:08.480:`** Photos, photos, photos.
-
-**`00:08.480:`** That's actually a great question because so currently, of course, we're talking about Aperture, and my current website is ApertureExpert.
-
-**`00:08.560:`** I guess I should say that.
-
-**`00:08.560:`** I use their website all the time.
-
-**`00:08.560:`** So in the past, historically, and we don't well, I guess, currently, as it is with iOS seven, any third party app
-
-**`00:08.560:`** Well, I think they started with like core audio, core image, core video.
-
-**`00:08.560:`** You don't toggle open that disclosure triangle and you never see it.
-
-**`00:08.560:`** Yeah, there's clearly a thing.
-
-**`00:08.560:`** And now that people are used to this idea of not having a floppy disk drive, not having a DVD drive.
-
-**`00:08.640:`** 2 came out
-
-**`00:08.640:`** And you know, I know you know people.
-
-**`00:08.640:`** They live somewhere more rural and they just don't have that 20 megabit connection.
-
-**`00:08.640:`** It's there's so much possibility
-
-**`00:08.640:`** Oh, wow.
-
-**`00:08.720:`** So you, in theory, should be able to have a photo that has multiple
-
-**`00:08.720:`** I don't care if every other person in the world can drag the same slider and get the same effect.
-
-**`00:08.720:`** I don't know.
-
-**`00:08.720:`** I can do all that stuff with my Avid.
-
-**`00:08.800:`** But at the time,
-
-**`00:08.800:`** Learn better.
-
-**`00:08.800:`** See you bye.
-
-**`00:08.880:`** Because I was trying to do similar things in QuickTime 7, or not QuickTime 7, but Final Cut 7.
-
-**`00:08.880:`** No, it hasn't.
-
-**`00:08.880:`** You can look at that image and analyze it from yourself and say, you know what?
-
-**`00:08.880:`** 3 or something, one of the new features that was added in was a little magic wand.
-
-**`00:08.880:`** If you look at things like the floppy disk drive.
-
-**`00:08.880:`** And obviously, more features are always coming.
-
-**`00:08.880:`** Joseph, thanks for taking the time to do this.
-
-**`00:08.960:`** Yeah, I like that.
-
-**`00:08.960:`** I always offer it.
-
-**`00:08.960:`** Yeah, it is.
-
-**`00:08.960:`** Oh my goodness.
-
-**`00:08.960:`** It's a fun, fun picture.
-
-**`00:08.960:`** Very cool.
-
-**`00:08.960:`** I'm sure it'll be wonderful.
-
-**`00:09.040:`** And it's not going to be an easy process for users to do, but for those who want to do it
-
-**`00:09.200:`** So that's basically what I use it for.
-
-**`00:09.200:`** What happened what's happening?
-
-**`00:09.200:`** And I liked what you wrote in one of your articles about
-
-**`00:09.200:`** And that's just
-
-**`00:09.200:`** Maybe I'll still use Dropbox, who knows?
-
-**`00:09.200:`** Okay.
-
-**`00:09.200:`** com.
-
-**`00:09.280:`** And we were shooting a a seminar.
-
-**`00:09.280:`** There's a name for it.
-
-**`00:09.280:`** Right.
-
-**`00:09.280:`** I don't know how they train you guys, but it's amazing.
-
-**`00:09.280:`** And in the interim, because clearly, it's one of the big challenges, right, is that photos isn't going to come out
-
-**`00:09.360:`** Is iPhoto going to go away as well?
-
-**`00:09.360:`** How do I get that back?
-
-**`00:09.360:`** Next time I got to break the news and then worry about analyzing it later.
-
-**`00:09.360:`** Yeah, correction.
-
-**`00:09.440:`** I don't know.
-
-**`00:09.440:`** But it's going to take time to get there.
-
-**`00:09.440:`** Are you sure?
-
-**`00:09.440:`** Sorry.
-
-**`00:09.520:`** And so you can't have five where there should be one.
-
-**`00:09.520:`** Now I get it.
-
-**`00:09.520:`** Yeah.
-
-**`00:09.600:`** That's the hope, the speculation.
-
-**`00:09.600:`** A lot of pros, or I'm I'm actually I shouldn't even say a lot of pros, I should say a lot of advanced
-
-**`00:09.600:`** And I didn't figure that out for a couple of years.
-
-**`00:09.600:`** Now let's build it up by hand and look how we can get.
-
-**`00:09.680:`** A lot of what
-
-**`00:09.680:`** app for OS ten is written
-
-**`00:09.680:`** Yeah, because that JPEG is.
-
-**`00:09.760:`** Well, somebody like Pixelmaker
-
-**`00:09.760:`** There's no reason to assume that your entire library will have to be there.
-
-**`00:09.760:`** I can just grab my iPad.
-
-**`00:09.760:`** It is.
-
-**`00:09.760:`** And I remember reading about the iPhone 5S.
-
-**`00:09.760:`** It's like, really?
-
-**`00:09.840:`** Does everybody know that?
-
-**`00:09.840:`** When you click that
-
-**`00:09.840:`** It's really cool the way all of that is working.
-
-**`00:09.920:`** Because if you need all those tools today and you can't
-
-**`00:09.920:`** I'm sure you'll love it.
-
-**`00:10.000:`** Me?
-
-**`00:10.000:`** So I think what you're going to see is
-
-**`00:10.000:`** Guess what?
-
-**`00:10.080:`** How do I keep that?
-
-**`00:10.080:`** How can we get him done today?
-
-**`00:10.080:`** And obviously, these laptops and sorry, these tablets
-
-**`00:10.080:`** So all of those
-
-**`00:10.160:`** Why do we want that?
-
-**`00:10.160:`** And it's it and
-
-**`00:10.160:`** And keep in mind, too, today with current
-
-**`00:10.240:`** And that's another story I'll tell some day about David Barnes from IBM.
-
-**`00:10.240:`** So there was in the WWC live demo of Photos app, they showed
-
-**`00:10.240:`** And
-
-**`00:10.320:`** Right.
-
-**`00:10.320:`** They can comment on the picture, they can like it.
-
-**`00:10.400:`** Get excited?
-
-**`00:10.400:`** Actually, that does make sense.
-
-**`00:10.480:`** Woe is me.
-
-**`00:10.480:`** There's a lot of things like that that only Apple is willing to do.
-
-**`00:10.480:`** It's gone.
-
-**`00:10.560:`** Fortunately, the vast majority
-
-**`00:10.560:`** They can afford to make no money on Product X for the next year.
-
-**`00:10.640:`** I was learning tons of stuff from him.
-
-**`00:10.640:`** Timeline Inspector, which is one of the coolest tools in Funnelcat 10, open.
-
-**`00:10.640:`** And it's a great learning tool.
-
-**`00:10.640:`** Right.
-
-**`00:10.720:`** I think they do.
-
-**`00:10.720:`** It can copy that photo out, do its work and then put a finished copy of it back in again.
-
-**`00:10.720:`** Yeah, obviously.
-
-**`00:10.800:`** Back in those days, it was a scan converter to record the screen.
-
-**`00:10.800:`** You know, it's like, God, I mean, I can I was thinking about this this morning.
-
-**`00:10.800:`** And Photos is the next generation of
-
-**`00:10.800:`** It's just malarkey, it's mark market hype.
-
-**`00:10.800:`** And this is, again, interesting, the parallel.
-
-**`00:10.800:`** But that ability is there.
-
-**`00:10.800:`** I want these features, man.
-
-**`00:10.880:`** I think it's brilliant.
-
-**`00:10.880:`** Why do pros need that?
-
-**`00:10.960:`** Is it the natural progression?
-
-**`00:10.960:`** So that would be what Photos is on OS ten and iOS.
-
-**`00:11.040:`** And that's what in your Yosemite or in whatever is next?
-
-**`00:11.120:`** So much of the music that I cut to these days is from Premium Beat.
-
-**`00:11.120:`** Okay.
-
-**`00:11.120:`** Yeah, the name, generic name thing is a bit tough, but yeah.
-
-**`00:11.280:`** Plus you have non destructive editing, very cool.
-
-**`00:11.280:`** And frankly, it's the only
-
-**`00:11.360:`** Whatever.
-
-**`00:11.360:`** So I love what you're calling it obvious speculation.
-
-**`00:11.360:`** Interesting.
-
-**`00:11.440:`** It's I think it's great.
-
-**`00:11.440:`** What happened to it?
-
-**`00:11.440:`** Yeah.
-
-**`00:11.440:`** Never.
-
-**`00:11.440:`** And I will say this, too.
-
-**`00:11.520:`** They used to be called
-
-**`00:11.520:`** So welcome.
-
-**`00:11.600:`** You just drag the slider and your picture gets better or brighter or darker.
-
-**`00:11.600:`** But then if that JPEG is lost, then they're confused.
-
-**`00:11.600:`** Yes.
-
-**`00:11.680:`** And I thought it was very interesting, this whole kind of photo kit
-
-**`00:11.760:`** What do you mean?
-
-**`00:11.760:`** That sucks.
-
-**`00:11.920:`** And it wasn't a cookie cutter
-
-**`00:11.920:`** You guys at Apple are awesome at
-
-**`00:12.000:`** They're either being convinced or they're just learning to stop.
-
-**`00:12.080:`** Because as a working professional, time is money.
-
-**`00:12.080:`** Right.
-
-**`00:12.240:`** I really don't.
-
-**`00:12.240:`** I don't know what sliders to push.
-
-**`00:12.240:`** These are cool features.
-
-**`00:12.400:`** So now when you get back to your
-
-**`00:12.640:`** Or is it
-
-**`00:12.720:`** You can't have one where there should be five.
-
-**`00:12.960:`** Like, so for example,
-
-**`00:12.960:`** There's no reason to assume it's an all or nothing.
-
-**`00:13.280:`** There's a.
-
-**`00:13.360:`** It's a little.
-
-**`00:13.760:`** I'm looking at.
-
-**`00:13.840:`** And I think that.
-
-**`00:13.920:`** It just doesn't work.
-
-**`00:14.160:`** com.
+**[`57:46.680`](https://cdn.fcp.cafe/grill/FCG062-Joseph-Linaschke.mp3#t=3466.68)** I'm sure it'll be wonderful. I'm sure you'll love it. We will be back in a couple of days. Thanks for listening. We'll chat later. Later, later.

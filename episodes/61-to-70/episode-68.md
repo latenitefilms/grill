@@ -19,1674 +19,365 @@ Social media is everywhere, if you don’t believe me then I’d be shocked you�
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+- FxFactory
+
+---
+
 ## Transcription
 
-**`00:00.080:`** Let's let's decide.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.160:`** I'm going to encourage you to listen and find out how to participate in that because it is a great way to the phrase I like to use is erode the barriers of geography
+**[`00:00.420`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=0.42)** Good morning, good morning. Welcome to another episode of Final Cut Grill. It is Friday morning. I believe it is August. Good grief, where does this year go? Turn this up a little. Um, so today I have um, a new uh, a new guest and his name is Sam Woodhall.
 
-**`00:00.160:`** You know, Fenwick, it's your fault and it's that they had to buy PremiumBeats.
+**[`00:19.500`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=19.50)** Now, I met Sam over the weekend last weekend on a Google Hangout, and I've seen his name around. Uh, but um, that's what we're going to talk about today. We're going to talk about Google Hangouts and some of the things that you can do and what Sam is doing for the for Ron Price's Facebook group called FCPX editors and Sync, is he's doing this kind of weekly hangout thing.
 
-**`00:00.160:`** England.
+**[`00:49.440`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=49.44)** And we're going to talk all about that. And I'm going to encourage you to listen and find out how to participate in that because it is a great way to, um, the phrase I like to use is road the barriers of geography and basically sit down and have a nice chat with people from literally all over the world who are facing the same, you know, problems and uh, things that we all face.
 
-**`00:00.160:`** So and when was that magic kung fu weekend when you decided to learn and become a master at Final Cut 10?
+**[`01:15.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=75.84)** And, um, it's a great way to learn and, uh, you know, quite literally hang out uh, with uh, our friends. So, um, I want to, once again, ask you to take a look at premiumbeat.com. I was being teased the other day by somebody saying, you know, Fenwick, it's your fault and that they had to buy premiumbeats.com also because I say it wrong all the time, but it is premiumbeat.com.
 
-**`00:00.160:`** If what I had to cut for the for this company, I'll use this as a um as an example.
+**[`01:46.200`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=106.20)** And if you go to premium beats with an S, uh, they auto redirect to their main website, um, just yesterday, producer came in and he said, hey, I bought the loop pack. And, uh, so he wants to, uh, I think this morning, we are going to tweak the music in his uh, in his piece a bit.
 
-**`00:00.160:`** So, I have a it.
+**[`02:06.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=126.84)** And it's great because you can you can control where the music has movements and grows and and uh, uh, you know, pulls back. So, um, premium beat, loop packs, the shorts, go check it out. They've been very generous to support what we're doing here.
 
-**`00:00.160:`** Of my skimmer data.
+**[`02:26.100`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=146.10)** So we want to support what they're doing, and not only that, it's great music. So, um, premium beat. Please go check them out for me. I also want to say, and I don't know exactly how we're going to work this in, but being August now, we have yet another sponsor.
 
-**`00:00.160:`** So yeah, I think we forget about how powerful the the skimmer is until you have to go back.
+**[`02:45.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=165.24)** And if you go back a couple episodes, you'll find the interview that I did with Nicholas Bond, and I think I mentioned in that interview toward the end, that FX Factory is going to be supporting the show as well. Awesome. And you've heard me talk about FX Factory, I'm sure, but if you go to fxfactory.com, you will find a download button.
 
-**`00:00.160:`** So you can okay, well, it is 20 years later, but sure, here's your carry on.
+**[`03:06.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=186.24)** You'll download a little tiny app that you put on your machine. Actually, it might be kind of big because there's some plug-ins in it. But it is the online app store for visual affection and plug-ins. So go take a look at that.
 
-**`00:00.160:`** There's a whole bunch of Sam Woodhalls out there that have not used tape, and they're going to take your next job.
+**[`03:20.880`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=200.88)** There, and we're going to, I'm going to talk a lot more about it in coming weeks, but FX Factory is supporting the show as well. So go check them out. I'll tell you, one of my favorite plug-ins on there is ripple training callouts and being a corporate video guy.
 
-**`00:00.160:`** There's a group on Facebook uh called Final Competent Editors in Sync and it was set up by uh uh a g a good friend of mine, Ron Priest, and he um he set that group up and from there I set up the Google Plus Anger, which is just a sort of
+**[`03:38.220`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=218.22)** Callouts is a great way to highlight a part of your screen and label it. And Mark Spencer just did an amazing job on that app. There's been recently a free 2.0 upgrade and just go hit the download button and update it if you already have it.
 
-**`00:00.160:`** toying with the idea of doing something like this.
+**[`03:55.380`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=235.38)** But I'll tell you, it's one of the best plug-ins I use all the time. So now let's go to the interview with Sam Woodhall. I want to apologize. You'll hear all about this. We had some audio problems. I don't know exactly what it was.
 
-**`00:00.160:`** Hold on.
+**[`04:10.500`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=250.50)** I think some of it was his microphone. So, um, enjoy this conversation with Sam Woodhall from England.
 
-**`00:00.160:`** Somebody's in questions in as well, so I was there for that for the live one.
+**[`04:18.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=258.66)** So, Sam, I got it working. I am recording, and I feel like I have, um, walked into your uh, front lobby and uh, the, or the, um, uh, what am I thinking of? The, the vestibule of your home, and I'm throwing down my mic stands, and I'm saying, I'm recording a show.
 
-**`00:00.160:`** But he's located on the in the Pacific he's located in in the place where it's Pacific Standard Time.
+**[`04:39.060`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=279.06)** I've been trying to do it. nothing new here. You know, most of my friends, we're all in the realm of doing videos and filmmaking and stuff. So it's a normal thing to happen here, if I'm honest. Well, actually, the reason I hold on.
 
-**`00:00.160:`** Now I do think that when it comes to the pro users, that they are a and again, the whole phrase pro user has gotten so much beef in the last couple of years.
+**[`04:53.820`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=293.82)** I got to turn that up a little down and I'm hearing I'm hearing a big delay on me. Do you have a speaker on in the room as well as the headphones? No, it's probably the microphone. It's because it's very close to the Ed for Edset.
 
-**`00:00.160:`** I'm like, yeah, okay.
+**[`05:09.360`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=309.36)** Okay, so maybe it's just bleeding from your headset. Probably. Oh wow. Okay. I'll try and tim it down a bit so it's not too... Is it okay? Hello, hello? I can still hear it. I'll try and ignore it Okay. Sorry. No, no, don't worry about it.
 
-**`00:00.160:`** Well, Sam, thanks for taking the time to do this.
+**[`05:26.940`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=326.94)** Let me think. So the reason I wanted to talk to you is Sunday. I was going through the Facebook and you had posted, hey, we're doing our 2nd Google Hangout, and I'm like, what is going on? And so apparently you have set up this thing.
 
-**`00:00.160:`** Sam and I started looking at all the places where there were audio problems, and it seemed almost like every eight minutes.
+**[`05:42.360`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=342.36)** It seemed it's your Google Hangout, correct? Yeah. Okay, good. And, um, But it's, it's my group. I'm hosting on behalf of the group that understood. And so this is part of the FCPX editors in sync group. Okay. And I want you to tell me a little bit about it because I had seen the link for it last week.
 
-**`00:00.240:`** I want to turn this up a little.
+**[`06:07.920`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=367.92)** I, um, I logged on to it or no, I, I, I said, yeah, I will join that thing. And then with this giant world that we live in in 24 time zones and I couldn't keep straight of, you know, what time it was on, I was like, ah, and it turns out it was like a totally different time than I thought.
 
-**`00:00.240:`** And it's great because you can control where the music has movements and grows and pulls back.
+**[`06:29.040`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=389.04)** And so I missed it, but this week I was sitting at home. And I went... Oh, that's right now.
 
-**`00:00.240:`** And if you go back a couple of episodes, you'll find the interview that I did with Nicholas Bond.
+**[`06:38.940`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=398.94)** And so I logged on through my phone because I don't know if people know this, but I don't actually don't have an internet connection at my house. And, uh, so it actually, my, I was surprised my old phone worked as well as it did, but it was a great conversation and I thought, I want to talk to the guy who's doing this. And in order to, uh, kind of pay homage to that, I thought about it this morning, I said, hey, let's actually do it on Google Hangout.
 
-**`00:00.240:`** There's been recently a free 2.
+**[`07:04.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=424.56)** So here we are. That's why there's, yeah, sorry. Yeah. That's why there's a little bit of echo and it, I tell you, I love what Google Hangout does when you get there, but it seems like it's a 100 clicks to make it work.
 
-**`00:00.240:`** So, now let's go to the interview with Sam Woodhull.
+**[`07:19.260`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=439.26)** I think I contend that the people at Google are geniuses and they don't design for near mortals. No they don't. It seems like it's a 100 clicks to make something work. Would you like to join? Yes, I would. You're about to join.
 
-**`00:00.240:`** What am I thinking of?
+**[`07:33.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=453.90)** Are you ready to join? Check your hair. Are you ready to join? I ready to join. It's exactly what it is. It's just 100 miles around the block and it's, you know, back to doing it, you know, back to doing it again.
 
-**`00:00.240:`** It's 'cause it's very close to the head for headset.
+**[`07:48.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=468.66)** Okay, so enough enough of Google. Let's talk about Final Cut 10. How what's your experience with using Final Cut 10? and what made you want to start this whole Google hangout thing on Sundays? Well, I, I started with, let's go back to the very beginning, to the dawn of time, when I 1st um, joined the Mac side, and the 1st music software that I ever got was Final Cut Pro 6 on my, at the time, 15 inch Habo Pro, and um, my love really started, started from there and used that primarily until 10 came out.
 
-**`00:00.240:`** a totally different time than I thought.
+**[`08:27.960`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=507.96)** And with all the hustle and the bustle that happened with 10.
 
-**`00:00.240:`** It's ex it's exactly what it is.
+**[`08:33.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=513.84)** I was stuck with seven, you know, as many people did. And um, I went to Premier for a short time, saw it as just final, final got 8, essentially. And I got approached to do some work for a event videography company that said, would you be able, you know, we've got a bookload of weddings, bookload of event videos.
 
-**`00:00.240:`** Let's talk about Final Cut X.
+**[`08:54.060`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=534.06)** Would you be able to edit these for us? And I was going, yes, that's fine. Yeah. And then I said, well, we use Barnacle Pro 10. I was like, okay, I had the phone I could turn on my computer, but I never touched it, never opened it, never really started to learn it.
 
-**`00:00.240:`** You said I got started with Final Cut 6.
+**[`09:12.300`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=552.30)** And it was a week before they were about to give me the footage and I thought, okay, right, I need to learn this. And so I spent what, I spent practically all day that all, all the days that week on the, on the uh, Pixel Core YouTube uh, channel with the Mark and Steve just learning Final Cut Pro and learning how, you know, learning how to use the software.
 
-**`00:00.240:`** And now I'm it's you're like Keanu Reeves in the Matrix.
+**[`09:37.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=577.08)** So, and since then I've never been to, I've never been back to Premier. On occasion I have, when I've had to, because of client stuff, but I much prefer working in 10. I just consider it a more league in a league of its own, find a good turn.
 
-**`00:00.240:`** Six.
+**[`09:51.420`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=591.42)** Okay, so from this story, I have surmised that I completely hate you. Why is that? Why? Why? Well, let's start with. go back to the dawn of time. You said, I got started. I got started with Final Cut 6. I got started 20 years before Final Cut 6 was invented. Oh, damn, sorry.
 
-**`00:00.240:`** I love that, yeah.
+**[`10:15.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=615.84)** You said, you said, somebody just called you and threw a bunch of work at you, okay? I hate you for that. Uh, they said, uh, oh, we're using Final Cut 10 and you said, well, I spent the whole day and now I'm, it's, you're like uh, uh, Keanu Reeves in the Matrix.
 
-**`00:00.240:`** You have to double-click the clip to load it in, to look at it, and find and find out that, oh, that's not the one you're after.
+**[`10:33.060`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=633.06)** I know Kung Fu. Look at me. I spent a day and now I'm a monster.
 
-**`00:00.240:`** And then I could just refine that and narrow it down.
+**[`10:39.780`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=639.78)** Oh, no, no, no, no, no. Just enough to get the stuff done and get it back to them. And then I just, I just thought, right, I'll go on the basics. How do I, how do I use? how do I use this magnetic timeline?
 
-**`00:00.240:`** And then they'll say, and you know, you're kind of wander your mouse head is sort of wandering about in the bin, right?
+**[`10:51.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=651.66)** What is this? What is this? Black magic. Don get me wrong. I'm totally teasing. I love that. I love that, yeah. I'm British. I'm British. I like to defend myself, you know, I like to sort of be polite with people. I can't stand offending people.
 
-**`00:00.240:`** Could who knows what my mouse was skimming over at that time?
+**[`11:06.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=666.60)** No matter what the rumors you hear, British people cannot stand offending people.
 
-**`00:00.240:`** Is it the keyboard shock command?
+**[`11:11.340`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=671.34)** Actually, that's a rumor I've never heard, as a matter of fact. Oh, right. Oh, I've stretch them and deep in the deep end here. So, um, so, and when was that um, magic kung fu weekend when you decided to learn and become a master at Final Cut 10? Literally, it was like, because it was only one video because they gave me a, they gave me a sort of initiation video that wanted me to cut.
 
-**`00:00.240:`** It's 2014.
+**[`11:35.460`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=695.46)** They sort of said, oh, I cut that, you know, make it look good. And I said, okay, I'll did that, did it? And within like a couple of days, I, I think, well, it took me a couple of days, it took me a week to do, then took another week to get it back to them because they were so busy.
 
-**`00:00.240:`** one of the things that I've always tried to do, and frankly, in this iteration, it has served me quite well, is I actually think there's a lot to be said when it comes to keyboard shortcuts to sort of
+**[`11:49.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=709.08)** And I think as soon as that 1st video was done and they looked at it and they said, it's, you know, it's great. We want to have you again. you know, bring giving you more work and I was like, right, okay, now I need to start looking at it more.
 
-**`00:00.240:`** keyboard shortcuts.
+**[`12:01.320`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=721.32)** And so you faked your way through the 1st one. Sort of, yeah. And then I got hopes are devoted to learning and getting better at it and it just spoiled on from there. So about how long ago was that 1st one then?
 
-**`00:00.240:`** you can ascertain that if you go back uh in history and think about, you know, the editing systems prior to Final Cut ten and you know, even Premiere is still very much based in
+**[`12:15.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=735.84)** Oh, it was tender. I had, I had Final Cut Pro 10 from 10.6. And then I didn't start learning it till 10.9. So literally, I reckon it was August last year. Oh, no, wait, was it? Was it August last year? I don't know, when the last the last leg of 10 at night, 10 at O at 9.
 
-**`00:00.240:`** Scrubbing the tape underneath the record head.
+**[`12:36.480`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=756.48)** That was when I started learning. Yeah, so 101 came out in, I think believe, like December. December, yeah. Yeah. Okay, so relatively new to it. And were there, so let's talk about event, uh, videography. And I gotta say, I'm really uncomfortable with that word, but that's okay.
 
-**`00:00.240:`** And that's all you could do.
+**[`12:57.420`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=777.42)** What kind of, excuse me, what kind of tools and assets or tools and features do you think are uniquely suited to that type of work? And are you doing short form weddings or are you doing like the whole, you know, here's the 2 hours of Uncle Ricky toasting you?
 
-**`00:00.240:`** Can't sound the word tracks anymore.
+**[`13:19.020`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=799.02)** For what I had to, what I had to cook for the, for this company? I use this as a, as an example. They had a short, they had a short video between 3 and 5 minutes and then they wanted a 25 minute edit of the ceremony, as a multicam, 25 minute edit of the speeches.
 
-**`00:00.240:`** You don't you you know, you understand you know, Premiere is what you use to edit on tape.
+**[`13:36.720`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=816.72)** And then the one at 25 minute cut of the whole day. So, you know, relatively long form, but not, you know, not too not like an hour, hour and a half , 2 hours kind of kind of length. So then the next thing is, you do have the experience with Final Hit 6 and seven, what things in 10 may doing these weddings and and the long form stuff, what things actually helped you do it better?
 
-**`00:00.240:`** They had not been cheap for too long, 'cause if you go back another ten years, they were astronomically expensive and small, so you couldn't put a lot of space on them anyway.
+**[`14:06.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=846.90)** I think. It was mainly, at that point, I think it was at that point when I was doing the weddings and having to do the, having like, oh, at least 200 gigs worth of media, and being able to, I'm just sort through it.
 
-**`00:00.240:`** things got really powerful.
+**[`14:22.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=862.08)** You know, in Final Cut 7 and, you know, another legacy applications like premiere and final, good 6 vonica 7, um, you have to double click the clip to load it in to look at it and find and find out that, oh, that's not the one you're after, load another clip.
 
-**`00:00.240:`** You know, back in the late eighties, people said, I'll never use a chip camera.
+**[`14:35.700`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=875.70)** No, not the one I'm after. The thing that sped up the workflow for me was the scrubble tool and the event browser, just being able to skim all the clips. For me, that was the real, okay, this is, okay, now I can see where this is going to come in real handy.
 
-**`00:00.240:`** I'm saying that nicely.
+**[`14:53.100`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=893.10)** I can see how this is going to really improve my workflow. And it just, my editing really increased tenfold, with being able just to skim through media quickly, go, nope, this one I have to. No, no, no, there it is, and bring that in, and just the keyboard shortcuts inside of 10 are so much more, um, like, like, I don't know the word, but, you know, the much more suited to how you, you know, how I, how I work, if that makes sense.
 
-**`00:00.240:`** Yeah.
+**[`15:20.040`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=920.04)** It's like more, um, I think they are more... ergonomical, I said the word. She would just suppose, ergonomical, you know, that kind of thing where, you know, I can just select a sector range, E, select a range, E, and I found myself doing that in the early stages in the early parts of learning, you know, not using keywords because I still hadn't had my head wrap around that bit, yeah.
 
-**`00:00.240:`** And it's kind of fun to see people more and more.
+**[`15:42.180`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=942.18)** I was just going dragging E, drag, E, drag, E. And I was just throwing stuff on the timeline. I had a rough cut assembled in like 20 minutes, and then I could just refine that and narrow it them, and that for me was the winner was the moment I thought, right, I'm never editing with anything else again.
 
-**`00:00.240:`** Doctor Who fan.
+**[`15:59.040`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=959.04)** Yeah, I think that you've touched on a few things that are quite interesting and things we haven't really talked about that much lately, but clearly, um, there is much evidence that the skimmer tool or scrubber tool, as you called it, is really a slam dunk in Final Cut tense so much so that Premier copied it pretty quickly.
 
-**`00:00.240:`** bugs, we talk about improvements, workflows, help towards people who are a bit unsure about a particular thing.
+**[`16:23.640`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=983.64)** You know, and... They call it hover scrub, but it really, really is intuitive. And I think when you give up the, um, the viewer window or the the browser window, which we all fought for, they gave us, and apparently none of us are using it.
 
-**`00:00.240:`** I've just been invited to the Illuminati of the Facebook Final Hat 10 world.
+**[`16:46.620`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1006.62)** I don't use it. Yeah. But when you give that up, and you just, you rethink from a user interface standpoint, this idea of just, well, why can't I just hover across that, you know? Um, that you really only have one. There's really only one downside to it.
 
-**`00:00.240:`** Editors in it's a secret group, so I don't think it actually appears.
+**[`17:05.400`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1025.40)** And I don't know if you ever edit with people with you. But I will say this in regards to hover scrubbing, or excuse me, skimming. Sorry, Adobe. I don't want to use your word for you. But I have this happen a lot.
 
-**`00:00.240:`** Hi, can I please be an invited?
+**[`17:22.260`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1042.26)** I've touched on this in the in the show. A lot of times I have somebody sitting behind me and I dive my mouse into the bin, the browser. And I'm like, oh, well, let's find that shot of the guy underneath the car or whatever.
 
-**`00:00.240:`** But if you contact can we give out your Facebook name, Sam?
+**[`17:37.980`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1057.98)** And you start, is it here? No, it was earlier in the day, and b, b, b, b, b. And then they'll say, and you know, you're kind of wandering, your mouse head is sort of wandering about in the bin, right? And then they'll say, oh, wait, wait, wait, go back.
 
-**`00:00.240:`** I don't know, you popped up to me maybe because we're in the in sync thing.
+**[`17:55.680`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1075.68)** Go back. You know, I'm not in a linear timeline here. I can't just rewind a few moments because I could, who knows what my mouse was skimming over at that time. And I've even said, I would love, you know, my dream feature in Final Cut 10 would be a keyboard shortcut that I could hold down.
 
-**`00:00.240:`** You know, hanging out in a pub with a pint and talking with your buddies who all are just as big a nerd as you are.
+**[`18:25.740`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1105.74)** And then I could go to the JKL keys and I could start to rewind and I would be rewinding the skimmer head history. see. See what I'm saying? So like if my mouse scanned about from clip one, to clip nine, to clip 7 to clip eight.
 
-**`00:00.240:`** expel out our nerdiness over a program and just talk about it.
+**[`18:46.800`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1126.80)** And I'm just I'm just vocalizing it as those numbers, but it could be any frames in the middle of those clips. And so now if I hear Alex Goldner mentioned the avid power claw, which is control. option command. So I've, maybe I hit control option command, and then go to my JKL, and it would just rewind through the history of my skimmer data.
 
-**`00:00.240:`** And as a matter of fact, I even have I've even hung china balls in one of my edit suites so that I'm actually more well illuminated for doing exactly this.
+**[`19:11.280`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1151.28)** Now I got to say, I don't know if that's possible. I can think of a 1000000 reasons why it would be impossible to program that, but if it was possible, please. would be a dream feature for you. Yeah, I think that would be great.
 
-**`00:00.240:`** I've known Alex very peripherally for since about the year 2000, 2001, something like that.
+**[`19:23.400`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1163.40)** So yeah, I think we forget about how powerful the skimmer is. until you have to go back. If you had to go back and do older, open up old projects again, since? Uh, once, I have um, horrible, isn't it? It's horrible. Yeah, it is. It's like holding up an old box of photographs.
 
-**`00:00.240:`** uh later on in you know, for people on like the um you know, on the uh east of you know, on the west of America, you know, specifically
+**[`19:44.760`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1184.76)** She wanted to keep shut the way forever and ever. Um, but, um, yeah, I have had to do it once and, you know, it's just, having to, I don't know, it's just opening up for me, opening up old projects and sort of, um, finding good 10 is a lot noiser than opening up instead of Final Cut Pro 7.
 
-**`00:00.240:`** So okay, well that I mean, that's that's actually very doable.
+**[`20:03.720`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1203.72)** hence where I don't have it anymore. But, um, you know, it's just, yeah, it's problematic. Right. Okay, so that was one thing you said, and there was something else, and I'm so long winded. I forgot what I wanted to mention. Is it the sort of keyboard shortcut commands?
 
-**`00:00.240:`** you have the library inspector, in 10.
+**[`20:19.620`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1219.62)** Was that what I meant? Yes, yes, yes. So I think you're right. I was saying intuitive, but you're, I think you're right. There is something ergonomic about the way they have reimagined the keyboard shortcuts. And I think it's very interesting because we all want there are 2 types of people when it comes to keyboard shortcuts, a 3 actually.
 
-**`00:00.240:`** not many people are going to instantly navigate to the inspector or know what the inspector is when they start using Pharmacopro ten.
+**[`20:42.960`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1242.96)** There's the ones who are like, I don't need those. I have a mouse. It's it's 2014. I was like, oh, really? Okay, fine. Then there's the people that are like, give me my old 1995 avid keyboard layout. Okay, well, it is 20 years later, but sure, here's your one.
 
-**`00:00.240:`** and have the media, cache and the backups inside of the media or in an external location.
+**[`21:00.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1260.66)** Carry on. Yeah, you're in carry on. Very good. move along. And I, yeah. And I think that one of the things that I've always tried to do, and frankly, in this iteration, it has served me quite well, is I actually think there's a lot to be said when it comes to keyboard shortcuts to sort of abandon yourself to the mindset of the people that created this, assuming that they're not, you know, complete baboons and morons.
 
-**`00:00.240:`** They want to they feel comforted by seeing all of those buttons and knobs and sliders and menus.
+**[`21:32.580`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1292.58)** and that they put some thought into how they laid stuff out. It's my opinion, kind of like what you just said, that the keyboard shortcuts in Final Cut 10 are more intuitive, and I like your word ergonomic, because I think that in the old days, you would do JKL, and then you would do IO, but to lay it into the timeline, you actually had to reach over the number row up to the function row and use it.
 
-**`00:00.240:`** Yeah.
+**[`22:01.500`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1321.50)** It was like F9, I think it was. Yeah, F9, F10, something like that. Um, for, you know, overlay, insert, and uh, um, and actually there wasn't an append, uh, which I think is a brilliant ad. And I think that somewhere along the way, there was a meeting at Apple and they said, what if we threw all the keyboard shortcuts out and started from scratch?
 
-**`00:00.240:`** by using the favorites by using favorites to do sort of a quick assembly inside of the event browser can go multiple range selections F, multiple range selections F
+**[`22:26.700`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1346.70)** What would we do?
 
-**`00:00.240:`** I like this bit F.
+**[`22:29.400`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1349.40)** Gasp shock horror. There's a lot there's a lot to be said for bringing all of the overlay keys over to the left hand because now we're kind of typing. Exactly. Yeah, that's a, I'd say, well, and so I always see it. I just feel like he's over...
 
-**`00:00.240:`** Apple changed the size and layout of the F keys, so now they're like half height keys and not full height keys on the new aluminum keyboards.
+**[`22:45.960`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1365.96)** I feel like it's always with the append key, especially it's probably one of my favorite keyboard shortcuts. I know it's a weird thing to say, having a favorite keyboard shortcut, but nerd. It's one of nerd, yeah, alarms start blaring. But it's one of my favorites because why didn't they think in the 1st place, oh, things will want to, this, you know, you're editing, you want to put things at the end after the next clip.
 
-**`00:00.240:`** But anyway, thank you, Sam, for joining the conversation.
+**[`23:11.160`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1391.16)** Why is there no keyboard shortcut for that prior to 10. I've never understood that. In the sense that you've been editing on, you know, in Phonica, you know, four, five, six, seven, in premiere, and there's no, there, you know, no quick way just to throw things at the end of a timeline, and it's like, well, that's, isn't that the prime, isn't that what you should do at the start of editing?
 
-**`00:00.240:`** Total graphics, motion graphics, and such like that.
+**[`23:32.160`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1412.16)** You just throw things in sequence. I think I think you can you can ascertain that if you go back in history and think about, you know, the editing systems prior to Final Cut 10. And, you know, even premiere is still very much based in an old school tape metaphor.
 
-**`00:00.320:`** Good morning, good morning, welcome to another episode of Final Cut Grill.
+**[`23:54.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1434.24)** I agree completely. You had to shuttle. I don't know if you've ever tried to edit on tape. It's like, it's like rubbing shit together to start a fire, but you, you know, you had to position your record machine. Essentially, we would today say our playhead, but you're not.
 
-**`00:00.320:`** That's what we're going to talk about today.
+**[`24:16.500`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1456.50)** You're actually scrubbing the tape underneath the record head. Yeah. And then you say, at this, this is the moment in time where I want to make the next thing happen. And I'm either, and back then, you only, I could only overlay the audio or the video.
 
-**`00:00.320:`** and basically sit down and have a nice chat with uh people from literally all over the world who uh are facing the same problems and
+**[`24:36.420`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1476.42)** I could overwrite the audio or the video or both. And that's all you could do. And when you try and explain that, it's like, uh, but I just want to insert this here. Yeah, you don't get to do that.
 
-**`00:00.320:`** So I want to once again ask you to take a look at PremiumBeat.
+**[`24:52.260`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1492.26)** There's no there's no insert this and ripple. I don't understand. Of course you don't. So, and I think that, you know, there was never, there was never the thought that you could just magically jump to the end of the tape and know exactly where the end of the last shot was.
 
-**`00:00.320:`** And if you go to Premium Beats with an S, they auto redirect to their main website.
+**[`25:10.860`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1510.86)** So that that mindset never happened. And again, I truly believe that Final Catan is a reimagined machine. piece of software. Yeah, I've always said, um, to anyone on me, just, I just, I just say to them, um, Vonocoprotein is, is... You know, if, uh, I said this to some people where like, during, you know, during the age of, you know, film, uh, we don't know, which is still going on, you know, in small, small amounts, but back when they were cutting film with scissors and, you know, you know, doing all the developing computers came along.
 
-**`00:00.320:`** So, premium beat loop packs, the shorts, go check it out.
+**[`25:52.380`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1552.38)** Everybody, every film editor in the world said, I would never edit my film on a computer. And then that, and then, you know, it was sort of ironic than that, than that tradition and that form of editing has now slowly come to an end.
 
-**`00:00.320:`** So, Premium Beat, please go check them out for me.
+**[`26:08.160`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1568.16)** And when they're editing everything on computers, and it's, I, I feel a similar transition is happening with Farner Kut, that, that, we don't have to have tracks, can't stand the word tracks anymore. We don't have to have tracks on a video editor because it's all digital.
 
-**`00:00.320:`** And you've heard me talk about FX Factory, I'm sure.
+**[`26:24.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1584.66)** It's all, it's, you know, file-based media. It not tape. And I consider that Final Cook Pro 10 is a step in this, you know, next 10, 20 year, you know, road towards when filmmaking and, you know, where media is going to go.
 
-**`00:00.320:`** But it is the online app store for visual effects and plug-ins.
+**[`26:41.700`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1601.70)** I tell what, I tell you what, I describe phonacopro attend to people. You don't, you know, you understand, if, you know, premiere is what you use edit on tape. Von, of course, what you use to edit, you know, on DSL, essentially, say what I'm trying to say.
 
-**`00:00.320:`** But FX Factory is supporting the show as well.
+**[`26:54.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1614.60)** Yeah, I think that that might be a little narrow, but I totally understand what you're saying. I mean, when you move, I discovered about 10 years ago, that you could do amazing things if you didn't worry about making giant files and you didn't worry about filling up hard drives.
 
-**`00:00.320:`** is Ripple Training Callouts.
+**[`27:17.520`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1637.52)** And when you stop thinking about the limitations of your hard drives. amazing things can happen. Okay? So for example, um, 10 years ago and and for some, you know, 10 minutes ago, but 10 years, 10 years ago, there's, I knew very few people that would get to the end of a digital edit and say, okay, let's put that hard drive on the shelf.
 
-**`00:00.320:`** Uh hello, hello?
+**[`27:49.740`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1669.74)** What they would do is they would go through the project, a process, rather, of archiving the project. They'd say, okay, throw away all the media, because we can always recapture that from tape.
 
-**`00:00.320:`** This giant world that we live in in 24 time zones, and I couldn't keep straight of you know what time it was on.
+**[`28:04.980`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1684.98)** And then they would save the project file and maybe a few assets created, and then they would, um, they would put that onto like an LTO tape or some other, you know, tape backup system, and then they would log it in their, you know, their library system or whatever, and then they would be done.
 
-**`00:00.320:`** I think I contend that goo the people at Google are geniuses and they don't design for mere mortals.
+**[`28:24.780`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1704.78)** So now, they arrived at that workflow because hard drives were not, they had not been cheap for too long. And 10 years ago, they were, they were still pretty, they were pretty cheap then. They had not been cheap for too long because if you go back another 10 years, they were astronomically expensive and small, so you couldn't put a lot of space on them anyway.
 
-**`00:00.320:`** I was like, okay, I had the phone container on my computer, but I'd never touched it, never opened it, never really started to learn it.
+**[`28:52.380`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1732.38)** Like 64 megabytes. So you had you had to have this workflow where the media on the drive was temporary. And that's where the whole, you know, I need to batch capture again. workflow came from. And so then when Final Cut 10 1st came out, and there wasn't really a powerful, you know, tape.
 
-**`00:00.320:`** and I thought, okay, right, I need to learn this.
+**[`29:16.320`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1756.32)** I'm going to capture from tape thing. And actually, there really isn't still. People would say, well, that's not professional. Why? Because I can't capture from tape, among other things. So I don't do that. I stopped using tape years ago. And then and then you say, well, you know, tape is professional.
 
-**`00:00.320:`** No, actually that's a rumor I've never heard, as a matter of fact.
+**[`29:36.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1776.84)** I still use tape. It's like, well, I got news for you. There's a whole there's a whole bunch of Sam Woodhalls out there that have not used tape and they're going to take your next job. So I decided that when you didn't have to worry about making big files and filling up hard drives, things got really powerful.
 
-**`00:00.320:`** And I think as soon as that first video was done and they looked at it and they said, It's fine, you know, it's great.
+**[`29:57.420`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1797.42)** And Final Cut 10 is kind of like that. And, you know, we have said goodbye to a lot of technology. We've talked about this many times on the show. We've said goodbye to tube cameras and the, you know, back in the late 80s, people said, I'll never use a chip camera.
 
-**`00:00.320:`** That was when I started learning.
+**[`30:14.760`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1814.76)** Well, okay, how's that working out? How's that working out for you? Yeah, I've met editors who said, you know, I'll never edit on a computer. You know, my tape, my tape to tape system. I used to know a guy with an AB roll edit system in his den of his house.
 
-**`00:00.320:`** Relatively new to it.
+**[`30:31.920`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1831.92)** You know, he had, he had about a hundred, probably $70,000 worth of tape decks in his house. Wow. I don't have $70,000 worth of anything. You know? And that was just... But I think for having your house, isn't it, really? Well, he was a bit eccentric.
 
-**`00:00.320:`** do you think are uniquely suited to that type of work?
+**[`30:51.360`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1851.36)** I'm saying that nicely. People who know me know who I'm talking about. And, you know, I will never edit on a computer. Okay. All right, so that's fine with you. for you. And time marches on. And I do think that there is, I still think, I will say that this last year in Final Cut 10 history has been really interesting.
 
-**`00:00.320:`** And then they wanted a 25-minute edit of the ceremony as a multi-cam, 25-minute edit of the speeches, and then they wanted a 25-minute
+**[`31:19.440`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1879.44)** It's been great to see the face group book groups pop up. It's great to see more and more people kind of coming to the... Yeah, there you go, exactly. And, um, it is, it's just amazing to me because I came to this conclusion about 2 years ago that this was the tool that I wanted to use. And it's kind of fun to see people more and more.
 
-**`00:00.320:`** At that point, I I think it was at that point when I was doing the weddings and having to do the ha having like oh at least 200 gigs worth of media
+**[`31:44.580`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1904.58)** And clearly, there's a whole lot that still are on the other side of that fence and that's fine for them. I'm just going to sit over here and do the work. Yeah. So, Sam, what kind of discussions end up happening on the Google hangout?
 
-**`00:00.320:`** in the early stages, in the early start in the early parts of learning, you know, not using keywords 'cause I still hadn't had my head wrapped around that bit yet.
+**[`32:00.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1920.60)** The Google Hangouts. Anything ranges from, um, talking about phonical pretend, talking about bugs, talking about how we see that we can, you know, we can suggest to help improve the program, as well as seeing, as well as just talking about anything, really.
 
-**`00:00.320:`** you rethink from a user interface standpoint this idea of just, well, why can't I just hover across that?
+**[`32:17.340`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1937.34)** I mean, one, in one session, we, uh, we spoke about the, um, I'm a big, um, Doctor Who fan. So we spoke of it, Doctor Who for a bit. So, it can range from anything, but, you know, the main reason we set up the group is to talk about Thonkup Pro 10.
 
-**`00:00.320:`** But I will say this in regards to hover scrubbing or excuse me, skimming.
+**[`32:32.640`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1952.64)** And we just talk about bugs, we talk about improvements, workflows, help towards people who, you know, a bit unsure about a particular thing. Um, it's just a way that instead of typing, instead of typing a situation down on a, on a, on a page on, on Facebook.
 
-**`00:00.320:`** But I have this happen a lot, and I've touched on this in the show.
+**[`32:49.380`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1969.38)** You know, we can have these weekly things where we talk to people, talk to each other, and then offer more support that way. Well, I think it's a great feature. I really enjoyed it. As a matter of fact, toward the end of it, I needed to head out because I was headed someplace and again, I was on my phone.
 
-**`00:00.320:`** And I'm like, oh, well, let's find that shot of the guy underneath the car or whatever.
+**[`33:08.040`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=1988.04)** I was like, oh, yes, I remember you popping on your phone, actually. driving around on your phone. I'm just gonna carry this with me out in the car and prop it up on the dash. Um, So let's talk about, uh, 1st of all, I just want to say, I I thoroughly enjoyed it.
 
-**`00:00.320:`** And then I could go to the JKL keys and I could start to rewind, and I would be rewinding the skimmer head history.
+**[`33:26.100`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2006.10)** and I think that more people should join in. I don't know. I think the infrastructure of the Google Plus hangout allows for 10 participants. Yes, 10 people, we believe. So, have you ever set up a hangout on air?
 
-**`00:00.320:`** You know, it's just yeah, it's just problematic.
+**[`33:46.680`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2026.68)** Uh, we haven't. We've talked about it and we've, you know, we've, we've sort of said that, at the moment, we want to keep it from you because it's for a private group and we just want to keep it between ourselves. But I am looking into the option of creating one on air to perhaps help other people if they want to, you know, if they want to join into the corner and give their suggestions, sort of like a live show kind of thing.
 
-**`00:00.320:`** and that they put some thought into how they laid stuff out.
+**[`34:12.780`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2052.78)** You know, ask questions, you know, and get feedback, live feedback on bugs, you know, problems, and just be like a sort of like um, health center for anyone who's using Final Cut Pro 10, you know, have like a live Google hangout that, you know, addresses certain problems that people are having.
 
-**`00:00.320:`** And then you would do IO, but to lay it into the timeline, you actually had to reach over the number row up to the function row and use it.
+**[`34:30.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2070.24)** So right now, in order to be to participate, you have to be part of editors in sync, correct? Yeah, there's a Facebook group on uh, there's a Facebook group on Facebook. There's a group on Facebook called Final Could Protend editors in sync, and it was set up by a good friend of mine, Ron Priest, and he set their group up, and from there, I set up the Google Plus anger, which is just a sort of an extension of itself, but it's just used for making yoga hangout calls and, you know, talking in through on that.
 
-**`00:00.320:`** But you had to position your record machine, essentially we would today say our playhead, but you're not.
+**[`35:04.860`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2104.86)** So to be a part of the Google Plusango, which you need to sort of be verified in the Facebook group before you can join the Google Plus group. And it's been a while since I remember kind of teasing Ron when I 1st got invited.
 
-**`00:00.320:`** And again, I truly believe that Final Cut 10 is a reimagined machine, a piece of software.
+**[`35:18.540`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2118.54)** I said it. I think I described it as, I've just been invited to the Illuminati of the face Final Cut 10 world. How does one go about getting invited into the group? I believe if you message Ron on Facebook? He will speak about it, either that, or you can, I believe, I believe it's a secret group, so you can't look directly up on Facebook.
 
-**`00:00.320:`** Yeah, I've always said um to anyone on me, just I just I just say to them um varnicopro ten is is
+**[`35:44.100`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2144.10)** Uh, but I believe uh, if you get in touch with Ron Priest, he will uh, add you in or he will uh, he'll send you a request to actually join the group. But I believe if anybody else is actually part of the group, you can add people to it, and then Ron will verify that to make sure that it's the not spam people, for example.
 
-**`00:00.320:`** back when they were cutting film with scissors and, you know, rot you know, doing all the developing, computers came along.
+**[`36:03.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2163.60)** Right, right, right. And I think if you just go into the little Facebook searcher bar and type FCPX editors in... a secret group, so I don't think it actually appears, you can have a, you can have a test. I noticed it myself because I'm part of the group, it instantly comes up.
 
-**`00:00.320:`** coming to an end.
+**[`36:18.120`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2178.12)** So I'm not entirely sure. What happens in that sense, but I'm not entirely sure that it actually pops up if it's a secret group. I don't know. It would almost have to, so you could at least say, hi, can I please be an invited?
 
-**`00:00.320:`** And when you stop thinking about the limitations of your hard drives, amazing things can happen.
+**[`36:31.200`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2191.20)** I don't know. So anyway, if you contact me, you know what? I'm going to say just don't contact me on Facebook because I don't look at it long enough. But if you contact, can we give out your Facebook name, Sam? Yes, Sam Woodhall?
 
-**`00:00.320:`** that would get to the end of a digital edit and say, okay, let's put that hard drive on the shelf
+**[`36:43.920`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2203.92)** I'm on Facebook, Sam Woodhall. I have about a 1000 Sam Woodhalls, but your icon is basically Lego blocks. It is basically like a blocks. I've changed it now, actually, but I will change it back to people understand. It's fine. But yeah, yeah, I prefer that prefer picture anyway.
 
-**`00:00.320:`** like sixty four megabytes.
+**[`37:01.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2221.56)** So I'll do that and it's just Lego blocks, basically. Actually, I believe I might be hidden away from public searches, so I will open that up so people can... I don't know, you popped up to me maybe because we're in the in sync thing. In the group, yeah.
 
-**`00:00.320:`** you know, tape, I'm going to capture from tape thing, and actually there really isn't still, people would say, well, that's not professional.
+**[`37:15.300`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2235.30)** So I'll open it up so people can message, but I think it's a great resource and it's basically like, you know, hanging out in a pub with a pint and talking with your buddies who all are just as big a nerd as you are.
 
-**`00:00.320:`** You know, he had about probably $70,000 worth of tape decks in his house.
+**[`37:29.400`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2249.40)** Exactly. That's why I love it most of the time. It's just a way for us to explore our nerdiness over a program and just talk about. Yeah, and I was really pleased. I'll tell you make more of an effort to participate. I, again, I stumbled across it because I had, I had an hour of time that I didn't know I was going to have that day.
 
-**`00:00.320:`** And time marches on.
+**[`37:51.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2271.90)** Um, I think you and Ron should set the goal of, uh, you know, go ahead and continue to do the sort of private, there's only 10 people invited. And who knows, maybe they'll maybe it'll totally fill up this week. Um, but, uh, I think doing it as a hangout, it's, to be honest with you, it's something that I toyed with about 6 months ago, and as a matter of fact, I even have, I've even hung China balls in one of my edit suites so that I'm actually more well illuminated for doing exactly this.
 
-**`00:00.320:`** history has been really interesting.
+**[`38:31.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2311.08)** Um, and it was something that, um, myself and Scott Simmons and who else, uh, somebody from, Oh, Sam Mestman and I, we were toying with the idea of doing something like this. So I think you should really pursue this, but I think it's going to have to, it's going to almost have to be a Google hang out on air.
 
-**`00:00.320:`** And it is it's just amazing to me because I came to this conclusion about two years ago that this was the tool that I wanted to use.
+**[`38:56.880`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2336.88)** I'll also say that coming up, and this is a bit of a plug for myself, if you will, Not for a carry-on. Plug away. Thank you.
 
-**`00:00.320:`** bugs, you know, problems and just it'd be like a sort of like um help center for anyone who's using Final Cut Pro ten, you know, have like a live Google Hangout that, you know, addresses certain problems that people are having.
+**[`39:09.840`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2349.84)** Next, uh, well, I could say next month, because today's the 31st, but I believe it is, now I'm going to have to look because I don't want to give the wrong information here. Hold on. Which one of these computer boxes do I do?
 
-**`00:00.320:`** So right now, in order to be to participate, you have to be part of Editors in Sync, correct?
+**[`39:26.280`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2366.28)** Google calendar. I got to check my calendar. I am going to be on the next on August 14th. I'm going to be on the next, um, I don't know what he calls it. I think he calls it the Final Cut Pro virtual user group.
 
-**`00:00.320:`** be verified in the Facebook group before you can join the Google Plus group?
+**[`39:45.540`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2385.54)** Oh, with Alex Lindsay. With Alex Lindsay and the ripple training guys.
 
-**`00:00.320:`** uh but I believe uh if you get in touch with Ron Priest he will uh add you in or he'll uh he'll send you a request to actually join the group.
+**[`39:50.460`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2390.46)** Last month, Sam, Messman, and Michael Garber, big brain, Michael Garber, were on Michael is not available, and I'm told I'm not supposed to say why yet. Um, and so I am, I have been invited to participate in that. I think I think mainly because I can drive there and they don't have to give me a plane ticket.
 
-**`00:00.320:`** So I'm not entirely sure um what happens in that sense, but I'm not entirely sure that actually pops up if it's a secret game.
+**[`40:15.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2415.60)** But at any rate, I'm very much looking forward to that. So I don't know if you saw it, but Alex has built this magical table. I haven't seen. I haven't no, I have not seen no. You know, I think you could find it on YouTube.
 
-**`00:00.320:`** It is basically like a blocks.
+**[`40:28.620`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2428.62)** It's really amazing. So he built this table with 5 chairs around it. 3 or 4 or 5 cameras around it, and it has 5 computer screens and 5 keyboards and 5 mice. And you're all on the same timeline. You're all on the same screen.
 
-**`00:00.320:`** So I'll do that and it's just Lego blocks basically.
+**[`40:51.180`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2451.18)** I saw the user group, the live one. Yeah. I was there. I was actually, uh, some amazing questions in as well. So I was there for that, for the live one. I was up until 4 o'clock in the morning in England watching that.
 
-**`00:00.320:`** I had an hour of time that I didn't know I was going to have that day.
+**[`41:04.680`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2464.68)** I was dedicated, you know, what can you say? But, um, I was watching it and I was, it was the 1st time I ever, um, you know, participated in a live event, you know, in, you know, in that scale, you know, and, you know, spending questions and stuff.
 
-**`00:00.320:`** It was the first time I ever um you know, participated in in a live uh event, you know, in that you know, in that scale, you know, and you know, as many questions and stuff.
+**[`41:19.860`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2479.86)** And I sort of had a fanboy moment when my question got picked. We're sort of like in your name, you know, sort of, your name picked out of, you know, at a raffle, you know, it was that kind of thing. But, um, I did what, I do look at the table.
 
-**`00:00.320:`** But um I do what I do look at the table.
+**[`41:32.460`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2492.46)** they improved it if they because they know they said they were in the after party, they were going to tweak it and work on it. Is that what they've done? They... You know, I will say this about Alex and Lindsay. I think I'm thoroughly impressed with Alex.
 
-**`00:00.320:`** And I sort of had a fanboy moment when my when my uh question got picked.
+**[`41:43.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2503.56)** I've known Alex very peripherally since about the year 2000, 2001, something like that. And, um, I met him back then and he's, he is truly one of the big thinkers in this community and, um, he is always improving and tweaking and adjusting.
 
-**`00:00.320:`** And I don't know how much you know about PixelCore, but his philosophy about the production world has always been that there was no good way to get good training.
+**[`42:06.060`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2526.06)** And if you, and I don't know how much you know about pixel core, but his philosophy about the production world has always been that there was no good way to get good training. And for 15 years now, he has been modifying and tweaking the process of learning.
 
-**`00:00.320:`** Problem is, more people from America turned up than the Australians.
+**[`42:31.740`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2551.74)** And if you look at the pixel core logo, it is a pyramid of little pyramids and it is, you know, 3 little stacks of pyramids and then there's a stack of 3 pyramids and then there's 3 stacks of 3 stacks of pyramids that makes a single pyramid.
 
-**`00:00.320:`** So you know, we have dedicated people in the in the Google Plus Hangouts that come in.
+**[`42:53.460`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2573.46)** And let's throw out the fear of the Illuminati all seeing I, but his logo is about learning, and it's about little pyramids talking to bigger pyramids that talk to bigger pyramids once again. And so, um, yeah, of course he's tweaking it and making it better.
 
-**`00:00.320:`** to guys in the same field as him.
+**[`43:12.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2592.24)** He'll never stop trying to make things better. He's truly a big thinker and I'm totally impressed with Alex Lindsay. But anyway, I get to do that on the 14th. He's going to try and do that, I think, once a month. I think you need to swoop in and do Google Hangouts once a week.
 
-**`00:00.320:`** as well as having it in the inspector.
+**[`43:27.960`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2607.96)** I think it's a great resource and it's a great way for people to come together minus the limitation of geography. Exactly. And that's why we were running 2 a day for the people in Australia and as well as later on in, you know, for people like the, um, you know, on the uh, east of, you know, on the west of America, you know, the other hemisphere.
 
-**`00:00.320:`** And I try and imagine what they were thinking or the conversations around the the meeting room table.
+**[`43:56.580`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2636.58)** But unfortunately, the problem with that was running two, is the one for the one at, it was one PM my time, and it would have been, uh, it would have been 8 AM on the East Coast. Okay. And it would have been like 10 PM in like Sydney and things like that.
 
-**`00:00.320:`** And I think this is the conversation that you would hear.
+**[`44:14.340`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2654.34)** Problem is, more people from America turned up, then Australians. And um, so we've decided it's just a scrap and go back to one that it happens at uh, 10 PM my time. So, you know, we have dedicated people in the in the Google Plusango to come in.
 
-**`00:00.320:`** there's a division between simplicity and power.
+**[`44:30.180`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2670.18)** I mean, a guy called Bill Davis. The last, not the last hangup we had, the one before that. He was at 5 AM talking to us. He got up for 5 AM just to come on the Google Hanger, which is, I find, quite, quite committed to the, to, to the group and to, to talking with um, to guys in the same field as him.
 
-**`00:00.320:`** Because they're viable paying customers as well.
+**[`44:52.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2692.08)** And Bill, where is Bill located? I believe he's located in, I'm not entirely sure actually. But he's located on the in the Pacific, he's located in the place where it's Pacific Standard Time. know, the geography, you know, where that is, but... Yeah, he's located around there.
 
-**`00:00.320:`** But I'm going to bet they wouldn't do it because they'd say, ooh, yeah, that's too complicated.
+**[`45:11.220`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2711.22)** You know, there's a few, I have learned this from doing as many podcasts from all over, but there are various websites that will, you can just type in where you are, or actually, you don't even type in where you are because it's tied to your computer clock, but you just pick the location.
 
-**`00:00.320:`** Just E, simple on the timeline.
+**[`45:26.820`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2726.82)** It'll tell you what time, and of course, what day it is there. But yeah, I want to encourage you to grow it and build it. I think that it's a, like I said, it's a great resource. It's a great way to come together and I will do.
 
-**`00:00.320:`** look at the importance of having a regular release schedule.
+**[`45:46.920`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2746.92)** I'm planning on being there this Sunday. Oh, so what time are you then going to do it then? Let's decide. It will be the latter time, so it will be at 10 PM my time. which will be, in fact, I shall quickly dart over to have a look at the older events and see what time that was.
 
-**`00:00.320:`** Good grief.
+**[`46:05.580`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2765.58)** Bear with me. It would be at 10 p.m. Greenwich Meantime, 5 p.m. Eastern Standard, 2 p.m. Pacific standard. 7 AM in Sydney and 5 AM in Perth, if you were, if you're wondering. So, um, yeah, so it's, it'll be a bit, it'll be 2 PM your time.
 
-**`00:00.400:`** uh things that we all face and um it's a great way to learn and uh you know h l quite literally hang out uh with uh our friends
+**[`46:24.780`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2784.78)** that right? Yeah, I think so. Okay, well, that, I mean, that's that's actually very doable. It cuts into my commute time. If I were to drive up and see, um, every once in a while on Sundays, I'll go up and sit in the Uber nerd. Uber nerd.
 
-**`00:00.400:`** It happens for I should be it's nothing new here.
+**[`46:42.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2802.24)** I drive up to Petaluma to watch Leo Laporte's live this week in tech. Oh, I see. Yeah. Again, super nerd. Super nerd. It's fine. You're with friends.
 
-**`00:00.400:`** And in order to kind of pay homage to that, I thought about it this morning.
+**[`46:57.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2817.90)** Yeah right. I think the reason I'm here is because I have no friends. No, dear, no, no, no. Okay, so let me ask you then, if you could, uh, if you could change anything in Final Cut 10, uh, what would you like to see?
 
-**`00:00.400:`** edit these for us?
+**[`47:15.300`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2835.30)** I've actually, funny, funny, which is another plug for the group here. I have just posted up. Um, some pictures that I actually, you know, want to see, you know, as like future requests and improvements. But, uh, with the current version, we find a Kupro 10, you actually have to, uh, you have the library inspector, Nintendo one, or 2 of the library inspector, and you ever make a new library, it pops up, and then you can modify your media, you know, where your media stored, your cash, and your backups.
 
-**`00:00.400:`** on on the Pixel Core YouTube channel with the Mark and Steve just learning Fonaka Pro and learning how you know learning how to use the software.
+**[`47:43.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2863.08)** Yep. And I've actually put up on the group where I, well, I think, you know, it's going to be a little bit easier because... You know, many people are going to instantly navigate to the inspector or know what the inspector is when they start using pharmacoprotein.
 
-**`00:00.400:`** Okay, so from this story, I have surmised that I completely hate you.
+**[`47:58.500`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2878.50)** And so I think having that the library, locations for the library, actually inside of the create new library window. Down here, Yep. and having the sort of like the set stories, locations for the library, better, better, better, and they have the media, cash, and the backups inside of, you know, the media or in external location.
 
-**`00:00.400:`** Literally was like uh 'cause it was only one video 'cause they gave me a they gave me a sort of initiation video that wanted me to cut.
+**[`48:20.520`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2900.52)** But having that in that little window, when you go to create a new library and you name your library, as well as having it in the inspector. That's what I really want to see. You know, I just feel as though having it in more places than just one.
 
-**`00:00.400:`** You do have the experience with Final Cut six and seven.
+**[`48:31.740`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2911.74)** It's, it's easier and you know, it's quicker. Yeah, I think that, um, you know, if you, if you think about, and and I always do this, I'm always, whenever I get frustrated with something in five, five, 10, I try and put on my Cupertino hat, and I try and imagine what they were thinking, or the conversations around the, the meeting room table, and I think this is the conversation that you would hear.
 
-**`00:00.400:`** for me, that was the real okay, this is okay, now I can see where this is going to come in real handy.
+**[`49:04.440`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2944.44)** And again, I just want to stress. I've never been at one of these tables. But I think what you're going to find out is this, is that there is a clear line between simplicity and power. And it's not that it's not that, actually, let me rephrase that.
 
-**`00:00.400:`** the viewer window or the the browser window, which we all fought for, they gave us and none apparently none of us are using it.
+**[`49:21.600`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2961.60)** It's not that there's a there's a division between simplicity and power, but there wants to be the illusion that Final Cut 10 is totally simple to use. And then for those of us that need a little more power, there are ways to modify it, hot rod it, you know, tweak it.
 
-**`00:00.400:`** That you really only have one, there's really only one downside to it.
+**[`49:42.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=2982.90)** And I think that it's really apparent. I've mentioned this on a couple of episodes now, that when you go to Apple.com slash Final Cut Pro, and you look at virtually all, not all, but virtually all of the screenshots are very much the stripped down simplified version of the software.
 
-**`00:00.400:`** Feature in Final Cut 10 would be a keyboard shortcut that I could hold down
+**[`50:03.180`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3003.18)** You know, like, like it took me a long time to find the one, I believe, one singular solitary screenshot where the inspector was open. And I'm not even talking about the timeline inspector. I'm just talking about the regular Inspector, yeah. And it is as, and I can imagine the conversations around the table where they're just saying, yeah, we want to embrace the people that are afraid of looking at too many knobs because they're viable paying customers as well.
 
-**`00:00.400:`** want there are two types of people when it comes to keyboard shortcuts.
+**[`50:36.660`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3036.66)** And once they get it, they'll start clicking on things and they'll find more of the power. Now, I do think that when it comes to the pro users, that they are, and again, the whole phrase pro user has gotten so much beef in the last couple of years.
 
-**`00:00.400:`** The way they have reimagined the keyboard shortcuts.
+**[`50:50.100`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3050.10)** But let's say the more advanced users, they want to, they feel comforted by seeing all of those buttons and knobs and sliders and menus. So they want to see, oh, look, there's my tool. Oh yeah, it's got plenty of adjustments. Fine. give it a try.
 
-**`00:00.400:`** Right.
+**[`51:05.940`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3065.94)** Yeah. But, um, I think I like your idea because, um, it does give you a quicker access to the modified library settings, but I'm gonna bet they wouldn't do it because they'd say, oh, yeah, that's too complicated. This menu. this menu already looks too complicated.
 
-**`00:00.400:`** An old school tape metaphor.
+**[`51:25.020`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3085.02)** I don't know if you know this, but Google, um, for the longest time, prided themselves that their Google homepage had less, I think, I want to say 30, less than 30 words on the whole page.
 
-**`00:00.400:`** And I'm either and back then you only I could only overlay the audio or the video.
+**[`51:43.260`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3103.26)** And yet Google Plus is one of the hardest tools I've ever tried to do. This is true. This is true. If anyone's use Google Plus, you will understand our pain. Yeah. So it's, I think it's worth getting through it. And then I'm going to add a new question to the show based on our conversation earlier, and because of that, I think I know what your answer is.
 
-**`00:00.400:`** There was never the thought that you could just magically jump to the end of the tape and know exactly where the end of the last shot was.
+**[`52:03.900`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3123.90)** total nerd moment here, your favorite shortcut.
 
-**`00:00.400:`** it's you know file-based media it's not tape and I I consider that Final Cut Pro 10 is a step in this you know
+**[`52:08.880`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3128.88)** E, the, the, the, the, the, the idea that I can just go, the idea that I, what I, what I've started to do now, which I really, really like, is actually doing a sort of semi, a semi-assembly code inside of the event browser by using the favorites, by using favorites to do sort of a quick assembly, instead of the event browser, I can go, uh, multiple range selections, F, multiple range selections, F F I like this bit F.
 
-**`00:00.400:`** So now they they arrived at that workflow because hard drives were
+**[`52:39.000`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3159.00)** Go to my, just hide everything else with the favorites, command A, then E. Everything's on the timeline, then I can just start tweaking. Absolutely. So that's one reason that I love is I can just hit E and everything's on the timeline. I don't have to go to F9 or I have to, you know, do an insert override.
 
-**`00:00.400:`** Well, I think it's a great feature.
+**[`52:57.060`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3177.06)** I have to select the track 1st and then do it, just E, simple on the timeline. And again, you know, I'm imagining the conversation I'm going to have with Scott Simmons. He's going to say, yeah, but I've been using these keyboards forever.
 
-**`00:00.400:`** as well as seeing as well as just talking about anything really.
+**[`53:10.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3190.56)** It's easy to reach up there. I'm like, yeah, okay. But I'll say, like in Final Cut Classic, I never.
 
-**`00:00.400:`** head out because I was headed someplace and again, I was on my phone.
+**[`53:19.260`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3199.26)** ever used F9 F10, F11. Never use them, mainly because I'm not enough of a touch typer to reach up there, and if you want to go one step further, I will also say that in the last 10 years, Apple changed the size and layout of the F keys.
 
-**`00:00.400:`** Other people, if they want to if they want to join into the call and give their suggestions, sort of like a live show kind of thing.
+**[`53:40.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3220.56)** So now they're like half height keys and not full height keys on the new aluminum keyboards. So anyway, I just, I, I'm going to agree with you. I think the E is a very powerful tool. I love the fact that they move those over and boy, that is one geeky moment when you have to get down to your favorite keyboard shirt.
 
-**`00:00.400:`** Hang out on air.
+**[`54:00.240`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3240.24)** favorite keyboard. Yeah. Keyboard show. Well, Sam, thanks for taking the time to do this. Not a problem. I look forward to talking to you again when you get your new mic. Oh yeah. It's going to be here sooner than later. trust me.
 
-**`00:00.400:`** And it is, you know, three little stacks of pyramids, and then there's a stack of three pyramids, and then there's three stacks of three stacks of pyramids that make a s
+**[`54:15.180`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3255.18)** Cool. And then the last thing I want to say is if people want to find out more about you or find you online, what's the best way to find Sam Woodhall? I'm on Twitter at SW Doctor. I don't tweet much of it for Final Cut Pro 10 or much about the energy, it's more of a personal Twitter, but I am changing that.
 
-**`00:00.400:`** And let's throw out the fear of the Illuminati all-seeing eye.
+**[`54:34.320`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3274.32)** So I wanted to put out a lot more for us editors. And I also want a YouTube as Sam Woodhall as well. I post a lot of geeky geeky stuff on there. I'm a motion graphics and vision effects guy as well. So I do a lot of um, top graphics, motion graphics, and such like that.
 
-**`00:00.400:`** uh it would have been eight AM on the East coast.
+**[`54:51.960`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3291.96)** So yeah. Very cool. All right. Well, Sam, again, we'll do this again, but thanks for joining me today. No problem at all. Thank you for having me. All right. All right. So after that interview, Sam and I started looking at all the places where there was audio problems and it seemed almost like every 8 minutes.
 
-**`00:00.400:`** talking to us.
+**[`55:10.320`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3310.32)** And I may have edited most of those out, so don't go looking too hard. But anyway, thank you, Sam, for joining the conversation. I really look forward to seeing Sam and Ron Price from Final Cut editors in sync. really grow that hangout into a great weekly event.
 
-**`00:00.400:`** Bear with me.
+**[`55:31.080`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3331.08)** And for people who are interested in getting involved in some sort of a podcast or a broadcast like this, I want to encourage people to really look at the importance of having a regular release schedule. I know I work really hard to try and get a show out every Friday and every Monday for this.
 
-**`00:00.400:`** I think the reason I'm here is 'cause I have no friends.
+**[`55:49.560`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3349.56)** And I will say that the numbers prove that it helps. And so if you're thinking about getting into it, design yourself a workflow that you can actually do every week, because I think it makes a big difference in terms of building your audience.
 
-**`00:00.400:`** And then, for those of us that need a little more power, there are ways to modify it, hot route it, tweak it.
-
-**`00:00.400:`** the idea that I can just go the id that I what I what I've started to do now, which I really, really like, is actually doing a sort of semi a semi assembly cut inside of the event browser.
-
-**`00:00.400:`** And boy, that is one geeky moment when you have to get down to your favorite keyboard shortcut.
-
-**`00:00.480:`** On a um Google Hangout, and I've seen his name around, uh, but um
-
-**`00:00.480:`** For the Face for Ron Price's Facebook group called FCPX Editors in Sync, is he's doing this kind of weekly hangout thing.
-
-**`00:00.480:`** And so he wants to, I think this morning we are going to tweak the music in his piece a bit.
-
-**`00:00.480:`** Well, actually, the reason I hold on.
-
-**`00:00.480:`** I'm hearing a big delay on me.
-
-**`00:00.480:`** joined uh the Mac side.
-
-**`00:00.480:`** And um my love really started started from there and uh used that primarily until Ten came out.
-
-**`00:00.480:`** and I got approached to do some work for a event videography company uh that said, would you be able you know, we've got a we've got a bookload of weddings, bookload of event videos, would you be able to
-
-**`00:00.480:`** So and since then I've never been to never been back to Premiere.
-
-**`00:00.480:`** And I said, Okay, I'll do that.
-
-**`00:00.480:`** Last year.
-
-**`00:00.480:`** But not you know not too not like an hour, hour and a half, two hours kind of kind of length.
-
-**`00:00.480:`** And so you over that you faked your way through the first one.
-
-**`00:00.480:`** What things actually helped you do it better?
-
-**`00:00.480:`** the thing that sped up the workflow for me was the Scribble tool and the and the um the event browser.
-
-**`00:00.480:`** my editing really increased tenfold with the being able just to skim through media quickly, go, nope, no one left it, nope, nope, nope, there it is and bring that in.
-
-**`00:00.480:`** Yeah, I think that you've touched on a few things that are quite interesting and things we haven't really talked about that much lately.
-
-**`00:00.480:`** is really a slam dunk in Funnel Cut Ten, so much so that Premier copied it pretty quickly.
-
-**`00:00.480:`** Exactly.
-
-**`00:00.480:`** Throw away all the media because we can always recapture that from tape.
-
-**`00:00.480:`** Wow.
-
-**`00:00.480:`** So, um, have you ever set up a hangout on air?
-
-**`00:00.480:`** At the moment, we want to keep it private because it's for a private group and we just want to keep it between ourselves.
-
-**`00:00.480:`** Once again.
-
-**`00:00.480:`** where you are, or actually, you don't even type in where you are because it's tied to your computer clock.
-
-**`00:00.480:`** to come together and I will do I'm planning on being there this Sunday.
-
-**`00:00.480:`** Between simplicity and power.
-
-**`00:00.480:`** But I think I like your idea because it does give you a quicker access to the modified library settings.
-
-**`00:00.480:`** Total nerd moment here.
-
-**`00:00.480:`** Tweaking.
-
-**`00:00.480:`** I'm not enough of a touch typer to reach up there.
-
-**`00:00.480:`** We will be back Monday with another episode of Funnel Cut Grill.
-
-**`00:00.560:`** Oh, that's right now.
-
-**`00:00.560:`** Somebody just called you and threw a bunch of work at you.
-
-**`00:00.560:`** I'm just ver vocalizing it as those numbers, but it could be any frames in the middle of those clips.
-
-**`00:00.560:`** But um yeah, I've had to do it once and you know it it's just having to I don't know it's just
-
-**`00:00.560:`** opening up for me, opening up old projects instead of um Final Code 10 is a lot nicer than opening up instead of Final Code Pro 7, hence why I don't have it anymore.
-
-**`00:00.560:`** are more intuitive, and I like your word ergonomic because I think that in the old days you would do JKL
-
-**`00:00.560:`** Abandon yourself to the mindset of the people that created this, assuming that they're not complete baboons and morons.
-
-**`00:00.560:`** There's no, you know, no quick way just to throw things at the end of a timeline.
-
-**`00:00.560:`** And then that, and then, you know, it was sort of ironic than that, then that tradition and that form of editing is now slowly
-
-**`00:00.560:`** next ten, twenty year road towards where m filmmaking and where media is going to go.
-
-**`00:00.560:`** What they would do is they would go through the project a process rather of archiving the project.
-
-**`00:00.560:`** But at any rate, I'm very much looking forward to that.
-
-**`00:00.560:`** 7 7 a.
-
-**`00:00.560:`** Yeah, I think that um you know if you if you think about and and I always do this, I'm always whenever I get frustrated with something in Final Caten, I try and put on my Cupertino hat.
-
-**`00:00.560:`** Actually, inside of the create new library window.
-
-**`00:00.560:`** Are very much the stripped down, simplified version of the software.
-
-**`00:00.560:`** The one, I believe, one singular solitary screenshot where the inspector was open.
-
-**`00:00.560:`** And it is as and I can imagine the conversations around the table where they're just saying, yeah, we want to embrace the people that are afraid of looking at too many knobs.
-
-**`00:00.560:`** I'm on Twitter at SW Doctor.
-
-**`00:00.560:`** And so if you're thinking about getting into it, design yourself a workflow that you can actually do every week, because I think it makes a big difference in terms of building your audience.
-
-**`00:00.640:`** No, they don't.
-
-**`00:00.640:`** And being able to s having to sort through it, you know, in Final Cut 7 and, you know, in other legacy applications like Premiere and Final Code 6, Final Code 7.
-
-**`00:00.640:`** Like, like, I don't know the word, but you know, they're much more suited to how you should, you know, how I work, if that makes sense.
-
-**`00:00.640:`** Clearly, there is much evidence that the skimmer tool or scrubber tool, as you called it,
-
-**`00:00.640:`** Why didn't they think in the first place, oh, things wa will wanna this go you know, you're editing, you wanna put things at the end after the next clip.
-
-**`00:00.640:`** Yeah, I think that that might be a little narrow, but I totally understand what you're saying.
-
-**`00:00.640:`** That you could do amazing things if you didn't worry about making giant files and you didn't worry about filling up hard drives.
-
-**`00:00.640:`** Why?
-
-**`00:00.640:`** And then you say, well, you know, tape is professional.
-
-**`00:00.640:`** Yeah.
-
-**`00:00.640:`** you can add people to it, and then Ron will verify that to make sure that it's they're not uh spam people, for example.
-
-**`00:00.640:`** And you're all on the same timeline.
-
-**`00:00.640:`** for people to come together minus the limitation of geography.
-
-**`00:00.640:`** Yeah, he's located in there.
-
-**`00:00.640:`** And I've actually put up on the group where I what I think you know is gonna be a little bit easier because
-
-**`00:00.640:`** And I'm also on uh YouTube as uh Sam Woodhall as well.
-
-**`00:00.720:`** Yeah.
-
-**`00:00.720:`** I see.
-
-**`00:00.720:`** you know, if it I I said this to some people where like during you know during the age of you know film we don't know which is still going on you know in small small amounts but
-
-**`00:00.720:`** not they had not been cheap for too long and 10 years ago they were they were still pretty they were pretty cheap then
-
-**`00:00.720:`** talking about Final Couple 10, talking about bugs, talking about how we we see that we can you know, we can suggest to help improve the program.
-
-**`00:00.720:`** And it was something that myself and Scott Simmons and who else?
-
-**`00:00.720:`** Um, which one of these computer boxes do I do?
-
-**`00:00.720:`** What would you like to see?
-
-**`00:00.720:`** It's really apparent, I've mentioned this on a couple of episodes now, that when you go to apple.
-
-**`00:00.800:`** That's why there's a little bit of echo.
-
-**`00:00.800:`** Maybe I hit control option command and then go to my JKL, and it would just rewind through the history.
-
-**`00:00.800:`** Gasp, shock, horror.
-
-**`00:00.800:`** on a page on g on Facebook.
-
-**`00:00.800:`** an extension of itself, but it's just used for making Google Hangout calls and talking in through through on that.
-
-**`00:00.800:`** I think doing it as a hangout is, to be honest with you, it's something that I toyed with about six months ago.
-
-**`00:00.800:`** Yes.
-
-**`00:00.800:`** I haven't seen I haven't not I've not seen no you know I think you can find it on YouTube it's really amazing so he built this table with five chairs around it
-
-**`00:00.800:`** He is truly one of the big thinkers in this community, and he is always improving and tweaking and adjusting.
-
-**`00:00.800:`** So it's I think it's worth getting through it.
-
-**`00:00.800:`** really grow that hangout into a great weekly event.
-
-**`00:00.880:`** And you had posted, hey, we're doing our second Google Hangout.
-
-**`00:00.880:`** Well, I I started with let's go back to the very beginning, to the dawn of time, when I first um
-
-**`00:00.880:`** It was ten dot I had it I had Fronic Funicle Pro 10 from 10.
-
-**`00:00.880:`** Uh once I have.
-
-**`00:00.880:`** F nine, I think it was.
-
-**`00:00.880:`** I believe if you message Ron on Facebook, he will speech about it.
-
-**`00:00.880:`** With Alex Lindsay.
-
-**`00:00.880:`** And for fifteen years now, he has been modifying and tweaking the process of learning.
-
-**`00:00.880:`** But anyway, I get to do that on the 14th.
-
-**`00:00.960:`** Okay, and I want you to tell me a little bit about it because I had seen the link for it last week.
-
-**`00:00.960:`** And I think that somewhere along the way, there was a meeting at Apple and they said, what if we threw all the keyboard shortcuts out and started from scratch?
-
-**`00:00.960:`** Why is there no keyboard shortcut for that prior to ten?
-
-**`00:00.960:`** And that's where the whole, you know, I need to batch capture again workflow came from.
-
-**`00:00.960:`** Oh, yeah.
-
-**`00:01.040:`** I was stuck with seven, you know, as many people did.
-
-**`00:01.040:`** I'm British, I'm British, I like to defend myself, you know.
-
-**`00:01.040:`** How's that working out for you?
-
-**`00:01.040:`** Three or four or five cameras around it, and it has five computer screens and five keyboards and five mice.
-
-**`00:01.040:`** And if you look at the Pixel Core logo, it is a pyramid of little pyramids.
-
-**`00:01.040:`** Uh it will be the latter time, so it will be at ten PM my time, uh which will be in fact I shall quickly dart over to have a look at the older events and see what time that was.
-
-**`00:01.040:`** So anyway, I just I'm going to agree with you.
-
-**`00:01.120:`** I suppose ergonomical, you know, that kind of thing where you know, I can just select select a range E, select a range, E.
-
-**`00:01.120:`** I don't have $70,000 worth of anything.
-
-**`00:01.120:`** But yeah, I want to encourage you to grow it and build it.
-
-**`00:01.200:`** Okay, good.
-
-**`00:01.200:`** should join in.
-
-**`00:01.200:`** Next well, I could say next month because today is the 31st, but I believe it is now I'm going to have to look because I don't want to give the wrong information here.
-
-**`00:01.200:`** On August 14th, I'm going to be on the next I don't know what he calls it.
-
-**`00:01.200:`** Every once in a while on Sundays I'll go up and sit in the this uber nerd, uber nerd.
-
-**`00:01.200:`** for the longest time prided themselves that their Google home page had less I think I want to say thirty less than thirty words on the whole page
-
-**`00:01.280:`** The vestibule of your home.
-
-**`00:01.280:`** Yeah, that's a that's how that's how I see it.
-
-**`00:01.280:`** I know it's a weird thing to say, having a favorite keyboard shortcut, but Nerd.
-
-**`00:01.280:`** So Sam, what kind of discussions end up happening on the Google Hangout?
-
-**`00:01.280:`** Go ahead and continue to do the sort of private.
-
-**`00:01.280:`** Leo Laporte's live this weekend tech.
-
-**`00:01.280:`** some pictures that I actually you know want to see you know it's like feature requests and improvements.
-
-**`00:01.280:`** I never thought I'd go into training people how to do podcasts.
-
-**`00:01.360:`** Oh no, wait, was it?
-
-**`00:01.360:`** I noticed that.
-
-**`00:01.360:`** And we're now editing everything on computers.
-
-**`00:01.360:`** Ten years ago, and for some, you know, ten minutes ago.
-
-**`00:01.440:`** I logged on to it.
-
-**`00:01.440:`** See what I'm saying?
-
-**`00:01.440:`** There's no insert this and replenish.
-
-**`00:01.440:`** Because I can't capture from tape, among other things.
-
-**`00:01.440:`** So we spoke of it, Doctor Who for a bit.
-
-**`00:01.440:`** And so I have been invited to participate in that.
-
-**`00:01.440:`** And so, yeah, of course, he's tweaking it and making it better.
-
-**`00:01.440:`** m.
-
-**`00:01.520:`** I want to say no, no, no, no, no, Master, just enough to uh get the stuff done and get it back to them.
-
-**`00:01.520:`** Yeah, so 10.
-
-**`00:01.520:`** You got up at 5 a.
-
-**`00:01.520:`** Go to my just hide everything else go to favorites, Command A, then E.
-
-**`00:01.520:`** Absolutely.
-
-**`00:01.600:`** It's like, oh, really?
-
-**`00:01.600:`** in Sydney and 5 a.
-
-**`00:01.600:`** And yet Google Plus is one of the hardest tools I've ever tried to see.
-
-**`00:01.680:`** And so it actually, I was surprised my old phone worked as well as it did, but it was a great conversation, and I thought, I want to talk to the guy who's doing this.
-
-**`00:01.680:`** It seems like it's a hundred clicks to make something work.
-
-**`00:01.680:`** Now I got to say, I don't know if that's possible.
-
-**`00:01.680:`** So let's talk about first of all, I just want to say I thoroughly enjoyed it, and I think that more people
-
-**`00:01.680:`** Um, but I'll say, like, in Funnel Cut Classic, I never, ever used F nine, F ten, F eleven.
-
-**`00:01.760:`** they would put that onto like an LTO tape or some other tape backup system, and then they would log it in their library system or whatever, and then they would be done.
-
-**`00:01.760:`** With Alex Lindsay and the Ripple Training guys.
-
-**`00:01.760:`** 12, you have the library inspector.
-
-**`00:01.840:`** How what's your experience with using Final Cut 10?
-
-**`00:01.840:`** How do I use this magnetic timeline?
-
-**`00:01.840:`** It would be at uh ten p.
-
-**`00:01.840:`** That's what I really want to see.
-
-**`00:01.920:`** Hello?
-
-**`00:01.920:`** Was that what I meant?
-
-**`00:01.920:`** Yeah, F nine, F ten, something like that.
-
-**`00:01.920:`** I don't know.
-
-**`00:01.920:`** It's going to be here sooner than later, trust me.
-
-**`00:02.000:`** So today I have a new guest, and his name is Sam Woodhall.
-
-**`00:02.000:`** But unfortunately, the problem with that was running two is that the one for the one at it was 1 p.
-
-**`00:02.080:`** What kind of tools and assets or tools and features
-
-**`00:02.080:`** And I do think that there is I still think I will say that this last year in Final Cut 10
-
-**`00:02.160:`** We're going to talk about Google Hangouts and some of the things that you can do and what Sam is doing
-
-**`00:02.160:`** 1 came out in I think believe like December 2017.
-
-**`00:02.160:`** Yeah, they call it hover scrub.
-
-**`00:02.160:`** I've changed it now, actually, but I will change it back so people understand.
-
-**`00:02.160:`** We're on.
-
-**`00:02.240:`** It's just a hundred miles round the block and then it's, you know, back to doing it you know back to doing it back to doing it again.
-
-**`00:02.240:`** And the first piece of software that I ever got was Final Pro 6 on my at the time 15 inch ABBA Pro.
-
-**`00:02.240:`** Yeah.
-
-**`00:02.240:`** Your favorite shortcut.
-
-**`00:02.240:`** So that's one reason that I love is I can just hit hit eight and everything's on the timeline.
-
-**`00:02.320:`** And being a corporate video guy, Call Outs is a great way to highlight a part of your screen and label it.
-
-**`00:02.320:`** And that for me was the winner, was the moment I thought, right, I'm never editing with anything else again.
-
-**`00:02.320:`** So like if my mouse scanned about from clip one to clip nine to clip seven to clip eight and I'm just
-
-**`00:02.400:`** And it's my group I'm hosting on behalf of the group.
-
-**`00:02.400:`** Go back.
-
-**`00:02.400:`** We don't have to have tracks on a video editor because it's all digital.
-
-**`00:02.400:`** It's been great to see the Facebook groups pop up.
-
-**`00:02.400:`** Did they have they improved it if they 'cause I know they said they were in the after party they were gonna tweak it and work on it.
-
-**`00:02.400:`** So, yeah.
-
-**`00:02.480:`** Do you have a speaker on in the room as well as the headphone?
-
-**`00:02.480:`** And so I missed it.
-
-**`00:02.480:`** Did it within the within like a couple of d uh a couple of days.
-
-**`00:02.480:`** And were there so?
-
-**`00:02.480:`** And when you try and explain that, it's like, but I just want to insert this here.
-
-**`00:02.480:`** So anyway, if you contact me, you know what?
-
-**`00:02.480:`** m.
-
-**`00:02.560:`** 0 upgrade, and just go hit the download button and update it if you already have it.
-
-**`00:02.560:`** So Sam, I got it working.
-
-**`00:02.560:`** I can still hear it.
-
-**`00:02.560:`** And Final Cut 10 is kind of like that.
-
-**`00:02.560:`** I've I've met editors who said I'll you know, I'll never edit on a computer.
-
-**`00:02.560:`** just to come on the Google Hangout, which is I find quite uh quite committed to the to the to the group and to to talking with um
-
-**`00:02.560:`** You know, there's a few I have learned this from doing as many podcasts from all over, but there are various websites that will you can just type in
-
-**`00:02.640:`** Was it August this year?
-
-**`00:02.640:`** I don't know.
-
-**`00:02.640:`** m.
-
-**`00:02.720:`** And so I spent what I spent practically all day that all the days that week
-
-**`00:02.720:`** Okay, fine.
-
-**`00:02.720:`** I'll actually I believe I might be hidden away from public searches so I will open that up so people can
-
-**`00:02.720:`** I've actually funny funny, which is another plug for the for the group here, I have just posted up
-
-**`00:02.720:`** And again, you know, I'm imagining the conversation I'm going to have with Scott Simmons.
-
-**`00:02.800:`** You know, most of my friends were all in the uh the realm of doing videos and filmmaking and stuff, so it's a normal thing to happen here, if I'm honest.
-
-**`00:02.800:`** Yes, yes, yes.
-
-**`00:02.800:`** So you had you had to have this workflow where the media on the drive was temporary.
-
-**`00:02.800:`** in Perth, if you were if you were wondering.
-
-**`00:02.880:`** And I'm throwing down my mic stands and I'm saying, I'm recording a show.
-
-**`00:02.880:`** I was going, yes, that's fine, yeah.
-
-**`00:02.880:`** I'll also say that coming up, and this is a bit of a plug for myself, if you will.
-
-**`00:02.960:`** I want to apologize.
-
-**`00:02.960:`** Or no, I said, Yeah, I will join that thing.
-
-**`00:02.960:`** I mean, in one in one session we uh we s we spoke about the um 'cause I'm I'm a big um
-
-**`00:02.960:`** When you ever make a new library, it pops up and then you can modify your media you know, where your media is stored, your cache and your backups.
-
-**`00:03.040:`** I was up I was up until four o'clock in the morning in England watching that.
-
-**`00:03.040:`** Very cool.
-
-**`00:03.120:`** But if you go to fxfactory.
-
-**`00:03.120:`** And it I tell you, I I love what Google Hangout does when you get there, but it seems like it's a hundred clicks to make it work.
-
-**`00:03.120:`** It's horrible, isn't it?
-
-**`00:03.120:`** And it's I I feel a similar transition is happening with Pharno Co.
-
-**`00:03.120:`** And clearly, there's a whole lot that still are on the other side of that fence, and that's fine for them.
-
-**`00:03.280:`** I'll try and ignore it.
-
-**`00:03.280:`** You can we can have these weekly things where we talk to people, talk to each other and then offer more support that way.
-
-**`00:03.280:`** I really enjoyed it.
-
-**`00:03.280:`** So I think you should really pursue this.
-
-**`00:03.360:`** What is this m what is this black magic at the the don't get me wrong, I'm totally teasing.
-
-**`00:03.360:`** People who know me know who I'm talking about.
-
-**`00:03.520:`** But this week I was sitting at home and I went
-
-**`00:03.520:`** Oh, right.
-
-**`00:03.520:`** Right.
-
-**`00:03.520:`** I still use tape.
-
-**`00:03.520:`** So it could it can range from anything, but you know, the ma the main reason we set up the group is to talk about Thonica Pro ten.
-
-**`00:03.520:`** Michael is not available, and I'm told I'm not supposed to say why yet.
-
-**`00:03.520:`** And it's not that, it's not that, actually let me rephrase that.
-
-**`00:03.520:`** And then I'm going to add a new question to the show based on our conversation earlier.
-
-**`00:03.600:`** And so I logged on through my phone because I don't know if people know this, but I don't actually don't have an internet connection at my house.
-
-**`00:03.600:`** I think the s infrastructure of the Google Plus Hangout allows for ten participants.
-
-**`00:03.600:`** In the group, yeah.
-
-**`00:03.600:`** He's going to try and do that, I think, once a month.
-
-**`00:03.680:`** He's I just feel like it's always I feel like it was always with the append key, especially it's probably one of my favourite uh
-
-**`00:03.680:`** And again, I just want to stress, I've never been at one of these tables.
-
-**`00:03.680:`** I really look forward to seeing Sam and Ron Price from Final Cut Editors in sync.
-
-**`00:03.760:`** Okay, I hate you for that.
-
-**`00:03.760:`** I like to sort of uh be polite with people, I can't stand offending people.
-
-**`00:03.760:`** I don't know.
-
-**`00:03.760:`** So I think you're right.
-
-**`00:03.760:`** Uh and Bill i where is Bill located?
-
-**`00:03.760:`** But there wants to be the illusion that Final Khaten is totally simple to use.
-
-**`00:03.760:`** I tw I don't tweet much about Fannicker Pro 10 or much about the industry, more of a personal Twitter, but I am changing that.
-
-**`00:03.840:`** So go check them out.
-
-**`00:03.840:`** What things in ten may doing these weddings and the the long form stuff
-
-**`00:03.840:`** I've never understood that.
-
-**`00:03.840:`** Yeah, and I was really pleased.
-
-**`00:03.840:`** And once they get it, they'll start clicking on things and they'll find more of the power.
-
-**`00:03.920:`** It is Friday morning, I believe it is August.
-
-**`00:03.920:`** Okay, so that was one thing you said.
-
-**`00:03.920:`** And I agree completely.
-
-**`00:03.920:`** I just feel as though having it in more places than just one, it's easier and it's quicker.
-
-**`00:03.920:`** All right.
-
-**`00:04.000:`** And I'm like, what is going on?
-
-**`00:04.000:`** And I went to Premiere for a short time.
-
-**`00:04.000:`** I can think of a million reasons why it would be impossible to program that.
-
-**`00:04.000:`** There's a lot to be said for bringing all of the overlay keys over to the left hand.
-
-**`00:04.000:`** There's only 10 people invited.
-
-**`00:04.000:`** No.
-
-**`00:04.080:`** I've got to turn that up a little down.
-
-**`00:04.080:`** Okay, so maybe it's just bleeding from your headset?
-
-**`00:04.080:`** On occasion I have when I when I've had to because of client stuff, but uh I much prefer working in ten.
-
-**`00:04.080:`** You know, I'm not in a linear timeline here.
-
-**`00:04.080:`** And I think it's very interesting because we all
-
-**`00:04.080:`** Okay.
-
-**`00:04.080:`** And um so we've we've decided to just scrap it and go back to one that it happens at uh ten PM my time.
-
-**`00:04.080:`** Cool.
-
-**`00:04.160:`** Well, I've stuck in the deep in the deep end here.
-
-**`00:04.160:`** Oh, three actually.
-
-**`00:04.160:`** So I don't know if you saw it, but Alex has built this magical table.
-
-**`00:04.160:`** It cuts into my commute time.
-
-**`00:04.240:`** When the last leg of 10.
-
-**`00:04.240:`** Yeah.
-
-**`00:04.240:`** I was like, Oh, yes, remember you I remember you popping on your phone actually.
-
-**`00:04.240:`** So I'll open it up so people can miss it.
-
-**`00:04.240:`** It's fine.
-
-**`00:04.240:`** Not a problem.
-
-**`00:04.320:`** I am recording.
-
-**`00:04.320:`** I know Kung Fu.
-
-**`00:04.320:`** We want to have you again.
-
-**`00:04.320:`** Then there's the people that are like, give me my old 1995 avid keyboard layout.
-
-**`00:04.320:`** No, dear.
-
-**`00:04.320:`** Well, Sam, again, we'll do this again, but thanks for joining me today.
-
-**`00:04.400:`** A lot of times I'll have somebody sitting behind me and I dive my mouse into the bin, the browser.
-
-**`00:04.400:`** Um for you know overlay, insert, and uh um and actually there wasn't an append uh which I think is a brilliant ad.
-
-**`00:04.480:`** I also want to say, and I don't know exactly how we're going to work this in, but being August now, we have yet another sponsor.
-
-**`00:04.480:`** Would you like to join?
-
-**`00:04.480:`** It's it's horrible.
-
-**`00:04.480:`** It's my opinion, kind of like what you just said, that the keyboard shortcuts in Final Cut 10
-
-**`00:04.480:`** As a matter of fact, toward the end of it, I needed to
-
-**`00:04.480:`** Yes, Sam Woodhall.
-
-**`00:04.480:`** You're all on the same screen.
-
-**`00:04.480:`** And for people who are interested in getting involved in some sort of a podcast or a broadcast like this, I want to encourage people to really
-
-**`00:04.480:`** I know I work really hard to try and get a show out every Friday and every Monday for this, and I will say that the numbers prove that it helps.
-
-**`00:04.560:`** You'll hear all about this.
-
-**`00:04.560:`** Sort of, yeah.
-
-**`00:04.560:`** And it's like, well, I got news for you.
-
-**`00:04.560:`** And if you want to go one step further, I will also say that in the last 10 years,
-
-**`00:04.640:`** I got started twenty years before Final Cut 6 was invented.
-
-**`00:04.640:`** And are you doing short form weddings or are you doing like the whole, you know, here's the two hours of Uncle Ricky toasting you?
-
-**`00:04.640:`** Funico is what you use to edit, you know, on DSLR, essentially, is how I'm trying to say it.
-
-**`00:04.640:`** I think you and Ron should set the goal of
-
-**`00:04.640:`** m.
-
-**`00:04.720:`** And I think I mentioned in that interview toward the end that FX Factory is going to be supporting the show as well.
-
-**`00:04.720:`** And I don't know if you ever edit with people with you
-
-**`00:04.800:`** But it really, really is intuitive.
-
-**`00:04.800:`** I don't understand.
-
-**`00:04.800:`** You know?
-
-**`00:04.800:`** It was sort of like getting your name you know, sort of get your your name picked out of a you know, at a raffle.
-
-**`00:04.800:`** I mean, uh a guy called Bill Davis, he c the last not the last uh uh hangout we had, but the one before that, he was up at five AM
-
-**`00:04.800:`** No, no, no.
-
-**`00:04.880:`** And then I said, Well, we use Final Cup Pro ten
-
-**`00:04.880:`** And then you say, At this, this is the moment in time where I want to make the next thing happen.
-
-**`00:04.880:`** I'm going to say just don't contact me on Facebook because I don't look at it long long enough.
-
-**`00:04.880:`** And it would have been like ten PM in like Sydney and things like that.
-
-**`00:04.880:`** I post a lot of geeky, uh geeky stuff on there.
-
-**`00:04.880:`** Later, later.
-
-**`00:04.960:`** They are they've been very generous to support what we're doing here.
-
-**`00:04.960:`** I'll tell you one of my favorite plugins on there
-
-**`00:04.960:`** Um okay, sorry.
-
-**`00:04.960:`** But I am looking into the option of creating one on air to perhaps help
-
-**`00:04.960:`** Um Greenwich Mean Time, uh five p.
-
-**`00:04.960:`** Oh, I see.
-
-**`00:04.960:`** I look forward to talking to you again when you get your new mic.
-
-**`00:05.040:`** We want to you know you know, bring giv giving you more work.
-
-**`00:05.040:`** Let's talk about event videography.
-
-**`00:05.040:`** I think the E is a very powerful tool.
-
-**`00:05.120:`** com also, because I say it wrong all the time.
-
-**`00:05.120:`** com, you will find a download button.
-
-**`00:05.120:`** And what made you want to start this whole Google Hangout thing on Sundays?
-
-**`00:05.120:`** In the sense that you've been editing on, you know, in Final Court Press, you know, four, five, six, seven in Premiere, and
-
-**`00:05.120:`** So I don't do that.
-
-**`00:05.120:`** You can have a test.
-
-**`00:05.200:`** Here you are.
-
-**`00:05.200:`** So um yeah, so it's it'll be a bit of it'll be two p.
-
-**`00:05.280:`** I think well I said it took me a couple of days, it took me a week to do, and then it took like another week to get back to them because they were so busy.
-
-**`00:05.280:`** Well, okay, how's that working out?
-
-**`00:05.280:`** And then the last thing I want to say is if people want to find out more about you or find you online, what's the best way to find Sam Woodhall?
-
-**`00:05.360:`** Yes, I would.
-
-**`00:05.360:`** There's the ones who are like, I don't need those, I have a mouse.
-
-**`00:05.360:`** You had to shuttle.
-
-**`00:05.360:`** And we have said goodbye to a lot of technology.
-
-**`00:05.360:`** Oh, so it so what time are you then going to do it then?
-
-**`00:05.440:`** I said, hey, let's actually do it on Google Hangout.
-
-**`00:05.440:`** And that was just.
-
-**`00:05.440:`** But you just pick the location, it'll tell you what time and, of course, what day it is there.
-
-**`00:05.440:`** But having that in that little window when you go to create a new library and you name your library.
-
-**`00:05.440:`** com/slash final cut pro and you look at virtually all, not all, but virtually all of the screenshots
-
-**`00:05.440:`** Anyway, thanks again for listening.
-
-**`00:05.520:`** Yeah.
-
-**`00:05.520:`** So then the next thing is
-
-**`00:05.520:`** And then I then I got hopelessly devoted to learning and getting better at it and it just spiraled on from there.
-
-**`00:05.520:`** And you start, is it here?
-
-**`00:05.520:`** Yeah.
-
-**`00:05.600:`** No, it's probably the microphone.
-
-**`00:05.600:`** Either that or you can I believe it's a secret group, so you can't look for it directly up on Facebook.
-
-**`00:05.600:`** I'm on a I'm on Facebook, Sam Woodhall.
-
-**`00:05.600:`** Google Calendar.
-
-**`00:05.600:`** Last month, Sam Messman and Michael Garber, big brain Michael Garber.
-
-**`00:05.600:`** I think mainly because I can drive there and they don't have to give me a plane ticket.
-
-**`00:05.600:`** Exactly.
-
-**`00:05.600:`** E.
-
-**`00:05.680:`** It's one of nerd, yeah.
-
-**`00:05.680:`** And it's like, well, that's, isn't that the prime?
-
-**`00:05.680:`** But ten years ago, there is I knew very few people
-
-**`00:05.680:`** And it's been a while since I remember kind of teasing Ron when when I first got invited, I said it I think I described it as
-
-**`00:05.680:`** I'm not testing it myself because I'm part of the group, it instantly comes up.
-
-**`00:05.680:`** Sorry, but it's fine.
-
-**`00:05.680:`** I'm I'll tell you, I'm gonna make more of an effort to participate.
-
-**`00:05.680:`** He'll never stop trying to make things better.
-
-**`00:05.680:`** And they got you know the geography, you know, where that is.
-
-**`00:05.760:`** Yeah, here you carry on.
-
-**`00:05.760:`** But his logo is about learning, and it's about little pyramids talking to bigger pyramids that talk to bigger pyramids.
-
-**`00:05.840:`** And so apparently you have set up this thing.
-
-**`00:05.840:`** You're about to join.
-
-**`00:05.840:`** Look at me.
-
-**`00:05.840:`** And there was something else, and I'm so long-winded, I forgot what I wanted to mention.
-
-**`00:05.840:`** Of course you don't.
-
-**`00:05.840:`** How how does one go about getting invited into the group?
-
-**`00:05.840:`** This menu this menu already looks too complicated.
-
-**`00:05.840:`** This is true.
-
-**`00:05.840:`** Favorite keyboard.
-
-**`00:05.920:`** We had some audio problems.
-
-**`00:05.920:`** And I feel like I have walked into your front lobby and the or the
-
-**`00:05.920:`** 6 and then I didn't stop learning it until 10.
-
-**`00:05.920:`** Load another clip.
-
-**`00:05.920:`** You know, like it took me a long time to find
-
-**`00:06.000:`** I was saying intuitive, but you're I think you're right.
-
-**`00:06.000:`** I mean, when you move, I discovered about 10 years ago.
-
-**`00:06.000:`** And who knows, maybe it'll totally fill up this week.
-
-**`00:06.000:`** And having the sort of like the set storage locations for the library, bada, bada, bada.
-
-**`00:06.000:`** I don't have to go to F9 or I have to, you know, do an insert and override.
-
-**`00:06.080:`** They said, oh, we're using Final Cut 10.
-
-**`00:06.080:`** I think you need to swoop in and do Google Hangouts once a week.
-
-**`00:06.080:`** Yeah.
-
-**`00:06.160:`** They had a short foot they had a short uh video between three and five minutes
-
-**`00:06.160:`** And I've even said I would love it.
-
-**`00:06.240:`** com.
-
-**`00:06.240:`** Sure.
-
-**`00:06.240:`** So I decided that when you didn't have to worry about making big files and filling up hard drives,
-
-**`00:06.320:`** No, no, don't worry about it.
-
-**`00:06.320:`** I saw the user group, the live one.
-
-**`00:06.320:`** And that's why we were running two a day for the people in Australia and as well as
-
-**`00:06.320:`** If I were to drive up and see
-
-**`00:06.400:`** And I'm hearing.
-
-**`00:06.400:`** 9, 10.
-
-**`00:06.400:`** Sorry, Adobe, I don't want to use your word for you.
-
-**`00:06.400:`** Yeah, it is it's it's like it's like holding up an old box of photographs you wanted to keep shut it away forever and ever.
-
-**`00:06.400:`** But I think to have in your house, isn't it really?
-
-**`00:06.400:`** Uh, we haven't.
-
-**`00:06.400:`** The appendil is just a little bit more.
-
-**`00:06.480:`** I don't know if you've ever tried to edit on tape.
-
-**`00:06.480:`** Everything's on the timeline, then I can just start.
-
-**`00:06.560:`** So go take a look at that.
-
-**`00:06.560:`** Saw it as just Final Cut Eight, essentially.
-
-**`00:06.560:`** Okay, so um so
-
-**`00:06.560:`** Everybody, every film editor in the world said, I would never edit my film on a computer.
-
-**`00:06.560:`** Again, super nerd.
-
-**`00:06.560:`** This is true.
-
-**`00:06.640:`** Um and then I I just I just thought, right, I'll go learn the base
-
-**`00:06.640:`** I you know, my tape my tape to tape system I used to know a guy with an A B roll edit system in his den of his house.
-
-**`00:06.640:`** I drive up to Petaluma to to watch uh
-
-**`00:06.720:`** Have you had to go back and do older open up old projects again?
-
-**`00:06.800:`** Understood.
-
-**`00:06.800:`** Are you ready to join?
-
-**`00:06.800:`** No, not the one I'm after.
-
-**`00:06.800:`** No, it was earlier in the day, and boop, boop, boop, boop, boop.
-
-**`00:06.800:`** That fact that we don't have to have tracks
-
-**`00:06.800:`** It's great to see more and more people kind of coming to the research.
-
-**`00:06.800:`** I think it's a great resource, and it's basically like
-
-**`00:06.880:`** I spent a day and now I'm on master.
-
-**`00:06.880:`** I can see where how this is going to really improve my workflow.
-
-**`00:06.880:`** The Google Hangouts, anything ranges from
-
-**`00:06.880:`** Okay, so l let me ask you then if you could uh if you could change anything in Final Cut 10.
-
-**`00:06.880:`** So they want to see, oh, look, there's my tool.
-
-**`00:06.960:`** Just yesterday, a producer came in and he said, Hey, I bought the loop pack.
-
-**`00:06.960:`** 0.
-
-**`00:06.960:`** Very good.
-
-**`00:06.960:`** I could overwrite the audio or the video or both.
-
-**`00:06.960:`** It's all
-
-**`00:06.960:`** And then they would save the project file and maybe a few assets created, and then they would
-
-**`00:06.960:`** And so how I think having that mod up the library locations for the library
-
-**`00:07.040:`** Yeah.
-
-**`00:07.040:`** And I may have edited most of those out, so don't go looking too hard.
-
-**`00:07.120:`** I think he calls it the Final Cut Pro Virtual User Group
-
-**`00:07.120:`** It's not that there's a
-
-**`00:07.120:`** I love the fact that they move those over.
-
-**`00:07.200:`** I was being teased the other day by somebody saying
-
-**`00:07.200:`** I was just going dragging E, drag E, drag E and I was just throwing stuff on the timeline.
-
-**`00:07.200:`** And I met him back then.
-
-**`00:07.200:`** But with the current version of Fino Cupro 10 you actually have to
-
-**`00:07.280:`** Good grief, where does this year go?
-
-**`00:07.280:`** 9
-
-**`00:07.280:`** Isn't that what you should do at the start of everything?
-
-**`00:07.280:`** We've talked we've talked about it and we've, you know, we've said we've sort of said that
-
-**`00:07.280:`** Yeah.
-
-**`00:07.280:`** Uh I believe he's he's located in oh, I'm not entirely sure actually
-
-**`00:07.280:`** And I'm not even talking about the timeline inspector.
-
-**`00:07.280:`** If anyone's used Google Plus, you will understand our pain.
-
-**`00:07.360:`** I can't just rewind a few moments because I
-
-**`00:07.360:`** Right, right, right.
-
-**`00:07.360:`** Yeah, I don't know.
-
-**`00:07.360:`** m.
-
-**`00:07.440:`** And with all the hustle and the bustle that happened with Ten
-
-**`00:07.440:`** Just being able to skim all all the clips
-
-**`00:07.440:`** And so now if I here will uh Alex Golner mentioned the avid power claw, which is control option command.
-
-**`00:07.440:`** And so then when Final Cut 10 first came out, and there wasn't really a powerful
-
-**`00:07.440:`** I stopped using tape years ago.
-
-**`00:07.440:`** And you know, I will never edit on a computer.
-
-**`00:07.440:`** But I think it's going to have to it's going to almost have to be a Google
-
-**`00:07.440:`** I think that it's a like I said, it's a great resource.
-
-**`00:07.440:`** Keyboard shortcut.
-
-**`00:07.520:`** And so this is part of the FCPX Editors in Sync group.
-
-**`00:07.520:`** So um
-
-**`00:07.520:`** And then they'll say, Oh, wait, wait, wait, go back
-
-**`00:07.520:`** They'd say, okay.
-
-**`00:07.520:`** There's a Facebook group on there's a Facebook group on Facebook.
-
-**`00:07.520:`** Eastern Standard, two p.
-
-**`00:07.600:`** But I'll tell you, it's one of the best plugins I use all the time.
-
-**`00:07.600:`** There's about a thousand Sam Woodhalls, but your icon is basically Lego blocks.
-
-**`00:07.600:`** But yeah, yeah, I prefer that profile picture anyway.
-
-**`00:07.680:`** It's like, ah, and it turns out it was like
-
-**`00:07.680:`** I tell you what I tell you what I described Fonica Protein to people, is that
-
-**`00:07.680:`** I'm a motion graphics and uh visual effects guy as well, so I do a lot of um
-
-**`00:07.760:`** Let me think.
-
-**`00:07.760:`** There's a whole
-
-**`00:07.840:`** And then with
-
-**`00:07.840:`** You know?
-
-**`00:07.840:`** He's truly a big thinker, and I'm totally impressed with Alex Lindsay.
-
-**`00:07.920:`** So here we are.
-
-**`00:07.920:`** Check your hair.
-
-**`00:07.920:`** And I was like, Right, okay, now I need to start looking at it more
-
-**`00:07.920:`** The alarm start ra blaring.
-
-**`00:07.920:`** That's true.
-
-**`00:07.920:`** Driving around on your phone.
-
-**`00:07.920:`** Somebody from oh, Sam Mestman and I, we were
-
-**`00:07.920:`** I've got to check my calendar.
-
-**`00:08.000:`** I don't know exactly what it was.
-
-**`00:08.000:`** It's just a way that instead of typing instead of typing a s situation down on a
-
-**`00:08.000:`** Exactly.
-
-**`00:08.000:`** I was dedicated, you know, what can you say?
-
-**`00:08.000:`** But
-
-**`00:08.000:`** Super nerd.
-
-**`00:08.080:`** They sort of said, All right, cut that, you know, make it look good
-
-**`00:08.080:`** Move along.
-
-**`00:08.080:`** And I think if you just go into the little Facebook searcher bar and type FCPX
-
-**`00:08.160:`** But I I love it.
-
-**`00:08.160:`** It's like more ergonomical.
-
-**`00:08.160:`** And I found myself doing that
-
-**`00:08.160:`** So, and I think that there was never
-
-**`00:08.160:`** It w it would almost have to, so you could at least say
-
-**`00:08.160:`** Is that what they've done?
-
-**`00:08.320:`** No matter what the room is you hear, British people cannot stand offending people
-
-**`00:08.320:`** Yeah, you don't get to do that.
-
-**`00:08.320:`** But I believe um if anybody else is actually part of the group
-
-**`00:08.320:`** It's actually not carry-on, plug away.
-
-**`00:08.320:`** But I think what you're going to find out is this, is that there is a clear line
-
-**`00:08.320:`** No problem at all.
-
-**`00:08.400:`** But it is PremiumBeat.
-
-**`00:08.400:`** You'll download a little tiny app that you put on your machine.
-
-**`00:08.400:`** Probably.
-
-**`00:08.400:`** Um so the reason I wanted to talk to you is uh Sunday I was going through the Facebook.
-
-**`00:08.400:`** 9.
-
-**`00:08.400:`** But if it was possible, please.
-
-**`00:08.400:`** You know, it was that kind of thing.
-
-**`00:08.400:`** m.
-
-**`00:08.560:`** And I got to say, I'm really uncomfortable with that word, but that's okay.
-
-**`00:08.560:`** Cut of the whole day.
-
-**`00:08.560:`** your time, is that right?
-
-**`00:08.640:`** So, we want to support what they're doing.
-
-**`00:08.640:`** And you said, well, I spent the whole day.
-
-**`00:08.640:`** You know, my dream
-
-**`00:08.640:`** There is something ergonomic about
-
-**`00:08.640:`** So that mindset never happened.
-
-**`00:08.720:`** Are you ready to join?
-
-**`00:08.720:`** And it was a week before they were about to give me the footage.
-
-**`00:08.720:`** We've talked about this many times on the show.
-
-**`00:08.720:`** Ask questions and get feedback, live feedback on
-
-**`00:08.800:`** So literally I was I reckon it was August
-
-**`00:08.800:`** But um
-
-**`00:08.800:`** It was like f
-
-**`00:08.800:`** m.
-
-**`00:08.800:`** I don't know if you know this, but Google
-
-**`00:08.800:`** And because of that, I think I know what your answer is.
-
-**`00:08.800:`** He's going to say, Yeah, but I've been using these keyboards forever.
-
-**`00:08.880:`** And I think when you give up the
-
-**`00:08.880:`** That's why I love it most of the time.
-
-**`00:08.880:`** Have they You know, I I will say this about Alex Lindsay.
-
-**`00:08.880:`** And I think that
-
-**`00:08.960:`** Why is that?
-
-**`00:08.960:`** my time and it would have been
-
-**`00:09.040:`** Well, he was a bit eccentric.
-
-**`00:09.040:`** m.
-
-**`00:09.040:`** But let's say the more advanced users
-
-**`00:09.120:`** It seemed it it's your Google Hangout, correct?
-
-**`00:09.200:`** I'm just talking about the regular inspector.
-
-**`00:09.200:`** Thank you for having me.
-
-**`00:09.280:`** It's fine.
-
-**`00:09.360:`** Now, I met Sam over the weekend, last weekend.
-
-**`00:09.360:`** I think some of it was his microphone.
-
-**`00:09.360:`** Yeah, and I think that
-
-**`00:09.360:`** And we just talk about
-
-**`00:09.360:`** Yeah.
-
-**`00:09.360:`** Oh, yeah, it's got plenty of adjustments.
-
-**`00:09.440:`** And I'm going to talk a lot more about it in coming weeks.
-
-**`00:09.440:`** Oh, wow.
-
-**`00:09.440:`** So to be a part of the Google Plus Hangouts, you need to sort of
-
-**`00:09.440:`** Pacific Standard
-
-**`00:09.520:`** But um it's one of my favorites because
-
-**`00:09.520:`** Yeah, I think so.
-
-**`00:09.600:`** Ten people, we believe, yeah.
-
-**`00:09.600:`** I am going to be on the next
-
-**`00:09.680:`** I'm ready to join.
-
-**`00:09.680:`** I just consider it a more league in a league of its own, find a good ten.
-
-**`00:09.680:`** Oh, I don't use it.
-
-**`00:09.680:`** Because now we're kind of typing.
-
-**`00:09.680:`** Okay, so for example
-
-**`00:09.680:`** I'm just gonna carry this with me out in the car and prop it up on the dash.
-
-**`00:09.760:`** Why?
-
-**`00:09.760:`** Oh, damn.
-
-**`00:09.760:`** And it just
-
-**`00:09.760:`** Throw things in sequence.
-
-**`00:09.840:`** You're with friends.
-
-**`00:09.920:`** com.
-
-**`00:09.920:`** Yep.
-
-**`00:10.000:`** Okay.
-
-**`00:10.000:`** But um I I was watching it and I was
-
-**`00:10.000:`** I think it's a great resource and it's a great way.
-
-**`00:10.080:`** So I'm going to put out a lot more for us editors.
-
-**`00:10.160:`** Why?
-
-**`00:10.160:`** I'm sorry.
-
-**`00:10.160:`** And just the keyboard shortcuts inside of tent are so much more um
-
-**`00:10.160:`** What would we do?
-
-**`00:10.240:`** I'll try and tim it down a bit so it's not too
-
-**`00:10.240:`** All right.
-
-**`00:10.320:`** Yeah.
-
-**`00:10.320:`** So, you know, River's relatively long form
-
-**`00:10.320:`** That would be a dream feature for you.
-
-**`00:10.320:`** It's like rubbing sticks together to start a fire.
-
-**`00:10.320:`** It's just a way for us to
-
-**`00:10.320:`** I s again, I stumbled across it because I had
-
-**`00:10.320:`** I have to select the track first and then do it.
-
-**`00:10.400:`** I'm just going to sit over here and do the work.
-
-**`00:10.640:`** Okay, so enough enough of Google.
-
-**`00:10.800:`** Well, let's start with, let's go back to the dawn of time.
-
-**`00:10.800:`** I was actually
-
-**`00:10.880:`** Sorry.
-
-**`00:10.880:`** We've said goodbye to tube cameras and the and the
-
-**`00:10.880:`** Okay.
-
-**`00:10.880:`** Never used them mainly because
-
-**`00:10.960:`** And not only that, it's great music.
-
-**`00:10.960:`** Yeah.
-
-**`00:11.040:`** And we're going to talk all about that and
-
-**`00:11.040:`** It's easy to reach up there.
-
-**`00:11.120:`** Is it ergonomical?
-
-**`00:11.200:`** It's a great way
-
-**`00:11.280:`** And Mark Spencer just did an amazing job on that app.
-
-**`00:11.280:`** Um
-
-**`00:11.280:`** But
-
-**`00:11.280:`** Thank you.
-
-**`00:11.360:`** But when you give that up and you just
-
-**`00:11.440:`** So, enjoy this conversation with Sam Woodhall from England.
-
-**`00:11.440:`** You said you said
-
-**`00:11.440:`** All right.
-
-**`00:11.520:`** Actually, it might be kind of big 'cause there's some plugins in it.
-
-**`00:11.600:`** Yeah, there you go, exactly.
-
-**`00:11.600:`** Fine, I'll give it a try.
-
-**`00:11.760:`** That's the word.
-
-**`00:11.840:`** So about how long ago was was that first one then?
-
-**`00:11.840:`** I had a rough cut assembled in like twenty minutes.
-
-**`00:11.920:`** Awesome.
-
-**`00:11.920:`** So that's fine with you, for you.
-
-**`00:12.000:`** Yeah, I think that would be great.
-
-**`00:12.000:`** And go pyramid
-
-**`00:12.080:`** All right.
-
-**`00:12.160:`** I think uh I'm thoroughly impressed with Alex.
-
-**`00:12.240:`** I think you can.
-
-**`00:12.240:`** Yeah.
-
-**`00:12.560:`** So after that interview.
-
-**`00:12.640:`** And if you
-
-**`00:12.960:`** You're actually
-
-**`00:12.960:`** Yeah, right.
-
-**`00:13.120:`** For what I had to
-
-**`00:13.760:`** Yeah.
-
-**`00:13.999:`** I've
+**[`56:04.380`](https://cdn.fcp.cafe/grill/FCG068-Sam-Woodhall.mp3#t=3364.38)** Good grief. I never thought I'd go into training people how to do podcasts. Anyway, thanks again for listening. We will be back Monday with another episode of Final Cut Grill. Later later.

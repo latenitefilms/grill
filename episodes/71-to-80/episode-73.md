@@ -15,1875 +15,379 @@ What if 24 hours after wrap of principal photography you could have a rough “e
 ## Featuring
 
 - [Chris Fenwick](http://chrisfenwick.com)
+- Gergana Angelova
+
+---
+
+## Sponsors
+
+- PremiumBeat
+- FxFactory
 
 ---
 
 ## Transcription
 
-**`00:00.001:`** Good morning and welcome to another episode of Final Cut Grill.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** Now how is he how is he logging that?
+**[`00:00.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=0.06)** Good morning and welcome to another episode of Final Cut Grill. This is episode 073 with Gergana Angelova. Now, I want to tell you about Gergana. I was given her name by our friend Sam Mestman, and he's like, dude, you got to talk to Girgana.
 
-**`00:00.001:`** So why don't you come on the show?
+**[`00:17.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=17.10)** She's 22 years old. She lives in Bulgaria. She works at a studio there. And if I was better at my job here, I would be able to tell you the name of the studio. But as I finished the interview today, and I go check out fcp.co and boom, she's on the cover of fcp.co.
 
-**`00:00.080:`** And stuff.
+**[`00:37.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=37.68)** So anyway, I was like, oh, very cool. So she did a print interview. We talked about a lot more stuff than what is in the print interview. But essentially what she was done is she was hired to edit this film at the studio in Bulgaria.
 
-**`00:00.160:`** I can sort by just the ones that I have installed.
+**[`00:52.500`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=52.50)** And Sam Esman had gone out to visit her and train her and, you know, walk her through some of the, some of the ins and outs of the application. And so anyway, we're going to hear all about that. Before we get to that, I want to mention our sponsors today, our sponsors today, our FX factory, and as is the case, I am just going to log on to FX factory, the application real quick, and I'm going to point out an application, a plug-in that I like.
 
-**`00:00.160:`** Okay, so he's luckily it doesn't happen.
+**[`01:19.140`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=79.14)** Let me look at, I'm just going to, I can sort by just the ones that I have installed. Here's one. It's called makeup artist. And it is by the people at Sheffield Softworks. So makeup artist. Here's how it works. It's very cool.
 
-**`00:00.160:`** You know, feature films.
+**[`01:36.180`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=96.18)** You have a little bit of blemish on somebody's face. You select the color that you don't like, and then you eye dropper, the color that you do want to put in, and it basically tracks that blemish and replaces it with a different color.
 
-**`00:00.160:`** Cut duration.
+**[`01:48.120`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=108.12)** It's got some softening and whatnot and here and there. But at any rate. And there's like 4 different modules in it. So it's very cool and available on FX Factory. So check it out, fxfactory.com. You'll install an app on your machine. You'll set up an account, and it's the easiest, best way to manager plug-ins.
 
-**`00:00.160:`** to prove the workflow, correct?
+**[`02:10.740`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=130.74)** You're going to love it. I also want to thank our friends at Premium Beat. They have been very generous to support what we're doing here. Great music, great purchasing experience. Um, I was just talking to somebody the other day and I, and I don't know what the, um, what the experience they had was, but they said, oh yeah, the, the, the, a customer support was great.
 
-**`00:00.160:`** You know, Premiere is kind of like Final Cut 8, you know?
+**[`02:33.720`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=153.72)** So I don't know, maybe that, a problem with their code. But at any rate, it got solved right away. They're still, you know, premium beat fans. So go support them. So at this point, I want to go to the interview now. Uh, and uh, I had to get up really early to uh, have the time zones match up, but we're going to talk with Girgana Angelova, uh, out there in.
 
-**`00:00.160:`** And I ask people all the time, when I look at the way they organize their files, I say, how did you come up with this system?
+**[`02:56.880`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=176.88)** Good morning, Gagana. Good evening, Chris. So um, thank you for joining me and being part of the little show here. Thanks for having me. Oh, no, it's a pleasure. You have multiple distinctions here. Number one, you're my 1st guest from Bulgaria. Yay.
 
-**`00:00.160:`** And that's really all we want, is for people to be able to join in the conversation.
+**[`03:17.700`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=197.70)** And number two, and this just happened to be this way. This is not why you're a guest, you're also, unfortunately, the 1st woman I've had on the show. Oh, wow. And I have actually gotten multiple comments or complaints from people going, how come you never have any women on the show?
 
-**`00:00.240:`** She works at a studio there.
+**[`03:35.580`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=215.58)** So a pioneer. So anyway, that's wonderful. I got an email from our mutual friend Sam Mestman, and he said, you got to talk to Gargana. She's doing the most, she just finished the most amazing project slash experiment. So why don't you tell me briefly what it about the project you just finished.
 
-**`00:00.240:`** So she did uh a print interview.
+**[`03:56.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=236.64)** Okay, so, um, I was hired to edit, um, full assembly of a feature film that got shot in Buiana, which is in Bulgaria. It's a new Buiana Film Studios. Um, this is um, my 1st feature film ever. And it's my 1st narrative story to tell, actually.
 
-**`00:00.240:`** uh edit this film at this studio in B Bulgaria and Sam Messman had gone out to visit her and train her and you know walk her through some of the um
+**[`04:26.160`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=266.16)** But what is great about it. is that I did it on Final Cut. And I managed to finish the whole assembly of the movie for, um, for 30 days. Um, which is great because the shooting was 30 days and I actually, uh, finished, The whole thing, a day after they wrapped production.
 
-**`00:00.240:`** some of the ins and outs of the application.
+**[`04:55.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=295.68)** Okay. Sounds like there's going to be some people very upset with you. Yes. Amazing. Now, let's talk about how you got to there. So you say you've never you've never cut a feature before. Yes. Neither have I. You've never done any narrative. And by narrative, you mean, here's the script.
 
-**`00:00.240:`** Sheffield Softworks.
+**[`05:18.720`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=318.72)** This is what they're going to say. Find the right parts, glue them together, right? Yes. Okay. I've done very little of that. Um, and then, uh, so how did what was your connection? I know because Sam has sent me some cheat sheets here.
 
-**`00:00.240:`** And then you eyedropper the color that you do want to put in, and it basically tracks that blemish and replaces it with a different color.
+**[`05:35.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=335.04)** I know that you had done, you had done some other stuff around the studio. What was the thing that you had finished beforehand that more than likely probably helped get you into this job? Okay, so 1st I got hired 2 years ago to started working on DVD series of yoga.
 
-**`00:00.240:`** So go support them.
+**[`05:55.980`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=355.98)** And that was my 1st thing to do in the studio. And the next thing was doing the EPK, the behind the scenes of the expandable street, which also got shot in Bulgaria. Ah, okay, that's very interesting. On our other show that we do, Digital Cinema Cafe.
 
-**`00:00.240:`** Thank you for joining me and being part of the little show here.
+**[`06:13.260`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=373.26)** We had Chris Marino on the show. I don't know if you ever crossed paths with him, but he spent a lot of time in Bulgaria, I believe, working on that film. So, I don't know, maybe there's. That's fit. Yes, I think he was DIT or something.
 
-**`00:00.240:`** You're also, unfortunately, the first woman I've had on the show.
+**[`06:28.500`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=388.50)** I'm not entirely sure. I think he, I think he worked. No, that was not. I should probably know since I spent an hour talking to him. But no, I know that he worked very close with a 2nd unit doing like helicopter, like drone shots and stuff.
 
-**`00:00.240:`** I don't know if you ever crossed paths with him, but he spent a lot of time in Bulgaria, I believe, working on that film.
+**[`06:45.000`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=405.00)** Oh, yeah. Oh, this movie has plenty of them. Okay. So... Uh, and then how long have you been editing? What other platforms have you worked on or with? I have worked with Premier before Final Cut. Okay. And then I learned Final Cut last year for right before the Expendables thing.
 
-**`00:00.240:`** prove the point that Final Cut can edit a mo a whole movie 'cause, you know, people say it can't.
+**[`07:09.360`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=429.36)** Actually, right, in the same time, with the expandable thing. I started learning Final Cut, Sam got to Bulgaria to teach me.
 
-**`00:00.240:`** that were working on the I think what is the a what will end up being the actual credited cut of the film, correct?
+**[`07:21.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=441.48)** Okay, I gotta say, that's that's pretty cool. I've known Sam for a couple of years now, and to be able to sit down and have Sam Mesman teach you Final Cut 10, uh... Oh, wow. I'd love to get 10 days of training from Sam.
 
-**`00:00.240:`** Yeah, I gotta tell you, normally when I sit down and talk with people, I'm like totally just like, oh, tell me more, tell me more.
+**[`07:35.520`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=455.52)** How did how did you swing that? Was that something that the studio set up? Yes. That's something that, um, my, the, it's um, a producer who is now the actual, um, the actual manager of the studio in Bulgaria. He, uh, knows Sam from the States.
 
-**`00:00.240:`** And I'm realizing I wish I hadn't read it because I'd rather not know these things and just sort of.
+**[`07:56.760`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=476.76)** Uh, and he got him to set up a whole system, a whole hardware system in the studio and to teach me final cut. Wow. Okay, so it sounds like he's, he's trying to think, um, this is interesting because I think that what happens with Final Cut 10 a lot is that there are, um, pockets of people in larger organizations that are maybe trying it on the side, using it on the side because they see the potential.
 
-**`00:00.240:`** not the fallback, really.
+**[`08:34.380`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=514.38)** And um, And it sounds like that's what this producer is doing. He's experimenting, so to speak. So now, were there other editors on this particular film that you just finished? Yes, there was another editor who was working with everybody else, like the director and producers and he's the actual editor of the movie.
 
-**`00:00.240:`** Separate separate from the main script supervisor?
+**[`08:59.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=539.10)** I'm just, um, I was just there to prove the point that Final cut can edit a whole movie because, you know, people say it can't. Right, right.
 
-**`00:00.240:`** And from Final Cut, once I get my footage, I can export an XML for the event.
+**[`09:14.220`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=554.22)** So, and excuse me, your honor, I'm leading the witness. Again, I have notes. So the other team, let's talk about the other team of people that were working on the, I think what is the, what will end up being the actual credited cut of the film, correct?
 
-**`00:00.240:`** Scene take, notes, keywords, and like the camera angle or something like that.
+**[`09:32.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=572.82)** Correct. Okay, so how many people were on that team? So they had 2 DIT guys? Um, a logger or assistant editor, really? And an editor. So 4 people. And they were cutting in Final Cut 10? Oh, Avid, okay. So I knew that.
 
-**`00:00.240:`** And again, it's only one, two, three, four, five.
+**[`09:55.920`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=595.92)** Yeah, I got to tell you, normally when I sit down and talk with people, I'm like totally just like, oh, tell me more, tell me more, and Sam did send me, I think it was an interview that you did for FCP works.
 
-**`00:00.240:`** So he sits there and easy in, yeah, in my mind, I wasn't even thinking about Video Village.
+**[`10:08.760`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=608.76)** And I'm realizing, I wish I hadn't read it because I'd rather, I'd rather not know these things and just sort of... Yeah, I thought that it would be great if you didn't know anything. Yeah, I should... never again. Will I prep for an interview?
 
-**`00:00.240:`** No, they gave me the raw footage.
+**[`10:24.120`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=624.12)** So the other team, that's a more traditional setup, obviously, and that's, and that's sort of the fallback, or the, not the fallback. really. That is the had always been the intended workflow and path that the producer wanted to take. But as an aside, he was having you cut the film in Final Cut 10 as a proof of concept, so to speak.
 
-**`00:00.240:`** The the actual footage off the camera?
+**[`10:50.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=650.64)** So let's see how Gargana does over here. Okay, so how many people were on your team? How many people were working with you to help you? It was me. I had... It doesn't sound like a very fair fight. Four men, grown up men, too.
 
-**`00:00.240:`** Here is my Final Cut project with all of these files, these new files that came in today.
+**[`11:08.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=668.04)** 122 years old girl. And she finished, um, the project. I mean, not the whole movie, apparently, but the rough cut. Um, Three weeks, I think, earlier. And then... So I had, um, I had actually a script supervisor on my side that was also apart from the script supervisor of the movie.
 
-**`00:00.240:`** There's a little bit of what I refer to as cha-cha-cha there, in-out, in-out, you know, export, import, import, export.
+**[`11:33.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=693.06)** Separate from the main script supervisor. Yes. Okay. So you did have a little help. And that's actually, I think, the most interesting thing, and I want to learn about that. I know that in the work that I do, there is always a battle to get the knowledge from the set to the edit suite.
 
-**`00:00.240:`** Right.
+**[`11:52.860`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=712.86)** And this is, and this is forever a problem. And on the last episode of Final Cut Grill, I don't, I'm, if anybody missed it, you should really check it out, because I interviewed Philip Hodges, and Philip Hodges, runs a company called Intelligent Assistants, and he has multiple tools and gizmos to be able to get logging information from the set into the edit.
 
-**`00:00.240:`** You did your cut of the film without the producers intervening.
+**[`12:22.500`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=742.50)** And his his solution is a is a utility called lumberjack. Tell me a little bit about how you and your script supervisor work together in terms of getting that those notes from the set to the to the edit. Okay, so, 1st of all, I hate to look at script, script supervisors reports because I don't get it.
 
-**`00:00.240:`** There's always, you know, the back and forth, and let's try a few other things.
+**[`12:47.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=767.10)** I feel stupid when I look at it because... I feel stupid often, but yeah, go ahead. Well, I don't usually, but this is one of times I do. Um, I was, um, I was trying to get this information before, and when Sam actually introduced me to how FCP does it now.
 
-**`00:00.240:`** You know, it wasn't like a race.
+**[`13:13.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=793.68)** It's 0 my god, it's so much easier. So, Here's the trick. There is one um, little app called short notes X, which um, generates a template for you. Um, which has, uh, it looks like a spreadsheet. Uh, like, um, It has a few columns. And in the 1st column, you have uh, the name of the file.
 
-**`00:00.240:`** Excuse me, I just did that for thirty minutes.
+**[`13:44.940`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=824.94)** Okay, so this is A 00, blah, blah, blah, blah, blah. Uh, the, the one, the file that's uh, from, from the camera. So in this column, you put everything that got recorded on camera, the name of the file. In the next column, I don't know if I speak clear.
 
-**`00:00.240:`** he is the manager of the studio.
+**[`14:05.940`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=845.94)** No, I got it. I got it. Okay, you will explain it after me. You'll translate it in proper English. You're doing just fine.
 
-**`00:00.240:`** you know, what you were going to cut in, how would you decide which tool to use at any given moment?
+**[`14:16.140`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=856.14)** So in the next column, you have, um, You have to feel the scene number. Okay. And in the next column, you have to fill the number of the take. Then you have a column for, uh, notes, like, what location it's shot on, or what characters participate, or whatever you actually need is information, um, for this file, so you can search for it easily, after it's in final cut.
 
-**`00:00.240:`** And even though in Final Cut we can make it work too, we don't want to touch the running system.
+**[`14:48.420`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=888.42)** So, After that, you have another column for other notes, which I would use for putting information about the take if it's the one that the director liked. Right. Uh, my script supervisor would write, um, circles. So then you have a column for keywords.
 
-**`00:00.240:`** But you're doing the multicam in Premiere and not in Final Cut?
+**[`15:13.200`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=913.20)** And then, of course, you enter there everything that you would like this, um, This file to be keyworded with. So, what I would tell my script supervisor was, um, I wanted to know which characters are in there, which scene is that, and which location is that?
 
-**`00:00.240:`** You know, I've had a lot of people and actually I have an interview later this week, I think, with it's going to be Austin Flack.
+**[`15:33.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=933.06)** Okay. Probably something else more, but I don't remember. So with having the keynote, the keywords and the The other notes, I make my file searchable by keywords and by text. So that makes it very easy. Afterwards in final cut. So, this was this guy's job to enter this information while he's on set.
 
-**`00:00.240:`** And he is a I think he does mostly reality T V.
+**[`16:01.740`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=961.74)** Now, how is he, how is he logging that? Is he jotting that down on a pad of paper, laptop, iPad? How is he doing that? So on a laptop. I give him the template that's generated by the software and he fills it up for every day of the show.
 
-**`00:00.240:`** He uses Final Cut 10 on personal projects, but his his day job is cutting in in Los Angeles and
+**[`16:14.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=974.82)** Okay. And at the end of the day, he sends me a CSV file. Right. CSV is a, is it like a, um, that's like a, an Excel or it's, it's a spreadsheet format, formatted file. Okay. So, this file. Uh, I can import in Kino, uh, in, yes, no, Kino, shut notes.
 
-**`00:00.240:`** And he responded back and he said, No, there's some real solid reasons why you want to use Avid for doing large scale television projects.
+**[`16:43.860`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1003.86)** And this little app that generated the template. So I can import it there. And from final cut, once I get my footage, I can export an XML. For the event. of this day, and then import the XML again into the shot notes app, and what it does is to match the file names from the XML and the file names from the CSV file.
 
-**`00:00.240:`** Okay, let's talk.
+**[`17:17.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1037.04)** And to export another XML and import it into the final cut, and have all the information from the CASV file, Copy it in final cut automatically. Wow, okay, so let me see if I got this. Um, you're sitting in your edit suite waiting for stuff to come to you.
 
-**`00:00.240:`** I don't know.
+**[`17:39.600`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1059.60)** They're out in the field shooting a bunch of data on their camera set. What was the film shot on? Alexa? Okay. So the data is coming off of the Alexa. Meanwhile, the script supervisor sitting there on his laptop, clickety, click, click, you know, taking notes about all these different things. And again, it's only one, two, three, four, five.
 
-**`00:00.240:`** that was unbelievable.
+**[`18:01.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1081.56)** It's like 6 or eight, 6 or 7 columns of data. primarily the the name, scene take notes, keywords, and like the camera angle or something like that. Yes. So then they, and so somehow he's getting those file names from the monitors, from Video Village.
 
-**`00:00.240:`** At one point or another throughout the day, you have skimmed across something and you go, Oh yeah, there's that thing.
+**[`18:24.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1104.48)** Oh, easy peasy. Okay. So he sits there in easy in, uh, uh, yeah, in my mind, I didn't, I didn't, I wasn't even thinking about video village. I had this picture of this guy running around this laptop looking over the camera guy's shoulder.
 
-**`00:00.240:`** I already had a very solid rough cut.
+**[`18:37.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1117.68)** Hey, what are we recording now? Okay, hold on, click, click. Okay, so he's sitting Well, luckily, it doesn't happen. Good, yeah, I know. I haven't spent much time on film sets. So he's sitting there in Video Village. The file name is on the monitor.
 
-**`00:00.240:`** what I'm doing in the way I think is right.
+**[`18:51.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1131.90)** He's typing it in. Click, click, click. Okay. Then. It's mostly copying and pasting stuff. Right. Okay, so then at the end of the day, that the, the card comes to you, or the, the files come to you from the DIT. Now, are they doing anything special with the files?
 
-**`00:00.240:`** And nobody else will ever.
+**[`19:12.840`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1152.84)** Are they... No, they gave me the raw footage. So you're working with the actual a copy, rather, of the camera master files. You're not working with proxies. You're not working with dailies that have been processed. It's just the actual footage off the camera.
 
-**`00:00.240:`** Good, good, good.
+**[`19:30.000`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1170.00)** No. Oh, okay. So from Alexa, you always have to transcode, I believe. So what I, what I do is when I get the footage in the evening, I would set it up to transcode in resolve overnight. Okay. And in the morning, I'll get the proxies or whatever I want for the project.
 
-**`00:00.240:`** Probably had not kept up with the advancements in the hardware in the Apple world.
+**[`19:57.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1197.06)** And work with it. And so those files then become the files that you import into your uh, your final cut, and then you take the CSV file. Okay, 1st you import the files, and from there you export an XML that says, here is my Final Cut project with all of these files, these new files that came in today.
 
-**`00:00.240:`** But I still think that Final Cut X is I have said this many times, Final Cut 10 solves problems that editors don't even know they have yet.
+**[`20:21.720`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1221.72)** And you, and you sort of pour that XML and the CSV file through Shot notes X and out comes a new XML that you import back into Final Cut, and it's going to merge all of those keywords and notes from the script supervisor right into your bin structure or your keyword collections.
 
-**`00:00.240:`** And everybody loves their rake until they see a leaf blower.
+**[`20:44.340`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1244.34)** Yes. So obviously that's a lot of, um, there's a little bit of what I refer to as cha-cha-cha there, you know, in out, in out, you know, export import, import export. But... Yes, it sounds more complicated than it is actually, because it's just a few clicks.
 
-**`00:00.240:`** It's not quite so obvious to watch because there's a there's so much of what we do that's just
+**[`21:02.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1262.04)** Right. I think with anything, and I've said this many times, is that editors are creatures of habit and process. That's what we do. Yes. We process data. And sometimes we're processing data, you know, unmask, you know, in mass quantities at a time, like, here's my Alexa files must transcode through resolve.
 
-**`00:00.240:`** and being the big thinkers in the room that are say that can say, hey, I think there might be a leaf blower out there
+**[`21:26.280`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1286.28)** And sometimes it's little bits of XML, and sometimes it's down to the names of keywords and sometimes it's trimming frames off of things. So at any rate, the end result is, that you have all your files organized by scene and take, and other additional information that you're required from this script supervisor.
 
-**`00:00.240:`** slower than we would like it to.
+**[`21:51.540`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1311.54)** And it's perfectly organized, renamed. You know, which takes our circle, you know, which takes our not good. You pretty much, No, everything about these files with, before you even look at them. At that point, all you have to do is filter down through your data.
 
-**`00:00.240:`** of that process and be able to articulate why you do it.
+**[`22:17.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1337.10)** So you're saying, okay, I'm working on seeing, you know, 112. So I sort it by that. I look for the good takes, lay that out in the timeline, and then you actually just get to cut the scene. Yes. You know, I have been on multiple occasions, and ever since I sort of started getting involved in the digital cinema world of filmmakers, I have on multiple occasions had people go, hey, would you consider cutting my film?
 
-**`00:00.240:`** What they care about is the fact that at the end of the day, I do 120 things and my competitors can do 100 things.
+**[`22:48.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1368.90)** And I was like, you know what? I don't know how to do that. I mean, I don't I don't do big narrative, you know, feature films. Now I know who to send them to, to you. No, but that has always been the daunting part of the process.
 
-**`00:00.240:`** Credited as the editor of this movie.
+**[`23:02.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1382.82)** Like, is it really organized? And I think it never really is. But this brings all of that information from the set, and that's really the easiest place to get that information, is at the set. Because if you just had a day, you know, a day's worth of dailies to kind of sift through, you don't even know what you're looking at.
 
-**`00:00.240:`** Awesome.
+**[`23:24.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1404.48)** Or it's down to, well, let me scrub around and hopefully they put a slate in front of the shot on this on this tank. Yeah.
 
-**`00:00.240:`** But it's great to hear from them, and we're going to try and play those into the show.
+**[`23:33.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1413.06)** Okay, so how much did how much time does all of that CSV, XML, LMNOP stuff take you at the beginning of the day? It will take a little bit less than we just then it just took to explain it.
 
-**`00:00.320:`** And as is the case, I am just going to log on to FX Factory, the application, real quick.
+**[`23:56.220`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1436.22)** Okay, so not much time. I am so everything that becomes automatic to me. Yeah. I do pretty quickly. I have very fast hands and brain in the moment I get something. Yeah. I say to be safe half an hour. Right, right. But it would usually take me 15 minutes.
 
-**`00:00.320:`** Very cool and available on FX Factory.
+**[`24:18.600`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1458.60)** So a little a side note, um, before we actually hit the record button here, uh, we're doing this early in the morning so that Girgana can do this at the end of her day, uh, in Bulgaria, and, um, and so before I hit record, we were, we were trying to set up some, some Skype stuff, and you said, uh, I said, yeah, check the Skype preferences, and you go, okay, well, that command comma, and I'm like, ah, that always, to me, anybody who knows those keyboard shortcuts.
 
-**`00:00.320:`** she just finished the most amazing project slash experiment.
+**[`24:49.500`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1489.50)** It's a huge level of relief for me because now I know I'm talking to a true professional.
 
-**`00:00.320:`** first narrative story to tell actually.
+**[`24:57.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1497.48)** Yeah, everything that saves time is good. Great. So, so what was what was the most enjoyable part of the process for you? Oh, um, for me, cutting the movie is is the best thing. ever because it was, it was a great story, and I managed to tell it, which is something I didn't believe I can do.
 
-**`00:00.320:`** And I actually uh finished the whole thing a day after they erupt prod production.
+**[`25:26.220`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1526.22)** And the last thing to believe is that I could do it one day after they wrapped production to be done with it. Have you had a chance to talk to the avid guys, the other team? Oh, I was just, no, I was hiding in my room, not telling anyone what I'm doing.
 
-**`00:00.320:`** Yes.
+**[`25:47.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1547.64)** So are they I didn't want them to hate me. Are they still working on it? Yeah. Hi, I'm done. What next? By the way, that was, let me tell you. I, I was done, um, what is today? What date is today? Today is 13th?
 
-**`00:00.320:`** more than likely probably helped get you into this job?
+**[`26:05.220`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1565.22)** the 13th, yeah. Okay, I was done exactly one month ago. Okay. So they're still working. Yeah, and to be fair, I mean, mainly just because I've talked to people and I've, you know, I pay attention. Uh, you you did your cut of the film without the director intervening, correct?
 
-**`00:00.320:`** which also got shot in Bulgaria.
+**[`26:27.180`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1587.18)** Yes. You did your cut of the film without the producers intervening. Yes. This is your cut. So, I mean, we all know that, you know, once an editor gets done with a scene or a, you know, a film or whatever, there's always, you know, the back and forth and let's try a few other things. And, and, and I just want to be fair to the process.
 
-**`00:00.320:`** I have worked with Premiere before Final Cut.
+**[`26:47.340`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1607.34)** It's not like, you know, it wasn't like a race. Whoever gets done cutting first, they get to have their cut in the thing. Yeah, no, but this is a rough cut. This is the 1st editor's cut. Right. So what I mean that they are not ready is with the rough cut.
 
-**`00:00.320:`** That's something that my it's a producer who is now the actual the actual manager of the studio in Bulgaria.
+**[`27:04.080`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1624.08)** Right. So, they are not ready with, I am with what I am ready. I'm not saying that I was ready with the full movie because I wasn't. not like you walked in with the printed DVD package ready to put on a show.
 
-**`00:00.320:`** And it sounds like th that's what this pr producer is doing.
+**[`27:19.980`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1639.98)** Credits, CGI and everything. Excuse me, I just did that for 30 minutes. Yeah. Oh, hold on. I got to finish a few explosions. I'll be back after lunch.
 
-**`00:00.320:`** So um so and and excuse me, Your Honor, I'm leading the witness again.
+**[`27:35.280`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1655.28)** Yeah. So, um, That part was that. Okay, this is really fascinating. So, so, obviously, you've had some interaction with, uh, the producer who was doing the experiment, um, how, how has he, what's his take on this? Well, what do you mean? What is this?
 
-**`00:00.320:`** So they had two DIT guys, a logger or a system editor really, and an editor, so four people.
+**[`28:04.080`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1684.08)** Let me think, how do I say this? So, um, we had talked about how you were sort of the the test case, you know, in the background. Okay, we'll let we'll let the boys do their little avid cut over there, but but I'm also very interested to see how Gergana does on Final Cut 10 using Shot Notes X and the whole workflow, the Sam Mesman workflow, if you will.
 
-**`00:00.320:`** I interviewed Philip Hodgettes.
+**[`28:29.700`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1709.70)** Obviously, you've had some interaction with them. Are they excited about this? So the guy who, um, hired me to do that, he, uh, is not the actual producer of this movie. Okay. He's a producer. And um, he is the manager of the studio.
 
-**`00:00.320:`** Okay.
+**[`28:52.740`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1732.74)** So he wants to bring post-production as a service in our studio. So I think that's what he's trying to do this experiment for to see if this workflow is working, actually. And I think he was amazed and pretty excited of the result.
 
-**`00:00.320:`** On the last episode of Funnel Cut Grill, I don't I'm if you if anybody missed it, you should really check it out because
+**[`29:13.380`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1753.38)** He is um, The 1st person to watch the movie after I did. And he said, he watched the whole thing, which was, let me tell you 3.5 hours. Okay. So it's pretty impressive that he watched it and he didn't fall asleep. He liked it, and the next thing would be that he sent it to the producers of the movie to watch.
 
-**`00:00.320:`** 'Cause I feel stupid often, but yeah, go ahead.
+**[`29:44.760`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1784.76)** And I don't know how that went because the company is now releasing the expendables, so they have a lot to deal with. They're busy right now. Yeah. But, I mean, if something went wrong with the edit, it wouldn't be because of the software, it would be because I'm unexperienced.
 
-**`00:00.320:`** So in the next column you have um you have to fill the scene number.
+**[`30:05.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1805.82)** And. Right. And, and, you know, 3.5 hours unless you're doing dances with wolves directors cut, that's probably not going to be the final cut duration. Yeah, no, but at least, but at least the, like you said, the 1st assembly is done and now we can start, you know, trimming it back.
 
-**`00:00.320:`** After that, you have another column for other notes, which I would use for putting information about the take if it's the one that the director liked.
+**[`30:23.340`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1823.34)** Yeah, everything they shot is there.
 
-**`00:00.320:`** Right.
+**[`30:27.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1827.06)** Right. So the only reason it's 3.5 hours, you get shot too much. Yeah. Well they did. I mean, it's a very actor's movie. It's, um, it's, in it, our starring, um, Adrian Brody and Sam Hack. Oh yeah. It's, um, you know, it's a dramatic, um, dramatic movie, and it has this long actor's reactions, which I didn't cut out, because you never know what the director would like to stay, or, you know.
 
-**`00:00.320:`** So what I would tell my script supervisor was I wanted to know which characters are in there, which scene is that and which location is that.
+**[`31:03.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1863.48)** Yeah, I just did, I just did my cut. Right, right, right. And obviously, you know, they're going to want to see it because that's how you decide what you keep what you throw out. Yeah. So, um... In terms of your personal choice, if you had to sit down today between premiere and Final Cut 10 and you got to decide, you know, what you were going to cut in, how would you decide which tool to use at any given moment?
 
-**`00:00.320:`** So that makes it very easy afterwards in Final Cut.
+**[`31:32.940`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1892.94)** So, for some projects, I still use Premier, because I have, um, Because for example, for the yoga stuff that we're editing, because, um, I work in this company that produces many, many yoga videos, there is a system that is already set up and it's working.
 
-**`00:00.320:`** Okay.
+**[`31:54.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1914.06)** And even though in final cut, we can make it work too. We don't want to touch the running system. Um, so, I do use premiere for this stuff, which is mainly multicam thing, and it's, um, the important thing there is to organize stuff.
 
-**`00:00.320:`** You're sitting in your edit suite waiting for stuff to come to you.
+**[`32:14.400`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1934.40)** Right. But to organize different projects more than organizing the files in the project. And in any, in any project, I have to organize many, many, many things. Um, for, for being able to cut as soon as possible, I would, I would prefer final cut.
 
-**`00:00.320:`** And so somehow he's getting those file names from the monitors from Pharaoh Village.
+**[`32:37.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1957.68)** Yeah. Have you used the multi-cam editor in Final Pet yet? I've used everything.
 
-**`00:00.320:`** right into your bin structure or your keyword collections.
+**[`32:45.480`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1965.48)** Uh, yes. It was pretty good. I was just kind of surprised. I think, didn't you, you just said you use for the yoga things, you're still doing it in premiere, but you're doing the multicam in premiere, and not in Final Cut? Well, we're doing the whole thing in premiere because it's, um, we've been using it for 3 or 4 years already.
 
-**`00:00.320:`** Sometimes we're processing data, you know, en masse, you know, in mass quantities at a time, like
+**[`33:07.260`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=1987.26)** So you have a workflow established, probably bringing in stuff from After Effects, et cetera, et cetera. Any. Yeah, the thing is that there are people who, uh, also work in the, in this project, except me, and they know only how to use premier. Right. So, uh, I wouldn't, I wouldn't bother them to learn something, they didn't, they don't want to.
 
-**`00:00.320:`** Here's my Alexa files, must transcode through resolve.
+**[`33:36.360`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2016.36)** I just want to be sure that you're saying that there's other factors in how do I say this? There's other factors that are determining that premiere is why you want to do the yoga pieces in premiere. Yeah, it's not it's not the software.
 
-**`00:00.320:`** you know which takes are circled, you know which takes are not good.
+**[`33:56.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2036.10)** It's not that the software, it's not that Final Cut 10 couldn't do a yoga video. No, no. It can. It's just a matter of what you got to use at first. Right, right, right. And set up the workflow. Yeah, and that's the bottom line is there are many things that determine a workflow.
 
-**`00:00.320:`** But this brings all of that information from the set, and that's really the easiest place to get that information, is at the set.
+**[`34:14.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2054.04)** And I think that, you know, I've had a lot of people, and actually I have an interview later this week, I think, uh, with, um, uh, it's going to be Austin Flack, and he is a, I think he does mostly reality TV.
 
-**`00:00.320:`** to me, I do pretty quickly.
+**[`34:27.660`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2067.66)** I don't know. I haven't really had the interview yet, so I don't have all the details, but he's going to come on the show and he uses Final Cut 10 on personal projects, but his his day job is cutting in Los Angeles and he uses Avid.
 
-**`00:00.320:`** So are they still.
+**[`34:45.660`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2085.66)** And I had made a statement on the show a few months ago, I think, and I said, according according to Austin, erroneously, um, that, uh, how did I say it? I said, uh, that it's ridiculous that people are still using avid, it's all politics in LA, blah, blah, blah.
 
-**`00:00.320:`** I say to be safe half an hour.
+**[`35:06.300`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2106.30)** And, you know, I was probably being a bit of a blowhard about that. And he responded back and he said, no, there's some real solid reasons why you want to use avid for doing, you know, large scale television projects. And I'm like, okay, let's talk.
 
-**`00:00.320:`** And I managed to tell it, which is something I didn't believe I can do.
+**[`35:20.040`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2120.04)** Like what? Well, yeah, yeah, yeah. See, and this is all on Twitter. And I'm like, obviously we're not going to have this conversation 140 characters at a time. So why don't you come on the show? And I'd love to talk to you.
 
-**`00:00.320:`** Done with it.
+**[`35:29.340`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2129.34)** You know, I realize I'm not gonna change an industry. That's not my job. I'm just an editor who sits there clicking on stuff all day. But I love hearing both sides of the story. And I think that, you know, I mean, if you go back to episode one of the show, I said, I want to have an open, honest and level-headed discussion about these things.
 
-**`00:00.320:`** So they're still worth it.
+**[`35:48.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2148.06)** And so I'm not afraid. I'm not I'm not getting paid by Apple, so nobody's going to yell at me from Apple because I talk to somebody who uses avid. I just want to I just want to know. And I've had conversations with like, um, Scott Simmons, who's a great resource of knowledge because he he knows Final Cut 7 and 10 very well.
 
-**`00:00.320:`** I was ready with the full movie because I wasn't.
+**[`36:08.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2168.64)** He knows premier very well, and he knows avid very well. And on any given week, he might cut on all 3 or 4 of those. Yeah. And so, yeah, it's it's good to talk to those people. I, on the other hand, I'm not that advanced that I can bounce back and forth.
 
-**`00:00.320:`** I mean, if something went wrong with the edit, it wouldn't be because of the software.
+**[`36:23.460`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2183.46)** I personally, I really sort of have to focus. And once I focus, I actually do quite well, but if I if I had to jump back and forth, it would not be good for me or my clients. It's just, you know, and maybe that's a limitation on my end, but I just know that I'm better off just focusing on one tool.
 
-**`00:00.320:`** Yeah, everything they shot is there.
+**[`36:45.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2205.06)** Um, so, uh, what other opportunities do you think will come to you because of this uh, Final Cut 10 experiment? I have no idea, to be honest. It's, um, in our studio, every, every time I get a job is the, like the day before it starts.
 
-**`00:00.320:`** I do use Premiere for this stuff, which is mainly multicam thing.
+**[`37:07.320`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2227.32)** I don't get offered to do a job a month earlier. So I have time to consider it. Right. I just, I just get the job and if I want it, I take it. So, I don't know, maybe next month, somebody will tell me, you know what, you'll be the credit editor for, whatever super expensive movie we are shooting.
 
-**`00:00.320:`** but to organize different projects more than organizing the files in the project.
+**[`37:31.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2251.56)** I don't know. I never know. So for the experiment, you won't actually be credited on this. This was the a side experiment to prove the workflow, correct? Yeah, correct. Well, I think, uh, this is all part of the process. It's very, it's fascinating and it's actually very, um,
 
-**`00:00.320:`** got to use at first.
+**[`37:56.460`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2276.46)** Uh, How do I say this? It's uh, It's very forward thinking of this guy and can we say his name? Does he have a name? Can I use his name? His name is Yuri Lerner. Okay. Okay. So it's, I mean, I commend Yuri for having the foresight to say, let's take the time and the money and the expense to hire you to do this so that we can show people, you know?
 
-**`00:00.320:`** I've used everything.
+**[`38:24.960`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2304.96)** I mean, it's a, it's a, it's a, it's quite the experiment. It's one thing to sit there and go, look, I'm doing a little demo in a trade show booth. Clearly you should be doing this, but this is much more than that.
 
-**`00:00.320:`** He uses Avid.
+**[`38:36.060`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2316.06)** You've actually done the whole thing.
 
-**`00:00.320:`** You know, I mean, if you go back to episode one of this show, I said I want to have an open, honest, and level-headed discussion about these things.
+**[`38:39.600`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2319.60)** Uh, yeah, it's that's very cool. We have the proof that it works and that we have, um, not only the setup, and and the enthusiasm of doing this kind of stuff, we also have the people who are actually capable to do it.
 
-**`00:00.320:`** Scott Simmons, who is a great resource of knowledge because he knows Final Cut seven and ten very well.
+**[`38:58.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2338.56)** So it's um, it's an actual service that our studio can offer now. Exactly. Um, So how was, uh, what was it like having Sam come in and and, and train you? How was the training that you got from him? Sam is a great teacher.
 
-**`00:00.320:`** I actually do quite well, but if I if I had to jump back and forth, it would not be good for me or my clients.
+**[`39:18.360`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2358.36)** Um, I mean, he knows everything about Final Cut, and to, to get this source of knowledge in, in my editing room is awesome because, you know, the 1st time he, he was in Bulgaria, around the Expendables. Um, I didn't know so many things about, about editing at all.
 
-**`00:00.320:`** But I just know that I'm better off just focusing on one tool.
+**[`39:45.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2385.90)** Like, I would the Expendables project, the behind the scenes project of Expendables, uh, was actually my 1st big, big thing to edit, and it was big, because we had 4 cameramans shooting every day, everywhere, and super production. For cameras, just for the behind the scenes project.
 
-**`00:00.320:`** What other opportunities do you think will come to you because of this Final Cut X experiment?
+**[`40:13.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2413.56)** Yeah. Wow. And the shooting was 60 days. So that's 60 days for camera people. can you imagine how much footage this is? Oh, no, I can't. I'll tell you. At the end, after cleaning. Um, from the shots that I'll never use, I had 1200 files in my final cut project.
 
-**`00:00.320:`** So it's it's an actual service that our studio can offer now.
+**[`40:43.140`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2443.14)** That's after the cleaning up. Wow. So I had all that organized by all kinds of keywords and names of the files and everything. So I could actually edit. Because when you have so much footage, it's so easy to get lost.
 
-**`00:00.320:`** So how was what was it like having Sam come in and train you?
+**[`41:05.100`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2465.10)** And. Yeah, yeah, clearly, I mean, uh, I think my head would explode. Yeah, I think my mine did.
 
-**`00:00.320:`** I mean, he knows everything about Final Cut.
+**[`41:14.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2474.82)** Uh, because, uh, oh my god, that was, that was unbelievable, and it was really stressful for me at, at, at 1st and not actually only at 1st, but it's the amount, the amount of footage, uh, that you have to build a story from, because there is not a story, because it is a documentary type of thing.
 
-**`00:00.320:`** I didn't know so many things about about editing at all.
+**[`41:40.440`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2500.44)** Um, and There are interviews that you have to cover up with bureau stuff. You know, it's, um, it's just, it was huge, and it was very stressful, but, Sam was actually, uh, very good at preparing me for doing this, and coaching me through, through it, because, um, Yeah, I wouldn't imagine I can do something like this without, without him teaching me, not just anybody, but him teaching me, and if it was, if it wasn't Final Cut, I wouldn't ever be able to do anything like this because, Um, I'm gonna say this for the 10th time, but the organizing, I'm a very organized person, if something is out of
 
-**`00:00.320:`** It's so easy to get lost.
+**[`42:31.740`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2551.74)** My little image for how things have to be organized, I I just freak out that I don't have this shot, it got lost, and I'm gonna kill somebody right now. Well, that's clearly an awful feeling in an edit when, at one point or another throughout the day, you have, you know, skimmed across something and you go, oh, yeah, there's that thing.
 
-**`00:00.320:`** I had twelve hundred files in my final code project.
+**[`42:57.780`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2577.78)** And it's not there. And then he's like, oh, I need that shot. and you start looking for it and you're like, ah, I can't find it. Yeah, to be able to find so quickly. It's great. It didn't, it didn't happen too many times to me in this process, which was amazing. So, because anyway, I have so much footage that, that I can't even watch all of it.
 
-**`00:00.320:`** I I need an hour of cool to put on the DVD or whatever.
+**[`43:23.700`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2603.70)** Ever, like, It's, it's so much. Uh, it's hours of, and hours every day. So if I spend my day watching everything, I would never be able to get anything. So I had to find the balance between, um, between looking, like, going through the footage, fast forwarding, you know, and being able to choose some good moments, just from guessing what can be good.
 
-**`00:00.320:`** telling me what he wants.
+**[`43:58.440`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2638.44)** And then after after all, I got to look through all of it. Right. But I already had a very solid, rough cut. Very cool. So, um, uh, the, the expendables behind the scenes, Were you working with a producer who was helping you get through that or was it just on you, just like, I need an hour of cool to put on the DVD or whatever?
 
-**`00:00.320:`** It's a fun process because you know, typically you have, you know, camera people who
+**[`44:30.420`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2670.42)** So. It's, um, both. I mean, this guy, he, he, uh, he was the producer of the EPK stuff. Okay. So, um, He was actually, Busy with many things on the production too. And he can't, he couldn't spend much time with me telling me what he wants.
 
-**`00:00.320:`** And just watching all those all those stars bullshitting around, it's fun.
+**[`44:56.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2696.82)** And I'm not sure he knew what he wants. He just wanted something cool. And probably funny and exciting. So, that's what I knew. Um, so what would I do is just cut, whatever, I think is cool, then show it to him and get his feedback probably once in a week or once in 2 weeks.
 
-**`00:00.320:`** Final Cut VII was really I don't know what the phrase means, but everybody always says long in the tooth.
+**[`45:24.180`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2724.18)** For I would get him in the editing room for 10 minutes. And in those 10 minutes, I had to, um, see, that he likes what I'm doing and I'm in the right direction. So pretty much he would always say great job and then give me some notes and then I would continue doing what I'm doing in the way I think it's right.
 
-**`00:00.320:`** And you walked out into your back yard, and there were leaves that had fallen off the trees, and they were all over your back yard, and you wanted to gather the leaves up so that you could dispose of them, you would use a rake.
+**[`45:49.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2749.68)** It's actually kind of a dream job. I mean, it's it's high profile. You have plenty of footage to deal with. Uh, you know, and there's a lot of, seems like there's a lot of freedom to to be able to express yourself, and yet you're not completely left hung out to dry, there's definitely going to be some input to, uh, you know, where, where if you have questions, you can fall back on somebody.
 
-**`00:00.320:`** But until you've seen the leaf blower, Rake is pretty good.
+**[`46:15.660`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2775.66)** Well, not really because he was too busy to answer my question. So at some point I stopped asking and just did what I wanted to do. And, um, well, at the end, it end, it's actually a pretty cool EPK movie. It's probably one of the most epic, it became movies ever.
 
-**`00:00.320:`** And we've been making movies, you know, we've been editing digitally with Avid for 24 years, I believe.
+**[`46:36.420`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2796.42)** And I'm not, I'm not saying it because I made it. I'm just, I just think it's a very, uh, very expensive one and it looks like an expensive one. Yeah. Because, um, we had all those cameramans shooting everything at any time. And actually, a part of it was shown in Can this year.
 
-**`00:00.320:`** And so nobody's nobody seems to well, not nobody, but not enough people are complaining that the current workflow
+**[`47:01.800`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2821.80)** Oh, wow, cool. And one of the, one of the reviews. I don't know if that's, if it's too much information about this project and above me. But the, one of the reviews was, um, if the actual Expendables movie has so much fun in it as the EPK.
 
-**`00:00.320:`** Maybe twenty, something like that.
+**[`47:27.420`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2847.42)** Um the audiences are up for a good treat. Awesome. So, yeah, it, it was, it was great experience, and I'm very proud of this project. Yeah, I've done a few little behind the scenes things in the past and it's a fun. It's a fun process because, you know, typically you have, you know, camera people who, you know, they're all interested in the process of filmmaking.
 
-**`00:00.320:`** And then there's the people that say, Well, I could explain it to you, but it would take a while, and that's the person I really want to talk to, because they've obviously given it some thought.
+**[`47:56.280`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2876.28)** So there's going to be some great footage, you know? There is some cool, you know? And just watching all those, all those stars bullshitting around. It's fun. I've seen things that nobody else has.
 
-**`00:00.320:`** Yeah, you have to you ha I would challenge everybody to take anything that they've always done a certain way and re-examine it and try to break it down to the base elements.
+**[`48:12.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2892.90)** And nobody else will ever.
 
-**`00:00.320:`** another job on another software.
+**[`48:16.620`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2896.62)** And it's better that way.
 
-**`00:00.320:`** And I think that's where the real value comes as an editor, because the producers that I work with, they don't care about the intricacies of my workflow.
+**[`48:20.940`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2900.94)** And some of them, I wish I never saw.
 
-**`00:00.320:`** Well, let me tell you, during this project, um d September Shiraz with Adrian Brody and Samo Hayak, this movie.
+**[`48:26.760`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2906.76)** We will stop this line of questioning at this point. Yeah. It was fun. Let's just say it was great. Good, good, good. So, um, if you could, if you could get into, um, the back door at Apple and you could go find the guys that are programming the software.
 
-**`00:00.320:`** And it was shot over a guy's shoulder in his suite.
+**[`48:48.240`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2928.24)** Are there any things you'd like to see changed?
 
-**`00:00.320:`** And, you know, it's like night and day, night and day, and there's a lot of times when he's sitting there waiting for the computer to do something, or he's eating his lunch while he's watching down a scene, or whatever.
+**[`48:53.160`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2933.16)** Um, I would love. Oh, here's the thing. I forgot to mention this to Sam. Okay. So, you know how, uh, have you used premiere? I have used Premier a little bit. I used it quite a bit back in 2010 before Final Cut 10 came out because Final Cut 7 was really, um, I don't know what the phrase means, but everybody always says Long in the Tooth.
 
-**`00:00.320:`** standing in a way in a protective stance to protect themselves, don't realize that there's so much work out there.
+**[`49:20.700`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2960.70)** I know why they even say that, but it was, it was old and it wasn't, it wasn't using... Prokhat 7 had not kept up with the advancements in the hardware in the Apple world. And so in an attempt to, and it had been like 3 years since it had been upgraded and I was just getting frustrated.
 
-**`00:00.320:`** You're and I haven't talked to Sam about this.
+**[`49:40.200`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2980.20)** So I went and I tried premiere and at the time it was CS5. Then it was pretty much the same as Final Cut 7. Well, it's, there is a lot of the, there's a lot of the user interface and a lot of the workflow that is actually very much the same.
 
-**`00:00.320:`** But I mean, it's a great story.
+**[`49:59.520`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=2999.52)** A lot of people claim, you know, we've talked about this on the show. You know, premiere is kind of like Final Cut 8, you know? Yeah. It's it's obviously... Yeah, it's evolved quite a bit more beyond that. So maybe it's Final Fit 9 now.
 
-**`00:00.320:`** I'm very up for it.
+**[`50:14.520`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3014.52)** But, um, but I still think that uh, Final Cut 10 is, I have said this many times. Final Cut 10 solves problems that editors don't even know they have yet. You know, you have proven here with the, um, Adrian Brody Salma Hayek movie that, you know, you can work at a, at a pace that is kind of unheard of.
 
-**`00:00.320:`** So, um, very interesting.
+**[`50:43.920`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3043.92)** You know, people don't expect you to finish, you know, the assembly a day after shooting. No, you know? I think it's 1st time in history of movies. Yeah, you know, and I think that, and I think that, and I use this analogy recently, and I can't remember where I did, maybe it was on this show, maybe it was on the other show, but if you went back in time, say 50 years, and you walked out into your backyard, and there were leaves that had fallen off the trees, and they were all over your backyard, and you wanted to gather the leaves up so that you could dispose of them.
 
-**`00:00.320:`** Please go to the Digital Cinema Cafe website, and on the right-hand side, there's that little green tab.
+**[`51:20.520`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3080.52)** You would use a rake, you know? And a wreck is a pretty good tool. It's good at, you know, scraping all the leaves up into a pile, then you can put them in a bag and dispose of them or whatever. And everybody loves their rake until they see a leaf blower.
 
-**`00:00.320:`** Also, go to the iTunes, leave the comments and stars.
+**[`51:37.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3097.68)** Yeah. And once you see a leaf blower, you look at the rake and it looks like, you know, caveman tool by comparison. But until you've seen the leaf blower, rake is pretty good. Nice little tool. And I, and I think that, I think that in a lot of ways, Fabokatana is sort of like a leaf blower.
 
-**`00:00.320:`** I know, 'cause we're better at it.
+**[`51:58.920`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3118.92)** The problem is, is it's a little bit more, it's not quite so obvious to watch because there's a, there's so much of what we do that's just, it's almost untangible, you know? And until you really get inside it and give it a fair shake, a fair shot.
 
-**`00:00.400:`** And I go check out fcp.
+**[`52:19.920`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3139.92)** I think a lot of people, certainly, if you're not an editor, you're not going to understand it. And, um, and it's great that there are people like Sam out there and Yuri, who are having these conversations and being, you know, the big thinkers in the room that are saying, they can say, hey, I think there might be a leaf blower out there, because this rake is not cutting the job right now.
 
-**`00:00.400:`** And it's the easiest, best way to manage your plugins.
+**[`52:48.120`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3168.12)** It can be. It is, it is, but it doesn't slowly slower, then we would like it to. Right. And that's the thing. Like a rake is slow too. A leaf blower is a lot quicker, but until you really get inside it and put it on and give it a go, you know, you're not gonna, you're not gonna get it.
 
-**`00:00.400:`** Okay.
+**[`53:08.760`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3188.76)** And let's face it, for, you know, we've been making movies now for over a 100 years. And we've been making movies, you know, we've been editing digitally with avid for 24 years, I believe. Maybe 20, something like that. More than my age, so.
 
-**`00:00.400:`** assembly of a feature film that got shot in Buiana, which is in Bulgaria.
+**[`53:28.680`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3208.68)** And it's nowhere near all of my years. Um, but, um, so, so it's a very well entrenched workflow, and people expect it to take that long. And so nobody's nobody seems to, well, not nobody, but not enough people are complaining that the current workflow is bad because, well, I don't understand.
 
-**`00:00.400:`** What was your connection?
+**[`53:54.240`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3234.24)** We've always done it this way. Well, that's the point. You've always done it that way. And there comes a time where it's good to step back and it's good to re-examine and it's good to look at a problem from a new perspective with fresh eyes and say, is there a way to do this differently?
 
-**`00:00.400:`** DVD series of yoga.
+**[`54:17.400`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3257.40)** I talk to people all the time. One of my things is, like you, I'm very adamant about file organization and keeping my jobs organized and stuff. And I ask people all the time, when I look at the way they organize their files, I say, how did you come up with this system?
 
-**`00:00.400:`** he was having you cut the film in Final Cut 10 as a proof of concept, so to speak.
+**[`54:38.280`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3278.28)** Okay, and I'm talking about mostly like at the finder level. Like, where do you put your sound files? Where do you put your, you know, video files? Where do you put your animation projects? And I ask them all the time. How did you come up with this system?
 
-**`00:00.400:`** Um the project I mean, not the whole movie apparently, but the rough cut.
+**[`54:52.860`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3292.86)** And there's 3 answers that people give you. They either say, uh, I don't know. It's just, I've always done it. I've always done it this way. Okay. So by habit. You have always done it a way. And that's that's a valid answer.
 
-**`00:00.400:`** there is always a battle to get the knowledge from the set to the edit suite.
+**[`55:11.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3311.64)** But it doesn't address the real issue. So some people will say, um, Well, you know, somebody, somebody showed me how to do it this way. It's like, okay, so you're not even thinking about it. You're just following, you know, you're like a lemming following the crowd.
 
-**`00:00.400:`** logging information from the set into the edit.
+**[`55:30.600`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3330.60)** And then there's the people that say, well, I could explain it to you, but it would take a while, and that's the person I really want to talk to, because they've obviously given it some thought. You know, they've actually thought through their workflow and they will be able to articulate why they do it some way instead of just, oh, I don't know.
 
-**`00:00.400:`** In the next column, I don't know if I speak clear.
+**[`55:54.840`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3354.84)** It's just I've always done it this way. And I think it's, if you ever catch yourself in the situation of, uh, I don't know, I've always done it this way. Then you have to change it, probably. No, no, you may not have to change it.
 
-**`00:00.400:`** Copy in final cut automatically.
+**[`56:07.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3367.56)** Consider it. Yeah, you have to, you have, I would challenge everybody to take anything that they've always done a certain way and re-examine it and try to break it down to the base elements of that process. And be able to articulate why you do it because chances are you'll be able to find a better way of doing it.
 
-**`00:00.400:`** footage in the evening, I would set it up to transcode in Resolve overnight.
+**[`56:29.940`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3389.94)** And I think that's where the real value comes as an editor, because the producers that I work with, they don't care about my the intricacies of my workflow. What they care about is the fact that at the end of the day, I do 120 things and my competitors can do a 100 things. Because I'm a little bit more efficient and I'm getting more done in a day and I'm doing it maybe even less stressed than the other guy.
 
-**`00:00.400:`** You know, 112.
+**[`57:00.780`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3420.78)** And so the experience in the edit suite is more enjoyable. Well, let me tell you during this project. September, Shiraz, with Adrian Brody, and Samohad, this movie. Um, I didn't overwork myself at all. I would leave earlier some days. I would, you know, I was actually handling another project.
 
-**`00:00.400:`** with the rough cut.
+**[`57:26.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3446.64)** I was teaching another person doing another job on another software. So, I would get pretty good multitasking with, with editing, a movie. So, um, I I think.
 
-**`00:00.400:`** Obviously, you've had some interaction with them.
+**[`57:46.260`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3466.26)** This part, where you don't get stressed out and you don't get overworked, he's very important for proving the point because, yeah, I could finish the movie, uh, for 30 days, but I worked 7 days, for 14 or 16 hours, and, you know, I went crazy.
 
-**`00:00.400:`** he's trying to do this experiment for, to see if this workflow is working actually.
+**[`58:08.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3488.82)** Right. But that's not the point. Because probably you can do that with any other software. You can do it with movie maker, probably. You know, there was if you go crazy. There's a video that was released sometime in the last month, and I know you've been a little busy.
 
-**`00:00.400:`** to watch.
+**[`58:27.300`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3507.30)** Uh, but it was, um, it was behind the scenes, it was time lapse of a guy and I'm going to say this and everybody tweeted, oh, dude, it's this. you shouldn't you should remember this anyway. It was shot with a cheap camera and it was shot over a guy's shoulder in his suite.
 
-**`00:00.400:`** it's it in it are starring um Adrian Brody and Salmo Hayek.
+**[`58:49.500`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3529.50)** And he's got his 2 monitors and he's got his laptop and there's a big screen on the wall where you can see his cut and he was doing an episode of... If I thought about it, I might be able to remember what it was.
 
-**`00:00.400:`** dramatic movie and it has this long actors' reactions, which I didn't cut out because you you never know what the director would like to say.
+**[`59:05.700`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3545.70)** anyway. And it covers about a 20 day period, I believe, maybe a 16 or 18 days, of him cutting a half hour show. Mm-hmm. Uh, oh, it was Chuck is the TV program. Oh, okay. I know that one Yeah. That'll be fun to see.
 
-**`00:00.400:`** that uh how did I say it?
+**[`59:34.200`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3574.20)** And, and, you know, it's like night and day, night and day, and there's a lot of times when he's sitting there waiting for the computer to do something or he's eating his lunch while he's watching down a scene or or whatever, and, um, I don't want to do this.
 
-**`00:00.400:`** And so I'm not afraid.
+**[`59:48.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3588.90)** And well, I would love to have 30 days to work on one thing like that or 20 days. Uh, you know, most of my stuff is very short, very fast turnaround. Um, and, uh, I think that again, that's what we have budgeted.
 
-**`00:00.400:`** Yeah.
+**[`1:00:07.440`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3607.44)** That's what we've planned on. That's what people have come to expect. And I think that there comes a time when you got, where you have to challenge the norm and you have to say, what can we do different? And I'll tell you, the unions protect their people.
 
-**`00:00.400:`** before it starts.
+**[`1:00:25.020`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3625.02)** And a lot of people are like, oh, no, that's totally a 20 day job. I need those 20 days of work on my calendar this year. But I think that I think that the people that are standing in a way in a protective stance to protect themselves don't realize that there's so much work out there.
 
-**`00:00.400:`** His name is Yuriv Lerner.
+**[`1:00:43.440`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3643.44)** And it's going to go to the people that are the most efficient. And so anyway, I look forward to the day when you are traveling around the states doing your lecture tour because I think I think Sam should be bringing you to NAB to talk about your, I haven't talked to Sam about this.
 
-**`00:00.400:`** Let's take the time and the money and the expense to hire you to do this so that we can show people.
+**[`1:01:07.380`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3667.38)** Sorry, Sam. I just bought I just made you buy a ticket from Bulgaria to Las Vegas. But, um, I mean, it's a great story. I think it's fascinating. And congratulations. you. Awesome. Thank you so much for taking the time to chat. This has been very enjoyable and congratulations.
 
-**`00:00.400:`** Awesome, because you know, the first time he he was in Bulgaria around the expendables.
+**[`1:01:26.640`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3686.64)** I feel like, you know, a male chauvinist pig, but welcome. You are the 1st woman on the final cut group. I'm super happy about it. And there should be more. female. Yeah, there should be. And frankly, you know, I don't know if you know this, but historically, film editors were always women.
 
-**`00:00.400:`** project, the behind the scenes project of expandables, was actually my first big thing to edit.
+**[`1:01:45.900`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3705.90)** I know because we're better at it. Duh. Hello? Uh, you're gonna, thanks again. Thank you so much. This has been a pleasure and we'll have to we'll have to talk again someday, okay? I'm very up for it. All right. Have a great day and thanks a lot.
 
-**`00:00.400:`** that you have to build a story from because there is not a story because it is a documentary type of thing
+**[`1:02:04.560`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3724.56)** Thank you too. Bye.
 
-**`00:00.400:`** Sam was actually very good at preparing me for doing this and coaching me through it.
+**[`1:02:07.740`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3727.74)** All right. That was a that was a that was a full interview. Amazing. And I got to hand it to her boss. to say I want to do this as an experiment. Very interesting. And if it didn't come out in the interview, you know, uh, Gergana is not gonna be credited as the editor of this movie, this was just an experiment to see how it worked. And I tell you, using the shot notes X, it seemed like it worked just fine.
 
-**`00:00.400:`** So 'cause anyway, I have so much footage that that I can't even watch all of it ever.
+**[`1:02:39.780`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3759.78)** So very interesting. I'm really glad we got to talk with her. Um, That's it. That's it for this episode. I want to remind you a little bit of housekeeping here. Please go to the Digital Cinema Cafe website. And on the right-hand side, there's that little green tab.
 
-**`00:00.400:`** watching everything, I'll never be able to cut anything.
+**[`1:02:56.880`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3776.88)** I know some of you have sent in messages and sometimes I don't get to them, but it's great to hear from them and we're going to try and play those into the show. If you have a question about something in particular or you just want to give us a bit of advice, we would love to play that into the show.
 
-**`00:00.400:`** choose some good moments just from guessing what can be good.
+**[`1:03:11.820`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3791.82)** Also, go to the iTunes, leave the comments and stars. Those things help the show. Rank better, and when the show ranks better, more people find out about it. And that's really all we want, is for people to be able to join in the conversation.
 
-**`00:00.400:`** You know, the assembly a day after shooting.
-
-**`00:00.400:`** You know?
-
-**`00:00.400:`** you know, you're not going to get it.
-
-**`00:00.400:`** Video files, where do you put your animation projects?
-
-**`00:00.400:`** And I think it's I th if you ever catch yourself in the situation of, ugh, I don't know, I've always done it this way.
-
-**`00:00.400:`** I didn't overwork myself at all.
-
-**`00:00.400:`** uh for thirty days, but I worked seven days for fourteen or sixteen hours and you know, I went crazy.
-
-**`00:00.400:`** Of him cutting a half-hour show.
-
-**`00:00.400:`** All right.
-
-**`00:00.480:`** finished the whole assembly of the movie for thirty days, which is great because the shooting was thirty days.
-
-**`00:00.480:`** In the same time with the expandables thing, I started learning final code.
-
-**`00:00.480:`** For ten days.
-
-**`00:00.480:`** And they were cutting in Funnel Cut 10.
-
-**`00:00.480:`** So I had I had actually a script supervisor on my site that was also part from the script supervisor of
-
-**`00:00.480:`** probably something else more, but I don't remember.
-
-**`00:00.480:`** Of this day, and then import the XML again into the ShotNotes app.
-
-**`00:00.480:`** is to match the file names from the XML and the file names from the CSV file.
-
-**`00:00.480:`** The names of keywords, and sometimes it's trimming frames off of things.
-
-**`00:00.480:`** I have on multiple occasions had people go, Hey, w would you consider cutting my film?
-
-**`00:00.480:`** Because if you just had a day a day's worth of dailies to kind of sift through, you don't even know what you're looking at.
-
-**`00:00.480:`** It would take a little bit less than we ex just than it just took to explain it.
-
-**`00:00.480:`** Ah, that always it to me, anybody who knows those keyboard shortcuts, it's a huge level of relief for me because now I know I'm talking to a true professional.
-
-**`00:00.480:`** I I was done um what is today?
-
-**`00:00.480:`** We had talked about how you were sort of the test case, you know, in the background.
-
-**`00:00.480:`** And I think he was amazed and pretty excited of the result.
-
-**`00:00.480:`** He uh is not the actual produce producer of this movie.
-
-**`00:00.480:`** You know.
-
-**`00:00.480:`** We've been using it for three or four years already.
-
-**`00:00.480:`** We had four cameramans shooting every day, everywhere.
-
-**`00:00.480:`** And can you imagine how much footage this is?
-
-**`00:00.480:`** By all kinds of keywords and names of the files and everything, so I could actually edit.
-
-**`00:00.480:`** able to do anything like this.
-
-**`00:00.480:`** my little image for how things have to be organized.
-
-**`00:00.480:`** And I'm gonna kill somebody right now.
-
-**`00:00.480:`** Yeah, to be able to find stuff quickly, it's great.
-
-**`00:00.480:`** looking like going through the footage fast forwarding, you know, and being able to
-
-**`00:00.480:`** So that's what I knew.
-
-**`00:00.480:`** I think is cool, then show it to him and get his feedback probably once in a week or once in two weeks.
-
-**`00:00.480:`** probably one of the most epic Ipique movies ever.
-
-**`00:00.480:`** a very expensive one, and it looks like an expensive one because we had all those cameramans shooting everything at any time
-
-**`00:00.480:`** And actually a part of it was shown in Cannes this year.
-
-**`00:00.480:`** so much fun in it as the EPK the audiences are up for a good treat.
-
-**`00:00.480:`** You know, they're all interested in the process of filmmaking, so there's going to be some great footage, you know.
-
-**`00:00.480:`** there's a lot of the user interface and a lot of the workflow that is actually very much the same.
-
-**`00:00.480:`** You know, you've you have proven here with the um Adrian Brody Selma Hayek movie that
-
-**`00:00.480:`** It's almost intangible, you know?
-
-**`00:00.480:`** Because this rake is not cutting the job right now.
-
-**`00:00.480:`** Is bad because, well, I don't understand.
-
-**`00:00.480:`** Is there a way to do this differently?
-
-**`00:00.480:`** I don't want to do this.
-
-**`00:00.480:`** And I think that there comes a time when you've got where you have to challenge the norm and you have to say, what can we do different?
-
-**`00:00.560:`** Okay, so um I was hired to edit um full
-
-**`00:00.560:`** You're my first guest from Bulgaria.
-
-**`00:00.560:`** Okay.
-
-**`00:00.560:`** Oh, yeah.
-
-**`00:00.560:`** maybe trying it on the side, using it on the side, because they see the potential and
-
-**`00:00.560:`** the other notes, I make my file searchable by keywords and by text.
-
-**`00:00.560:`** So this file I can import in keynote in yes, not keynotes, short notes in this little app that generated the template.
-
-**`00:00.560:`** Then it's mostly copying and pasting stuff.
-
-**`00:00.560:`** And out comes a new XML that you import back into Final Cut, and it's going to merge all of those keywords and notes from the script supervisor
-
-**`00:00.560:`** and other additional information that you require from this script supervisor.
-
-**`00:00.560:`** At that point, all you have to do is filter down through your data.
-
-**`00:00.560:`** Oh, um for me, cutting the movie is is the best thing ever 'cause it was it was a great story.
-
-**`00:00.560:`** And the next thing would be that he sent it to the producers of the movie.
-
-**`00:00.560:`** Yeah, it's not it's not the software.
-
-**`00:00.560:`** It's um in our studio, every every time I get a job is the the like the day
-
-**`00:00.560:`** Yeah, I think my mind did 'cause uh oh my god, that was
-
-**`00:00.560:`** For I I would get him in the editing room for ten minutes, and in those ten minutes I had to see
-
-**`00:00.560:`** So, yeah, it was a great experience, and I'm very proud of this project.
-
-**`00:00.560:`** Premiere, and at the time it was CS5.
-
-**`00:00.560:`** I can't remember what I did.
-
-**`00:00.560:`** where it's good to step back, and it's good to re examine, and it's good to look at a problem from a new perspective with fresh eyes and say,
-
-**`00:00.560:`** Uh I don't know.
-
-**`00:00.560:`** Okay.
-
-**`00:00.560:`** An episode of if I thought about it, I might be able to remember what it was.
-
-**`00:00.560:`** And it it covers about a twenty day period, I believe, maybe of sixteen or eighteen days.
-
-**`00:00.560:`** And so anyway, I I look forward to the day when you are traveling around the States doing your lecture tour.
-
-**`00:00.640:`** Great music, great purchasing experience.
-
-**`00:00.640:`** Um this is um my first feature film ever and it's my
-
-**`00:00.640:`** He knows Sam from the States and he got him to set up a whole system, a whole hardware system in the studio and to teach me final code.
-
-**`00:00.640:`** Tell me a little bit about how you and your script supervisor work together in terms of getting those notes from the set to the edit.
-
-**`00:00.640:`** which generates a template for you, which has it looks like a spreadsheet
-
-**`00:00.640:`** And then, of course, you enter there everything that you would like this file to be keyworded with.
-
-**`00:00.640:`** and to export another XML and import it into the final cut and have all the information from the CASV file
-
-**`00:00.640:`** proxies or whatever I want for the project and work with it.
-
-**`00:00.640:`** I think with anything, and I've said this many times, is that editors are creatures of habit and process.
-
-**`00:00.640:`** You know, I have been on multiple occasions, and ever since I sort of started getting involved in the digital cinema world of filmmakers
-
-**`00:00.640:`** And so before I hit record, we were trying to set up some some Skype stuff.
-
-**`00:00.640:`** Best part was that.
-
-**`00:00.640:`** And he said he watched the whole thing, which was, let me tell you, three and a half hours.
-
-**`00:00.640:`** Super expensive movie we are shooting.
-
-**`00:00.640:`** I mean, this guy, he uh he was the producer of the EPK stuff.
-
-**`00:00.640:`** That he likes what I'm doing and I'm in the right direction.
-
-**`00:00.640:`** You know, and there's a lot of seems like there's a lot of freedom to be able to express yourself, and yet you're not completely left hung out to dry.
-
-**`00:00.640:`** And um well at the end it end it it's actually a pretty cool EPK movie.
-
-**`00:00.640:`** if it's too much information about this project and about me.
-
-**`00:00.640:`** So you know how I have you used Premiere?
-
-**`00:00.640:`** this part where you don't get stressed out and you don't get overworked is very important for proving the point because yeah, I could finish the movie
-
-**`00:00.640:`** Of a guy, and I'm going to say this, and everybody tweets it.
-
-**`00:00.720:`** I was given her name by our friend Sam Mestman, and he's like, Dude, you gotta talk to Gergana.
-
-**`00:00.720:`** Wow.
-
-**`00:00.720:`** Yes, there was another editor who was working with um everybody else, like the director and producers, and he's the actual editor of the movie.
-
-**`00:00.720:`** Alexa?
-
-**`00:00.720:`** Yeah, everything that saves time is is good.
-
-**`00:00.720:`** And that's a valid answer, but it doesn't address the real issue.
-
-**`00:00.720:`** With editing a movie.
-
-**`00:00.720:`** Because I'm a little bit more efficient and I'm getting more done in a day, and I'm doing it maybe even less stressed than the other guy.
-
-**`00:00.720:`** 'Cause probably you can do that with any other software.
-
-**`00:00.720:`** Chuck is the TV programme.
-
-**`00:00.720:`** Thank you so much for taking the time to chat.
-
-**`00:00.800:`** He worked.
-
-**`00:00.800:`** Um, he what do you mean?
-
-**`00:00.800:`** how do I say this?
-
-**`00:00.800:`** Yeah, I wouldn't imagine I can do something like this without him teaching me, not just anybody, but him teaching me.
-
-**`00:00.800:`** Were you working with a producer who was helping you get through that?
-
-**`00:00.800:`** But anyway, we will stop this line of questioning at this point.
-
-**`00:00.800:`** So, it's a very well-entrenched workflow, and people expect it to take that long.
-
-**`00:00.880:`** Maybe next month somebody will tell me, you know what?
-
-**`00:00.880:`** Are there any things you you'd like to see changed?
-
-**`00:00.880:`** Certainly, if you're not an editor, you're not going to understand it.
-
-**`00:00.880:`** Well, you know, somebody showed me how to do it this way.
-
-**`00:00.960:`** Neither have I.
-
-**`00:00.960:`** It was me.
-
-**`00:00.960:`** Notes like what location it's shot on, or what characters participate, or whatever you actually need as information
-
-**`00:00.960:`** For this file, so you can search for it easily after it's in final cut.
-
-**`00:00.960:`** CSV is a is like a that's like a an Excel or it's it's a spreadsheet formatted file.
-
-**`00:00.960:`** In terms of your personal choice, if you had to sit down today between Premiere and Final Cut 10 and you got to decide
-
-**`00:01.040:`** Amazing.
-
-**`00:01.040:`** This is interesting because I think that what happens with Final Cut X a lot is that there are pockets of people in larger organizations that are
-
-**`00:01.040:`** And at the end of the day, he sends me a CSV file.
-
-**`00:01.040:`** Before we actually hit the record button here, we're doing this early in the morning so that Gergana can do this at the end of her day in Bulgaria.
-
-**`00:01.040:`** Right, and you know, three and a half hours unless you're doing Dances with Wolves Director's Cut, that's probably not going to be the final
-
-**`00:01.040:`** Yeah, um the thing is that there are people who uh also work in the in this project, except me, and they know only how to use Premiere.
-
-**`00:01.040:`** And so yeah, it's good to talk to those people.
-
-**`00:01.040:`** I mean, it's quite the experiment.
-
-**`00:01.040:`** you can work at a pace that is kind of unheard of.
-
-**`00:01.120:`** Some of Pianier.
-
-**`00:01.120:`** So first of all, I hate to look at script script supervisors' reports because I don't get it.
-
-**`00:01.120:`** It's oh my god, it's so much easier.
-
-**`00:01.120:`** like um it has a few columns.
-
-**`00:01.120:`** And a lot of people are like, oh, no, that's totally a 20-day job.
-
-**`00:01.200:`** Oh, this movie has plenty of that.
-
-**`00:01.200:`** The card comes to you, or the files come to you from the DIT.
-
-**`00:01.200:`** You don't want them to hate me?
-
-**`00:01.200:`** So I would say, uh I just did my cut.
-
-**`00:01.200:`** They've actually thought through their workflow and they will be able to articulate why they do it some way instead of just, oh, I don't know, it's just I've always done it this way.
-
-**`00:01.200:`** to say I want to do this as an experiment.
-
-**`00:01.200:`** And there should be more female.
-
-**`00:01.280:`** Um I've done very little of that.
-
-**`00:01.280:`** Okay, I gotta say, that's pretty cool.
-
-**`00:01.280:`** Okay, so it sounds like he's he's trying to think about it.
-
-**`00:01.280:`** I now I know who to send them to you, to you.
-
-**`00:01.280:`** But I'm also very interested to see how Gergana does on Funnel Cut X using ShotNotes X and the whole workflow, the Sam Messman workflow, if you will.
-
-**`00:01.280:`** Because for example, for the yoga stuff that we're editing, because I work in this company that produces many, many yoga videos, there is a system that is already set up and it's working.
-
-**`00:01.280:`** And I'd love to talk to you.
-
-**`00:01.280:`** Four cameras just for the behind the scenes project.
-
-**`00:01.280:`** Yeah, where if you have questions you can fall back on somebody.
-
-**`00:01.280:`** And I think that, again, that's what we have budgeted.
-
-**`00:01.360:`** what the experience they had was, but they said, oh, yeah, the customer support was great.
-
-**`00:01.360:`** Like what?
-
-**`00:01.360:`** and the enthusiasm of doing this kind of stuff, we also have the people who are actually capable to do it.
-
-**`00:01.440:`** It's so much.
-
-**`00:01.440:`** And I'm talking about mostly like at the finder level.
-
-**`00:01.520:`** So the other team, that's a more traditional setup, obviously, and that's sort of the fallback or
-
-**`00:01.520:`** Okay.
-
-**`00:01.520:`** Yeah, that's very cool.
-
-**`00:01.520:`** And it was really stressful for me at at first.
-
-**`00:01.600:`** Oh, wow.
-
-**`00:01.600:`** My script supervisor would write circles.
-
-**`00:01.600:`** the producer who was doing the experiment.
-
-**`00:01.600:`** And I had made a statement on the show a few months ago, I think, and I said, according to Austin, erroneously,
-
-**`00:01.600:`** I don't get offered to do a job a month earlier, so I have time to consider it.
-
-**`00:01.600:`** And there are interviews that you have to cover up with Bro stuff.
-
-**`00:01.600:`** Maybe it was on this show.
-
-**`00:01.680:`** And I don't know how that went 'cause the company is now releasing releasing the expendables, so so they have a lot to deal with.
-
-**`00:01.680:`** So um if you could if you could get into um the back door at Apple, and you could go find the guys that are programming the software
-
-**`00:01.760:`** So, makeup artists, here's how it works.
-
-**`00:01.760:`** That is the had always been the intended workflow and path that the producer wanted to take.
-
-**`00:01.760:`** Okay.
-
-**`00:01.760:`** You did your cut of the film without the director intervening, correct?
-
-**`00:01.840:`** Now let's talk a bit about how you got to there.
-
-**`00:01.840:`** I I know because Sam has sent me some cheat sheets here.
-
-**`00:01.840:`** And a rake is a pretty good tool.
-
-**`00:01.920:`** Good morning, Gagana.
-
-**`00:01.920:`** So so you're you're working with the actual uh a copy rather of the camera master files.
-
-**`00:01.920:`** Your final cut, and then you take the CSV file.
-
-**`00:01.920:`** Yeah, no, no.
-
-**`00:01.920:`** Right, right, right.
-
-**`00:02.000:`** So at this point, I want to go to the interview now.
-
-**`00:02.000:`** the file that's from the camera.
-
-**`00:02.000:`** Because I think Sam should be bringing you to NAB to talk about your
-
-**`00:02.080:`** I had doesn't sound like a very fair fight.
-
-**`00:02.080:`** So the data is coming off of the Alexa.
-
-**`00:02.080:`** Have you had a chance to talk to the avid guys?
-
-**`00:02.080:`** There's other factors that are determining that Premiere is why you want to do the yoga pieces in Premiere.
-
-**`00:02.080:`** Well, yeah, yeah, yeah.
-
-**`00:02.080:`** He was actually busy with many things on the production too, and he can't he he couldn't spend much time with me.
-
-**`00:02.160:`** And if I was better at my job here, I would be able to tell you the name of the studio.
-
-**`00:02.160:`** I was trying to get this information before, and when Sam actually introduced me to how FCP does it now
-
-**`00:02.160:`** Is he jotting that down on a pad of paper, laptop, iPad?
-
-**`00:02.160:`** for being able to cut as soon as possible, I would I would prefer Final Cut.
-
-**`00:02.160:`** Because I'm going to say this for the tenth time, but the organizing I'm a very organized person.
-
-**`00:02.160:`** Well, I would love to have 30 days to work on one thing like that or 20 days.
-
-**`00:02.160:`** All right.
-
-**`00:02.240:`** And Philip Hodgetts runs a company called Intelligent Assistance.
-
-**`00:02.240:`** Whoever gets done cutting first, they get to have their cut in the middle.
-
-**`00:02.240:`** I wouldn't bother them to learn something they didn't want to.
-
-**`00:02.240:`** There's a video that was released um sometime in the last month, and I know you've been a little busy.
-
-**`00:02.320:`** Right.
-
-**`00:02.320:`** I'm really glad we got to talk with her.
-
-**`00:02.400:`** Sounds like there's going to be some people very upset with you.
-
-**`00:02.400:`** So I sort it by that.
-
-**`00:02.400:`** Yeah, and to be fair, I mean mainly just because I've talked to people and I've, you know, I pay attention.
-
-**`00:02.400:`** So he wants to bring post-production as a service in our studio.
-
-**`00:02.400:`** Okay.
-
-**`00:02.400:`** How do I say this?
-
-**`00:02.480:`** And so anyway, we're going to hear all about that.
-
-**`00:02.480:`** So so how how much did how much time does all of that CSV, XML, LMNOP stuff take you at the beginning of the day?
-
-**`00:02.480:`** I said uh that it's ridiculous that people are still using Avid.
-
-**`00:02.480:`** Maybe it was on the other show.
-
-**`00:02.480:`** So sorry, Sam.
-
-**`00:02.480:`** That was a full interview.
-
-**`00:02.560:`** Ah, okay.
-
-**`00:02.560:`** Okay, this is this is really fascinating.
-
-**`00:02.560:`** It's just I've always done it.
-
-**`00:02.640:`** I realize I'm not going to change an industry.
-
-**`00:02.640:`** And I'm not sure he knew what he wants.
-
-**`00:02.640:`** That's more than my age.
-
-**`00:02.640:`** This was just an experiment to see how it worked.
-
-**`00:02.720:`** We've always done it this way.
-
-**`00:02.800:`** It's like six or eight, six or seven columns of data.
-
-**`00:02.800:`** Right.
-
-**`00:02.800:`** So it's I mean, I commend Yuri for having the the foresight to say
-
-**`00:02.800:`** Right.
-
-**`00:02.800:`** I talk to people all the time.
-
-**`00:02.880:`** Uh we talked about a lot more stuff than than what is in the print interview.
-
-**`00:02.880:`** You've never done any narrative, and by narrative you mean here's the script, this is what they're going to say, find the right parts, glue them together, right?
-
-**`00:02.880:`** Yeah, I know.
-
-**`00:02.880:`** Right, right.
-
-**`00:02.880:`** See, and this is all on Twitter.
-
-**`00:02.960:`** Correct.
-
-**`00:03.040:`** No.
-
-**`00:03.040:`** I'm not getting paid by Apple, so nobody's going to yell at me from Apple because I talk to somebody who uses Avid.
-
-**`00:03.120:`** Yay.
-
-**`00:03.120:`** And and that's the thing, like a rake is slow too.
-
-**`00:03.120:`** Oh, okay.
-
-**`00:03.200:`** That's very interesting.
-
-**`00:03.200:`** I've known Sam for a couple of years now, and to be able to sit down and have Sam Messman teach you Final Cut 10
-
-**`00:03.200:`** Are they still working on it?
-
-**`00:03.200:`** And set up the workflow.
-
-**`00:03.200:`** No, I can't.
-
-**`00:03.200:`** And let's face it, for you know, we've been making movies now for over a hundred years.
-
-**`00:03.200:`** Have a great day, and thanks a lot.
-
-**`00:03.200:`** This has been very enjoyable.
-
-**`00:03.280:`** But at least, like you said, the first assembly is done, and now we can start trimming it back.
-
-**`00:03.280:`** Edited.
-
-**`00:03.280:`** I don't know.
-
-**`00:03.280:`** And Yeah, yeah, clearly.
-
-**`00:03.280:`** Um so what would I do is just cut whatever
-
-**`00:03.360:`** So check it out.
-
-**`00:03.360:`** And that was my first thing to do in the studio.
-
-**`00:03.360:`** I should probably know since I spent an hour talking to him.
-
-**`00:03.360:`** I have very fast hands and brain in the moment I get something.
-
-**`00:03.360:`** But it would usually take me fifteen minutes.
-
-**`00:03.360:`** So I would get pretty good multitasking with
-
-**`00:03.360:`** I think it's fascinating.
-
-**`00:03.440:`** It's actually kind of a a dream job.
-
-**`00:03.440:`** Yeah.
-
-**`00:03.520:`** Thanks for having me.
-
-**`00:03.520:`** They're out in the field shooting a bunch of data on their camera set.
-
-**`00:03.520:`** Oh, okay.
-
-**`00:03.520:`** Okay, so not much time.
-
-**`00:03.520:`** Yeah.
-
-**`00:03.520:`** So they are not ready with I am with what I am ready.
-
-**`00:03.520:`** Very cool.
-
-**`00:03.600:`** This is episode zero seven three with Gergana Angelova.
-
-**`00:03.600:`** co and boom, she's on the cover of fcp.
-
-**`00:03.600:`** I'd love to get ten days of training from Sam.
-
-**`00:03.600:`** I haven't really had the interview yet, so I don't have all the details.
-
-**`00:03.600:`** It's hours and hours every day.
-
-**`00:03.680:`** It's very cool.
-
-**`00:03.680:`** Um and then uh so how did w
-
-**`00:03.680:`** So, anyway, that's wonderful.
-
-**`00:03.680:`** Yes.
-
-**`00:03.680:`** No, no, I got it.
-
-**`00:03.680:`** I've I haven't spent much time on film sets.
-
-**`00:03.680:`** I don't know.
-
-**`00:03.680:`** And I'm not I'm not saying it because I made it.
-
-**`00:03.680:`** And I ask them all the time, how did you come up with this system?
-
-**`00:03.680:`** So I think
-
-**`00:03.760:`** Okay.
-
-**`00:03.760:`** Oh, Avid.
-
-**`00:03.760:`** What is his?
-
-**`00:03.760:`** And until you really get inside it and give it a fair shake, a fair shot, I think a lot of people.
-
-**`00:03.840:`** What date is today?
-
-**`00:03.840:`** But if you went back in time, say fifty years.
-
-**`00:03.920:`** It's not like you walked in with the printed DVD package ready to put on the shelf.
-
-**`00:03.920:`** It's not that Final Cut 10 couldn't do a yoga video.
-
-**`00:03.920:`** Well, I think this is all part of the process.
-
-**`00:03.920:`** And it's better that way.
-
-**`00:04.000:`** Good evening, Chris.
-
-**`00:04.000:`** No, but but but that has always been the daunting part of the process.
-
-**`00:04.000:`** I, on the other hand, I'm not that advanced that I can bounce back and forth.
-
-**`00:04.000:`** Well, that's the point.
-
-**`00:04.000:`** I would leave earlier some days.
-
-**`00:04.080:`** I've I've on our other show that we do, Digital Cinema Cafe, we had Chris Marino on the show.
-
-**`00:04.080:`** Yeah.
-
-**`00:04.080:`** We have to prove that it works and that we have not only the setup
-
-**`00:04.080:`** Yeah.
-
-**`00:04.080:`** Those things help the show rank better, and when the show ranks better, more people find out about it.
-
-**`00:04.160:`** Okay, so first I got hired two years ago to start working on
-
-**`00:04.160:`** So and with ha having the keynote the keywords and the
-
-**`00:04.160:`** I look for the good takes, lay that out in the timeline, and then you actually just get to cut the scene.
-
-**`00:04.160:`** This is your cut.
-
-**`00:04.160:`** You'll be the credit editor for whatever super
-
-**`00:04.160:`** So And and it's nowhere near all of my years.
-
-**`00:04.160:`** Like where do you put your sound files?
-
-**`00:04.160:`** I know that one.
-
-**`00:04.160:`** Yeah, there should be.
-
-**`00:04.240:`** Oh, wow.
-
-**`00:04.240:`** Okay.
-
-**`00:04.240:`** Right.
-
-**`00:04.240:`** Then it was pretty much the same as Final Cut VII.
-
-**`00:04.240:`** Nice little tool.
-
-**`00:04.240:`** I've always done it this way.
-
-**`00:04.240:`** And he's got his two monitors and he's got his laptop and there's a big screen on the wall where you can see his cut.
-
-**`00:04.320:`** fx factory.
-
-**`00:04.320:`** Wow.
-
-**`00:04.320:`** Yes.
-
-**`00:04.320:`** So so obviously you've had some interaction with
-
-**`00:04.320:`** Well, we're doing the whole thing in Premiere because it's um
-
-**`00:04.320:`** Yes, it's pretty good.
-
-**`00:04.320:`** And to get this source of knowledge in in my editing room is
-
-**`00:04.320:`** Um that's it.
-
-**`00:04.400:`** It didn't happen too many times to me in this process, which was amazing.
-
-**`00:04.400:`** I need those 20 days of work on my calendar this year.
-
-**`00:04.400:`** If you have a question about something in particular or you just want to give us a bit of advice, we would love to play that into the show.
-
-**`00:04.480:`** And number two, and this just happened to be this way, this is not why you're a guest.
-
-**`00:04.480:`** So why don't you tell me briefly what it about the project you just finished?
-
-**`00:04.480:`** Okay.
-
-**`00:04.480:`** So here's the trick.
-
-**`00:04.480:`** I got it.
-
-**`00:04.480:`** And I'm like, obviously, we're not going to have this conversation 140 characters at a time.
-
-**`00:04.480:`** Wow.
-
-**`00:04.480:`** So um th uh the the the expendables behind the scenes
-
-**`00:04.480:`** It's obviously.
-
-**`00:04.480:`** Amazing.
-
-**`00:04.480:`** That's it for this episode.
-
-**`00:04.560:`** Here's one.
-
-**`00:04.560:`** You have a little bit of blemish on somebody's face, you select the color that you don't like.
-
-**`00:04.560:`** So, and then, how long have you been editing?
-
-**`00:04.560:`** And in the first column you have uh the name of the file.
-
-**`00:04.560:`** And I just want to be fair to the process.
-
-**`00:04.560:`** Uh, let me think.
-
-**`00:04.560:`** Yeah, and that's the bottom line is there are many things that determine a workflow.
-
-**`00:04.560:`** So I have to find the balance between um between
-
-**`00:04.560:`** One of my things is, like you, I'm very adamant about file organization and keeping my jobs organized and stuff.
-
-**`00:04.640:`** Oh, no, it's a pleasure.
-
-**`00:04.640:`** And sometimes it's little bits of XML, and sometimes it's down to
-
-**`00:04.640:`** Right, right, right.
-
-**`00:04.640:`** So So you're you have a workflow established, probably bringing in stuff from After Effects, et cetera, et cetera.
-
-**`00:04.640:`** It's one thing to sit there and go, Look, I'm doing a little demo in a trade show booth.
-
-**`00:04.640:`** Well, not really, because he was too busy to answer my question.
-
-**`00:04.720:`** That's not my job.
-
-**`00:04.720:`** I never know.
-
-**`00:04.720:`** I just made you buy a ticket from Bulgaria to Las Vegas.
-
-**`00:04.720:`** And congratulations.
-
-**`00:04.800:`** Okay.
-
-**`00:04.800:`** Okay, so so let me see if I got this.
-
-**`00:04.800:`** Yes.
-
-**`00:04.800:`** So, pretty much he would always say, Great job, and then give me some notes, and then I would continue doing.
-
-**`00:04.800:`** It can be.
-
-**`00:04.880:`** Well, I don't usually, but this is one of times I do.
-
-**`00:04.880:`** So the only reason it's three and a half hours, you guys shot too much.
-
-**`00:04.880:`** I think it's the first time in history of movies.
-
-**`00:04.960:`** But what is great about it is that I did it on Final Cut and I managed to
-
-**`00:04.960:`** So you did have a little help, and that's actually, I think, the most interesting thing.
-
-**`00:04.960:`** So this was this guy's job, to enter this information while he's on set.
-
-**`00:04.960:`** Like thirteenth, yeah.
-
-**`00:04.960:`** The the other team?
-
-**`00:04.960:`** Okay.
-
-**`00:04.960:`** He just wanted something cool and probably funny and exciting.
-
-**`00:04.960:`** It's good at, you know, scraping all the leaves up into a pile, then you can put them in a bag and dispose of them or whatever.
-
-**`00:05.040:`** I was just talking to somebody the other day, and I don't know what the
-
-**`00:05.040:`** And I have actually gotten multiple comments or complaints from people going, How come you never have any women on the show?
-
-**`00:05.040:`** And I was like, You know what?
-
-**`00:05.040:`** I'll tell you.
-
-**`00:05.040:`** It's like, okay, so you're not even thinking about it.
-
-**`00:05.040:`** And frankly, you know, I don't know if you know this, but historically, film editors were always women.
-
-**`00:05.040:`** Duh.
-
-**`00:05.120:`** I know that you had done some other stuff around the studio.
-
-**`00:05.120:`** So I knew that.
-
-**`00:05.120:`** So from Alexa, you always have to transcode, I believe.
-
-**`00:05.120:`** Oh, hold on.
-
-**`00:05.120:`** How do I say this?
-
-**`00:05.120:`** I have used Premiere a little bit.
-
-**`00:05.200:`** So you say you've never cut a feature before.
-
-**`00:05.200:`** He's experimenting, so to speak.
-
-**`00:05.200:`** So in this column, you put everything that got recorded on camera, the name of the file.
-
-**`00:05.200:`** How's he doing that?
-
-**`00:05.200:`** Meanwhile, the script supervisor is sitting there on his laptop, clickety, click, click, taking notes about all these different things.
-
-**`00:05.200:`** Oh, that's clearly an awful feeling in an edit when
-
-**`00:05.200:`** So it's um both
-
-**`00:05.200:`** You've always done it that way.
-
-**`00:05.280:`** And his solution is a utility called Lumberjack.
-
-**`00:05.280:`** So then they
-
-**`00:05.280:`** Right.
-
-**`00:05.280:`** He is the first person to watch the movie after I did.
-
-**`00:05.280:`** Oh, wow, cool.
-
-**`00:05.280:`** Um, I would love oh, here's the thing.
-
-**`00:05.280:`** Because chances are you'll be able to find a better way of doing it.
-
-**`00:05.280:`** Yeah, and that'll be fun to see.
-
-**`00:05.280:`** And congratulations.
-
-**`00:05.360:`** It's called Makeup Artist.
-
-**`00:05.360:`** com.
-
-**`00:05.360:`** And I had to get up really early to have the time zones match up.
-
-**`00:05.360:`** And obviously, you know, they're they're going to want to see it because that's how you decide what you keep, what you throw out.
-
-**`00:05.360:`** I mean, I uh I think my head would explode.
-
-**`00:05.360:`** Yeah.
-
-**`00:05.360:`** Oh, dude, it's this.
-
-**`00:05.440:`** Before we get to that, I want to mention our sponsors today.
-
-**`00:05.440:`** Okay.
-
-**`00:05.440:`** So, I mean, we all know that, you know, once an editor gets done with a scene or a film or whatever.
-
-**`00:05.440:`** Yeah, no, but this is a rough cut.
-
-**`00:05.520:`** And then I learned Final Cut last year for right before the expendables thing.
-
-**`00:05.520:`** Um three weeks, I think, earlier.
-
-**`00:05.520:`** Yeah.
-
-**`00:05.520:`** He's a producer.
-
-**`00:05.520:`** You can do it with Movie Maker probably.
-
-**`00:05.520:`** Thank you, too.
-
-**`00:05.600:`** You'll install an app on your machine.
-
-**`00:05.600:`** Four men, grown up men, to one 22 years old girl.
-
-**`00:05.600:`** I'm just an editor who sits there clicking on stuff all day.
-
-**`00:05.600:`** It's very forward thinking of this guy.
-
-**`00:05.680:`** And the last thing to believe is that I could do it one day after the erupt production to be
-
-**`00:05.680:`** It would be because I'm unexperienced.
-
-**`00:05.680:`** I mean, it's it's high profile.
-
-**`00:05.680:`** But the one of the reviews was um if the actual Expendables movie has
-
-**`00:05.680:`** Very interesting.
-
-**`00:05.760:`** And the next thing was doing the EPK, the behind the scenes of the Expand Boost 3
-
-**`00:05.760:`** I have notes.
-
-**`00:05.760:`** And well, not actually only at first, but it's the amount the amount of footage
-
-**`00:05.760:`** It is, it is, but it does it slowly
-
-**`00:05.840:`** So on a laptop, it's I give him the template that's generated by the software, and he fills it up for every day of the show.
-
-**`00:05.840:`** I am so everything that becomes automatic
-
-**`00:05.840:`** So
-
-**`00:05.840:`** So so for the experiment, you won't actually be credited on this.
-
-**`00:05.840:`** There is some great footage.
-
-**`00:05.920:`** Yeah, I thought that it would be great if you didn't know anything about it.
-
-**`00:05.920:`** I gotta I gotta finish a few explosions.
-
-**`00:05.920:`** So, um
-
-**`00:05.920:`** And the shooting was sixty days.
-
-**`00:05.920:`** Thanks a lot, and we'll see you at the end of the week with another episode of Final Cut Grill.
-
-**`00:06.000:`** And he has multiple tools and gizmos to be able to get
-
-**`00:06.000:`** You'll explain it after me.
-
-**`00:06.000:`** So at any rate, the end result is that you have all your files organized by scene and take.
-
-**`00:06.000:`** I don't I don't know how to do that.
-
-**`00:06.000:`** A leaf blower is a lot quicker.
-
-**`00:06.000:`** And I got to hand it to her boss.
-
-**`00:06.000:`** I know some of you have sent in messages, and sometimes I don't get to 'em.
-
-**`00:06.080:`** And I'm going to point out an application a plugin that I like.
-
-**`00:06.080:`** Okay.
-
-**`00:06.080:`** You pretty much know everything about these files with before you even look at them.
-
-**`00:06.080:`** Are they excited about this?
-
-**`00:06.080:`** You love it, and it's not there.
-
-**`00:06.080:`** I would you know, I was actually handling another project.
-
-**`00:06.080:`** I feel like a male chauvinist pig, but welcome.
-
-**`00:06.160:`** Yes.
-
-**`00:06.160:`** So obviously, that's a lot of
-
-**`00:06.160:`** And so in an attempt to fi and it had been like three years since it had been upgraded and I I was just getting frustrated.
-
-**`00:06.160:`** Hello?
-
-**`00:06.240:`** Great.
-
-**`00:06.240:`** So I'm a little a side note.
-
-**`00:06.240:`** No, no.
-
-**`00:06.240:`** Exactly.
-
-**`00:06.240:`** And I think that in a lot of ways, Famil Katen is sort of like a leaf blower.
-
-**`00:06.320:`** co.
-
-**`00:06.320:`** But no, I know that he worked very close with a second unit doing like helicopter shots, like drone shots.
-
-**`00:06.320:`** Sam got to Bulgaria to teach me.
-
-**`00:06.320:`** Okay, we'll let the boys do their little avid cut over there.
-
-**`00:06.320:`** I was just kind of surprised.
-
-**`00:06.320:`** Like I would the the expandables
-
-**`00:06.320:`** I just freak out that I don't have this shot, it got lost
-
-**`00:06.320:`** So if I spend my day
-
-**`00:06.320:`** Okay.
-
-**`00:06.320:`** Where do you put your you know
-
-**`00:06.400:`** So I don't know, maybe that a problem with their code.
-
-**`00:06.400:`** I had this picture, this guy running around with his laptop, looking over the camera guy's shoulder.
-
-**`00:06.400:`** I was just no, I was hiding in my room, not telling anyone what I'm doing.
-
-**`00:06.400:`** I just want to be sure that you're saying that there's other factors in
-
-**`00:06.400:`** Yeah, it's evolved quite a bit more beyond that.
-
-**`00:06.480:`** And Sam did send me, I think it was an interview that you did for FCP Works.
-
-**`00:06.480:`** So let's see how Gergana does over here.
-
-**`00:06.480:`** So then you have a column for keywords.
-
-**`00:06.480:`** And you said I said, Yeah, check the Skype preferences.
-
-**`00:06.480:`** And in any project, I have to organize many, many, many things
-
-**`00:06.480:`** A lot of people claim you know, we've talked about this on the show
-
-**`00:06.480:`** And once you see a leaf blower, you look at the rake and it looks like, you know, a caveman tool by by comparison.
-
-**`00:06.480:`** And I tell you, using the ShotNotes X seemed like it worked just fine.
-
-**`00:06.480:`** That's it for this episode.
-
-**`00:06.560:`** I got an email from our mutual friend Sam Mestman, and he said, You got to talk to Gargana.
-
-**`00:06.560:`** So then at the end of the day, that
-
-**`00:06.560:`** And you sort of pour that XML and the CSV file through ShotNotes X.
-
-**`00:06.560:`** So it's um you know, it's a dramatic um
-
-**`00:06.560:`** And it's the important thing there is to organize stuff.
-
-**`00:06.560:`** Bye.
-
-**`00:06.640:`** So the other team l talk let's talk about the other team of people.
-
-**`00:06.640:`** And there's three answers that people give you.
-
-**`00:06.720:`** She's twenty two years old.
-
-**`00:06.720:`** But essentially what she was done is she was hired to
-
-**`00:06.720:`** You're going to love it.
-
-**`00:06.720:`** So, um
-
-**`00:06.720:`** How did you swing that?
-
-**`00:06.720:`** It was fun.
-
-**`00:06.720:`** Oh, it was
-
-**`00:06.720:`** And if it didn't come out in the interview, you know, Gergana is not going to be
-
-**`00:06.800:`** How how has he w w what's his take on this?
-
-**`00:06.800:`** And then after after all, I got to look through all of it.
-
-**`00:06.800:`** I used it quite a bit back in 2010 before Final Fat 10 came out because
-
-**`00:06.800:`** You should remember this.
-
-**`00:06.880:`** So anyway, I was like, oh, very cool.
-
-**`00:06.880:`** So I don't know, maybe there's That's fa yes, I think he was DIT or something.
-
-**`00:06.880:`** Now, are they doing anything special with the files?
-
-**`00:06.880:`** And so those files then become the files that you import into
-
-**`00:06.880:`** And it's perfectly organized, renamed
-
-**`00:06.880:`** Gotcha.
-
-**`00:06.880:`** But he's going to come on the show and
-
-**`00:06.880:`** Or was it just on you?
-
-**`00:06.960:`** It's a new Buiana Film Studios.
-
-**`00:06.960:`** There is one little app called ShotNotes X.
-
-**`00:06.960:`** So some people will say
-
-**`00:06.960:`** Girgana, thanks again.
-
-**`00:07.040:`** Okay, I was done exactly one month ago.
-
-**`00:07.040:`** It's not like
-
-**`00:07.040:`** At the end, after cleaning from the shots that I'll never use
-
-**`00:07.040:`** And one of the one of the reviews I don't know if that's
-
-**`00:07.120:`** Okay.
-
-**`00:07.120:`** Primarily the name
-
-**`00:07.120:`** Yes.
-
-**`00:07.120:`** You know, it's um it's just it was huge and it was very stressful, but
-
-**`00:07.120:`** I don't know why they even say that.
-
-**`00:07.200:`** And it is by the people at
-
-**`00:07.200:`** So
-
-**`00:07.200:`** How was the training that you got from him?
-
-**`00:07.280:`** Right.
-
-**`00:07.280:`** So he's sitting there in Vi Video Village.
-
-**`00:07.280:`** So it's pretty impressive that he watched it and he didn't fall asleep.
-
-**`00:07.280:`** So by habit, you have always done it a way.
-
-**`00:07.280:`** That's what we've planned on.
-
-**`00:07.280:`** Thank you.
-
-**`00:07.360:`** It's got some softening and whatnot, and here and there.
-
-**`00:07.360:`** I have no idea, to be honest.
-
-**`00:07.360:`** And there comes a time.
-
-**`00:07.440:`** You'll translate it in proper English.
-
-**`00:07.440:`** You're not working with proxies.
-
-**`00:07.440:`** Oh, first you import the files, and from there you export an XML that says
-
-**`00:07.440:`** Hi, I'm done.
-
-**`00:07.440:`** And um
-
-**`00:07.440:`** It's just you know, and maybe that's a limitation on my end.
-
-**`00:07.440:`** Then you have to change it, probably.
-
-**`00:07.520:`** You have multiple distinctions here.
-
-**`00:07.520:`** So
-
-**`00:07.520:`** Yeah, I've done a few little behind the scenes things in the past, and it's a fun
-
-**`00:07.520:`** You're just following, you know, you're like a lemming following the crowd.
-
-**`00:07.600:`** You'll set up an account
-
-**`00:07.600:`** This is the first editor's cut.
-
-**`00:07.600:`** Let's just say it was great.
-
-**`00:07.600:`** Yeah, you know, and I think that, and I think that, and I used this analogy recently.
-
-**`00:07.600:`** And it's great that there are people like Sam out there and Yuri who are having these conversations.
-
-**`00:07.600:`** I want to remind you a little bit of uh housekeeping here.
-
-**`00:07.680:`** But as I finish the interview today,
-
-**`00:07.680:`** And in the next column you have to fill the number of the take.
-
-**`00:07.680:`** But yes, it sounds more complicated than it is actually, because it's just a few clicks.
-
-**`00:07.680:`** So for some projects, I still use Premiere because I have
-
-**`00:07.680:`** I've seen things that nobody else has.
-
-**`00:07.680:`** Anyway, it was shot with a cheap camera.
-
-**`00:07.760:`** Was that something that the studio set up?
-
-**`00:07.760:`** So w now, were there other editors on this particular film that you just finished?
-
-**`00:07.760:`** Or it's down to, well, let me scrub around and hopefully they put a slate in front of the shot on this on this tech.
-
-**`00:07.760:`** So I think that's what
-
-**`00:07.760:`** I think, didn't you you just said you use for the yoga things, you're still doing it in Premiere.
-
-**`00:07.760:`** It can.
-
-**`00:07.840:`** It's all politics in LA blah blah blah.
-
-**`00:07.840:`** He knows Premier very well and he knows Avid very well.
-
-**`00:07.840:`** But until you really get inside it and put it on and give it a go
-
-**`00:07.920:`** I also want to thank our friends at Premium Beat.
-
-**`00:07.920:`** And what it does
-
-**`00:07.920:`** Easy peasy.
-
-**`00:07.920:`** I'll be back after lunch.
-
-**`00:07.920:`** And some of them I wish I never saw.
-
-**`00:08.000:`** Our sponsors today are FX Factory.
-
-**`00:08.000:`** So you're saying, okay, I'm working on scene
-
-**`00:08.000:`** So what was what was the most enjoyable part of the process for you?
-
-**`00:08.000:`** So the guy who hired me to do that
-
-**`00:08.000:`** So at some point I stopped asking and just did what I wanted to do.
-
-**`00:08.000:`** Anyway.
-
-**`00:08.080:`** I mean, I I don't I don't do big narrative
-
-**`00:08.160:`** I'm not saying that
-
-**`00:08.160:`** So
-
-**`00:08.160:`** Uh but it was um it was a behind the scenes it time lapse.
-
-**`00:08.240:`** Credits, CGI and everything.
-
-**`00:08.240:`** That's after the cleaning up.
-
-**`00:08.320:`** And this is forever a problem.
-
-**`00:08.320:`** Just like
-
-**`00:08.320:`** But I think that the people that are
-
-**`00:08.400:`** She lives in Bulgaria.
-
-**`00:08.400:`** And in the morning, I'll I'll get the
-
-**`00:08.400:`** What's next?
-
-**`00:08.400:`** It's just a matter of what you
-
-**`00:08.400:`** People don't expect you to finish
-
-**`00:08.480:`** Like, is it really organized?
-
-**`00:08.480:`** I just get the job, and if I want it, I take it.
-
-**`00:08.480:`** It's ver it's fascinating and it's actually very um
-
-**`00:08.480:`** And then you and then he's like, Oh, I need that shot and you start looking for it and you're like, Ah, I can't find it.
-
-**`00:08.480:`** You have plenty of footage to deal with.
-
-**`00:08.480:`** And it's going to go to the people that are the most efficient.
-
-**`00:08.559:`** Like
-
-**`00:08.560:`** That's what we do.
-
-**`00:08.560:`** Well, it's it there is a lot of the
-
-**`00:08.640:`** Now I want to tell you about Gergana
-
-**`00:08.640:`** What was the film shot on?
-
-**`00:08.640:`** Yeah.
-
-**`00:08.640:`** And can we say his name?
-
-**`00:08.640:`** I'm just I just think it's a very
-
-**`00:08.640:`** Thank you so much.
-
-**`00:08.720:`** And I'm like
-
-**`00:08.720:`** I personally, I really sort of have to focus.
-
-**`00:08.720:`** So that's sixty days for camera people.
-
-**`00:08.720:`** But it was old and it wasn't using
-
-**`00:08.800:`** But at any rate, it got solved right away.
-
-**`00:08.800:`** So it
-
-**`00:08.800:`** Um but um so
-
-**`00:08.880:`** Correct.
-
-**`00:08.880:`** And I want to learn about that.
-
-**`00:08.880:`** No, no, you may not have to change it.
-
-**`00:08.880:`** That's what people have come to expect.
-
-**`00:08.960:`** Okay.
-
-**`00:09.040:`** Yeah.
-
-**`00:09.040:`** And I'll tell you, the unions protect their people.
-
-**`00:09.120:`** Well, they did.
-
-**`00:09.120:`** They either say
-
-**`00:09.200:`** Okay, so how many people were on your team?
-
-**`00:09.200:`** By the way, that was let me tell you.
-
-**`00:09.200:`** And if it was if it wasn't Final Cut, I wouldn't ever be
-
-**`00:09.200:`** I forgot to mention this to Sam.
-
-**`00:09.280:`** You're not working with dailies that have been processed.
-
-**`00:09.360:`** What was the thing that you had finished beforehand that
-
-**`00:09.360:`** Okay, so this is A zero zero blah blah blah blah blah.
-
-**`00:09.360:`** Right.
-
-**`00:09.360:`** But I love hearing both sides of the story, and I think that
-
-**`00:09.360:`** I just want to know.
-
-**`00:09.360:`** Clearly, you should be doing this.
-
-**`00:09.360:`** And so the experience in the edit suite is more enjoyable.
-
-**`00:09.440:`** I should not write the question.
-
-**`00:09.440:`** And then
-
-**`00:09.440:`** The file name is on the monitor.
-
-**`00:09.440:`** Are they
-
-**`00:09.440:`** Awesome.
-
-**`00:09.520:`** Number one
-
-**`00:09.520:`** Okay, so how many people were on that team?
-
-**`00:09.520:`** Yes.
-
-**`00:09.600:`** What other platforms have you worked on or with?
-
-**`00:09.600:`** Yeah.
-
-**`00:09.680:`** Yes.
-
-**`00:09.680:`** So maybe it's Final Cut 9 now.
-
-**`00:09.760:`** And you go, Okay, well that Command Comma, and I'm like
-
-**`00:09.760:`** And it was big because
-
-**`00:09.760:`** It's
-
-**`00:09.760:`** You are the first woman on the Final Cut Group.
-
-**`00:09.840:`** Yes.
-
-**`00:09.840:`** So what I mean that they are not ready is.
-
-**`00:09.840:`** There's definitely going to be some input to
-
-**`00:09.920:`** We process data.
-
-**`00:09.920:`** And I think that
-
-**`00:09.920:`** Because when you have so much footage
-
-**`00:09.920:`** This has been a pleasure, and we'll have to talk again some day, okay?
-
-**`00:10.000:`** But as an aside
-
-**`00:10.000:`** Does he have a name?
-
-**`00:10.000:`** Sam is a great teacher.
-
-**`00:10.080:`** Okay.
-
-**`00:10.080:`** I mean it's a very actorist movie.
-
-**`00:10.080:`** Have you used the the multicam editor in Final Cut yet?
-
-**`00:10.080:`** Wow.
-
-**`00:10.160:`** This was the a side experiment.
-
-**`00:10.240:`** Right, right.
-
-**`00:10.240:`** So what I what I do is when I get the
-
-**`00:10.320:`** But we're going to talk with Gergana and Jalova out there in Bulgaria.
-
-**`00:10.320:`** Most of my stuff is very short, very fast turnaround.
-
-**`00:10.480:`** Let me look at I'm just going to
-
-**`00:10.480:`** But at any rate, um and there's like four different modules in it, so it's
-
-**`00:10.480:`** Yeah.
-
-**`00:10.480:`** I was teaching another person doing
-
-**`00:10.640:`** And I've had conversations with, like,
-
-**`00:10.720:`** They have been very generous to support what we're doing here.
-
-**`00:10.720:`** I'm just um I was just there to
-
-**`00:10.720:`** If something is out of
-
-**`00:10.800:`** They're still premium beat fans.
-
-**`00:10.800:`** I know that in the work that I do.
-
-**`00:10.800:`** I am literally recording now.
-
-**`00:10.800:`** And I think it never really is.
-
-**`00:10.800:`** And you know, I was probably be being a bit of a blowhard about that.
-
-**`00:10.800:`** Can I use his name?
-
-**`00:10.880:`** And then any given week, he might cut on all three or four of those.
-
-**`00:10.880:`** But this is much more than that.
-
-**`00:10.880:`** So I had all that organized
-
-**`00:10.960:`** Um
-
-**`00:11.040:`** You're doing just fine.
-
-**`00:11.040:`** Okay.
-
-**`00:11.120:`** And he was doing
-
-**`00:11.200:`** Later, later.
-
-**`00:11.280:`** And once I focus, I
-
-**`00:11.360:`** How many people were working with you to help you?
-
-**`00:11.360:`** I feel stupid when I look at it.
-
-**`00:11.440:`** Okay.
-
-**`00:11.520:`** Never again will I prep for an interview.
-
-**`00:11.520:`** They're busy right now, yeah.
-
-**`00:11.600:`** I s I'm not entirely sure.
-
-**`00:11.600:`** He's typing it in.
-
-**`00:11.600:`** Right.
-
-**`00:11.760:`** Yeah.
-
-**`00:11.760:`** Right, right.
-
-**`00:11.840:`** But.
-
-**`00:11.840:`** Yay!
-
-**`00:11.920:`** She's doing the most.
-
-**`00:12.000:`** Yes.
-
-**`00:12.000:`** The problem is, is it it's a little bit more
-
-**`00:12.080:`** Right.
-
-**`00:12.160:`** So, um
-
-**`00:12.240:`** Okay, hold on, click, click, click, click.
-
-**`00:12.320:`** And she finishes
-
-**`00:12.320:`** And
-
-**`00:12.400:`** Then you have a column for
-
-**`00:12.400:`** So
-
-**`00:12.400:`** You've actually done the whole thing.
-
-**`00:12.400:`** I'm super happy about it.
-
-**`00:12.480:`** Well
-
-**`00:12.560:`** Actually, right
-
-**`00:12.560:`** He liked it.
-
-**`00:12.560:`** Right.
-
-**`00:12.640:`** Click, click, click.
-
-**`00:12.640:`** So um
-
-**`00:12.640:`** But that's not the point.
-
-**`00:12.880:`** Okay.
-
-**`00:12.880:`** But
-
-**`00:12.960:`** So I can import it there.
-
-**`00:12.960:`** It's just
-
-**`00:13.280:`** I think he I think
-
-**`00:13.360:`** It's um
-
-**`00:13.360:`** So
-
-**`00:13.600:`** Okay.
-
-**`00:13.600:`** So I went and I tried
-
-**`00:13.839:`** But
-
-**`00:13.840:`** Yeah.
+**[`1:03:25.200`](https://cdn.fcp.cafe/grill/FCG073-Gergana-Angelova.mp3#t=3805.20)** That's it for this episode. Thanks a lot. And we'll see you at the end of the week with another episode of Final Cut Grill. Later, later.

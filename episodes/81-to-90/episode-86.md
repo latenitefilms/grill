@@ -19,3178 +19,730 @@
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+
+---
+
 ## Transcription
 
-**`00:00.001:`** To me, as an editor, like it all is, you know, the shit flows downhill into the edit suite, right?
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** You know, like you you look at the uh you got a keyword collection and you've been, you know, logging it for thirty minutes, you're like, How much do I have?
+**[`00:00.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=0.00)** Hey, good morning and welcome to another episode of Final Cut Grill. This is episode 086, and today on the show. I have Scott Simmons. Now, uh, I just, I just got to the office, just plugged everything in, and uh, Scott just, uh, um, sent me a little uh, Skype messaging.
 
-**`00:00.001:`** It depends on many factors.
+**[`00:16.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=16.44)** He's on the phone with his client. And so, but we will get to him in just a second. Scott has just finished a giant long show. He's been working on it for actually a couple of months, and I've been pestering him, like a little gnat in his ear.
 
-**`00:00.001:`** When you're skimming and you're JKL shuttling.
+**[`00:32.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=32.64)** about, hey, come on the show, come on the show, and he's just now finishing. And actually, I think he's on the phone with his client right now. Um, and, uh, but we will we will get to him in just a moment. It should be interesting because it was a giant undertaking.
 
-**`00:00.001:`** No, I think it's a fine way to work.
+**[`00:50.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=50.34)** And it's a show that he has done multiple times and he thought, you know, I think this year I'm ready to try this thing in Final Cut 10. I don't know much about it, except I think it's about like a summer camp or something like that.
 
-**`00:00.001:`** Oh, I do too.
+**[`01:04.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=64.50)** So I want to thank the people at Premium Beat for being so generous to support what we're doing here. I love going to their site. I talked last week about, I guess earlier this week about using the favorites. It's a great way for me to sort of make my own collection in oft times.
 
-**`00:00.001:`** Can I just turn every possible thumbnail and waveform off?
+**[`01:24.600`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=84.60)** You know, I was talking with Peter Dippery, a producer friend of mine, and he said that he is that finding good music is such an important thing that he's dedicating a little bit of time every week, even if he doesn't need music that week.
 
-**`00:00.001:`** I felt like half time I'm grabbing a puck and like, which way do I need to move?
+**[`01:38.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=98.46)** He's dedicating a little bit of time every week to finding, you know, and curating basically his own collection of stuff that he likes. And I tell you, the favorites section in premium beat is a great way to do that. I will also say that I literally think anytime now, we're going to see a new website from them because they have told they've been kind of teasing me about it and I think that's due anytime.
 
-**`00:00.001:`** Yes, it has these goal wing doors.
+**[`02:03.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=123.48)** At any rate, uh, let's go now to, it looks like Scott's ready. Let's go now to Scott Simmons in Nashville, Tennessee.
 
-**`00:00.001:`** So I like took all the interviews, assigned a new sub-role to them, and then I went into the timeline index and said, all right, you know, did the little minimize thing where it like
+**[`02:13.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=133.08)** In the morning to you. In the morning to you. Good morning, sir. Hello. How are you doing, Scott? Besides cynical. of the world? great. Anyway, so I was just saying in the intro of the show that I have been like a little gnat in your ear about talking about this particular job.
 
-**`00:00.080:`** Hey, good morning and welcome to another episode of Final Cut Grill.
+**[`02:34.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=154.32)** You've been working on it for how long?
 
-**`00:00.080:`** Throwing all this media at it, and it just really choked and did not seem happy.
+**[`02:38.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=158.10)** Are we recording now? Yes. Oh okay.
 
-**`00:00.080:`** You know, just wanted to work at home for a few days, and I could do that.
+**[`02:43.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=163.56)** I have been working on this job for... Well, I think it started probably the end of July, maybe. like that 1st of August, but it hasn't been continuously. It's been on and off for that, for that period of time. But yes, it's been, it's a big, big job, long time.
 
-**`00:00.080:`** I mean, God, I don't know how many hours this is, you know, 70 hours, 80 hours, or something like that, of this footage.
+**[`03:01.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=181.02)** And what is and what is the subject matter? It is a corporate piece for a very large summer camp. So it's like all, it's 11 deliverables of their promotional materials that they will use for the following year of, you know, recruiting counselors and staff as well as campers.
 
-**`00:00.080:`** In bulletproof, which has its hundreds of different parameters in there, that stuff will a lot of that stuff will translate it, but in all these weird places that makes it somewhat unusable.
+**[`03:19.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=199.80)** Oh, interesting. So, so, yeah, it's kind of it's a fun. a fun thing actually. So they have people on site that are shooting stuff all summer long. They bring you the stuff and there's sort of a bit of a rush to get it done so that they can use it next summer.
 
-**`00:00.080:`** Of the two are avid.
+**[`03:35.400`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=215.40)** Uh, true. There's not a super big rush. My 2nd year of doing it this year was less rushed than last year. Well, I mean, they're always rushed, but then we had like this big pause, but I mean, that's, you know, typical, you know, client stuff.
 
-**`00:00.080:`** When you try keywording one time, you're like, oh my god, how you know, I can't go back to editing in something like Avid or Premiere because it doesn't log the same way.
+**[`03:47.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=227.10)** But yeah, I mean, there's a crew there for, you know, on and off for, I don't know, two, 3 weeks as the summer goes along, and then that's, you know, what we build into the final piece, but, you know, there's there's stand-up interviews with, um, you know, some of the recruiter.
 
-**`00:00.080:`** Three-year-old iMac, and I'm like, uh, you know, I'll be to be fair, I have pretty good, I have access to very, very relevant, very new, and very current hardware.
+**[`04:02.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=242.58)** There's interviews with counselors and campers for one deliverable, and then there's just sort of like a long 20 minute, um, you know, big massive promo of the whole entire scope of the, uh, of the camp, which is the biggest piece of the whole thing.
 
-**`00:00.080:`** Don't, I mean, there may be people who sort of don't want to try Final Cut 10 because they're on the old tower, and I mean, this is like not a particularly powerful old tower, it's a uh
+**[`04:16.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=256.26)** All pieces are important, but that's certainly the biggest one. Right. And you've done this before, but this is the 1st year you've done it in Final Fit 10. Craig, this is my 2nd year doing it, and the 1st year in final cut, 10.
 
-**`00:00.080:`** Put this an archive of this thing on a drive somewhere.
+**[`04:28.980`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=268.98)** last year we did it in premiere. We contemplated Final Cut 10, but we did not choose it. I mean, it was my choice. I did not choose it. Right. Because I didn't, you know, I didn't trust it last year. I mean, it's kind of the perfect job for Final Cut 10 as far as the organizational aspect of Final Cut 10 and keywording and, you know, smart collections and, you know, like blah, blah, blah.
 
-**`00:00.080:`** you know what I mean, and sort of move it out of my um out of my uh the drive it was on.
+**[`04:51.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=291.84)** It's really perfect for that, which is why we're like, you know, it's like, oh, let's be perfect for Final Cut 10, but it was just like last year. Yeah, I did a couple like tests and we may have talked about this on the last time I was on this, but, you know, kind of like throwing all this media at it and it just really choked and did not seem happy, you know, that's a year ago and a lot has changed in a year.
 
-**`00:00.080:`** The trimmed library.
+**[`05:09.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=309.96)** It seems to me just recently. Except for my computer. Yeah, I was going to say, it seems to me just recently, you made a comment either to me privately or on Twitter about how, I think you said something about the, a new retina seemed to be just much more robust than the Mac Pro Tower.
 
-**`00:00.080:`** Unload a new Mac Pro?
+**[`05:29.220`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=329.22)** The old school Mac Pro tower you had. Was that you? Yeah, it was definitely me because one thing I did, and I did for a couple of reasons, was to basically mirror the project on my home system, which is basically my my my retina laptop in a, you know, a Thunderbolt raid there.
 
-**`00:00.080:`** to think that it's as bad as some people have thought thinks that it is.
+**[`05:49.980`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=349.98)** You know, because I knew I'd be coming, you know, the majority of it at my, at my office. And, um, so I, uh, Sorry, phone rang client. So I, um, so yeah, so I, you know, wanted to mirror the 2 things. So if I had to work at home, I could jump on something there, make changes there or if, you know, if I needed to, you know, just wanted to work at home for a few days and I could, I could, I could do that.
 
-**`00:00.160:`** That are shooting stuff all summer long.
+**[`06:13.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=373.56)** But I also wanted to really compare the difference in working those 2 systems because, you know, what we've got here is a, you know, I mean, a big project with, I don't know how many hours of media we ended up with, um, you know, something 4 or 5000 clips, and, you know, so it's a lot, it's a lot of stuff, and I was just curious as to how one system would handle versus the other.
 
-**`00:00.160:`** But that's certainly the biggest one.
+**[`06:31.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=391.20)** Well, let's talk about just the sheer, uh, do you know the size of the data? How many gigs, how many terabytes it is? Um, I can tell you.
 
-**`00:00.160:`** gigs, how many terabytes it is?
+**[`06:42.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=402.30)** I think it's about the same as we had last year. standby. You're going to edit this pause out? You know, you don't edit the pause out as I look for the media folder? I might. I might. I don't know. Aren't you an editor?
 
-**`00:00.160:`** Aren't you an editor?
+**[`06:56.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=416.28)** Here we go. Yeah, let's see. It was about Pathfinder, the Wonderful Tool will tell me. Yeah, it's 2.one terabytes. Paul Trans coming to ProRes LT. So everything, we did the same thing last year. you know, to track everything in a common Kodak, which is, yeah, a little bit, um, anti-spirit of Final Cut 10, I guess, to transcode everything, but still, I'm, I, I, if you got the time to be, like I, I'm, I'm a believer in it.
 
-**`00:00.160:`** I mean, ProRez is good.
+**[`07:22.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=442.50)** You know, just because, I mean, pro rates is good. is a great, you know, this is a web and DVD deliverable thing. So, you know, there's no absolutely no need for, um, for the, uh, proxy. I mean, for, you know, LC or HQ or, you know, regular program.
 
-**`00:00.160:`** The establishing process of the workflow, but I wasn't there on set.
+**[`07:37.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=457.80)** And what kind of footage was it to begin with? As in acquisition? Yeah. Uh, there was, um, is it C100? Yeah, there's a C100. It was a lot of GoPro and DSLR. Okay. And and when you say 2.one terabytes, Does that include the, um, the original media and the trans codes or is that just the trans?
 
-**`00:00.160:`** Or in your case, keywording it.
+**[`08:03.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=483.66)** That's the trans codes. Okay. Yeah, because, you know, I get the media drive, and I, and it has the raw as well as the trans codes, and all I put onto my raid. It's just the trans codes. Oh, so somebody else is doing all the transcoding for you?
 
-**`00:00.160:`** or pulling selects, whatever, as opposed to you know, you got a couple of weeks of just going through the footage before you actually start cutting.
+**[`08:17.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=497.58)** Yeah, they did the transcode on set and partly because... at the camp. Yeah, well, they have power. They have electricity. And they have laptops. But, you know, we used, um, I say we, they. I mean, I was part of the establishing process of the workflow, but I wasn't there on set.
 
-**`00:00.160:`** you know, that whole like understanding of what maybe a better product in the back end you get by trying to do some of that categorizing and logging on set.
+**[`08:34.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=514.86)** I would love to go and, you know, rappel down the towers as I was waiting to get footage to edit. But, um, the, uh, Bridge Eye bulletproof is what was used to do the transcoding as well as the, the organization, because what we have here is, I mean, God, I don't know how many hours this is, you know, 70 hours, 80 hours or something like that, of this footage, and like, I, as the editor, don't necessarily know one event or one like activity from another, necessarily by name.
 
-**`00:00.160:`** You know, somehow overlooked that because I'm having to go through that much footage.
+**[`09:03.780`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=543.78)** So they were able to sort of keyword and log on set where when I got the media. It was like, oh, you know, Subcategory one is activities and all those, you know, that that 3000 clips of activities is then subcategorized into another.
 
-**`00:00.160:`** You know, right at the same time, basically.
+**[`09:18.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=558.72)** You know, like, oh, that's, um, you know, crafts and that's, uh, um, you know, adventure sports. And so that that was done for me on set. So it took me, not the fact it just took me less time to get ready for it.
 
-**`00:00.160:`** You know, there's this metadata column that has, I mean, hundreds of different, what do you call them?
+**[`09:31.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=571.74)** Like, there's stuff that I didn't physically know one thing from another and someone there on shoot was able to actually categorize that stuff. Yeah, and actually, that's really common for for editors, and it's frustrating to me, you know, um, you know about the, um, you and I have talked about the, uh, the, the house tours that we do.
 
-**`00:00.160:`** like bulletproof was a you know, it's sort of like internal to the video world that we're living in, if you will.
+**[`09:51.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=591.48)** And, you know, you're talking about, you know, a whole summer worth of activities at a summer camp, even in a one day shoot in a multimillion dollar home, I get the footage coming back, and, you know, I don't know one bedroom for the, for another, or is this the bathroom that's in the hallway or in the master suite?
 
-**`00:00.160:`** You know, sort of like just sort of the free time at the camp, and you know, and I have a keyword collection and the smart collections.
+**[`10:09.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=609.06)** Or it's really hard. You know, I think shooters and even producers, when they dump footage at our feet, they don't realize, hey, I wasn't there. I don't know. I don't know what this is, unless you're really slating it well, or in your case, keywording it.
 
-**`00:00.160:`** of them doing it on set was to uh when I brought that stuff in that the keyword collections were already created for me.
+**[`10:23.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=623.16)** So the keywords... I mean, I think a thing about something like that is like you try to discuss that type of thing before production, you know, discuss it with your editor. And, you know, the common thing is like, well, we just don't have time.
 
-**`00:00.160:`** that it builds a smart collection in real time as you click it.
+**[`10:34.680`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=634.68)** We don't have time. don't have time to don't set. I don't have time, don't have time. I have time. Yeah, that's how willing, good. I, you know, I, I understand that you don't set huge, or hectic, you don't always have time. This is very true, but it's not the fact that it's going to save a few days of post-production time because like me categorizing the stuff of something of the scope.
 
-**`00:00.160:`** Yes, and actually that's a comment that you're seeing by sorting through two terabytes of data.
+**[`10:53.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=653.94)** And I did, I did, you know, on the one last year. It would, it would take me multiple days, maybe a week just to sort of go through and categorize, as opposed to jumping right in and being able to start subclipping or, you know, or pulling selects, whatever, as opposed to, you know, you got a couple weeks of just going through the footage before you actually start cutting.
 
-**`00:00.160:`** Field crew, in a certain way, they are sort of acting like an assistant because they're putting all this metadata in, you're using those keywords when you import your media.
+**[`11:11.760`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=671.76)** So just categorizing is multiple days worth of worth of time. And, you know, I guess if you're paying a flat rate, you don't really care how much time it takes the editor to do something, but the fact that you have these extra few days of time, when you're not really working, you know, besides the monetary side of it, it also means your editor is not like, you know, crafting what he needs to craft.
 
-**`00:00.160:`** Well, it's funny you should mention that because one of the and this will probably be a somewhat controversial topic, and another reason I wanted to do the big job.
+**[`11:34.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=694.26)** He's just doing a bunch of different technical jumping through hoops. And calling you and asking like, what's this? Or texting, you know, wants that shot? I don't understand that shot. So just, you know, that whole, like, uh, understanding of, of, of, maybe a better product in the back end you get by trying to do some of that, that categorizing and logging on set.
 
-**`00:00.160:`** NLE review of Final Cut 10 in quite a while, and I want to do an in-depth, you know, just review of where it is, you know, here at this point in time.
+**[`11:50.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=710.94)** Yeah, and I think that you know, we've all seen it. I've been on the receiving end of some really horrible bad decisions in production. And it's just like, you know what? You're going to pay for this one way or another, and for what you're paying for post and what you're paying, you know, it's, it's kind of a juggle, but yeah, people don't realize you are getting, and this actually also comes to how are you billing?
 
-**`00:00.160:`** Like, I don't really want anybody to sort of set the video up for me.
+**[`12:16.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=736.92)** And if you have agreed as a, as an editor to a flat rate for a long project like this, you know, it behooves you to get it right, but it also, there's no benefit to them to do more on set to bring you better media to start with because...
 
-**`00:00.160:`** Yeah, that's where you get to your own editor preferences there.
+**[`12:36.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=756.06)** there's no benefit except they'll may have they can get a better product on the back end.
 
-**`00:00.160:`** Favoriting way more shots than I needed, and as I went through and was, you know, saw how long it was taking to you know, just to go through and pull selects, I'm like, I maybe started favoriting less and less and less.
+**[`12:40.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=760.86)** Well, again, this gets down to, and this is a whole nother discussion that I don't want to get into today, is how do you, as an editor, protect yourself from, you know, revision hell? Oh, no, absolutely. Yes, yes, yes. And that is that is a great discussion for sure.
 
-**`00:00.160:`** 15 minutes, and you're only going to need a couple of tiny little things out of there.
+**[`12:58.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=778.56)** to me as an editor. Yeah, absolutely. To me, as an editor, like, it all is, you know, the shit flows downhill into the edit suite, right? And it all comes down to like, what is that final product that you get out of the back end when the job is done?
 
-**`00:00.160:`** To look for media, and that is the skimming.
+**[`13:10.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=790.32)** You sign off on the master. And, I mean, I firmly believe that better, you know, pre-production on the front end gets you a better thing on the back end. You know, maybe a bit intangible. You may not be able to like, you know, quantify exactly why it's better, but, you know, there are certain things that one can do in the course of production and post, it's going to get you a better final result.
 
-**`00:00.160:`** is that I can shift Z, see my whole time line of soccer B roll, and see the parts where I grabbed a lot of shots and see portions where I didn't grab any.
+**[`13:28.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=808.80)** And, you know, and that categorizing thing is a simple thing, but like, you know, there may be a, you know, one little shot of the perfect smile that we don't get in the piece because, you know, the editor out of, you know, 5000 clips, that one little thing they weren't able to.
 
-**`00:00.160:`** you know the rejected is like that that sort of what would be a v1 if you will you know what i mean and i guess um i mean it gets it gets kind of complicated but
+**[`13:45.120`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=825.12)** You know, because like if someone had categorized stuff and said, oh, go to the, you know, the horseback riding of, you know, in the mountain. It's like, oh, we only grabbed one shot of horseback riding in the mountain, but I don't have sort of that, it wasn't categorized, right?
 
-**`00:00.160:`** You've been on favorites and you move to a new thing, and there are no favorites.
+**[`13:58.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=838.20)** So I, you know, somehow overlooked that because I'm having to go through, you know, that much footage. So yeah, that's perfect. Don't you love it when people like go, how did you miss that? It's like, are you kidding me? How did I miss it?
 
-**`00:00.160:`** You know, then you mark it out.
+**[`14:08.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=848.88)** How did I find anything? Yes, yes. This is why it's important. So yeah, being able to do that stuff on the set and getting that, you know, metadata back from the shoot to, you know, that actually made some kind of sense in this production was a wonderful...
 
-**`00:00.160:`** Well shit, do I really need to watch that whole clip?
+**[`14:25.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=865.14)** Okay, so you mentioned bulletproof. Now, I've never used it. Are you saying that in bulletproof you can create keywords that translate into Final Cut 10? You can. You can, uh, you can create categorizations and keywording and, you know, stuff of that nature that, and then as you transcode, it will, um, you can choose to embed the file or use an XML and it will come in in both Final Cut 10 and premiere because at the same time we were doing this big camp job.
 
-**`00:00.160:`** A young student of filmmaking who had only used Final Cut 10.
+**[`14:54.120`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=894.12)** We also did a smaller camp job of almost the same thing, but just scaled down tremendously. I mean, not tremendously, it was still pretty big, but I did that one in premiere, you know, right at the same time, basically, because, you know, we worked while on the big one, then stopped and did the small one, then came back to the big one.
 
-**`00:00.160:`** Remind me not to hire you.
+**[`15:10.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=910.02)** the same workflow on both of them. I was able to kind of like sort of compare, you know, you know, what's going to come out. We had some bulletproof problems that we did a test before we started the job when everything was just rock solid.
 
-**`00:00.160:`** I mean, it's just it's just that's all there is to it.
+**[`15:20.520`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=920.52)** So, you know, I get to drive uh, and and and begin to start pulling stuff in and just, and, and final cut in and nothing works. So like it was like, wait a minute, we just did this test and now it's not working.
 
-**`00:00.160:`** It's so much better than thinking I have to now go into this bin and shift select these hundred, drag to that bin, go to another bin.
+**[`15:30.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=930.30)** So we, I don't, we never did pinpoint. Where the exact problem was? Was there an update to bulletproof or an update to Final Cut, 10 XML or something they didn't do on set, but ultimately, we were okay, but that, you know, it's a typical thing, like, you know, plan, you plan best you can, but then something always goes wrong.
 
-**`00:00.160:`** Ships like these 14.
+**[`15:48.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=948.30)** Well, I want to, I want to do it. I want to plug, um, uh, Ben Consoli, a friend of mine who does the go-creative podcast, he just recently released a tutorial on Premiumbeat.com. Thank you, Premium Beef, for sponsoring this show.
 
-**`00:00.160:`** In the baseball keyword collection.
+**[`16:08.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=968.10)** What's pre- I've never heard of Premium B. Shut up. I already did the plug in the intro.
 
-**`00:00.160:`** Oh, it seems like something it's it's beach balling, and it's and when you hit force quid, it says final cut 10 not responding, but something is still churning.
+**[`16:15.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=975.66)** I can't. use their music. I don't think we use any in this job. No, I did use a piece of it in the other one, I think. Something I downloaded a premium beat clip just the other day. I mean, within the last 2 months.
 
-**`00:00.160:`** An event with his timelines because he was doing something sort of a totally separate type of thing.
+**[`16:25.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=985.20)** I just told the story last week about a thing I did for BMW where they wanted this like hard driving, you know, agro kind of thing. And I said to the producer, I said, you know what, I have this cut that I've been wanting to use for almost a year and I've been trying to sell it to people.
 
-**`00:00.160:`** Does that make sense?
+**[`16:41.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1001.16)** And I took the piece. I took the cut of music. I cut like 8 or 10 or 12 shots to it and it was a complete counterpoint thing. It's like nobody would think of putting this music with this kind of footage and I showed the producer and he goes, hmm.
 
-**`00:00.160:`** The merging of it things, you know, I had to do it because of the way that the logging was done through bulletproof.
+**[`16:57.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1017.96)** Let's try that. And it was really fun. It was something that I had been kind of holding in my favorites collection on Premium Beat. Anyway, I did not mean to go into a commercial about that. So what was I going to say?
 
-**`00:00.160:`** That's my philosophy.
+**[`17:10.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1030.08)** Oh, so Ben Consoli's piece was all about how you can use folders and finder tags to automatically create keywords in Final Cut 10 also. Yeah, which is which is great. I mean, I personally wouldn't have wanted to do something like that on this project because then I have, you know, finer tags are universal throughout the Finder.
 
-**`00:00.160:`** Open.
+**[`17:31.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1051.02)** You know, so if I had had, um, you know, which could have been 100 plus finder tags that I took time to build in the finder, then suddenly I have 100 plus finder tags like when I just go to, you know, try to organize my documents or something like that.
 
-**`00:00.160:`** Which is, you know, it's a supported system.
+**[`17:44.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1064.70)** Whereas like using something like like bulletproof was a, you know, that's sort of like internal to the video world that we're living in, if you will. You know what I mean? So plus the, the, the keywords, if bulletproof is working properly, you're saying that the, do the keywords and bulletproof translate into premiere somehow?
 
-**`00:00.160:`** You know, why won't its competitor not do it fine on this machine?
+**[`18:06.540`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1086.54)** They do, yeah. And I don't exactly understand it because when you when you create your stuff in bulletproof, you can say, um, embed the metadata or um, give it to, or put an XML out that has the metadata. And the test, I did this test in premiere, where I said, all right, embed the metadata, but no XML, and I import it into premiere and saw what all came across.
 
-**`00:00.160:`** was the uh was the fa how stable it was once we got into it like you know i mean the the only cra like i didn't get just sort of like a random cra like it never just crashed you know like you're working
+**[`18:27.600`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1107.60)** And then I did it, um, give me the XML and import it into premiere. And pretty much the same data came across, but it came across in a little bit of a different way. So, um, you know, I I don't know how embedding into a QuickTime file, how embedding metadata into a QuickTime file works, but it does work.
 
-**`00:00.160:`** You do something, that's crashed.
+**[`18:44.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1124.34)** And, you know, the key thing I was able to get out of it was, you know, I think like, you know, a scene in description kind of thing, which gave me what I wanted. I mean, you know, there's, if you've ever been in premiere, I think you may have been in premiere once in your life, Chris.
 
-**`00:00.160:`** that's uh you know, I I think I think could be better.
+**[`18:57.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1137.18)** If you've ever been in from here, you know, there's this metadata column that has, I mean, 100s of different, uh, of different, um, what do you call them? you know different parameters in there. And depending on what you do in bulletproof, which has its 100s of different parameters in there, that stuff will, a lot of that stuff will translate, but in all these weird places that makes it, you know, somewhat unusable.
 
-**`00:00.160:`** with Final Cut 10 and you know targeting where things are going to go and like you know do I have that right thing selected right there when I add an edit or you know was my little
+**[`19:17.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1157.88)** But so a basic thing like, um, you know, like notes or description comes across and that's what you want to be able to soar. Because like in Final Cut 10, for example, it's the notes column and the scene column that came across, as well as real number, but real was less important here than the notes in the scene, because I was able to have like, you know, the note column was sort of a macro organization, whereas the scene column, you know, was more of a microorganization.
 
-**`00:00.160:`** Cutting a cut a piece of music, you and Premiere, me in Final Cut 10, and see what it is.
+**[`19:43.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1183.08)** So at that point, you know, I can, um, say, give me a keyword collection of, you know, where where notes is all like, uh, you know, biking, something like that. So then I have a keyword collection. That's all biking. So did you create a lot of smart collections then to help sift through that stuff?
 
-**`00:00.160:`** Music edits some more.
+**[`20:00.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1200.36)** No, I did not, because the, um, the keyword collections are already created, because when you bring that that stuff in from bulletproof, The keyword collection is already there. Now, it's a little bit weird because, like, you would import the XML and the keyword collection wouldn't be there, but if you drug the media to a different event, then suddenly the keyword collection would show up.
 
-**`00:00.160:`** It's like nowhere even and even Avid's dynamic trimming is better than Premiere's.
+**[`20:21.600`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1221.60)** So I think it's a little bit, it's not, it's a bit buggy and wasn't a perfect workflow. But, you know, the whole point of them doing it on set was to, uh, when I brought that stuff in, that the keyword collections were already created for me.
 
-**`00:00.160:`** I digress into the whole thing.
+**[`20:32.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1232.94)** So like if I had, you know, if I was, you know, taking these multiple events and putting them into one, if I had biking in 9 different events, when they all merged into one event, it would put all the biking into one keyword collection.
 
-**`00:00.160:`** Feature point counterpointing is like, well, you know, dynamic trimming is an AVI, but AVIT doesn't have keywording.
+**[`20:46.620`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1246.62)** Yeah, so I have a question for you because I think this is... Oh, yeah. Smart collection is an interesting thing because like part of me was like, okay, this is going to be great because smart collections will be, you know, a wonderful thing to use here.
 
-**`00:00.160:`** You think that kind of uh that could be an endless sort of uh well, that's what he that's what we call a loop that like just loops back upon itself and never ends.
+**[`20:58.680`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1258.68)** And I used a few, but most of the times when I would credit a smart collection, it was like, I need to see, you know, all of this minus one little thing specifically. But what I found is that like, you know, if I have a keyword collection that has a lot of footage in it.
 
-**`00:00.160:`** You know, be exactly the same.
+**[`21:12.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1272.00)** Like, for example, here I have one called, um, you know, sort of like just sort of the, the free, the free time at the camp, and, you know, and have a keyword collection and a smart collection. If I click on the keyword collection, it pops up instantly because the keyword collection already holds the data.
 
-**`00:00.160:`** I've heard many people say that Premier's Multicam is now is now just as good.
+**[`21:26.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1286.88)** If I click on the smart collection, it's going to have to pause here and sort through the smart collection for, you know, 6 or 7 seconds as it sort of builds that smart collection because it seems that it builds a smart collection in real time as you click it.
 
-**`00:00.160:`** Could make it better, but then again, you go back to uh, there's you know, you need to do some specific thing, you're like, oh, well, the way Final Cut 10 does that's probably better than the way Premiere Multicam does that.
+**[`21:39.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1299.30)** And I'm on the Mac Pro here, which is not the faster of the machines. So, you know, just that pause sometimes. It's like, you're like, all right, come on, do your thing. Yeah, and actually that's that's a comment that you're seeing by sorting through 2 terabytes of data.
 
-**`00:00.160:`** Oh, yeah, I would absolutely use it again.
+**[`21:53.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1313.16)** I don't think most of us are dealing with projects that are quite that large. Oh, yeah, I've absolutely, absolutely the more data you have, the longer it's going to take for it to sort through that stuff. Yeah, because I've never noticed that there was a sort.
 
-**`00:00.160:`** Premier will utilize what this old Mac Pro has way better than Final Cut 10 does.
+**[`22:05.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1325.58)** there was a pause at all. I think a big project for me is probably only, I don't know, 6 or 700 gigs. Yeah. He said, what do you start to say? started to say something, I interrupted you? Oh, I know what I was going to ask you.
 
-**`00:00.160:`** Gotcha.
+**[`22:20.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1340.34)** So this is interesting. So the keyword collections. You like the way I preface that. So pay attention now because this is going to actually be something interesting now. The rest of the podcast is shit, but this go to 25 minutes. Go to 25 minutes in.
 
-**`00:00.160:`** I thought it was supposed to relink better.
+**[`22:35.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1355.88)** where it gets interesting.
 
-**`00:00.160:`** Yes, it may choke when it's as much media as you have.
+**[`22:40.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1360.32)** If you are working in a situation where you have an assistant and you're just the editor, not just the editor, but you're the editor. Or in, or in this situation, your field crew in, in a certain way, they're sort of acting like an assistant because they're putting all this metadata in.
 
-**`00:00.160:`** I like the term a lot.
+**[`22:59.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1379.10)** you're using those keywords when you import your media. Do you do you think that there is a, um, that there is a disadvantage by having that stuff pre-sorted as opposed to sorting it yourself because through the very act of sorting it, you are becoming more familiar with it.
 
-**`00:00.160:`** I don't know, a discussion on Twitter with somebody like was saying, you know what, keep your library off your RAID because your library is full of thousands of tintsy tiny little files.
+**[`23:23.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1403.34)** Well, it's funny you should mention that because one of the, and this, this will probably be a somewhat controversial topic. And, and, and, you know, another reason I wanted to do the big job. Scott, this podcast is about Final Cut 10. That's controversial.
 
-**`00:00.160:`** So I'm thinking, okay, this isn't a very big file.
+**[`23:38.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1418.04)** This is true. I mean, sure, it shouldn't be these days because, you know, at this point, like, totally agree. of the tool should be long gone. I would hope so, but apparently not. Well, you know, I plan to, and maybe this having this out in the world will make it happen.
 
-**`00:00.160:`** Big huge files.
+**[`23:50.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1430.88)** You know, I haven't written a good NLE review of Final Cut 10 in quite a while and I want to do an in-depth, you know, just review of where it is, you know, here at this point in time. But I think in this case, like the sorting, uh, you know, it was, it was, it was, you know, it was macro, macro and then micro, but not to the point of where like, you know, I didn't have to review the footage.
 
-**`00:00.160:`** And it was like, all right, colorboard, it's you and me, and we're going to duke it out, we're going to make it work.
+**[`24:11.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1451.70)** So I don't think, I don't think, no, I don't think that happened here because I really, really, really needed what they did done and made my life so much easier. But yeah, I think when someone logs for you, like if I do a music video, like I don't really want anybody to sort of set the video up for me.
 
-**`00:00.160:`** There's many of them in FX Factory, that's for sure.
+**[`24:29.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1469.10)** I used to, you know, work when I was an assistant, I would work for an editor and I would go in and sort of, you know, subclip and sync and do all this logging for him, but I personally would do that myself because that's a good chance to get to know the footage.
 
-**`00:00.160:`** If you know, Final Cut 10 has an auto has matching built in.
+**[`24:39.540`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1479.54)** But, um, You know, in this case, you know, everything was, was, uh, was keyworded. So, you know, I go into the, uh, you know, kayaking keyword, for example, and I, and I, you know, I've got, we had a cam and B cam, so we have 2 different cameras.
 
-**`00:00.160:`** very usable tool.
+**[`24:52.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1492.08)** you know, one was, you know, usually on a steady cam or something of that nature. So, you know, there are different fields to the shots. So I would then go in and, you know, basically start playing back and, you know, favoriting, you know, favoriting is subclipping, if you will, of my favorite stuff.
 
-**`00:00.160:`** And it's not just like organizing for like export to Pro Tools or whatever.
+**[`25:05.520`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1505.52)** Instead of making select sequence. I make favorites and then sort by favorites and a half. You're doing range-based favorites.
 
-**`00:00.160:`** I'm sorry.
+**[`25:12.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1512.72)** Correct, yes. Is there any other kind of favoriting? I get your favorite whole clip. You could favorite a whole clip or you, and I think that's important. I don't know that, you know, hopefully everybody knows that by now, but yes, you can, you could say, oh, this is a great clip, but it could be, you know, a 2 minute, you know, steady cam shot running through a soccer field where kids are playing, but at 132 in it, there's a great, you know, circular shot around some kid cheering or something,
 
-**`00:00.160:`** And there's 20 instances of the clip name.
+**[`25:38.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1538.46)** and that's the one part you really were. want Yeah, that's where you get to your own editor preferences there. You know, it's like how, how, um, how macro or micro, to use that term again, is your favoriting, you know, and that's just your own sort of like, you know, and I find, you know, I started probably started out favoriting way more shots than I needed, and as I went through and was, you know, saw how long it was taking to, to, you know, just to go through and pull to
 
-**`00:00.160:`** clip heights if you will but like you know i i talking about drawing redrawing thumbnails and whatnot like you know all of my um sort of primary storyline are interviews in this one
+**[`25:58.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1558.92)** legs, and like I maybe started favoriting less and less and less. But, When you have so much media, and there are times like, you know, it's a GoPro that, uh, you know, is mounted to the corner of a soccer net for a soccer game.
 
-**`00:00.160:`** Particular clip.
+**[`26:10.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1570.80)** Well, you know, that's 15 minutes, and you're only going to need, you know, a couple tiny little things out of there, so you're just kind of skimming around that as opposed to playing that back. Whereas when you have, um, the steady cam running around in the middle of the, uh, of the soccer game, you kind of got to watch that stuff because, you know, the kind of the moments happen during real time playback.
 
-**`00:00.160:`** Monkey around a bit to make that happen.
+**[`26:29.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1589.70)** You know, that's what skimming will miss.
 
-**`00:00.160:`** Yeah, I should if I uh if I get the review written, we'll come back and chat after that because I'll go into more detail on some of the there's several stuff we had we didn't even know people's commutes are only so long.
+**[`26:33.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1593.42)** I believe, and I think that as wonderful as the whole skimming thing is and how quickly you can move around media. I honestly think that in Final Cut 10, I do not get to know the footage near as intimately as I would have.
 
-**`00:00.160:`** Then you have like a thirty seconds of silence, then you put all this shit in there.
+**[`26:48.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1608.96)** I mean, I didn't because I did it, you know, I've done this job in, in, in, in, you know, a quote unquote regular in LA. I don't think you get to know the footage near as intimately as you do in another in LA.
 
-**`00:00.160:`** It's a lot.
+**[`26:58.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1618.74)** You may be faster about getting to certain stuff, but I don't know. You know, hope the director doesn't hear this. I don't know if I have the absolute best of everything. Okay, so let me ask you a question because there's, in my, there are multiple ways to skim through, uh, your media.
 
-**`00:00.160:`** Last file is like you know 17 or 28 minutes long because you've got this ghost track.
+**[`27:18.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1638.00)** But there's only one new wife, family, and I gave us one new thing to look for media, and that is the little, the skimming, and premiere calls with hover scrubbing, premiere has the same thing now. It's that fact that you can go to an icon view and you can just move your mouse over and see.
 
-**`00:00.240:`** Finding good music is such an important thing that he's dedicating a little bit of time every week, even if he doesn't need music that week.
+**[`27:33.600`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1653.60)** Right, right. Okay, so hold on. The first, the first way is what I was still advocating, even at the beginning of this show, about doing, you know, B-roll string outs. I don't do that anymore. I trust my I trust the tools that are in the browser.
 
-**`00:00.240:`** He's dedicating a little bit of time every week to finding, you know, and curating basically his own collection of stuff that he likes.
+**[`27:47.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1667.64)** Now, let me ask you about that because I've heard you say that before. And you can essentially have the same thing by favoriting and then sorting your browser by showing only your favorites. You just don't have it in a timeline. There's only one thing that I miss.
 
-**`00:00.240:`** And I tell you, the favorites section in Premium Beat is a great way to do that.
+**[`28:03.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1683.06)** And to review, if you go back to old episodes of the show.
 
-**`00:00.240:`** I have been like a little gnat in your ear about talking about this particular job.
+**[`28:07.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1687.86)** I've never listened to this show before. I don't blame you. There's too much of it anyway. The way I used to work is I would take like, you know, the soccer footage, string it out in its own project or timeline, and then I would skim through it, find the bits I like, slice it out of the main clip, and promote it up a track.
 
-**`00:00.240:`** in Final Cut 10.
+**[`28:27.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1707.66)** Now, the one thing that I miss with with the current way of doing it is that I can shift Z, see my whole timeline of soccer B role, and see the parts where I grabbed a lot of shots and see portions where I didn't grab any.
 
-**`00:00.240:`** Good morning, sir.
+**[`28:45.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1725.66)** Yep. And to me, that is still something that I miss because it allows me to kind of gauge how well, I actually did look through it. If everything I found is just at the end of the soccer game.
 
-**`00:00.240:`** massive promo of the whole entire scope of the uh of the camp, which which is the biggest piece of the whole thing.
+**[`29:02.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1742.58)** Or better yet, if everything that I promoted up is at the beginning of the soccer game, maybe I got distracted and didn't look at the rest of it. Maybe I broke for lunch and forgot that I was in the middle of that.
 
-**`00:00.240:`** contemplated Final Cut 10, but we did not choose it.
+**[`29:14.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1754.94)** Sure, sure. And it could be a thing where like, you know, V, you know, those clips on V4, like the absolute best superhero shots in V3 is like, it's a pretty good. V2 is like, well, usable and V1 is just like... Yeah, no, I totally, I totally get that idea.
 
-**`00:00.240:`** you know, client stuff.
+**[`29:30.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1770.84)** But that you can't do now. You can't do V1, V2, V3 because you can only promote up to a secondary track.
 
-**`00:00.240:`** So everything we did the same thing last year, you know, track everything in a common codec, which is a little bit anti-spirit of Final Cut.
+**[`29:39.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1779.66)** Yes, correct. I mean, you could. Go ahead. If you wanted to go nuts with your whole, you know, you know, rating and stuff that you can do on clips, you could let your favorites, in essence, be like the absolute heroes. You could, you could actually use the, you know, when you select range and hit delete.
 
-**`00:00.240:`** Ten, I guess, is to transcode everything, but still I'm I I I if you got the time to be, like I I'm I'm a believer in it, dude, you know, just 'cause
+**[`29:57.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1797.18)** You know, the rejected is like that, that's sort of what would be a V one, if you will. You know what I mean? And I guess... Yeah, I mean, it gets kind of complicated. No, it does. Yeah. So what I so what I'm doing now is I'm trusting the tools that we do have available in the Finders.
 
-**`00:00.240:`** HQ or ProRes.
+**[`30:12.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1812.36)** So I can sort by unused so I can always see anything that is not in my current timeline. And, you know, that is dynamic because if you switch to a different timeline, it's a different example of what is unused. So, but this is what I was...
 
-**`00:00.240:`** You know about the you and I have talked about the ho the house tours that we do.
+**[`30:30.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1830.42)** You have to watch, be sure, you know, you're seeing what is, uh, you know, you know what is being shown. Because, you know, everybody's had the time when you've, you've been on favorites and you move to a new thing and they're no favorites.
 
-**`00:00.240:`** For another?
+**[`30:40.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1840.38)** You're like, what? Or you've got something typed into the little... spotlight searchy thing up there that filters. No, it's almost like if there was... Well, I wish like maybe the background would turn a different color or something when you're filtering something. So you just know when you look, when you glance, clever idea.
 
-**`00:00.240:`** Producers, when they dump footage at our feet, they don't realize, hey, I wasn't there.
+**[`30:59.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1859.16)** That is actually something that has been filtered. Okay, so I think I think what I, you know, what I would do is, you know, the favorites were, were my favorites, but then I would often put like a marker on the, um, like what would be like the V4.
 
-**`00:00.240:`** Thing is like, well, we just don't have time.
+**[`31:12.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1872.42)** It's like, okay, now that is an absolute, or I would make a keyword collection called hero shots. Now we just, you know, command, my control 9 was always the hero shots and let those go into a, um, their own little keyword. Yeah, so there's plenty of ways.
 
-**`00:00.240:`** Yeah, and I think that we've all seen it.
+**[`31:27.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1887.42)** But hold on now. What I was asking about earlier was the way that you choose to skim. So my old school way was through a timeline. We're not talking about that now. Now, when you are skimming in the browser, you can either be looking at it in list mode where your clip is represented across the tire span of your browser, and if you're doing 2 monitors, that could be a lot of space, or in icon mode, which, now, icon mode can, you can view it in multiple ways, you can,
 
-**`00:00.240:`** for a long project like this, you know, it behooves you to get it right, but it also it there's no benefit to them
+**[`32:03.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1923.36)** you can scale your icons to only be one chicklet wide.
 
-**`00:00.240:`** to do more on set to bring you better media to start with.
+**[`32:08.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1928.46)** Or, and here's the question I have for you. You can scale the icon to wrap. Okay? So, like, you can make the icon longer than one chicklet wide. Sure, yeah. you go all the way to the ride. It's like what a half 2nd representation per left, but or right.
 
-**`00:00.240:`** Firmly believe that better pre-production on the front end gets you a better thing on the back end.
+**[`32:27.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1947.00)** Yes, yes, yes, right. When you're in the lab, you're seeing all. You're seeing one chicklet per clip. So how do you skim? That's my question. It depends on how many clips I have in the in the keyword collection, like the ones that are, you know, you know, where there are huge keyword collections, I might kind of, you know, be on a 32nd thing versus a, you know, versus a ski all the way to the right.
 
-**`00:00.240:`** You know, there may be a s you know, one little shot of the perfect smile that we don't get in the piece because, you know, the editor out of 5,000 clips.
+**[`32:48.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1968.66)** But, you know, I think, in a sense, it's irrelevant because, I mean, it's not what it is because you place your cursor, your playhead into a chicklet, whether it's, I had shown a half 2nd or you're showing all, and you hit the L key and start playing, and then you look to the viewer to see what you're seeing.
 
-**`00:00.240:`** Of, you know, in the mountain, it's like, oh, we only grabbed one shot of horseback riding in the mountain, but I don't have sort of that, it wasn't categorized right.
+**[`33:07.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=1987.44)** You know, then you mark it out the favorite, not favorite. But that's shuttling, not skimming. If you're doing hover. Hang on. Yeah, that's what I'm saying. But at its most proper sort of logging level, you are you're clicking and you're playing and watching it play back and maybe J.K.
 
-**`00:00.240:`** Are you saying that in Bulletproof, you can create keywords that translate into Final Fed X?
+**[`33:23.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2003.88)** is shuttling a little bit because you see more than if you're actually actually skimming. But I think the point here is that Final Cut 10, and it's interesting because with Premier having hover scrub, a very similar way of kind of being able to review your footage, it's the same but different, but it's the same enough where you're always tempted by this tempting mistress called skimming to be like, oh, shit, do I really need to watch that whole clip?
 
-**`00:00.240:`** You know what's going to come out.
+**[`33:50.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2030.04)** like, yeah, I can JKL and hit L 3 times, but man, you know, this is just, it's, it's, it's five. it's 9 minutes and I'm 2 minutes in. I haven't seen crap. I'm just going to go over there and just kind of slowly skim it.
 
-**`00:00.240:`** How did I miss it?
+**[`34:01.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2041.86)** If I slowly skim it, that's as good as watching it, right? And I think there's that temptation to do that. And I think you get into that kind of thing where, where you start being able to miss stuff because it's so pleasant and so easy to skim it.
 
-**`00:00.240:`** They wanted this like hard driving, you know, aggro kind of thing.
+**[`34:15.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2055.48)** You know, it's, and it's, you know, maybe my, um, my lack of willpower as an editor or something. But, you know, I think that's a very real thing that happens with this new way of logging your foot or looking at your footage.
 
-**`00:00.240:`** Hmm.
+**[`34:25.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2065.44)** Absolutely. I mean, I think in our 1st conversations together, you said, you know, the, the, the, the number one important thing to do as an editors, watch the footage. Yeah, yeah. I wouldn't I wouldn't give up skimming in hover scrub for anything because I really, I like it.
 
-**`00:00.240:`** I personally wouldn't have wanted to do something like that on this project because then I had, you know, finder tags are universal throughout the finder.
+**[`34:40.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2080.14)** It's it's a, it's less clicking and holding a mouse button and stuff like that, which is really good. But, you know, like you look at the, you got a keyword collection and you've been, you know, logging it for 30 minutes, you're like, how much do I have?
 
-**`00:00.240:`** You know, like notes or description comes across, and that's what you want to be able to sort.
+**[`34:51.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2091.36)** Oh, geez, there's still, you know, there's still like a 100 clips left. What time is it? All right, I'm just going to kind of skim over these and see, I'll come back to him later, but you know, if I don't see anything good, and I think that just, I think that, yeah, I don't know.
 
-**`00:00.240:`** That came across as well as real number, but real was less important here than the notes in the scene because I was able to have, like, you know, the note column was sort of a macro organization, whereas the scene column
+**[`35:04.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2104.02)** I just don't feel that I have, I know the footage is good as doing the same job in premiere. And, you know, it's not, Not necessarily a bad thing because what I may have saved in some of the tools I have access to here versus premiere.
 
-**`00:00.240:`** I need to see all of this minus one little thing specifically.
+**[`35:18.780`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2118.78)** In the end, it may have made the project better. I don't you know, I don't know. Yeah, no, it's a very valid question because what it boils down to is, have you seen the footage and are you giving me the best representation?
 
-**`00:00.240:`** You would import the XML and the keyword collection wouldn't be there.
+**[`35:35.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2135.34)** Yeah. But now let me ask you this question. And I had this conversation with a young student of filmmaking who had only used Final Cut 10. If you've only been exposed to this way of logging your footage, you know, the idea of actually watching it down, it seems often seems foreign.
 
-**`00:00.240:`** it pops up instantly because the keyword collection already holds the data.
+**[`35:53.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2153.28)** I was having this conversation. He was like, no, I don't, you know, I just kind of skimmed through and sort of grab stuff that I like and it was like, well, you don't sit back and watch it. He's like, not usually. I mean, you know, I just kind of skim around and look at cool.
 
-**`00:00.240:`** what they did done and it made my life so much easier.
+**[`36:03.780`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2163.78)** Oh, that's a cool thing. I grab that and grab that and it's like, well, I don't know, as an editor. probably watch it. I don't have time to watch it. Why don't, you know, it's most of it's crap anyway. I just, you know, I'm like, whoa.
 
-**`00:00.240:`** Playing back and you know, favoriting.
+**[`36:16.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2176.20)** Keep joke. Remind me not to hire you. You know, it's kind of like, you don't want. I don't know if you will. So, so yeah, I mean, and we've talked about this before on the last time you were on, I think this show, where, um, no, actually, I think, once you won cafe, weren't you on digital cinema cafe?
 
-**`00:00.240:`** Of the tool should be long gone.
+**[`36:34.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2194.80)** I think we talked about it on that show. But the issue is that in this quote unquote new economy, quite often, um, and I'll give you the perfect example, this BMW thing I just cut last week, I had 2 days to cut this piece.
 
-**`00:00.240:`** But yet at one thirty two in it, there's a great circular shot around some kid cheering or something, and that's the one part you really want.
+**[`36:53.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2213.04)** I spent about 2.5 because I was getting into it and I stayed late one night, but it would have taken me a week and a half to watch it all. There was so much footage. And I had I had to trust some of the guidance that I got from the producer.
 
-**`00:00.240:`** When you have so much media, and there are times like, you know, it's a GoPro that, you know, is mounted to the corner of a soccer net for a soccer game.
+**[`37:07.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2227.80)** Oh, skip that card, go to this one. I know there's some good stuff on here. Guidance from the producers. See, that's an that's a thing that you have to have to be able to trust you're getting the best footage. I mean, yeah, there are, we get jobs sometimes where you physically don't have enough time in the allotted time to make the edit to sit and watch all the footage.
 
-**`00:00.240:`** I honestly think that in Final Cut 10, I do not get to know the footage near as intimately as I would have.
+**[`37:25.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2245.26)** I mean, that's that is not an unusual thing. And that's why, you know, new ways of reviewing our footage is a good thing. I, you know, I think the point of this conversation. In my mind, it's just that, you know, a new way of viewing footage might come at the, you know, the detriment of an old school way of doing it, and when it comes to finding the best stuff.
 
-**`00:00.240:`** By the way, let me ask you about that, because I've heard you say that before.
+**[`37:43.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2263.02)** Well, let's go back 5 years. Okay? You're probably cutting in 7 or avid. Would you watch all the, please tell me you're not watching all the footage in real time? What, I mean, it depends, it depends on many factors. depends on, you know, the job, what the footage is, where it came from, how much time you have to do it.
 
-**`00:00.240:`** Well, I wish like maybe the background would turn a different color or something when you're filtering something.
+**[`38:05.760`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2285.76)** I mean, if it's a, um, if it's a music video, Yeah, I will watch every single performance tag of the song in real time. That may be as few as, you know, 10 or 15. I've had music videos where I've had, you know, a 100 takes of the song, you know, in multiple locations.
 
-**`00:00.240:`** Or I would make a keyword collection called Hero Shots and I would just my Control 9 was always the Hero Shots and let those go into a um their own little keyword.
+**[`38:19.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2299.92)** And you sort of have to watch that because the performance is, you know, part of the piece. And if you don't watch it in real time, you're going to miss, you're going to miss something. you're going to miss something. I mean, it's just, that's all there is to it.
 
-**`00:00.240:`** You can only promote up to a secondary track.
+**[`38:32.220`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2312.22)** If it's a multi-camera, like a live concert. I mean, I would attempt to watch those all cameras in real time that I, you know, cutting from scratch and it's like cleaning line cut because, you know, you just get those cool moments that happen and you're not going to see cool moments when you're skimming and you're JKL shuttling.
 
-**`00:00.240:`** Now icon mode can can you can view it in multiple ways.
+**[`38:46.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2326.44)** Now, if they're, if you said, look, I got 2 days to cut this, you've given me, you know, 40 hours of footage. Nope, can't watch that in real time, not ever going to happen. You know, there's just there are times when you physically can't do it.
 
-**`00:00.240:`** Okay, so like you can make the icon longer than one chiclet wide.
+**[`38:56.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2336.64)** But, you know, if you can. that's what an editor does, right? You make a judgment call. So like, you know what? I don't have to watch this in real time because, you know, I need to better spend that time watching that other thing in real time.
 
-**`00:00.240:`** Now, when you are skimming in the browser, you can either be looking at it in list mode, where your clip is represented across the entire span of your browser.
+**[`39:09.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2349.66)** That's just part of what being a good editor is all about is knowing when to and when not to. But if you have the time to do it, You're better off doing it because that's when you're going to find, you know, the magic.
 
-**`00:00.240:`** You know, versus all the way to the right.
+**[`39:19.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2359.86)** Right. Okay, so I'm looking at the time we have here and how much time you have and how much time I have. And there's 2 questions that I want to ask you. Skype getting all funky. Do you hear Scott getting funky or is that just me?
 
-**`00:00.240:`** It's nine minutes, and I'm two minutes in.
+**[`39:32.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2372.94)** I think it's just you. It's okay on this end, on the record end.
 
-**`00:00.240:`** You know, the idea of actually watching it down, it seems often seems foreign.
+**[`39:38.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2378.04)** So, and I realized that each one of these questions could elicit a one hour response. Oh, I'm sure. Many things, I'm sure I want to talk about that we're not going to get to, but... So what, let's start with what did not work well.
 
-**`00:00.240:`** There was so much footage.
+**[`39:53.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2393.94)** Well, no, actually, the brief summary question that it on Reddit, they call this TLDR, too long didn't read. Are you, are you, uh...
 
-**`00:00.240:`** You physically don't have enough time in the allotted time to make the edit to sit and watch all the footage.
+**[`40:06.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2406.42)** Do you think you made a mistake? cutting this in Final cut 10? Oh, no, no, not at all. I would probably pick Final K 10 again next year. I think at this point, because of the organization in log. Now, you know, Premier's got this search bin thing coming.
 
-**`00:00.240:`** Guidance from the producers.
+**[`40:20.820`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2420.82)** Who knows what, but who knows what either of the 2 are avid. Who knows what's going to happen next year, but as it stands right now, I think... I want to talk about search bin for a second. Because I've heard multiple people going, yeah, but now Premier's got search bin, search bin.
 
-**`00:00.240:`** you know, new ways of reviewing our footage is a good thing.
+**[`40:34.680`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2434.68)** So correct me if I'm wrong. I don't know that I've seen a good demonstration of search bin. Okay, so all I have seen is you have that little search bar in your bin and you... I'll give you a perfect example. I import all 5,700 clips of this job in same job, in premiere, and I can then go, all right, every time, every clip that is under the notes column is instruction, give me a search bin with instruction, boom, that, you know, one click I haven't been with that.
 
-**`00:00.240:`** Anything that is metadata, I'm guessing a search bin will work for, but I'm 99% sure it'll work for like a note column.
+**[`41:08.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2468.16)** Same with the keyword collection, right? I can say smart collection. of instruct in the note column. So same kind of same kind of thing as that. So you know, if there's that metadata in there. And I assume it'll work on real numbers and, you know, anytime you have anything that is metadata, I'm guessing a search bin will work for, but I'm 99% sure it'll work for like a note column.
 
-**`00:00.240:`** You know, the soccer field that is, you know, from this camera.
+**[`41:28.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2488.38)** Okay, so does it have the ability to create a complex search string, like a book? Because I think that's something that a lot of people don't realize. And a smart collection, when you dig into what you can do in a smart collection in Final Cut 10, Oh yeah, it's fantastic.
 
-**`00:00.240:`** That.
+**[`41:47.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2507.94)** I mean, you can say, I want everything that matches this criteria, but does not match this or, you know, all of these things I need, everything that is a synchronized clip that is from the, you know, the soccer field that is, uh, you know, from this camera.
 
-**`00:00.240:`** When you think about doing it the old way, it's just like, well, this is just insanity.
+**[`42:05.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2525.34)** Yeah, no, I don't, I don't, I have no idea if you can get that detail. It's sort of if this, then that, or, you know, if this, then not that thing. I don't know if you can do that or not. And that is pretty cool.
 
-**`00:00.240:`** Select if probably 12 or 20 events and said merge events and I let it run for probably 36 hours.
+**[`42:15.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2535.96)** As cool as that is, I would just be willing to bet you that 90% of the people out there don't check more than one or 2 parameters when making a smart collection. other than like having your templates. You know what I mean?
 
-**`00:00.240:`** And still did not merge.
+**[`42:28.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2548.32)** if they use them at all. Yeah, if they, I mean, and they're, and like I used, um, you know, I, I have one here where I said, I'd include these 3 keywords, or these, you know, these 3 things from the note column, but, you know, there's a 4th one that I didn't include, so I just didn't, I guess I could have said don't include that.
 
-**`00:00.240:`** Actually, merge them, but it was the I think the 36-hour one where I was finally like, you know, screw this.
+**[`42:45.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2565.30)** But no, actually, there was more than, there was probably 8 or 10. I just wanted to see in the, you know, smart collection of these three. And yeah, that's great. I mean, it's like, it is, it's, it's so much better than thinking I have to now go into this bin.
 
-**`00:00.240:`** Sort of dragging clips from one event into the other.
+**[`42:58.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2578.50)** And, you know, shift select these 100 dragged to that band, go to another band, shift select these 14. Oh, those aren't all together. I got to now, you know, ships like that, now command, command, command, command. Now, it's just like that rains and drag those to a band.
 
-**`00:00.240:`** an instance of where I felt I needed multiple events in one library.
+**[`43:11.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2591.34)** Like, you know, when you when you think about doing it the old way, it's just like, well, this is just insanity, you know. Why not have a search? Yeah, it's exactly what you did for years. It's just, you know, it's just like it's a ludicrous way to work now that, you know, you're like, wait a minute.
 
-**`00:00.240:`** I know, several hours of helicopter stuff.
+**[`43:26.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2606.04)** It can be better. Okay, so back to the summer camp videos and Final Cut 10. What did not work well. You've been talking about a lot of the things that did work well. And I know that we could talk about that for an hour also.
 
-**`00:00.240:`** All the footage into one folder, bucket, event, you know, and then microorganize from there, or you can use the events as the ways to organize.
+**[`43:41.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2621.58)** But what didn't work well? What didn't work well was the 1st few weeks of getting things organized? And that was when I got the media back, there was, um, I'm trying to remember exactly what happened there. You know, some of the importing XML importing didn't work quite properly.
 
-**`00:00.240:`** it came in in individual events.
+**[`44:00.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2640.48)** And I would have an event. No, I remember what it was. Okay, so I have, you know, the keyword collections is what does the organization. You know, here's waterfront, here's basketball, here's crafts, whatever. But, you know, as they were shooting, they were shooting for multiple days, I don't know, what, 2.5 , 3 weeks, something like that.
 
-**`00:00.240:`** Two basically three cameras: A camera, B camera, and then C camera, or four cameras because we also had the aerial ABC, AB, and C camera.
+**[`44:18.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2658.00)** And, um, you know, all stuff was organized by real. Like, here's a camera real one, a camera real 2. And the way that the importing worked is that I would get an event with like, um, you know, real one, A Cam real one, B Cam real one.
 
-**`00:00.240:`** multiple times during the event.
+**[`44:31.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2671.32)** Okay? And to make a long story short, I 1st got all the footage in and I had, you know, I don't know, a 100 maybe events, different events, right? So in each event, it was like in a bin. I have a lot of clips and I've got to get those clips from one, you know, from multiple events into one event.
 
-**`00:00.240:`** First massive import was an ev was multiple events with multiple um camera offloads.
+**[`44:50.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2690.04)** So that way, every clip that is baseball is not in 5 events. I want all baseball in one event in the baseball keyword collection, right? Makes sense. So it seems to me that the most obvious thing to do to make that work would be to just select multiple events and go under file and go merge events.
 
-**`00:00.240:`** And of course, you never upgrade a project in the middle of a job unless you're Chris Fenwick or Scott Simmons.
+**[`45:09.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2709.36)** And then and there is when I almost slipped my wrist and abandoned using, it went back to premiere because, you know, merge events just basically didn't work.
 
-**`00:00.240:`** you know the laptop and thunderbolt and uh yeah i did the update and opened up the event the next day and like uh crashed crash crash like it would not
+**[`45:19.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2719.56)** It kind of worked, but like, I think the straw that broke the camel's back was when I said, all right, I've got, you know, this batch of BCam events. I'm going to select, it was, you know, probably, I don't know, 12 or 20 events and said merge events and I let it run for probably 36 hours.
 
-**`00:00.240:`** Terrible crashing after updating 10.
+**[`45:35.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2735.04)** And still did not merge. I had some that I would like merge and come back 2 hours later and it would, they would have merged. or I would, um, let them merge overnight and they would have, they would have merged, but, you know, and you would like, an hour later, the beach ball, and you're like, is this thing crashed and you would sort of look at the activity monitor, if I understand how to read that stupid thing, right?
 
-**`00:00.240:`** On the desktop machine.
+**[`45:55.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2755.26)** And it would like, oh, it seems like something, it's, it's beach balling, and it's, and when he had force quid, it says final cut 10, not responding. But something is still churning. So that's why I would just do these hour long merges and just let it go.
 
-**`00:00.240:`** And I got multiple of those like, hey, things corrupted.
+**[`46:07.680`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2767.68)** And finally, it would actually, actually merge them. But it was the, I think the 36 hour one, where I was finally like, you know, screw this, and I was just, at that point, I was literally dragging clips from one, started dragging clips from one event into the other.
 
-**`00:00.240:`** you know, uh a press release, you know, please do not upgrade to 10.
+**[`46:20.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2780.88)** Yeah, and I will say, and I will say it's interesting because I've had this discussion with multiple people, and I have yet to really, personally, I have yet to really find an instance of where I felt I needed multiple events in one library.
 
-**`00:00.240:`** Well, there's corruption now.
+**[`46:36.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2796.42)** Well, you know, what I have here in this. I have an event that's only my timelines. And another editor helping me on a part of it and I've got an event with his timelines because he was doing something sort of a totally separate type of thing.
 
-**`00:00.240:`** Which we did the job in 10.
+**[`46:47.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2807.46)** I have an event that has, um, you know all the graphics, be they, uh, um, you know, quick time alphas or steel images. I have an event that are aerials because they were shooting helicopter shots and there's a lot of that because, you know, the helicopter, start to record, the helicopter goes up and flies.
 
-**`00:00.240:`** You know, a RAID five attached to it.
+**[`47:02.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2822.46)** So I've got, you know, I know several hours of helicopter stuff, but I don't, I don't even want to see those, those clips except every on a very brief occasion. So I put them in their own event. And I kept the GoPro stuff separate because, you know, the GoPro is, you know, hours of footage and you're only grabbing, you know, tiny, tiny moments out of the GoPro.
 
-**`00:00.240:`** The whole 10.
+**[`47:20.400`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2840.40)** So I let them say, and I have an event for audio. So, I guess I still sort of try to organize them like, like, um, you know, in sort of bin way. But, like, you know, I have interviews, like, I don't, I've got, you know, I don't know, an hour of interviews there, and I don't even, I know I can, like, click only on, um, keyword collections and sort of my master event with all of my real fun footage, but I don't just don't feel like I even need to
 
-**`00:00.240:`** Stable Premier was.
+**[`47:43.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2863.80)** see those interviews if I accidentally, you know, click the event thing and not a keyword collection. Hmm. That makes sense? Yeah, I mean, it does, but I guess what's different is, you know, the way I organize stuff is I have one event inside my library because I have to have one event.
 
-**`00:00.240:`** OS, Final Cut 10, nothing else.
+**[`48:03.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2883.00)** And then I have inside that event, I have folders full of keyword collections. Yeah. No, I think it's a fine, it's a fine way to worry. just a different way of organizing. events or folders or bins or what, you know, regardless of whatever silly term Apple gave to it.
 
-**`00:00.240:`** all of his bins came over too as keyword collections.
+**[`48:19.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2899.02)** It is just a place to store footage, right? And you can put all the footage into one folder bucket event, you know, and then microorganized from there, or you can use the events as the ways to organize. Now, the merchant of it things, you know, I had to do it because of the way that the logging was done through bulletproof.
 
-**`00:00.240:`** You know, conceptual things that we've never done before in editing.
+**[`48:36.000`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2916.00)** So like, you know, when I brought that stuff in, it came in in individual events. So I'm going to, um, I'm going to take the time to manually drag 1000s of clips from one event to the other because that kept me having the, uh, the organization that they did on the, uh, on the shoot.
 
-**`00:00.240:`** Drop the whole song in a timeline, you know, and then mark in point, out point, you know, lift it out, close the gap, and there's my music edit.
+**[`48:53.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2933.16)** Now, when the merging itself didn't work, I have no clue, but it was a real, it was it was very, very painful. as we were getting up and running. So so what you're saying is that bulletproof sort of ushers your way into multiple events because of the way it organizes stuff?
 
-**`00:00.240:`** Like you know, I may have a I had a job the other day.
+**[`49:13.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2953.20)** Well, they, when they did the organization, they were, you know, they, they were offloading the car. You know, they had many different card offloads. So the, um, I can't remember the exact specifics of why it came in with multiple events, but, um, I guess I could open an earlier version of the project and see, but the, you know, we had two, basically 3 cameras.
 
-**`00:00.240:`** Hey, my bouncy balls up there, but when I do that, the operation happens down there.
+**[`49:32.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2972.34)** A camera, B camera, then C camera, well 4 cameras, because we also had the aerial, A, B, and C camera, but like majority of the footage is from the A and the B camera, but those were offloaded multiple times during the event.
 
-**`00:00.240:`** You know, I try not to hurry through them because I want to try to find the best.
+**[`49:43.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=2983.38)** And I think maybe they were sorting them by real, they, by real name, I can't remember exactly, but yeah, for whatever reason, that was the, you know, the 1st massive import was an event, was multiple events with multiple camera offloads. Okay. So then what about things that surprised and delighted you?
 
-**`00:00.240:`** Yeah, I just I don't um yeah, I don't like it.
+**[`50:06.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3006.84)** Well, I've got one more really bad thing. Okay. Of course you do.
 
-**`00:00.240:`** And I remember after he did that, I saw a tweet on Twitter where I can remember who said it was like, here's how you do it in Final Cut 10.
+**[`50:12.900`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3012.90)** I've got a lot of, and then maybe there's not a, you know, no, I don't have a lot of really bad things. That was a really bad thing. The other one was, you know, 1013 came out right in the middle. And of course, you never upgrade a project in the middle of a job, Chris Fenwick.
 
-**`00:00.240:`** When you look at what anytime somebody goes, oh, that's exactly the same.
+**[`50:27.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3027.06)** Of course Scott Simmons. I do the same and don't think twice about it. You know, you do it and you work for a few hours or a day, you know, I mean, yes, you, you, you do know, like, I don't have a day to spare if the upgrade goes wrong.
 
-**`00:00.240:`** the so-and-so and such and such from two years ago.
+**[`50:39.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3039.18)** And, you know, if you do have a date to spare if the upgrade goes wrong, right? You prep before you make the update and you don't, you know, if you're if you're doing it right, you won't lose much, even if it goes wrong.
 
-**`00:00.240:`** No, yeah, you're right.
+**[`50:49.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3049.26)** That's my philosophy. Um, but I think what happened, it happened on the laptop, I was working at the house, and I, and I, you know, if anything's going to work, it's going to work on the laptop because I'm, look, I'm fast, I'm thunderbolt, I'm this, I'm that, Final Cut 10 loves, you know, the laptop and Thunderbolt.
 
-**`00:00.240:`** Oh, that's called editing.
+**[`51:04.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3064.14)** And yeah, I did the update and opened up the event the next day and like crash, crash, crash. Like it would not open. And I, it was probably more of an accidental update. It maybe that stupid thing that pops up and says, hey, you have updates, you know, now, an hour, or remind me tomorrow.
 
-**`00:00.240:`** Somebody had said, I can't remember what it was, you know, if something's exactly the same or something.
+**[`51:18.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3078.84)** And I may have not thought anything about it and hit now. And, um, and what, you know, what I used to do an update is you, you know, you save the old version. So you can have multiple versions on the machine, and I did not save the old version.
 
-**`00:00.240:`** Well, really, things are exactly the same.
+**[`51:31.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3091.14)** And I was working at the house that day, and I needed something I needed to get something out, and, um, yeah, it was just, it was, um, terrible crashing after updating 1013. So I basically, you know, so I didn't get any work done that day and I went back to uh, to 1012.
 
-**`00:00.240:`** You know, I just it's that endless debate.
+**[`51:44.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3104.46)** I didn't even try 1013 on the on the desktop machine. I only did it on the laptop. Did you ever sort out what was wrong? No, I didn't. I have not opened 1013 since then. Really? Yeah. So you're still using 10-12. Yeah, it's in one too.
 
-**`00:00.240:`** I would love to do the exact same job on a new Mac Pro.
+**[`51:59.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3119.28)** So boys and girls, don't upgrade in the middle of a project. Whatever. I have I've upgraded many projects in the middle of 1012 and 1013. Oh, I do too. I mean, I, I, you know, like if I was in a premier job and like that next update that they announced that IBC came out, I would, I would stop and upgrade that moment because there's such, you know, good stuff in there.
 
-**`00:00.240:`** You know, it's quad-core 2.
+**[`52:22.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3142.74)** Stop editing up the, yeah, I mean, I mean, you know, not literally, but maybe literally, depending on what I was doing, because, you know, I mean, there are, I mean, for the most part, these things are going to work, but there are times when they don't work, but for the most part, But I think, you know, I think the responsible advice is, you're right.
 
-**`00:00.240:`** To kind of test it out and see the power of it?
+**[`52:39.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3159.42)** Don't upgrade in the middle of a project. I think that's the responsible thing to tell people. I just had this discussion on the last episode with Dean Sherwood. And he said something, I go, oh, I would totally do it. Well, I don't know.
 
-**`00:00.240:`** And I was, you know, the library file is 200 or some odd megs.
+**[`52:52.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3172.38)** I don't want to be the guy that screwed up your career. That's my just the responsible thing is to not upgrade any software, OS, whatever in the middle of a project. Scott Simmons said it was no big deal.
 
-**`00:00.240:`** you know, there were thousands of files in this library and it was like it's Dropbox, it will take six hours to sync.
+**[`53:06.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3186.48)** The responsible thing is to not upgrade anything in the middle of our project. But we both do it. Oh, well. Okay, so what delighted you? All right. Once the event stuff got straightened out. And I think the, and it's funny, like the 1st few weeks, like every time I went to open, Oh, I got one more really bad thing.
 
-**`00:00.240:`** I did just that throughout the whole edit.
+**[`53:32.760`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3212.76)** Open a van, it would say, cannot open this event, it's possibly corrupted. Like, I got this, you know, and I don't know why early on, but not later on, but early on. That would happen a lot. Yeah, this library is corrupted. And I would have in this, I would have this fear as I booted, I'm like, oh, God, please don't be corrupted.
 
-**`00:00.240:`** It down to 14 megabytes.
+**[`53:49.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3229.92)** Don't be corrupted. It opened up. And, you know, I got multiple of those like, hey, things corrupted. Um, and I got to where like, you know, at the end of the day, every day, I would zip up that library and save that and, you know, start a new one the next day, or sometimes in the middle of the day, I would, I would sort of version it that way.
 
-**`00:00.240:`** The backdoor question.
+**[`54:06.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3246.84)** And I would export XMLs, you know, and like, all right, I'm going to take this timeline is in a good spot. going to export that XML just in case something goes wrong. I don't know why those sort of corruptions of the libraries were happening early on.
 
-**`00:00.240:`** What's that?
+**[`54:18.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3258.48)** But it seems like once it kind of, once I kind of got in the groove, it never happened again. And then I was, So delighted. I don't think it has. I dont think it crashed a single time. In, in, you know, this, you know, 2 months or whatever of work on either laptop or the desktop machine.
 
-**`00:00.240:`** I had to jump into some uh third party plugins to make sure that.
+**[`54:33.900`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3273.90)** I think you're bringing up a really interesting part about software creation, troubleshooting, and workflow. You know, if every single person was having the same kind of corruptions that you were having, clearly, the guys at Apple would be all over it and, you know, there may even be, you know, a press release, you know, please do not upgrade to 10-12.
 
-**`00:00.240:`** multiple masks together.
+**[`55:00.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3300.36)** We're taking it offline. It's been killing people's, you know, projects. There's corruption now, but this, the 10-13 thing was just like the library wouldn't open in Final Cup, but it would crank, hit the library and it would just crash. You know, this is, you know, applications unexpectedly quit.
 
-**`00:00.240:`** And there's a shot of the new BMW i8 with the door opening.
+**[`55:15.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3315.30)** That's what happened on the 1013 update. The 1012, which we did the job in 1012, was the just sort of random library corruptions. Right. Right. So the 22 totally kind of separate thing. I don't, the whole 10-13 thing, I don't consider that a...
 
-**`00:00.240:`** those masks would draw.
+**[`55:31.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3331.08)** This was consistent across both of your machines. It was because any, you know, it's one thing doing it on both of them. I was just curious is like, you know, what is the old Mac Pro, which is, you know, it's a supported system.
 
-**`00:00.240:`** No, no, no.
+**[`55:41.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3341.34)** It's an old tower. got an Nvidia GPU that's on the list. I've got a, you know, a, a, um, an e-Sat, a, you know, a raid 5 attached to it. So it's a good system, you know, and my sort of my billwether, if you will, it's like, look, if I can do this job on this machine in premiere or avid, should be able to do it in Final Cut 10 as well, unless Apple says, nope, this software is not qualified for old towers.
 
-**`00:00.240:`** audio audio working working in general with audio stuff like it just it's it's uh I wanted to edit audio slower like in Premiere I want to edit I wanted to edit aud
+**[`56:05.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3365.46)** You know, it must have something new, but don't use the word should. I hate that word. Well, you know, if I, no, it should. That's a great word because like if the competitive competing tool will do it fine on this machine, you know, why won't its competitor not do it fine on this machine?
 
-**`00:00.240:`** There's no tracks in the timeline, but you know, this was another.
+**[`56:22.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3382.02)** And it did work. It actually did work fine. It was just a little bit slower to do things. slower to boot up. Lots slower to boot the big job on the old Mac Pro versus the laptop. That's for sure. And, um, you know, things like, you know, redraws of, uh, I mean, like every time you blink, Final Cut 10 wants to redraw something.
 
-**`00:00.240:`** you know, like, oh, I wish Final Cut would do this, and you get like 10 responses, like, oh, it will, or I think you can do that, or try this, or you know, the idea of, you know, you come from a track-based editor and you would put your dialogue on V1 through four or A1 through four.
+**[`56:39.900`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3399.90)** Now, I'm going to redraw your little render, your little render outlines, your little orange render lines. I'm going to redraw your waveforms. I'm going to redraw all those thumbnails. It's like, God, just turn every possible thumbnail and waveform off because I don't want you drawing anything.
 
-**`00:00.240:`** Your effects, you know, you would have that stuff organized in an at-a-glance way.
+**[`56:52.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3412.92)** I just want to only see the clips that I have in the timeline. Um, I'm totally blanking. I had something really, uh, you were talking about redrawing, you're talking about... I talked about, I know the good thing was the, was the, how stable it was once we got into it.
 
-**`00:00.240:`** Free-for-all of like, what the fuck is this jumble of audio that's 19 layers deep?
+**[`57:09.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3429.30)** Like, you know, I mean, the only crap, like I didn't get just sort of like a random crap, like it never just crashed. You know, like you're working, you do something. That's crashed. It just, it never did that. It never, you know, Colonel Panington, it never like, you know, beach ball, spin, force quid, and it never just application unexpectedly quit.
 
-**`00:00.240:`** Photoshop mocked up version of what Michael Matzdorf wants?
+**[`57:25.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3445.92)** It was just amazingly stable. Yeah, and I think those systems. Did you ever have problems with 1011 beach balling?
 
-**`00:00.240:`** Thing where I guess they put in like a dummy clip that expanded, you know, they had three or four dummy clips that went the length of the edit.
+**[`57:36.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3456.42)** Um, I have had Final Cut 10 beach balling since Inception here and there. It's never been like just unusable at all. But, you know, I mean, but you really notice when you're doing, you know, a big job on a version and it never beach balls or crashes.
 
-**`00:00.240:`** That's awesome because that gives you what you want.
+**[`57:52.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3472.80)** Right? You know, it's like, oh, well, this is this is a good thing. Like last year when I did this job in premiere. Like I was amazed how stable Stable premiere was, you know? And I mean, these systems are not... I mean, they're not.
 
-**`00:00.240:`** I just want to hold down a key and say, Show me all my dialogue, show me all my effects, show me all my music, so that you could get that visual representation that you that Michael Madsdorf wants in his
+**[`58:04.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3484.44)** They're not the most slim down things. I mean, I've got some system extensions in there to, you know, for things I like to use, so it's not like they're, you know, OS, if I don't cut 10, nothing else, you know? So I think I think it's definitely in a stable place for sure.
 
-**`00:00.240:`** In his mocked-up file.
+**[`58:19.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3499.38)** I was really impressed. A total side note, a client brought in a Final Cut 7 project yesterday, and I, and he didn't, he had done some a rough timeline. And I said, do you mind if I move this to 10? He goes, no, I was hoping you would.
 
-**`00:00.240:`** and I D noise.
+**[`58:33.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3513.30)** So I did I used Phillips, um, 7 to 10 converter, you know? Yeah Uh, yeah, uh, 72 X, I guess it's called. And I did not realize this, but if you do it at the, you know, at the project level, all of his bins came over too, as keyboard collections.
 
-**`00:00.240:`** This is true.
+**[`58:53.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3533.04)** Yeah, I mean, I've I've done, um, I have done a, uh, couple things where I I log in in 10 and send it to premiere and edit and premiere. Interesting. Yeah. And the keyword collections, how does it deal with that? It, um, it will put like, you could have been a favorites.
 
-**`00:00.240:`** Send me a tweet, send me an email.
+**[`59:10.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3550.26)** You get a bin with subclip with keyword collections.
 
-**`00:00.240:`** Because sometimes that stuff falls through the cracks.
+**[`59:15.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3555.36)** It's quite nice, actually.
 
-**`00:00.240:`** Scott, thanks again.
+**[`59:18.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3558.06)** That doesn't make any sense to me. You log in 10 and cut in premiere, but you can put a clip in multiple keyword, you can assign multiple keywords to a clip, but you can't put a clip in multiple bins, can you? Well, you can put some clips in multiple bins.
 
-**`00:00.240:`** Any last comments?
+**[`59:32.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3572.34)** Oh, yeah. Okay. Yeah, yeah, I haven't, I've done it. done it twice. some simple things to test it out. I'm waiting for the next big job to really kind of dig into that little workflow because it was, uh, I think there was an update to, um, X of 7 recently that sort of added a few things to let, you know, to let that kind of stuff come across.
 
-**`00:00.240:`** My producer friends out there that are recommending.
+**[`59:53.520`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3593.52)** Yeah, I haven't I haven't dealt with extra 7 at all. I just felt like it was going backwards. Well, you know, I think that's, and that's sort of the, uh, and now, still in my mind, kind of the schizophrenic final cut 10 is, like there are things that are just, you know, head and shoulders, wonderful, you know, conceptual things that we've never done before in editing, and there's other things where it's like, oh, you know, just, hang on, let me slip my wrist before I do music yet.
 
-**`00:00.240:`** Yeah, we'll do it.
+**[`1:00:17.220`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3617.22)** I know you love music editing in Final Cut 10. I hate it. It's like, yeah, let me, uh, let me go be doing music out in premiere and I'll bring that back into, you know, final cut. I don't do that. Yeah. Just don't like it.
 
-**`00:00.240:`** Good night, that was loud.
+**[`1:00:29.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3629.94)** What do you not like about it? Well, when I do music editing, what I want to do is, I think, uh, it's probably an old school way of working is I want to drop drop the whole song in a timeline, you know, and then uh, mark endpoint out point, you know, lift it out, close the gap, and there's my music edit.
 
-**`00:00.240:`** Hey, did you hear?
+**[`1:00:46.980`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3646.98)** You can do all that on the subframe level and premiere and all that. But the whole, I still have a lot of timeline issues with, with final cut 10 and, you know, targeting and where things are going to go and like, you know, do I have that right thing selected right there when I add an edit or, you know, was my little, Hey, my bouncy balls up there.
 
-**`00:00.240:`** Jump on a concrete slab.
+**[`1:01:05.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3665.64)** But when I do that, the operation happens down there, you know, little things of that nature. That's, uh, you know, I, I, I think, I think could be better. I would love to do, uh, I would love to do a side by side with you and I both cutting a piece of music.
 
-**`00:00.240:`** It was really great over this last weekend.
+**[`1:01:21.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3681.18)** You and premiere, me and Final Cut 10, and see what it, or actually, I'd like to see you do it in Final Cut 10 and see what you don't like about it. I don't get it. Well, you talk about the I think you do the whole markers thing and then, uh, you know, extract from there.
 
-**`00:00.240:`** The office here where I work, they just hired some guy to come in and do a big screen, and he's going to do it all in premiere.
+**[`1:01:34.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3694.26)** And I mean, I'm a I'm a very, I'm a very slow music editor. Like, you know, I may have a I had a job the other day. Well, then in that case, premiere's perfect for you if you want to work slowly.
 
-**`00:00.240:`** But anyway, he does a little bit, yes, because he but he's I have a guy.
+**[`1:01:49.260`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3709.26)** That's the perfect tool. The, uh, I think, you know, you, you do these extensive music edits and then, um, client comes back for changes. It changes the link. You gotta go back in and, you know, music edits some more. And I think we had, you know, I think 9 or 10 music edits in there to make the song fit.
 
-**`00:00.240:`** Oh, sorry.
+**[`1:02:05.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3725.58)** It, you know, it took, takes me a long time to get them, you know, because I want to get them right, and I don't, you know, I don't, you know, I, I, I try not to hurry through them because I want to try to find the best.
 
-**`00:00.240:`** Oh, that's a good idea.
+**[`1:02:14.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3734.28)** It's not always just about like making the, um, you know, the actual cut imperceptible, but it's like finding the best part of the song to make the edit too, you know, so you have the swells there and that kind of thing. And, yeah, I just, I don't, um, you know, I don't like it.
 
-**`00:00.320:`** to support what we're doing here.
+**[`1:02:28.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3748.14)** I don't know why That's weird. Yeah, we should, though. But, you know, I skipped over your premiere as a slow editing tool. jab there because it's, it's, it is as fast as Final Cut 10. Like, what was the... I've heard you say that.
 
-**`00:00.320:`** any time now, we're going to see a new website from them because they have told they've been kind of teasing me about it, and I think that's due any time.
+**[`1:02:43.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3763.56)** When we got, the guy, Austin, is on there, was talking about the dynamic trimming thing. Yeah. And I remember after he did that, I saw a tweet on Twitter where I can't remember who he said it was like. Here's how you do it in Final Cut 10.
 
-**`00:00.320:`** Of recruiting counselors and staff as well as campers.
+**[`1:02:55.980`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3775.98)** you know, you push, you know, this, and then that, and that, and that, done. It's the same thing. And I tried it. I'm like, 0 my god, that is so nothing the same thing. It's not even funny. It's like, nowhere even, and even, avid dynamic treatment is better than premieres.
 
-**`00:00.320:`** much more robust than the Mac Pro Tower, the old school Mac Pro Tower you had.
+**[`1:03:10.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3790.50)** It's like, that's not even near as good as Premier's dynamic treatment. It's not dynamic trimming, but anyway, I digress into the whole. Well, no, and we talked about that with Austin, you know, because I used like the TiVo analogy. You know, and when you, when you look at one, anytime somebody goes, oh, that's exactly the same.
 
-**`00:00.320:`** build into the uh final piece.
+**[`1:03:28.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3808.38)** The iPhone 6 came out and I was talking with my niece and she goes, you know, that looks exactly like the so-and-so and such and such from 2 years ago. I should get, you really, you're going to make that comparison? That's ridiculous.
 
-**`00:00.320:`** Because I didn't, you know, I didn't trust it last year.
+**[`1:03:40.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3820.20)** If you're just looking at like what it looks like, like it's a fashion accessory, maybe, but it's not the same thing. Oh, yeah, you're right. It's not done. And that's okay. I mean, yeah, it'd be great to have dynamic trimming in Final Cut 10, but it doesn't.
 
-**`00:00.320:`** we ended up with something four or five thousand clips.
+**[`1:03:54.840`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3834.84)** But, you know, I mean, that when you get back to that sort of feature point counterpointing, it's like, well, you know, dynamic trimming is an Abbott, but Abbott doesn't have keywording. You know, it's like, oh, when you try keyboarding one time, you're like, oh, my God, how did, how, you know, I can't go back to editing in something like Avatar premiere because it doesn't log the same way.
 
-**`00:00.320:`** Because I get the media drive and I and it has the raw as well as the transcodes and all I put onto my RAID is just the transcodes.
+**[`1:04:11.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3851.70)** You know, it's just like this whole uh, you know, that that kind of uh, that could be an endless sort of uh, what do you call a loop that like just loops back upon itself and never ends. It could be one of those kind of...
 
-**`00:00.320:`** At the camp, yeah.
+**[`1:04:22.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3862.74)** Oh, that's called editing. Well, this is true. This is a, and that's what, that's what's prompted that whole conversation, you know, with Austin. That was episode 74. Um, was he was uh, somebody had said, uh, I can't remember what it was, you know, something it's, well, it's exactly the same or something.
 
-**`00:00.320:`** one event or one like activity from another necessarily by name.
+**[`1:04:42.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3882.30)** He goes, no, it's not. No, it's not. So anyway. Yeah, it's good to have conversations. Well, really, things are, you know, exactly the same. I mean, you know, I think you've got those big sort of fundamental differences in how the NLEs work.
 
-**`00:00.320:`** It's not the fact that it's going to save a few days of post-production time, because like me categorizing the stuff of something of this scope, and I did on the one last year.
+**[`1:04:55.920`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3895.92)** you know, keywording one, the mandetic timeline another, and it's like, they're never going to, you know, be exactly the same. You just kind of adapt. and even you learn what you like and you don't like. They're certainly, you know, I mean, this big job did open my eyes to a lot of things that, uh, you know, I didn't know otherwise.
 
-**`00:00.320:`** And it's just like, you know what?
+**[`1:05:11.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3911.46)** But I, you know, I think that, I think that overall, like, you know, you can do, and we said this before, you can do any job in any of the tools. You know, the multi-cammon, final got 10 is wonderful, but you know, premieres multi-cam is just as good.
 
-**`00:00.320:`** That one little thing they weren't able to get to it, yeah, you know, because like if someone had categorized stuff said, Oh, go to the you know, the horseback riding
+**[`1:05:24.420`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3924.42)** as the multi-cam there. It just works a little bit differently, but you can do, you know, exactly the same kind of things. And, uh, just a matter of, you know, what your, what floats your boat, I guess. Yeah, I mean, I have heard it said.
 
-**`00:00.320:`** You know, revision hell.
+**[`1:05:35.760`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3935.76)** I have not tried to use it in a couple years, but I've heard many people say that premieres multicam is now is now just as good.
 
-**`00:00.320:`** Where the exact problem was, was there an update to bullet proof or an update to final cut 10 XML or something they didn't do on set, but
+**[`1:05:45.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3945.30)** Yes, you're correct. I mean, it's got a couple features that actually, I think, makes it better, could make it better, but then again, you go back to, uh, there's, you know, you need to do some specific thing. You're like, oh, well, the way Final Cut 10 does that, it's probably better than the way Premier Malticam does that.
 
-**`00:00.320:`** Ultimately, we were okay, but that you know, it's a typical thing.
+**[`1:05:58.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3958.38)** So, you know, it's all like, you know, it's that endless debate that's just the circles back around upon itself. But I think the point that we're getting at here is you took and you threw a whole lot of media at Final Cut 10.
 
-**`00:00.320:`** And I took the piece, I took the cut of music, I cut like eight or ten or twelve shots to it, and it was co a complete counterpoint thing.
+**[`1:06:12.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3972.06)** It was a bit of an experiment. You knew the software well enough to know that it wasn't going to end horribly, and you got through your, you know, what I did last summer, uh, video project, and uh, it went well and you would use it again.
 
-**`00:00.320:`** Which could have been a hundred plus finder tags that I took time to build in the finder, then suddenly I have a hundred plus finder tags like when I just go to you know try to organize my documents or something like that.
+**[`1:06:26.040`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3986.04)** Oh, yeah, I would absolutely use it again. It went as good as I probably could have, you know, expected. I mean, were there frustrations? Yeah, were there things that could be better? Yeah, but were there things that helped the project along? Yeah, I know.
 
-**`00:00.320:`** Do the keywords in Bulletproof translate into Premiere somehow?
+**[`1:06:38.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=3998.28)** absolutely. I mean, I would love to, um, I would love to do the exact same job on a, on a new Mac Pro. I mean, you know, I think with the laptop, I mean, it's it's the top of the line retina, but it's still not as fast as a, as a new Mac Pro is.
 
-**`00:00.320:`** You know, I think like a you know scene in description kind of thing, which which gave me what I wanted.
+**[`1:06:52.620`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4012.62)** So I'd be curious as to how much better. But, you know, I can't say it didn't, you know, I wasn't like chugging along. I mean, you know, renders renders on the on the on the old tower or, you know, pretty fast. I mean, I don't, I don't, I turn, I lean my background rendering off because, um, yeah, I don't know.
 
-**`00:00.320:`** you know, was more of a micro organization.
+**[`1:07:08.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4028.94)** I have this 20 minute timeline that every shot has an orange bar over it. I guess I just don't feel like the need to fill that many render files up, even though I can delete them, but, you know, I just would render selective things.
 
-**`00:00.320:`** or give it to put a XML out that has the metadata.
+**[`1:07:18.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4038.30)** And, um, I'm surprised, and this goes back the difference in the kind of machines, I guess, not machines, but the difference in the applications. Like, you know, some simple stuff that on the old Mac Pro Tower. Final Cut 10 can't play back in real time, but I can do, I can stack 9 of those on and premiere and it can play back in real time, but that goes back to the architecture and how the software is utilizing the architecture.
 
-**`00:00.320:`** something like that.
+**[`1:07:41.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4061.28)** You know, premiere will utilize what this old Mac Pro has way better than Final Cut Tin does. Yeah, I mean, I, I, I will say that I have had multiple conversations with multiple people when, like, I remember having this conversation with somebody at SF Cutters a while ago and they go, oh, well, you know, I'm on a three-year-old iMac, and I'm like, uh, you know, I'll be, uh, to be fair, I have pretty good.
 
-**`00:00.320:`** Smart collections is an interesting thing because, like, part of me was like, okay, this is going to be great because the smart collections will be, you know, a wonderful thing to use here.
+**[`1:08:06.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4086.96)** I have access to very, very relevant, very new, and very current hardware. So maybe there are things that I am not noticing. Yeah, and you know, and I guess that's one of those like, um, you know, in a perfect world, you want to be on the perfect, uh, you know, the perfect hardware and the fastest hardware in the world.
 
-**`00:00.320:`** I don't know, six or seven hundred gigs.
+**[`1:08:23.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4103.34)** But you know, a lot of people don't. I mean there are many people who sort of don't want to try if I don't got ten because they're on the old tower. And I mean, this is like not a particularly powerful tower. It's a, uh, you know, it's quad core 2.6 gigahertz.
 
-**`00:00.320:`** By having that stuff pre-sorted as opposed to sorting it yourself because through the very act of sorting it, you are becoming more familiar with it.
+**[`1:08:35.520`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4115.52)** So like it's nowhere near the fastest processor, but it's, I've got a NVIDia K5000, um, graphics card in it, which, uh, you know, which definitely helps out. But I mean, it was, it was entirely usable. Like it, you know, I, I, I would do it again.
 
-**`00:00.320:`** Yes, you could say, oh, this is a great clip, but it could be a two-minute steady cam shot running through a soccer field where kids are playing.
+**[`1:08:50.220`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4130.22)** I would love to have an eMac Pro, but I would I would still do it again on the old, on this old tower. So I think, um, looking at the calendar, this is October 2nd. I think probably within the next month or two, we're going to see an updated refreshed version of the Mac Pro.
 
-**`00:00.320:`** It was, you know, it was macro, mic, macro, and then micro, but not to the point of where, like, you know, I didn't have to review the footage.
+**[`1:09:09.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4149.48)** And I know people from Apple listen to us. Would you be willing to load that project into a new Mac Pro if they were to send you one to kind of test it out and see the power of it? Oh, yeah, I'd love to.
 
-**`00:00.320:`** You know, I've got we had A cam and B cam, so we have two different cameras.
+**[`1:09:22.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4162.86)** I, and I, you know, perks of having a, you know, a blog website podcast. I mean, I asked my Apple contacts, like, hey, can I can I get a new Mac Pro for, you know, for testing and review. But I, you know, I think there's like a month, um, you know, there's a, there's a small window, which I could keep it.
 
-**`00:00.320:`** You kind of got to watch that stuff because kind of the moments happen during real-time playback.
+**[`1:09:42.240`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4182.24)** I'm like, well, you know, I've got to do this whole job. I not going to do. I'm not going to move. I mean, I did move machine to machine. I guess in theory, I could have just brought my Thunderbolt raid over. But I chose not to because I couldn't keep it long enough.
 
-**`00:00.320:`** You know, a quote unquote regular NLE.
+**[`1:09:53.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4193.64)** But yeah, I would love that would actually be a good thing to do now because I'm sure I'll put this in an archive of this thing on a drive somewhere. I'd be curious. Uh, 2 questions. 1st one very short. When you when you were moving back and forth, were you literally just picking up your raid and taking it home with you?
 
-**`00:00.320:`** Skim through it, find the bits I like, slice it out of the main clip and promote it up a track.
+**[`1:10:11.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4211.58)** No, no, I have 2 different 2 different raids. I just mirrored.
 
-**`00:00.320:`** Yep.
+**[`1:10:18.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4218.96)** I would I would zip the like at the end of the day, I would zip the library file, right? Just and put it on a Dropbox and I would call that like, um, you know, end of day, put the day down. And when I would get home, I would have the library file that was there on the old machine, and I would just, um, you know, sort of override the old library.
 
-**`00:00.320:`** I actually did look through it.
+**[`1:10:38.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4238.70)** I wouldnt override it. I would actually I would zip it on both places. You know what I mean? And sort of move it out of my, out of my, uh, the drive it was on. And I would unzip like the previous days or, you know, when I moved from the other place, I would unzip that library.
 
-**`00:00.320:`** Maybe I got distracted and didn't look at the rest of it.
+**[`1:10:52.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4252.50)** So the library was always the exact same name. It would just be updated with all the new stuff that I had done. Do the 2 drives have to be named the same thing? They do. And that was actually a weird thing that happened early on because Final, you know, this new is a Tim one 2 is supposed to have this better relinking stuff.
 
-**`00:00.320:`** If you wanted to go nuts with your whole rating and stuff that you can do on clips, you could let your favorites, in essence, be like the absolute heroes.
+**[`1:11:10.140`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4270.14)** where in, I thought, the theory is behind it, I think, or I thought was that I could have, you know, drive with different names, but similar folder structure. Once I point into one file, it's going to see everything. And it did not relink at all.
 
-**`00:00.320:`** Yeah, so there's plenty of ways, but hold on now.
+**[`1:11:22.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4282.56)** And so I ended up naming the drives exactly the same thing. So you never had to relink at all. Yeah, yeah. Well, you know, which is that's an old school. And that's an old final cut, 7 way of relinking. You just, you just call the drive exactly the same thing.
 
-**`00:00.320:`** And if you're doing two monitors, that could be a lot of uh space.
+**[`1:11:35.520`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4295.52)** But I had, I thought it was supposed to relink better. And I want to go back and experiment with that because I have seen that I have seen that it does relink better. And you can actually just say, here is the job folder and all the audio is in the audio folder and all the media is in the media folder and all the graphics are in the graphics folder and say, just snoop around in here and it goes, uh, uh, uh, oh, yeah, yeah, yeah, I got that, got that,
 
-**`00:00.320:`** Representation per left, but or right.
+**[`1:11:59.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4319.28)** got that. And then you say, yeah, relinking it. I think it's supposed to work that way. And it did not. I mean, I tried it. I think 3 times if I said, you know, that's this. have time to mess around with this up.
 
-**`00:00.320:`** Logging level, you are you're clicking and you're playing and watching it play back.
+**[`1:12:07.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4327.74)** It may choke when it's as much media as you have. The other weird thing was I, um, early on, like, you know, I had had my library on the raid itself and I was, you know, the library files 200 or some odd megs.
 
-**`00:00.320:`** And I think you get into that kind of thing where you start being able to miss stuff because it's so pleasant and so easy to skim it.
+**[`1:12:20.340`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4340.34)** I'm keeping, it's one, it's a trimmed library, as you like to call it. So everything is external. Do you like that term? I like the term a lot. And can I borrow that? Yes. you. As long as you call it Chris Fenwick's trimmed library.
 
-**`00:00.320:`** You know, it's it's you know, maybe my um my lack of willpower as an editor or something.
+**[`1:12:33.900`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4353.90)** So I'm making, okay, this isn't a very big file. I will just put the library onto Dropbox, you know, to move it. And, um, and like, you know, there were 1000s of files in this library, and it was like, it's drawboxes, it will take 6 hours to sync, and I'm like, what the, it's 200 megs, and I don't know why that is.
 
-**`00:00.320:`** Sit back and watch it.
+**[`1:12:52.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4372.32)** And I think Peter Wiggins, I think, was head said, hey, just zipped the library because they said, they're like a final cut project. Your 200 meg Final Cut 7 project will zip down to, you know, one meg in the library. The trimmed library will do the same.
 
-**`00:00.320:`** Right.
+**[`1:13:04.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4384.08)** If your library has, you know, 2 terabytes of media in it, it ain't going to zip down to, you know, 200 megs. So when you zip the 200 meg library, what did it zip down to? Stand by and I will tell you.
 
-**`00:00.320:`** Oh, no, no, not at all.
+**[`1:13:15.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4395.72)** I mean, they're small. They're like 30 megs, something like that. awesome. Because my library right now, if I go back to, so what I ended up doing was, and I was, I don't know, a discussion on Twitter with somebody like was saying, you know what, keep your library off your raid because, you know, your library is full of 1000s of tintsy tiny little files, raids like really big, huge files.
 
-**`00:00.320:`** Every clip that is under the notes column is instruction.
+**[`1:13:35.820`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4415.82)** So if you keep your library off your raid, your trimmed library, Final Cut 10 will like it better. So I did just that about the whole edit. I kept the library itself on like a, you know, just one of my internal sort of like document drives, not my system drive.
 
-**`00:00.320:`** a complex search string like a boot.
+**[`1:13:51.540`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4431.54)** And now on the laptop, I kept the library in my movies folder, the trimmed library. And yeah, I think it did, it did, and seen you perform better. Because when that library was on the raid, it just felt like the raid was all the time, you know, doing shit and moving around.
 
-**`00:00.320:`** And that is pretty cool.
+**[`1:14:05.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4445.16)** Yeah, so my, I just took a 63 megabyte library and zipped it down to 14 megabytes. Yeah, my my, um, my final library right now sits at uh, standby. I'm going to calculate library 346 megs and then zips down to like, yeah, 50 megs or so.
 
-**`00:00.320:`** So in each event, just like in a bin, I have a lot of clips.
+**[`1:14:22.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4462.44)** Is somebody backing a truck up to your office to unload a new Mac Pro? No, if the long guy has got a Mac Pro. He's bringing it in, but my guess is he's just going to mow the lawn. Okay, one last quick question and this is going long.
 
-**`00:00.320:`** And then and there it's when I almost slipped my wrist and abandoned using and went back to Premiere because merge events just basically didn't work.
+**[`1:14:38.220`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4478.22)** The back door question. If you could sneak into Apple and have the guys build you a feature. What would it be? Well, I mean, before you do that, the other, this is why Scott Simmons interviews end up being 2 episodes all the time.
 
-**`00:00.320:`** You know, and you would like an hour later, the beach ball, and you're like, is this thing crashed?
+**[`1:14:50.280`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4490.28)** There's always so much to talk about.
 
-**`00:00.320:`** And I kept the GoPro stuff separate because the GoPro is hours of footage and you're only grabbing tiny, tiny moments out of the GoPro.
+**[`1:14:54.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4494.18)** The controversial topic that I think is, you know, I've had a couple funny Twitter discussions about it is the whole colorboard thing because like last year I sent this out for color correction, but this year I did it myself. And it was like, all right, colorboard, it's you and me.
 
-**`00:00.320:`** Organize this stuff?
+**[`1:15:06.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4506.18)** And we're going to, we're going to Duke it out and we're going to make it work. Because I, I, I, I, before in the past, I like tried it. I'm like, screw that. I'm going to, you know, resolve or, you know, no color.
 
-**`00:00.320:`** You do know, like, I don't have a day to spare if the upgrade goes wrong.
+**[`1:15:17.700`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4517.70)** What's that? Or sending it out. Yes. But this time, I made the colorboard work, kinda. It's, I'm still not 100% on it, but it, um,
 
-**`00:00.320:`** Huh.
+**[`1:15:31.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4531.32)** It kind of worked, but there are many times like it just, it just, you know, I like, I literally could not figure it out. Like, you know, I felt like I would grab a puck. I felt like halftime I'm grabbing a puck and like, which way do I need to move?
 
-**`00:00.320:`** I mean, for the most part, these things are going to work, but there are times when they don't work.
+**[`1:15:43.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4543.02)** And I just start moving around until it starts to look good, then I tweak from there. But, you know, there multiple times, I'm like, I just can't, can't get what I need, and I would have to jump into, um, I have to jump into some 3rd party plug-ins to make.
 
-**`00:00.320:`** Anything in the middle of a project.
+**[`1:15:54.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4554.96)** And what 3rd party plugins were you using? I think the one I used at the majority of the time was, you know, speaking of Final Cut Team Grill was FX Factory, it was the, there's a lot of them in, there's are many of them in FX Factory, that's for sure, but I used the Hiawaki.
 
-**`00:00.320:`** And I would have in this, I would have this fear as I booted.
+**[`1:16:12.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4572.48)** There's the auto grade auto match in color. So there's 3, you know, they make 3 separate tools, and I would use the, um, I use the auto grade quite a bit. I didn't use the auto match very much. I just find like that auto matching, like even, you know, Final Cut 10 has an auto has matching built in.
 
-**`00:00.320:`** The next day, or sometimes in the middle of the day, I would sort of version it that way.
+**[`1:16:30.240`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4590.24)** And for every one time it works, it looks good. you know, there's 10 times that it doesn't. would agree. But then just the Hiwaki color one, which gives, you know, like basic color wheels, you know, and I would, like, I couldn't make the pucks make it look right, but I get the color wheels.
 
-**`00:00.320:`** Those sort of corruptions of the libraries were happening early on.
+**[`1:16:45.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4605.18)** Oh, you know, 3 tugs on there and it's, you know, it's right where it needs to be.
 
-**`00:00.320:`** Clearly, the guys at Apple would be all over it, and you know, there may even be
+**[`1:16:51.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4611.06)** I don't think I've even seen this Hiwaki color one, and I am downloading it as we speak. Yeah, it's cool. It suffers from an architecture issue in Final Cut. which is like it needs all those controls right on the screen. So like when you bring it up and you can put these controls on the screen, suddenly your your scopes are reflecting these weird controls on the screen.
 
-**`00:00.320:`** Yeah, and I think uh those systems did you ever have problems with 10-1-1 beach balling?
+**[`1:17:10.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4630.44)** But I think to, it brings back some normal tools that's missing that you might expect from Final Cut, Final Cut 7, but you know, it brings them back in a very, it's very responsive, very, very, very usable tool. And, um, yeah, and it's, it was my, it was my go to, uh, when I, when the colorboard didn't do its thing, it was by far my go to, uh, my go to tool.
 
-**`00:00.320:`** But you know, I mean, but you you really notice when you're doing you know a big job on a version and it never beats balls or crashes.
+**[`1:17:30.360`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4650.36)** Very cool. Yeah, I was just showing somebody the other day how in the colorboard you can gang up multiple masks together. And I had to do something where it would have been nice if I had had a pen tool where I could just draw around something, but it was on that BMW piece.
 
-**`00:00.320:`** And I and he didn't k he had done some a r a rough time line.
+**[`1:17:44.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4664.10)** And there's a shot of the new BMW I 8 with the door open and it has these gold. Yes, it has these goal wing doors. Yeah, you're a big car car fan. So it has these go wing sort of not go wing, but these weird doors that slide upward.
 
-**`00:00.320:`** Exas7 recently that sort of added a few things to let you know to let that kind of stuff come come across.
+**[`1:18:01.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4681.08)** And it was in a very dingy room. And I wanted to make the car pop a little more. So through a series of rectangles, I was able to kind of, you know, trace the shape of the car, and then I did an outside mask adjustment where I could pull down the luminance of the rest of the room.
 
-**`00:00.320:`** What do you not like about it?
+**[`1:18:21.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4701.18)** The masking's good. It needs tracking of those masks. tracking would be nice. Yes. And I know there are keyboard shortcuts to go to everything, but I wish that you could tell, like, when I go to the color board, always start with the exposure dot, the exposure tab, like it goes to color by default, I'm like, I think those are out of order.
 
-**`00:00.320:`** As the multi-cam there, it just works a little bit differently.
+**[`1:18:41.400`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4721.40)** I think those are out of order too. Yeah. Okay. So is that your choice? Um, color masking or tracking track masks? If I could sneak into Apple? Yeah. Oh God, no, no, no, no, no, no. No, no, no. No, please. Now, transitioning into episode two.
 
-**`00:00.320:`** and you got through your what I did last summer video project, and it went well, and you would use it again.
+**[`1:18:58.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4738.32)** Girl Scott Simmons, part three. No, I think I'll do it quickly. I mean, it would be, it would be audio, audio working, working in general with audio stuff. It just, it's... I wanted to edit audio slower, like in premiere. I want to edit.
 
-**`00:00.320:`** So I think looking at the calendar, this is October 2nd.
+**[`1:19:12.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4752.48)** I wanted to edit audio better, like in premiere. I totally disagree. And not just like making music edits, but things like, um, you know, yes, it's a, it's a, uh, there's no tracks in the timeline, but, you know, this was another, there's many these 20 Twitter discussions that were had during this project about stuff, because you make a comment like, you know, like, oh, I wish Final Cup would do this and you get like 10 responses like, oh, it will or, or I think you can do that or try
 
-**`00:00.320:`** a blog, website, podcast.
+**[`1:19:36.780`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4776.78)** this or, um, you know, the idea of, you know, you come from a track-based editor and you would put, you know, your dialogue on V1 through 4 or A1 through 4, your effects, you know, you would have that stuff organized. and add a glance where you can sort of look down and be like, all right, I know exactly what I've got.
 
-**`00:00.320:`** I mean, I did move machine to machine.
+**[`1:19:52.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4792.38)** where stuff goes, but, you know, in Final Cut 10, you get this free-for-all of like, what the fuck is this jumble of audio that's, you know, 19 layers deep, what goes where and what, you know, what exactly is what? Have you seen the Photoshop mocked up version of what Michael Matzdorff wants?
 
-**`00:00.320:`** Wherein I thought the theory is behind it, I think or I thought was that I could have drive with different names but similar folder structure.
+**[`1:20:11.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4811.16)** I have that, and I saw someone one time was saying, here's what I do, and they showed like this, you know, thing where I guess they put in like a dummy clip that, uh, you know, expanded, you know, they had 3 or 4 dummy clips that went the length of the edit, and then, but then they would have to manually, like, move these connected clips.
 
-**`00:00.320:`** Naming the drives exactly the same thing.
+**[`1:20:26.820`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4826.82)** I'm like, that's awesome because that gives you what you want, but the time it takes to build that is just insanity. Yeah, agreed. You know, and it's like, we need to, and I mean, I'm fine with no tracks for video for the most part.
 
-**`00:00.320:`** actually just say, here is the job folder, and all the audio is in the audio folder, and all the media is in the media folder, and all the graphics are in the graphics fo
+**[`1:20:39.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4839.30)** I mean, that's that's okay. you know, where you need that sort of visual organization. Um, and it's not just like organizing, you know, for like export to pro tools or whatever. It's just sort of the visual reference of being able to, you know, quickly see what you have and what's going where, you know, that that is lacking.
 
-**`00:00.320:`** And say, just snoop around in here and it goes, uh uh uh uh oh, oh, yeah, yeah, yeah, I got that, got that, got that.
+**[`1:20:55.560`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4855.56)** And it's also lacking the idea of like, you know, I miss all my, uh, my, that one interview is all on V one. I want to throw you know, a master compressor on the entire track. That could that could come through roles-based mixing.
 
-**`00:00.320:`** There's always so much to talk about.
+**[`1:21:06.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4866.72)** We all know this, blah, blah, blah. But that whole, um, just that whole audio working world is just, it's, it's, it's far, far from where it, you know, really should be, it could be. I just had an idea of a feature that may not be difficult to do, you know, if you open up your, um, if you open up your uh, timeline index, uh, command shift too.
 
-**`00:00.320:`** It kind of worked, but there are many times like it just, it just, you know, I like, I literally could not figure it out.
+**[`1:21:28.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4888.86)** wonderful, wonderful, wonderful thing, the timeline index. Do you not like it? Oh, I love it. Yeah, just I said wonderful, wonderful thing. I got an example of... It sounded a little sarcastic, Scott. I'm sorry. I am full of sarcasm, yes, but I'll tell you a good use of it.
 
-**`00:00.320:`** I would agree.
+**[`1:21:42.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4902.18)** Like in, in, in the case of like audio editing, like this one interview girl, you know, she needs, um, uh, she needs, uh, our audio needs to be analyzed and denoyed. So you've got de-noisy and built-in, to final cut tent, right? So I could go into my timeline index.
 
-**`00:00.320:`** suddenly your your uh scopes are reflecting these weird controls on the screen.
+**[`1:21:57.540`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4917.54)** I could search for, you know, the clip name. And there's 20 inches of the clip name. I just select all and go into the audio tab and say, you know, noise reduction. It clicks on, it analyzes the default settings great. And ID noise.
 
-**`00:00.320:`** Always start with the exposure dot, the exposure tab.
+**[`1:22:11.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4931.46)** You know, that's, that's a wonderful example of uh, timeline index and exactly what it should do, which helps help you do stuff in the timeline. Exactly. And I think it would be cool if you, if there was some sort of a keyboard shortcut where without even opening the key, the timeline index, if I could, and I don't know what it would be, there's definitely some thought process to put into this, where I could just say, I just want to hold down a key and say, show me all my dialogue,
 
-**`00:00.320:`** If you open up your timeline index, Command Shift 2.
+**[`1:22:39.240`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4959.24)** show me all my effects, show me all my music so that you could get that visual representation that you, that, you know, Michael Matdorf wants in his, in his mocked up file. Now I'm going to have to go find that file for this show notes.
 
-**`00:00.320:`** Wouldn't show me those thumbnails, but I still wanted to see thumbnails for the B-roll stuff.
+**[`1:22:52.440`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4972.44)** But the show notes. I mean, you know, it's kind of like, it does, it's kind of, it's part way there for some stuff. Like, you know, you can't adjust individual like, uh, you know, lane, clip heights, if you will, but like, you know, I, talking about redrawing thumbnails and whatnot.
 
-**`00:00.320:`** Has yet to be actually you know, it's kind of untouched at this point.
+**[`1:23:05.880`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4985.88)** Like, you know, all of my sort of primary storyline are interviews in this one particular clip. And I'm like, you know what? don't need you to redraw all the stupid waveforms for the interviews or the thumbnails for the interviews every time I, you know, zoom around.
 
-**`00:00.320:`** Audio is important, so we need some better audio educing tools.
+**[`1:23:19.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=4999.80)** So I like took all the interviews, assigned a new subroll to them, and then I went into the timeline index and said, all right, you know, did the little minimized thing where it like wouldn't show me those thumbnails, but I still wanted to see thumbnails for the B-roll stuff.
 
-**`00:00.320:`** And if you have any suggestions, and Scott, this goes to you too.
+**[`1:23:34.020`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5014.02)** So like things like that are kind of cool. You have to kind of, you know, monkey around a bit to make that happen. But, you know, there's a lot of power in there. I think I think some of the power of it has yet to be fully realized and possibly has yet to be actually, you know, it's kind of untouched at this point because, you know, a lot of this stuff we're talking about, like the audio, especially, it will be improved for sure.
 
-**`00:00.320:`** For sure.
+**[`1:23:54.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5034.96)** I mean, it has to be improved to, you know, move to, you know, another level of consciousness in people's minds. So I think, you know, all this stuff is still going to come, but it's just audio is important. So we need some better audio Anderson tools.
 
-**`00:00.320:`** Number one, Scott, thanks again.
+**[`1:24:07.380`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5047.38)** Two speakers, one screen.
 
-**`00:00.320:`** With the bend gate, everybody's talking about it.
+**[`1:24:10.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5050.86)** Yeah, it's true. Unless you're 3D. that's a whole other. That's still one screen. Anyway. Any last comments? Nah. That's enough, I guess. You want to come back and do this again? Yeah, I should, if I, if I get the review written, we'll come back and chat after that, because I'll go into more detail on some of the, I mean, there's several stuff we had, we didn't even, I know, but, you know, people, people's commutes are only so long.
 
-**`00:00.320:`** However, we also shipped 10 million phones that weekend.
+**[`1:24:36.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5076.96)** Yes, this is true. This is true. Okay. Scott, stick with me. Let's just wrap up the show here. I'm gonna just, I'm gonna, I'm gonna drag you through the clothes, okay? Okay. All right. So, uh, number one, Scott, thanks again. We will come back.
 
-**`00:00.320:`** I want to do this in Final Cut 10.
+**[`1:24:52.200`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5092.20)** We will do this again. I want to ask everybody who's listening to go to the iTunes and leave comments and you can leave stars because that helps other people find the show. And if you have any suggestions, and Scott, this goes to you too.
 
-**`00:00.320:`** Yeah, that's good.
+**[`1:25:06.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5106.66)** If you have any suggestions of people that you would like to hear interviewed on the show, send me a tweet, send me an email, I'm sure you can figure out my email address, and if I don't respond back to you, I am asking you, bug me again, because sometimes that stuff falls through the cracks.
 
-**`00:00.320:`** I want to come on and do a, you know, I'll show you how people use Premiere Show, and you're like, no, I've already done that show.
+**[`1:25:24.780`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5124.78)** We all have busy lives. And some of the better interviews I've ever had, this one, notwithstanding, has come from suggestions from listeners of the show. Scott, thanks again. Thanks for listening. We'll be back. This is Friday show. We'll be back Monday with something.
 
-**`00:00.320:`** Um, sure, but not anytime soon.
+**[`1:25:41.400`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5141.40)** I don't know what it is. I actually have a few emails that some of the my producer friends out there that are recommending. So we'll be back Monday with another episode of Final Cut Grill. Say goodbye, Scott. Oh, goodbye. I was gonna think we could just do the 2nd half of this show Monday, but no, you're right.
 
-**`00:00.400:`** Yes.
+**[`1:25:56.400`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5156.40)** D different person on Monday. Yeah, will do. You will be back again, I promise. We'll talk more later. Thanks. All right. Goodbye, everybody. Later, later.
 
-**`00:00.400:`** you made a comment either to me privately or on Twitter about how I think you said something about the a new retina seemed to be just
+**[`1:26:33.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5193.72)** Pardon, pardon me there. I didn't cough on purpose. Wow. Good night, that was loud. Even I realize it's something like, we talk offline on a, especially on a pretty regular basis and like, you know, I like, we make fun of it.
 
-**`00:00.400:`** Uh there was um is it C one hundred?
+**[`1:26:48.300`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5208.30)** Like, I like people that I can make fun of because they make fun of, right, with me right back.
 
-**`00:00.400:`** Bridge Eye Bulletproof is what was used to do the transcoding as well as the organization.
+**[`1:26:54.480`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5214.48)** To wrap up this version of the Apple Marketing podcast, I think I use that. Apple marketing. I, you know, if I got a dime, if I got one dime out of Apple, you could say that.
 
-**`00:00.400:`** Subcategory one is activities, and all those, you know, that 3,000 clips of activities is then subcategorized into another.
+**[`1:27:07.860`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5227.86)** You'd think they could sponsor, right? I mean, they have lots of money. I would love... I think our money in the FX factory does. Hey, did you hear the totally, this show is completely off the rails. Did you hear? It's like the afterstow.
 
-**`00:00.400:`** Know one thing from another, and someone there on the shoot was able to actually categorize that stuff.
+**[`1:27:20.940`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5240.94)** But like it's a ghost trek. when this one comes out, you wrap the show, then you have like a 30 seconds of silence, then you put all this shit in there. It's the 1st ghost track for Final Cut 10 Grill. Okay. So let's do it.
 
-**`00:00.400:`** Even in a one-day shoot in a multi-million dollar home, I get the footage coming back and you know, I don't know one bedroom for the
+**[`1:27:33.720`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5253.72)** Okay, right now we're going to do the absolute rap, and then I'll lift this out from your cough on. So, uh, that'll be the ghost truck. No, but, uh, it was after the um, the weekend of the iPhone 6 with the bend gate.
 
-**`00:00.400:`** You know, there are certain things that one can do in the course of production and post, it's going to get you a better final result.
+**[`1:27:49.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5269.50)** everybody's talking about it. They say the iPhone 6, you know, is bending in people's pockets and stuff, duh. You know, don't sit on your iPhone, you tard. But, um, no, they, um, Apple's stock went down 4% in market cap, and they lost $23 billion in market capitalization.
 
-**`00:00.400:`** And finder tags to automatically create keywords in Final Cut 10 also.
+**[`1:28:10.080`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5290.08)** It's a lot. Dropping the bucket for them, but a lot for the lay folks like us. Guys, the band thing was so stupid. It's like, you know, and I'm like, yes, you know, Apple's going to take it on the chin and plus get, you know, um, you know, slathering, you know, blow job praise for anything that they do, you know, no matter what it is, because it's just nature of being apple.
 
-**`00:00.400:`** Event, it would put all the biking into one keyword collection.
+**[`1:28:27.540`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5307.54)** But like, yeah, just, you are, you, you manly, you know, He-Man hands are, you know, using all of your strength to bin this large piece of metal. It's like, yeah, yeah. yeah, it's gonna bend. If you put in your pocket and jump on a, you know, concrete slab.
 
-**`00:00.400:`** Oh yeah, absolutely the more data you have, the longer it's going to take for it to sort through that stuff.
+**[`1:28:42.660`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5322.66)** It's just like, oh, come on people. Well, and then you said that there was only like Apple said, you know what? It's true. We received 9 complaints of people saying that their phone bent. However, we also shipped 10000000 phones that weekend. It's like, if you really think they were going to put out a phone, they didn't actually see how easy it would been, then you're kind of naive.
 
-**`00:00.400:`** The rest of the podcast is shit, but this go to 25 minutes here.
+**[`1:29:06.180`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5346.18)** It's like, uh, hey, uh, Johnny, did you see if these things bent? Oh, I thought you were going to do that, Schiller? Well, it's like... If you really think they were going to redesign into a new tool that didn't have some merit.
 
-**`00:00.400:`** The way I used to work is I would take like, you know, the soccer footage, string it out in its own project or timeline, and then I would.
+**[`1:29:17.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5357.16)** That's real naivete that to think that it's, you know, as bad as some people have thought, thinks that it is, you know, and it's just not, no company is going to do that. Even if you make no money from the product, it's an important product, you're not going to put out something that just, either doesn't work or is like a total POS.
 
-**`00:00.400:`** So, but this is what I was saying.
+**[`1:29:35.760`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5375.76)** You know what I mean? Although that's what everybody still thinks. So many people still think that. There are many that... Yeah, yeah, there are still many to think that, yes. Not near as many as I used to be, but it was really great over this last weekend.
 
-**`00:00.400:`** Final Cut 10, and it's interesting because with Premiere having HoverScrub, a very similar way of kind of being able to view your footage.
+**[`1:29:47.640`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5387.64)** I got to spend some time with my niece, my nephew and his wife and their kid. And they were on Cafe Batiste and Esther Fenwick. And actually, sorry, Esther, I don't know if you go by, if you use our wonderful name. At any rate.
 
-**`00:00.400:`** It depends on how many clips I have in the in the in the keyword collection.
+**[`1:30:04.740`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5404.74)** Uh, and she was saying that she had just started a project, or she started a project with a, and I don't know the woman's name, so I apologize, but apparently she's a fairly well-known documentarian, and the woman said, I want to do this in Final Cut 10.
 
-**`00:00.400:`** Have you seen the footage and are you giving me the best representation of it?
+**[`1:30:19.980`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5419.98)** And she's like, I've never used it. She goes, that's okay. We'll learn it together. Aw. And, and the, and, but the one... No, no, no, no. The point being is that here is a producer who is motivating the changeover because she is hearing good stuff about the software.
 
-**`00:00.400:`** Yeah, I will watch every single performance take of the song in real time.
+**[`1:30:41.160`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5441.16)** that's good. Yeah, it's very interesting. There's lots of good things to say. I mean, same with any tool. Good things, bad things. Yep, and I'm still amazed that you are bopping back and forth between apps the way you do. Blows me away.
 
-**`00:00.400:`** So, and I realized that each one of these questions could elicit a one-hour response.
+**[`1:30:56.580`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5456.58)** Yeah, I don't know. I'm crazy I guess. What can I say? It was fun. I, you know, I enjoy, like, when I was in the smaller camp project, jumping over to premiere, is really a weird, you know, kind of, uh, to see him from those 2 different, like, perspectives so close up was a very, uh, enlightening kind of experience.
 
-**`00:00.400:`** You have that little search bar in your bin, and you can.
+**[`1:31:14.100`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5474.10)** I would recommend it. I would recommend it to you. You know what? I don't have that kind of time. I kid you not. I don't recommend to you at all. Don't do it.
 
-**`00:00.400:`** Well, if they use them at all.
+**[`1:31:24.960`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5484.96)** Although, although apparently, uh, the office here where I work, they just hired some guy to come in and do a big screen and he's going to do it all in premiere. You ready? But I don't have anything to do with that. But get him on the show.
 
-**`00:00.400:`** Keywords, or these, you know, these three things from the note column, but you know, there's a fourth one that I didn't include, so I just didn't.
+**[`1:31:40.500`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5500.50)** Yeah, maybe I will. No, I don't think I don't think he used his final content at all. Well, you had Austin doesn't use final cuts in. Well, he does a little bit, yes, because he, but he's have a guy. Well, you met a comment a couple episodes ago.
 
-**`00:00.400:`** And all stuff was organized by Real.
+**[`1:31:52.320`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5512.32)** You were something in Premier. I don't know anybody uses that at all. And I contacted you. I said, I want to come on and do a, you know, I'll show you how people use premiere show and you're like, no, I've already done that show.
 
-**`00:00.400:`** And then I have inside that event I have folders full of keyword collections.
+**[`1:32:01.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5521.80)** I don't want to do that. So you rejected that topic idea. I mean, I did do a whole premiere show with Steve Martin. Do you want to come on and talk just about premiere sometime? Sure, but not anytime soon. People don't want to.
 
-**`00:00.400:`** What about things that that surprised and delighted you?
+**[`1:32:14.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5534.46)** This show has gone an hour and a half now. The ghost track is like a massive.
 
-**`00:00.400:`** Got straightened out.
+**[`1:32:19.800`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5539.80)** I could put half of the show and it goes track. Do you like Pearl Jam? You a Pearl Jam fan? No. Is that Vetter? Yeah. What's his name? Eddie Vedder? He played it. He played at a show that I did. He was the secret guest artist.
 
-**`00:00.400:`** So delighted, I don't think it crashed a single time in this two months or whatever of work on either laptop or the desktop machine.
+**[`1:32:35.460`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5555.46)** I mean, you know, it's a, you know, great rock band, but like they had some really, really good ghost shows. I mean, ghost tracks were, you know, they're a known thing and see, back in the CD world, there's not so popular in, uh, what's weird is like when you would have a CD with a ghost track and you buy the digital version, you know, you've got all these short little files and the last file is like, you know, 17 or 28 minutes long because you've got this ghost track.
 
-**`00:00.400:`** A whole lot of media at Final Cut 10.
-
-**`00:00.400:`** The new Mac Pro is.
-
-**`00:00.400:`** graphics card in it, which you know, which which definitely helps out.
-
-**`00:00.400:`** of the Mac Pro, and I know people from Apple listen to us.
-
-**`00:00.400:`** But I think there's like a month, there was a small window in which I could keep it.
-
-**`00:00.400:`** Make it look right, but I get the color wheels.
-
-**`00:00.400:`** tools and I would use the um I use the auto grade quite a bit I didn't use the auto match very much so I just find like that auto matching I even
-
-**`00:00.400:`** Shortcut where, without even opening the key the timeline index, if I could, and I don't know what it would be, there's definitely some thought process to put into this, where I could just say
-
-**`00:00.400:`** So uh and that'll be the ghost track.
-
-**`00:00.400:`** Yes, Apple's going to take it on the chin and plus get slathering blowjob praise for anything that they do, no matter what it is, because it's just the nature of being Apple.
-
-**`00:00.400:`** Yeah, yeah, just you're you are you you manly, you know, he-man hands are you know using all of your strength to bend this large piece of metal.
-
-**`00:00.400:`** Either doesn't work or is like a total POS.
-
-**`00:00.400:`** Yep, and I'm still amazed that you are bopping back and forth between apps the way you do.
-
-**`00:00.480:`** He's been working on it for actually a couple of months, and I've been pestering him like a little gnat in his ear.
-
-**`00:00.480:`** At any rate, let's go now to, it looks like Scott's ready.
-
-**`00:00.480:`** The project on my home system, which is basically my Retina laptop and a you know a Thunderbolt RAID there.
-
-**`00:00.480:`** Something like that, first of all.
-
-**`00:00.480:`** the um the original media and the trans codes?
-
-**`00:00.480:`** Back from the chute to you know, that actually made some kind of sense in voice production was a wonderful thing.
-
-**`00:00.480:`** So I don't know how embedding into a QuickTime file how embedding metadata into a QuickTime file works, but it does work.
-
-**`00:00.480:`** This podcast is about Final Cut 10.
-
-**`00:00.480:`** There's only one thing that I miss.
-
-**`00:00.480:`** All right, I'm just gonna kind of skim over these and see.
-
-**`00:00.480:`** I don't have time to watch it.
-
-**`00:00.480:`** Where um no, actually, I think weren't you on Cafe?
-
-**`00:00.480:`** I had two days to cut this piece.
-
-**`00:00.480:`** Well, w let's go back five years.
-
-**`00:00.480:`** Would you watch all the foot please tell me you're not watching all the footage in real time.
-
-**`00:00.480:`** You sort of have to watch that because the performance is part of the piece.
-
-**`00:00.480:`** You know, if you can, but that's a business, that's what an editor does, right?
-
-**`00:00.480:`** That's why Skype is getting all funky.
-
-**`00:00.480:`** What didn't work well was the first few weeks of getting things organized.
-
-**`00:00.480:`** Like, um, you know, in sort of been way.
-
-**`00:00.480:`** Now why the merging itself didn't work, I have no clue, but it was a real it was very, very painful as we were getting up and running.
-
-**`00:00.480:`** Of course you do.
-
-**`00:00.480:`** And I, and I, it was probably more of an accidental update.
-
-**`00:00.480:`** And what you know, what I used to do in updates, you save the old version, so you can have multiple versions on the machine.
-
-**`00:00.480:`** thing to tell people.
-
-**`00:00.480:`** Well, yeah, you know, if I it's no, it should.
-
-**`00:00.480:`** You know, redraws of, I mean, like every time you blink, Final Cut Team wants to redraw something.
-
-**`00:00.480:`** I'm totally blanking.
-
-**`00:00.480:`** You can put a clip in multiple keywords.
-
-**`00:00.480:`** Well, you talk about the I think you do the whole markers thing and then extract from there.
-
-**`00:00.480:`** Final Cut 10 can't play back in real time, but I can stack nine of those on in Premiere and it can play back in real time.
-
-**`00:00.480:`** I just would render selective things.
-
-**`00:00.480:`** I don't know why that is.
-
-**`00:00.480:`** Yeah, it's cool.
-
-**`00:00.480:`** And it was in a very dingy room, and I wanted to make the car pop a little more.
-
-**`00:00.480:`** You know, trace the shape of the car, and then I did an outside mask adjustment where I could pull down the luminance of the rest of the room.
-
-**`00:00.480:`** No, I totally disagree.
-
-**`00:00.480:`** And actually, sorry, Esther, I don't know if you go by if you use our wonderful name.
-
-**`00:00.480:`** Here is a producer who is motivating the changeover because she is hearing good stuff about the software.
-
-**`00:00.480:`** You know, great rock band, but like they had some really, really good ghost shows.
-
-**`00:00.560:`** About, hey, come on the show, come on the show.
-
-**`00:00.560:`** It's a great way for me to sort of make my own collection in off times.
-
-**`00:00.560:`** It is a corporate piece for a very large summer camp.
-
-**`00:00.560:`** It's really perfect for that, which is why we're like, you know, it's like, oh, this would be perfect for Final Cut 10.
-
-**`00:00.560:`** Oh, so somebody else is doing all the transcoding for you?
-
-**`00:00.560:`** This is interesting.
-
-**`00:00.560:`** If you are working in a situation where you have an assistant and you're just the editor, not just the editor, but you're the editor, or in this situation, you're
-
-**`00:00.560:`** But in this case, everything was keyworded.
-
-**`00:00.560:`** You know, hopefully, I don't know if I have the absolute best of everything.
-
-**`00:00.560:`** The first way is what I was still advocating even at the beginning of this show about doing b-roll string outs.
-
-**`00:00.560:`** You're showing a half second, or you're showing all, and you hit the L key and start playing, and then you look to the viewer to see what you're seeing.
-
-**`00:00.560:`** That it in this quote unquote new economy, quite often, and I'll give you the perfect example, this BMW thing I just cut last week.
-
-**`00:00.560:`** Are you are you uh do you think you made a mistake cutting this in Final Cut 10?
-
-**`00:00.560:`** Correct me if I'm wrong.
-
-**`00:00.560:`** It's fantastic.
-
-**`00:00.560:`** But no, actually, there was more than there was probably eight or ten.
-
-**`00:00.560:`** There was, I'm trying to remember exactly what happened there.
-
-**`00:00.560:`** No, I remember what it was.
-
-**`00:00.560:`** I have an event that are aerials because they were shooting helicopter shots, and there's a lot of that because the helicopter starts recording, the helicopter goes up and flies.
-
-**`00:00.560:`** Open event, it would say, cannot open this event, it's possibly corrupted.
-
-**`00:00.560:`** It would just be updated with all the new stuff that I had done.
-
-**`00:00.560:`** Do you not like it?
-
-**`00:00.560:`** I would do it.
-
-**`00:00.560:`** Apple's stock went down four percent in market cap, and they lost twenty three billion dollars in market capitalization.
-
-**`00:00.560:`** a project or she started a project with a and I don't know the woman's name, so I apologize, but apparently she's a fairly well known documentarian.
-
-**`00:00.640:`** adventure sports and and so that all that was done for me on set so it it took me not the fact it just took me less time to get ready for it like there's stuff that I didn't physically
-
-**`00:00.640:`** We also did a smaller camp job of almost the same thing, but just scaled down tremendously.
-
-**`00:00.640:`** I did not mean to go into a commercial about that.
-
-**`00:00.640:`** Give me the XML and they imported into Premiere.
-
-**`00:00.640:`** I believe and I think that as wonderful as the whole skimming thing is and how quickly you can move around media
-
-**`00:00.640:`** And V3 is like, it's a pretty good V2 is like, well, usable and V1 is fine.
-
-**`00:00.640:`** Let's start with what did not work well.
-
-**`00:00.640:`** You've been talking about a lot of things that did work well, and I know that we could talk about that for an hour also.
-
-**`00:00.640:`** Keyword collections and sort of my master event with all of my real fun footage.
-
-**`00:00.640:`** So what you're saying is that bulletproof sort of uh ushers your way into multiple events because of the way it
-
-**`00:00.640:`** Should be able to do it in Final Cut 10 as well, unless Apple says, nope, this software is not qualified for old towers.
-
-**`00:00.640:`** 7 to 10 converter, you know?
-
-**`00:00.640:`** Okay.
-
-**`00:00.640:`** You can do all that on the subright front, subframe level, and premiere and all that.
-
-**`00:00.640:`** I think that overall, like you know, you can do, and we said this before, you can do any job in any of the tools.
-
-**`00:00.640:`** When you were moving back and forth, were you literally just picking up your RAID and taking it home with you?
-
-**`00:00.640:`** Okay.
-
-**`00:00.640:`** We need some and I mean, I'm fine with no tracks for video for the most part.
-
-**`00:00.640:`** I I am full of sarcasm, yes, but I'll tell you a good use of it.
-
-**`00:00.720:`** Are you going to edit this pause out?
-
-**`00:00.720:`** Or is this the bathroom that's in the hallway or in the the master suite?
-
-**`00:00.720:`** I can't.
-
-**`00:00.720:`** Do you do you think that there is a um that there is a disadvantage
-
-**`00:00.720:`** Is you know, the favorites were my favorites, but then I would often put like a marker on the like what would be like the V4.
-
-**`00:00.720:`** Or, and here's the question I have for you: you can scale the icon to wrap.
-
-**`00:00.720:`** The number one important thing to do as an editor is watch the footage.
-
-**`00:00.720:`** I need to better spend that time watching that other thing in real time.
-
-**`00:00.720:`** And to make a long story short, I first got all the footage in and I had, you know, I don't know, a hundred maybe events, different events, right?
-
-**`00:00.720:`** I can't remember the exact specifics of why it came in with multiple events, but I guess I could open an earlier version of the project and see.
-
-**`00:00.720:`** I mean, I you know, like if I was in a premier job and like that next update that they announced at IBC came out, I would stop and upgrade that moment because there's such good stuff in there.
-
-**`00:00.720:`** Interesting.
-
-**`00:00.720:`** Well, you know, I think that's and that's sort of the still in my mind, kind of the schizophrenic final cartoon.
-
-**`00:00.720:`** Yeah, and you know, and I guess that's one of those like in a perfect world, you want to be on the perfect, you know, on the perfect hardware and the fastest hardware in the world.
-
-**`00:00.720:`** It was fun.
-
-**`00:00.800:`** Sent me a little escape message saying he's on the phone with his client.
-
-**`00:00.800:`** It should be interesting because it was a giant undertaking.
-
-**`00:00.800:`** Sorry, phone rang clam.
-
-**`00:00.800:`** No, I did not because the keyword collections are already created.
-
-**`00:00.800:`** And to me, that is still something that I miss because it allows me to kind of gauge how well
-
-**`00:00.800:`** In the end, it may have made the project better.
-
-**`00:00.800:`** Of instruct in the note column.
-
-**`00:00.800:`** So, boys and girls, don't upgrade in the middle of a project.
-
-**`00:00.800:`** Let me go be doing music attending in Premiere and I'll bring that back into Final Cut Ideas.
-
-**`00:00.800:`** A trimmed library will do the same.
-
-**`00:00.800:`** That is lacking.
-
-**`00:00.800:`** Hey, Johnny, did you see if these things bent?
-
-**`00:00.800:`** You know what?
-
-**`00:00.880:`** Because I knew I'd become the majority of it at my office.
-
-**`00:00.880:`** Besides the monetary side of it, it also means your editor is not like crafting what he needs to craft.
-
-**`00:00.880:`** Dropping the bucket for them, but a lot for the lay play folks like us.
-
-**`00:00.960:`** I guess if you're paying a flat rate, you don't really care how much time it takes the editor to do something.
-
-**`00:00.960:`** And begin to start pulling stuff in and just and finally got in, and nothing works.
-
-**`00:00.960:`** Released a tutorial on premiumbeat.
-
-**`00:00.960:`** So then I have a keyboard collection that's all that's all biking.
-
-**`00:00.960:`** unused.
-
-**`00:00.960:`** I know the footage is good as doing this same job in Premiere.
-
-**`00:00.960:`** 1.
-
-**`00:00.960:`** I leave my background rendering off because I don't know.
-
-**`00:00.960:`** Or sending it out.
-
-**`00:00.960:`** She needs our audio needs to be analyzed and denoised.
-
-**`00:00.960:`** Okay.
-
-**`00:01.040:`** ProRes LT is a great.
-
-**`00:01.040:`** You can choose to embed the file or use an XML, and it will come in in both FileCut 10 and Premiere because at the same time we were doing this BigCamp job.
-
-**`00:01.040:`** It can be better.
-
-**`00:01.040:`** It kind of worked, but like, I think the straw that broke the camel's back was when I said, All right, I've got this batch of BCAM events.
-
-**`00:01.040:`** End of day and put the date on it.
-
-**`00:01.040:`** To see them from those two different perspectives so close up was a very enlightening kind of experience.
-
-**`00:01.120:`** Well, again, this gets down to and this is a whole nother discussion that I don't want to get into today, is how do you as an editor protect yourself from
-
-**`00:01.120:`** How did I find anything?
-
-**`00:01.120:`** I use their music.
-
-**`00:01.120:`** It depends on the job, what the footage is, where it came from, how much time you have to do it.
-
-**`00:01.120:`** Okay, so I'm looking at the time we have here and how much time you have and how much time I have.
-
-**`00:01.120:`** Who knows what's going to happen next year?
-
-**`00:01.120:`** Yeah, I mean it does, but I I guess what's different is w the way I organize stuff is I have one event inside my library because I have to have one event.
-
-**`00:01.120:`** I only did it on the laptop.
-
-**`00:01.120:`** It is as fast as Final Cut 10.
-
-**`00:01.120:`** It's not.
-
-**`00:01.120:`** I mean, it has to be improved to move to another level of consciousness in people's minds.
-
-**`00:01.120:`** Is that Vetter?
-
-**`00:01.200:`** Oh, okay.
-
-**`00:01.200:`** True.
-
-**`00:01.200:`** But yeah, I mean, they there there's a crew there for you know, on and off for, I don't know, two, three weeks as the summer goes along, and then that's, you know, what we
-
-**`00:01.200:`** Well, they have power, they have electricity, and they have laptops.
-
-**`00:01.200:`** It's the same but different, but it's the same enough where you're always tempted by this tempting mistress called skimming to be like,
-
-**`00:01.200:`** 3 thing, I don't consider that a machines?
-
-**`00:01.200:`** I have had Final Cut 10 beach balling since inception here and there.
-
-**`00:01.200:`** It's quite nice, actually.
-
-**`00:01.200:`** You just kind of adapt, and you know, and what you like and you don't like.
-
-**`00:01.200:`** Now transitioning into episode two of Honor Good Girl Scott Simmons, part three.
-
-**`00:01.200:`** And I'm like, you know what?
-
-**`00:01.200:`** Yeah, maybe I will.
-
-**`00:01.280:`** He's like, not usually.
-
-**`00:01.280:`** I'd be curious as to how much better.
-
-**`00:01.280:`** But then just the Hiawaki color one, which gives basic color wheels.
-
-**`00:01.280:`** Hey, Scott, stick with me.
-
-**`00:01.360:`** Correct, yes.
-
-**`00:01.360:`** I think you do these extensive music edits and then the client comes back for changes, it changes the length.
-
-**`00:01.360:`** Stand by and I will tell you.
-
-**`00:01.360:`** No, if the lawn guy has got a Mac Pro, he's bringing it in, but my guess is he's just going to mow the lawn.
-
-**`00:01.360:`** It suffers from an architecture issue in Final Cut 10, which is like it needs all those controls right on the screen.
-
-**`00:01.360:`** To wrap up this version of the Apple Marketing podcast, I think I used that jump last.
-
-**`00:01.360:`** I don't have that kind of time.
-
-**`00:01.440:`** Your media.
-
-**`00:01.440:`** You know, it's kind of like you don't want, I don't know if you will.
-
-**`00:01.440:`** And I think the and it's funny, like the first few weeks, like every time I went to open, oh, I got one more really bad thing.
-
-**`00:01.440:`** 1.
-
-**`00:01.440:`** It just never did that.
-
-**`00:01.440:`** If you could sneak into Apple and have the guys build you a feature, what would it be?
-
-**`00:01.440:`** Yeah, it's it's very interesting.
-
-**`00:01.520:`** I don't know much about it except I think it's about like a summer camp or something like that.
-
-**`00:01.520:`** It's kind of a juggle, but yeah, people don't realize you are getting and this actually also comes to how are you billing?
-
-**`00:01.520:`** Oh, those aren't all together.
-
-**`00:01.520:`** software creation, troubleshooting and workflow.
-
-**`00:01.520:`** Now, I'm going to go back and experiment with that because I have seen that it does relink better, and you can.
-
-**`00:01.520:`** And can I borrow that?
-
-**`00:01.520:`** And um yeah, and it's it was by f it was my go-to uh when I when the color board didn't do its thing, it was by far my go-to uh my go-to tool.
-
-**`00:01.520:`** You will be back again, I promise.
-
-**`00:01.520:`** All right, so we'll do this.
-
-**`00:01.600:`** But it's been hasn't been continuously, it's been on and off for that period of time.
-
-**`00:01.600:`** We just don't have time.
-
-**`00:01.600:`** It would take me multiple days, maybe a week, just to sort of go through and categorize, as opposed to jumping right in and being able to start subclipping.
-
-**`00:01.600:`** We had some bulletproof problems that we did a test before we started the job when everything was just rock solid.
-
-**`00:01.600:`** So the keyword collections, you like the way I preface that?
-
-**`00:01.600:`** See, that's a thing that you have to have to be able to trust you're getting the best footage.
-
-**`00:01.600:`** I had some that I would like merge and come back two hours later and they would have merged.
-
-**`00:01.600:`** And I think maybe they were sorting them by real maybe by real name.
-
-**`00:01.600:`** And I think we had nine or ten music edits in there to make the song fit.
-
-**`00:01.600:`** So if you keep your library off your RAID, your trimmed library, Final Cut 10, will like it better.
-
-**`00:01.600:`** And yeah, I think it did seem to perform better.
-
-**`00:01.600:`** That's a wonderful example of Timeline Index doing exactly what it should do, which is help you do stuff in the timeline.
-
-**`00:01.680:`** Hello.
-
-**`00:01.680:`** Well, they when they did the organization, they were you know, they they were offloading the card you know, they had many different card offloads.
-
-**`00:01.680:`** I had something really uh you're talking about redrawing, you're talking about
-
-**`00:01.680:`** 6 gigahertz, so like it's nowhere near the fastest processor, but it's I've got an NVIDIA K5000.
-
-**`00:01.680:`** Yeah, you're a big car car fan.
-
-**`00:01.680:`** Tracking would be nice, yes.
-
-**`00:01.680:`** So so is that your choice?
-
-**`00:01.760:`** Here we go.
-
-**`00:01.760:`** I don't know that I've seen a good demonstration of Search Bin.
-
-**`00:01.760:`** Okay, so I have, you know, the keyword collections is what does the organization.
-
-**`00:01.760:`** It's just a different way of organizing.
-
-**`00:01.760:`** The responsible thing is to not upgrade any software, OS, whatever, in the middle of a project.
-
-**`00:01.760:`** The 10.
-
-**`00:01.760:`** 2 was the just sort of random library corruptions.
-
-**`00:01.760:`** It's an old tower.
-
-**`00:01.760:`** Yeah, yeah, I haven't.
-
-**`00:01.760:`** And that's okay.
-
-**`00:01.760:`** I will say that I have had multiple conversations with multiple people when, like, I remember having this conversation with somebody at SF Cutters a while ago, and they go, Oh, well, you know, I'm on a
-
-**`00:01.840:`** Ben Consoli, a friend of mine who does the Go Creative podcast, he just recently
-
-**`00:01.840:`** You know, favoriting is subclipping, if you will, of my favorite stuff.
-
-**`00:01.840:`** Yeah.
-
-**`00:01.840:`** And I think Peter Wiggins, I think, was had said, hey, just zip the library because they zip, they're like a Final Cut project.
-
-**`00:01.840:`** Oh, I love it.
-
-**`00:01.840:`** You think they could sponsor, right?
-
-**`00:01.920:`** There's not a super big rush.
-
-**`00:01.920:`** Let's try that.
-
-**`00:01.920:`** But that's shuttling, not skimming.
-
-**`00:01.920:`** Do you hear Skype getting funky, or is that just me?
-
-**`00:01.920:`** I mean, you can say, I want everything that matches this criteria, but does not match this, or all of these things I need, everything that is a synchronized clip that is from the
-
-**`00:01.920:`** These systems are not I mean, they're not the most slimmed down things.
-
-**`00:01.920:`** And we talked about that with Austin, you know, I 'cause I used like the TiVo analogy.
-
-**`00:01.920:`** I kept the library itself on like a you know, just one of my internal sort of like document drives, not my system drive.
-
-**`00:01.920:`** Yeah, my final library right now sits at standby.
-
-**`00:01.920:`** I just select all and go into the audio tab and say, you know, noise reduction.
-
-**`00:01.920:`** People don't realize it's something like we we talk offline on on a especially on a pretty regular basis.
-
-**`00:02.000:`** I would hope so, but apparently not.
-
-**`00:02.000:`** So what I'm doing now is I'm trusting the tools that we do have available in the Finder.
-
-**`00:02.000:`** And I would probably pick Final Cut 10 again next year.
-
-**`00:02.000:`** And it's also lacking the idea of like, I missed all my my that one interview is all on V1.
-
-**`00:02.000:`** I don't need you to redraw the stupid waveforms for the interviews or the thumbnails for the interviews every time I, you know, zoom around.
-
-**`00:02.080:`** I don't have time to deal with it.
-
-**`00:02.080:`** Because, you know, we worked a while on the big one, then stopped and did the small one, then came back to the big one.
-
-**`00:02.080:`** I don't think we use it in this show.
-
-**`00:02.080:`** You have to watch.
-
-**`00:02.080:`** Right?
-
-**`00:02.080:`** I mean, I asked my Apple contacts like, hey, can I can I get an a a new Mac Pro for a couple of testing and review?
-
-**`00:02.080:`** I guess in theory, I could have just brought my Thunderbolt raid over.
-
-**`00:02.080:`** Thanks for listening.
-
-**`00:02.160:`** But you know, there's there's stand up interviews with um rec you know, some the recruiter, there's interviews with counselors and campers for one deliverable, and then there's just sort of like a a long twenty minute um you know, big
-
-**`00:02.160:`** Right.
-
-**`00:02.160:`** Oh, no, absolutely.
-
-**`00:02.160:`** If everything I found is just at the end of the soccer game, it, or better yet, if everything that I promoted up is at the beginning of the soccer game.
-
-**`00:02.160:`** So I can always see anything that is not in my current time line.
-
-**`00:02.160:`** Yeah, if they I mean and they're and like I used you know I have one here where I said I'd include these three
-
-**`00:02.160:`** 1.
-
-**`00:02.160:`** I'd be curious to see.
-
-**`00:02.160:`** I will just put the library onto Dropbox to move it.
-
-**`00:02.160:`** We will come back.
-
-**`00:02.240:`** I mean, it's kind of the perfect job for Final Cut 10 as far as the organizational aspect of Final Cut 10 and keywording and smart collections and all that blah blah blah.
-
-**`00:02.240:`** So at that point, you know, I can say, give me a keyword collection of, you know, where notes is all like biking.
-
-**`00:02.240:`** You know, it's like how macro or micro to use that term again is your favoriting, you know, and that's just your own sort of like, you know, and I find, you know, I started probably started out
-
-**`00:02.240:`** I mean, you know, I just kind of skim around and look at cool.
-
-**`00:02.240:`** 1.
-
-**`00:02.240:`** Yeah, just I said wonderful, wonderful thing.
-
-**`00:02.240:`** No, I don't think he uses Final Cut 10 at all.
-
-**`00:02.320:`** Yeah, let's see.
-
-**`00:02.320:`** You're going to pay for this one way or another, and for what you're paying for post and what you're paying, you know
-
-**`00:02.320:`** That's controversial enough.
-
-**`00:02.320:`** Is there any other kind of favoriting?
-
-**`00:02.320:`** I haven't seen crap.
-
-**`00:02.320:`** And I had to trust some of the guidance that I got from the producer.
-
-**`00:02.320:`** Okay, so back to the summer camp videos and Final Cut 10.
-
-**`00:02.320:`** But I don't even want to see those clips except every on a very brief occasion.
-
-**`00:02.320:`** Did you ever sort out what was wrong?
-
-**`00:02.320:`** And I'm surprised, and this goes back to the difference in the kind of machines, I guess, not machines, but the difference in the applications.
-
-**`00:02.320:`** When I would get home, I would have the library file that was there on the old machine, and I would just sort of overwrite the old library.
-
-**`00:02.320:`** Now I'm going to have to go find that file for the show notes.
-
-**`00:02.320:`** I got to spend some time with my niece, my nephew and his wife and their kid.
-
-**`00:02.400:`** I love going to their site.
-
-**`00:02.400:`** So the keywords.
-
-**`00:02.400:`** I don't think you get to know the footage near as intimately as you do in another NLE.
-
-**`00:02.400:`** 3.
-
-**`00:02.400:`** Oh, I just had this discussion on the last episode with Dean Sherwood, and he said something.
-
-**`00:02.400:`** And the keyword collections, how does it deal with that?
-
-**`00:02.400:`** I'm like, oh, you know, three tugs on there, and it's, you know, it's right where it needs to be.
-
-**`00:02.400:`** that whole audio working world is just it's it's it's far, far from where it really should be, or could be.
-
-**`00:02.400:`** We all have busy lives.
-
-**`00:02.480:`** And he's just now finishing.
-
-**`00:02.480:`** They bring you the stuff, and there's sort of a bit of a rush to get it done so that they can use it next summer.
-
-**`00:02.480:`** And I'm on the Mac Pro here, which is not the faster of the machines.
-
-**`00:02.480:`** It makes sense.
-
-**`00:02.480:`** It's got an NVIDIA GPU that's on the list.
-
-**`00:02.480:`** Well, when I do music editing, what I want to do is, I think it's probably an old school way of working, is I want to drop
-
-**`00:02.480:`** If your library has two terabytes of media in it, it ain't going to zip down to 200 megs.
-
-**`00:02.480:`** I mean, they're small.
-
-**`00:02.480:`** But there's a lot of power in there.
-
-**`00:02.480:`** Nah, that's enough, I guess.
-
-**`00:02.480:`** Well, you made a comment a couple episodes ago.
-
-**`00:02.560:`** This is a web and DVD deliverable thing, so there's no absolutely no need for the proxy I mean for
-
-**`00:02.560:`** And you essentially have the same thing by favoriting and then sorting your browser by showing only your favorites.
-
-**`00:02.560:`** Now, if you said, Look, I got two days to cut this, you've given me 40 hours of footage.
-
-**`00:02.560:`** So, same kind of thing as that.
-
-**`00:02.560:`** 3 thing was just like the library wouldn't open and phone cut, it would crank, hit the library, and it would just crash.
-
-**`00:02.560:`** So it's a good system, you know.
-
-**`00:02.560:`** And it did work.
-
-**`00:02.560:`** Well, this is true.
-
-**`00:02.560:`** But you can do exactly the same kind of things.
-
-**`00:02.560:`** It's it's just like, oh, come on, people.
-
-**`00:02.560:`** And she's like, I've never used it.
-
-**`00:02.560:`** People don't want to hear me.
-
-**`00:02.640:`** How are you doing, Scott?
-
-**`00:02.640:`** So, what was I going to say?
-
-**`00:02.640:`** And Premier calls it hover scrubbing.
-
-**`00:02.640:`** But, you know, I think in a sense it's irrelevant because I mean, it's not what it is because you place your cursor, your playhead into a chiclet, whether it's
-
-**`00:02.640:`** If it's a multi-camera like a live concert, I mean I would attempt to watch those all cameras in real time that I'm you know cutting from scratch and not it's like cleaning a line cut because you know you just get those cool moments that happen and you're not going to see cool moments.
-
-**`00:02.640:`** But as it stands right now, I think I want to talk about search bin for a second because I've heard multiple people going, Yeah, but now Premiere's got search bin, search bin.
-
-**`00:02.640:`** I got to now, you know, shifts like that.
-
-**`00:02.640:`** So I basically, you know, so I didn't get any work done that day and I went back to 10.
-
-**`00:02.640:`** It never, you know, Colonel Pannington, it never liked, you know, beach ball spin force quit, and it never just application unexpectedly quit.
-
-**`00:02.640:`** 77x.
-
-**`00:02.640:`** You can assign multiple keywords to a clip, but you can't put a clip in multiple bins, can you?
-
-**`00:02.640:`** But that doesn't make any sense to me.
-
-**`00:02.640:`** It was a bit of an experiment.
-
-**`00:02.640:`** It went as good as I probably could have expected.
-
-**`00:02.640:`** But I use the Hiawaki, there's the auto-grade, auto-match, and colors.
-
-**`00:02.640:`** Yeah.
-
-**`00:02.640:`** We'll pick this up at the cough.
-
-**`00:02.720:`** So I um so yeah, so I you know wanted to mirror the two things.
-
-**`00:02.720:`** Yeah.
-
-**`00:02.720:`** Be sure you're seeing what is you know you know what is being shown because you know everybody's had the time when you've
-
-**`00:02.720:`** As cool as that is, I would just be willing to bet you that 90% of the people out there don't check more than one or two parameters when making a smart collection.
-
-**`00:02.720:`** So I'm going to take the time to manually drag thousands of clips from one event to the other because that kept me having the organization that they did on the shoot.
-
-**`00:02.720:`** So I think it's definitely in a stable place for sure.
-
-**`00:02.720:`** Yeah.
-
-**`00:02.720:`** I mean, yeah, it'd be great to have dynamic trimming in Funnel Cut 10, but it doesn't.
-
-**`00:02.720:`** Was the controversial topic that I think is, you know, I've had a couple of funny Twitter discussions about it is the whole colorboard thing.
-
-**`00:02.720:`** But the time it takes to build that is just insanity.
-
-**`00:02.720:`** They say the iPhone 6, you know, is bending in people's pockets and stuff.
-
-**`00:02.720:`** I kid you not.
-
-**`00:02.800:`** Um I had been working on this job for well, I think it it started probably the end of July, maybe.
-
-**`00:02.800:`** And you've done this before, but this is the first year you've done it in Final Cut 10.
-
-**`00:02.800:`** Um, I can tell ya.
-
-**`00:02.800:`** Because I don't want you drawing anything.
-
-**`00:02.800:`** I've done it I've done it twice on some simple things to test it out.
-
-**`00:02.800:`** So you never had to relink at all.
-
-**`00:02.800:`** And I I had to do something where it would have been nice if I had had a pen tool where I could just draw around something, but it was on that BMW piece.
-
-**`00:02.800:`** When I was in the smaller camp project, jumping over to Premiere is really a weird kind of
-
-**`00:02.880:`** Yeah, I can JKL and hit L three times, but man, you know, this is just, it's five
-
-**`00:02.880:`** I just wanted to see in the smart collection with these three.
-
-**`00:02.880:`** It's just the circles back round upon itself.
-
-**`00:02.880:`** Yes.
-
-**`00:02.880:`** This show is completely off the rails.
-
-**`00:02.960:`** This is episode 086 and today on the show I have Scott Simmons.
-
-**`00:02.960:`** And what kind of footage was it to begin with?
-
-**`00:02.960:`** I've been on the receiving end of some really horrible bad decisions in production.
-
-**`00:02.960:`** It may be that stupid thing that pops up that says, hey, you have updates, you know, now an hour, or remind me tomorrow.
-
-**`00:02.960:`** And there's other things where it's like, oh, you know, just hang on, let me slip my wrist before I do music editing.
-
-**`00:02.960:`** And I just start moving around until it starts to look good, then I tweak from there.
-
-**`00:02.960:`** I'm sure you can figure out my email address.
-
-**`00:02.960:`** We will do this again.
-
-**`00:02.960:`** Part, pardon me there.
-
-**`00:02.960:`** No, but uh it was after the um the weekend of the iPhone 6
-
-**`00:03.040:`** I ain't gonna have time.
-
-**`00:03.040:`** Yes, yes, yes.
-
-**`00:03.040:`** And to review, if you go back to old episodes of the show, I've never listened to the show before.
-
-**`00:03.040:`** You're like, what?
-
-**`00:03.040:`** I spent about two and a half because I was getting into it and I stayed late one night.
-
-**`00:03.040:`** You make a judgment call, also, like, you know what, I don't have to watch this in real time because
-
-**`00:03.040:`** Yeah, and I will say it's interesting because I've had this discussion with multiple people and I have yet to really, personally, I have yet to really find
-
-**`00:03.040:`** But, like, you know, I have interviews.
-
-**`00:03.040:`** But I think what happened on the laptop, I was working at the house, and if anything's going to work, it's going to work on the laptop because I'm looking, I'm fast, I'm Thunderbolt, I'm this, I'm that, Final Cut, 10 loves.
-
-**`00:03.040:`** But we both do it.
-
-**`00:03.040:`** It actually did work fine.
-
-**`00:03.040:`** Oh, yeah, I'd love to.
-
-**`00:03.040:`** Yes.
-
-**`00:03.040:`** And not just like making music edits, but things like, you know, yes, it's a, it's a.
-
-**`00:03.120:`** Most of us crap anyway.
-
-**`00:03.120:`** Stop editing.
-
-**`00:03.120:`** I said, you really you're gonna make that comparison?
-
-**`00:03.120:`** There have been these 20 Twitter discussions that were had during this project about stuff.
-
-**`00:03.120:`** Let's just wrap up the show here.
-
-**`00:03.120:`** So we'll be back Monday with another episode of Final Clock Grill.
-
-**`00:03.200:`** Yes, yes.
-
-**`00:03.200:`** But there's only one new wife.
-
-**`00:03.200:`** I'll come back to them later.
-
-**`00:03.200:`** Like, here's ACAM, Real 1, ACAM, RHEL 2.
-
-**`00:03.200:`** They're like 30 megs, something like that.
-
-**`00:03.200:`** We'll be back this is Friday show.
-
-**`00:03.200:`** Yeah, there's lots of good things to say.
-
-**`00:03.280:`** And pretty much the same data came across, but it came across in a little bit of a different way.
-
-**`00:03.280:`** So you're just kind of skimming around that as opposed to playing that back.
-
-**`00:03.280:`** Can't, I'm just going to go over there and just kind of slowly skim it.
-
-**`00:03.280:`** And I've got to get those clips from one you know, from multiple events into one event.
-
-**`00:03.280:`** That's a great word because like if the competing tool will do it fine on this machine
-
-**`00:03.280:`** But you know, I can't say it didn't you know, it I wasn't like chugging along.
-
-**`00:03.280:`** So it has these goal wing sort of not goal wing, but these weird doors that slide upward.
-
-**`00:03.280:`** Like in in in the case of like audio editing, like this one interview girl, you know, she needs um
-
-**`00:03.280:`** I mean, they have lots of money.
-
-**`00:03.280:`** You know what I mean?
-
-**`00:03.360:`** Yes, yes, yes, right.
-
-**`00:03.360:`** What uh two questions.
-
-**`00:03.360:`** Do the two drives have to be named the same thing?
-
-**`00:03.360:`** I'm keeping it's one it's a trimmed library as you like to call it, so everything is external.
-
-**`00:03.360:`** And I know there could there are keyboard shortcuts to go to everything, but I wish that you could tell, like, when I go to the color board
-
-**`00:03.360:`** We'll talk more later.
-
-**`00:03.520:`** It was about Pathfinder, the wonderful tool will tell me.
-
-**`00:03.520:`** You know, one was you know, usually on a steady cam or something of that nature.
-
-**`00:03.520:`** You know, why not have a church for years?
-
-**`00:03.520:`** I've got a lot of and then maybe there's not you know, I'm not a lot of really bad things.
-
-**`00:03.520:`** Ah, whatever.
-
-**`00:03.520:`** I'm like, oh God, please don't be corrupted.
-
-**`00:03.520:`** I would love to do uh I would love to do a side by side with you and I both
-
-**`00:03.520:`** Well then in that case, Premiere is perfect for you if you want to work slowly.
-
-**`00:03.520:`** Like, what was the Avid guy, Austin, was on there, was talking about the dynamic trimming thing?
-
-**`00:03.520:`** I would zip the li like at the end of the day, I would zip the library file, right?
-
-**`00:03.520:`** Thank you.
-
-**`00:03.520:`** It's the first ghost track for Final Cut 10 Chrome.
-
-**`00:03.600:`** Well, but I mean, I think the thing about something like that is like you try to discuss that type of thing before production.
-
-**`00:03.600:`** Don't have time.
-
-**`00:03.600:`** So, yeah, that's don't you love it when people like go, How did you miss that?
-
-**`00:03.600:`** I used to, you know, work when I was an assistant, I would work for an editor and I would go in and sort of sub-clip and sync and do all this logging for him.
-
-**`00:03.600:`** Maybe I broke for lunch and forgot that I was in the middle of that.
-
-**`00:03.600:`** I don't know.
-
-**`00:03.600:`** Oh, I thought you were going to do that, Schiller.
-
-**`00:03.680:`** And that is a great discussion for sure.
-
-**`00:03.680:`** com.
-
-**`00:03.680:`** I guess you could favorite a whole clip.
-
-**`00:03.680:`** Events or folders or bins or what, you know, regardless of whatever silly term Apple gave to it, it is just a place to store footage, right?
-
-**`00:03.680:`** But it seems like once it kind of once I kind of got in the groove, it never happened again.
-
-**`00:03.680:`** But I mean, it was it was entirely usable.
-
-**`00:03.760:`** No, I did use a piece of it in the other one, I think.
-
-**`00:03.760:`** If I click on the smart collection, it's going to have to pause here and sort through the smart collection for six or seven seconds as it sort of builds that smart collection.
-
-**`00:03.760:`** Or you've got something typed into the little spotlight searchy thing up there that filters.
-
-**`00:03.760:`** It's not always just about making the, you know, the actual cut imperceptible, but it's like finding the best part of the song to make the edit too, you know, so you have the swells there and that kind of thing.
-
-**`00:03.760:`** I don't know why.
-
-**`00:03.760:`** I think you've got those big sort of fundamental differences in how the NLEs work.
-
-**`00:03.760:`** But this time I made the colorboard work kinda.
-
-**`00:03.760:`** And for every one time it works, it looks good.
-
-**`00:03.760:`** Like it goes to color by default.
-
-**`00:03.760:`** It's just sort of the visual reference of being able to quickly see what you have and what's going where.
-
-**`00:03.760:`** I don't recommend it to you at all.
-
-**`00:03.840:`** But I also wanted to really compare the difference in working those two systems because what we've got here is a big project with I don't know how many hours of media.
-
-**`00:03.840:`** But yeah, I think when someone logs for you, like if I do a music video
-
-**`00:03.840:`** I'll give you a perfect example.
-
-**`00:03.840:`** Because I think that's something that a lot of people don't realize.
-
-**`00:03.840:`** I, you know, perks of having a, you know.
-
-**`00:03.840:`** Color masking or tracking track masks?
-
-**`00:03.840:`** Two speakers, one screen.
-
-**`00:03.840:`** And some of the better interviews I've ever had, this one notwithstanding, has come from suggestions from listeners of the show.
-
-**`00:03.840:`** What's his name, Eddie Vetter?
-
-**`00:03.920:`** I talked last week about or I guess earlier this week about using the favorites
-
-**`00:03.920:`** Yeah, they did the transcode on set, and partly because
-
-**`00:03.920:`** Oh, so Ben Consoli's piece was all about how you can use folders.
-
-**`00:03.920:`** 1.
-
-**`00:03.920:`** I mean, I think with the laptop, it's the top of the line retina, but it's still not as fast as a
-
-**`00:03.920:`** I mean, that's okay.
-
-**`00:03.920:`** Because you know, a lot of this stuff we're talking about, like the audio especially, it will be improved.
-
-**`00:03.920:`** She goes, that's okay.
-
-**`00:03.920:`** I mean, gay ghost tracks are, you know, they're a known thing back in the CD world.
-
-**`00:04.000:`** My second year of doing it this year was less rushed than last year.
-
-**`00:04.000:`** You don't edit the pause out as I look for the media folder?
-
-**`00:04.000:`** I would love to go and rappel down the towers as I was waiting to get footage to edit.
-
-**`00:04.000:`** Don't have time.
-
-**`00:04.000:`** Like, you know, plan you plan best you can, but then something always goes wrong.
-
-**`00:04.000:`** Thank you, Premium Beat, for sponsoring this show.
-
-**`00:04.000:`** And it was really fun.
-
-**`00:04.000:`** Premiere has the same thing now.
-
-**`00:04.000:`** If you're doing hovering.
-
-**`00:04.000:`** But you know, if I don't see anything good, and I think that just I think that, yeah, I don't know.
-
-**`00:04.000:`** That may be as few as 10 or 15.
-
-**`00:04.000:`** And my sort of my billwether, if you will, it's like, look, if I can do this job on this machine in Premiere or Avid,
-
-**`00:04.000:`** Yeah, 7 to X, I guess it's called.
-
-**`00:04.000:`** The iPhone 6 came out, and I was talking with my niece, and she goes, you know, that looks exactly like.
-
-**`00:04.000:`** There's certainly, you know, this big job did open my eyes to a lot of things that I didn't know otherwise.
-
-**`00:04.000:`** I got an example of Scott.
-
-**`00:04.080:`** But, you know, we used-I say we, they, I mean, I was part of the
-
-**`00:04.080:`** But if you drug the media to a different event, then suddenly the keyword collection would show up.
-
-**`00:04.080:`** What I was asking about earlier was the way that you choose to skim.
-
-**`00:04.080:`** I was having this conversation.
-
-**`00:04.080:`** Up the yeah, I mean, I mean, you know, not literally, but maybe literally, depending on what I was doing.
-
-**`00:04.080:`** 2, we're taking it offline, it's been killing people's machine, you know, projects.
-
-**`00:04.080:`** It was just a little bit slower to do things, just slower to boot up.
-
-**`00:04.080:`** So you've got denoising built into Final Cut 10, right?
-
-**`00:04.160:`** And so it's a lot of stuff.
-
-**`00:04.160:`** I just, you know, I was like, oh.
-
-**`00:04.160:`** Weren't you on Digital Cinema Cafe?
-
-**`00:04.160:`** I think it's just you.
-
-**`00:04.160:`** Like, I don't, I've got, you know, I don't know, an hour of interviews there, and I don't even, I know I can, like
-
-**`00:04.160:`** You knew the software well enough to know that it wasn't going to end horribly.
-
-**`00:04.160:`** Guys, that whole band thing was so stupid.
-
-**`00:04.160:`** You were something in preview.
-
-**`00:04.160:`** This show is gone an hour and a half now.
-
-**`00:04.240:`** Besides cynical of the world, I'm great.
-
-**`00:04.240:`** You know, that's a year ago, and a lot has changed in a year.
-
-**`00:04.240:`** So it seems to me that the most obvious thing to do to make that work would be to just select multiple events and go under File and go merge events.
-
-**`00:04.240:`** But for the most part, it's really good.
-
-**`00:04.240:`** But the whole.
-
-**`00:04.320:`** He said, you started to say something, I interrupted you.
-
-**`00:04.320:`** So you just know when you look, when you glance.
-
-**`00:04.320:`** I think the point of this conversation, in my mind, is just that a new way of viewing footage might come at the detriment of an old school way of doing it when it comes to finding the best stuff.
-
-**`00:04.320:`** And you know, if you do have a day to spare if the upgrade goes wrong, right?
-
-**`00:04.320:`** Like, I got this, you know, and I don't know why early on, but not later on, but early on, that would happen a lot.
-
-**`00:04.320:`** You could sort of look down and be like, all right, I know exactly what I've got, where stuff goes.
-
-**`00:04.320:`** Although that's what everybody still thinks.
-
-**`00:04.400:`** Instead of making a select sequence, I make favorites and then sort by favorites.
-
-**`00:04.400:`** You can scale your icons to only be one chiclet wide.
-
-**`00:04.400:`** You know, some of the importing, XML importing didn't work quite properly.
-
-**`00:04.400:`** And I got to where, like, you know, at the end of the day, every day I would zip up that library and save that and start a new.
-
-**`00:04.400:`** Yeah, yeah.
-
-**`00:04.400:`** I want to ask everybody who's listening to go to the iTunes and leave comments, and you can leave stars because that helps other people find the show.
-
-**`00:04.480:`** I don't know.
-
-**`00:04.480:`** Because, like in Final Cut 10, for example, it's the notes column and the scene column.
-
-**`00:04.480:`** So did you create a lot of smart collections then to help sift through that stuff?
-
-**`00:04.480:`** Go to 25 minutes in.
-
-**`00:04.480:`** Well, I plan to, and maybe this, having this out in the world will make it happen.
-
-**`00:04.480:`** And when you're in the left, you're seeing all, you're seeing one chiclet per clip.
-
-**`00:04.480:`** That's just part of what being a good editor is all about, is knowing when to and when not to.
-
-**`00:04.480:`** Now, command, command, command, command.
-
-**`00:04.480:`** I have I've upgraded many projects in the middle of 10.
-
-**`00:04.480:`** Yeah.
-
-**`00:04.480:`** And I would export XMLs, you know, and like, all right, I'm gonna take this timeline in a good spot.
-
-**`00:04.480:`** You want to come back and do this again?
-
-**`00:04.560:`** But it was just kind of like last year.
-
-**`00:04.560:`** Well, there's no benefit except they'll may have they can get a better product on the back end.
-
-**`00:04.560:`** True, yeah.
-
-**`00:04.560:`** And if you don't watch it in real time, you're going to miss something.
-
-**`00:04.560:`** So, you know, if there's that metadata in there, and I assume it'll work on real numbers, and you know, any time you have
-
-**`00:04.560:`** No, I didn't.
-
-**`00:04.560:`** I've got an ESATA.
-
-**`00:04.560:`** I have this 20-minute timeline that every shot has an orange bar over it.
-
-**`00:04.560:`** Because when that trimmed library was on the RAID, it just felt like the RAID was all the time doing shit and moving around.
-
-**`00:04.560:`** If you have any suggestions of people that you would like to hear interviewed on the show,
-
-**`00:04.640:`** I I mean it was my choice.
-
-**`00:04.640:`** Or it's really hard.
-
-**`00:04.640:`** Yeah, so I have a question for you because I think this is
-
-**`00:04.640:`** Exactly.
-
-**`00:04.640:`** And well, no, actually, the brief summary question that it on Reddit, they call this TLDR, too long, didn't read.
-
-**`00:04.640:`** It's been out yet.
-
-**`00:04.640:`** I just want to only see the clips that I have in the timeline.
-
-**`00:04.640:`** Would you be willing to load that project into a new Mac Pro if they were to send you one to
-
-**`00:04.640:`** Thanks.
-
-**`00:04.640:`** Well, and the other thing they said, that there was only like Apple Apple said, you know what, we it's true.
-
-**`00:04.640:`** I mean, again, same with any tool: good things, bad things.
-
-**`00:04.720:`** I hate that
-
-**`00:04.720:`** This is why it's important.
-
-**`00:04.720:`** And I said to the producer, I said, you know what, I have this cut that I've been wanting to use for almost a year, and I've been trying to sell it to people.
-
-**`00:04.720:`** I mean, you know, there's if you've ever been in Premiere, I think you may have been in Premiere once in your life, Chris.
-
-**`00:04.720:`** But you know, I think that's a very real thing that happens with this new way of logging your foot or looking at your footage.
-
-**`00:04.720:`** Yeah, yeah.
-
-**`00:04.720:`** Seriously?
-
-**`00:04.720:`** I would love.
-
-**`00:04.800:`** Let's go now to Scott Simmons in Nashville, Tennessee.
-
-**`00:04.800:`** So it's like all it's eleven deliverables of their promotional materials that they will use for the following year.
-
-**`00:04.800:`** What's the C1000?
-
-**`00:04.800:`** Yes, correct.
-
-**`00:04.800:`** Like the ones that are, you know, you know, where there are huge keyword collections, I might kind of be on a 30-second thing versus a
-
-**`00:04.800:`** Yeah, no, it's a very valid question because what it boils down to is
-
-**`00:04.800:`** Oh, I'm sure.
-
-**`00:04.800:`** Give me a search bin with instruction.
-
-**`00:04.800:`** And I would unzip like the previous days, or you know, when I moved from the other place, I would unzip that library.
-
-**`00:04.800:`** Well, you know, which is that's an old school, that's an old Final Cut 7 way of relinking.
-
-**`00:04.800:`** Don't do it.
-
-**`00:04.880:`** And actually, I think he's on the phone with his client right now.
-
-**`00:04.880:`** And it all comes down to like what is that final product that you get out of the back end when the job is done, you sign off on the master.
-
-**`00:04.880:`** You could favorite a whole clip, and I think that's important.
-
-**`00:04.880:`** Fana Katin only gave us one new thing.
-
-**`00:04.880:`** Oh, that's a cool thing.
-
-**`00:04.880:`** And that was when I got the media back.
-
-**`00:04.880:`** I have an event that has, you know, all the graphics, be they, you know, quick time alphas or still images.
-
-**`00:04.880:`** But I don't just don't feel like I even need to see those interviews if I accidentally click the event thing and not a keyword collection.
-
-**`00:04.880:`** Or actually, I'd like to see you do it in Final Cut 10 and see what you don't like about it.
-
-**`00:04.880:`** I didn't cough on purpose.
-
-**`00:04.880:`** Did you hear Monday?
-
-**`00:04.880:`** It's like, if you really think they were going to put out a phone, they didn't actually see how easy it would bend, then you're kind of naive.
-
-**`00:04.880:`** I don't want to do that.
-
-**`00:04.960:`** I mean you go all the way to the right, it's like what a half second
-
-**`00:04.960:`** Okay, you're probably cutting in seven or avid
-
-**`00:04.960:`** You know, here's waterfront, here's basketball, here's crafts, whatever.
-
-**`00:04.960:`** Yeah, I mean I have done a couple of things where I log it in 10 and send it to Premiere and edit in Premiere.
-
-**`00:04.960:`** As long as you call it Chris Fenwick's Trimmed Library.
-
-**`00:04.960:`** I'm going to just I'm going to drag you through the close, okay?
-
-**`00:04.960:`** We'll learn it together.
-
-**`00:05.040:`** It was something that I had been kind of holding in my favorites collection on Premium Peat.
-
-**`00:05.040:`** He was like, no, I don't, you know, I just kind of skim through and sort of grab stuff that I like.
-
-**`00:05.040:`** You know, little things of that nature.
-
-**`00:05.040:`** I think where you need that sort of visual organization.
-
-**`00:05.040:`** You're like, I don't know anybody uses that at all.
-
-**`00:05.040:`** Okay.
-
-**`00:05.120:`** But we will get to him in just a second.
-
-**`00:05.120:`** Oh, interesting.
-
-**`00:05.120:`** Or is that just the trans codes?
-
-**`00:05.120:`** I don't know what this is, unless you're really slating it well.
-
-**`00:05.120:`** I mean, that is not an unusual thing.
-
-**`00:05.120:`** Oh, well.
-
-**`00:05.120:`** And I said, Do you mind if I move this to ten?
-
-**`00:05.120:`** Well, I mean, before you do that, this is why Scott Simmons interviews end up being two episodes all the time.
-
-**`00:05.120:`** But I think to it brings back some normal tools that's missing that you might expect from Final Cut uh Final Cut seven, but it you know, it brings them back in a very it's very responsive, very very
-
-**`00:05.120:`** I have that, and I saw someone one time was saying, Here's what I do, and they showed like this, you know.
-
-**`00:05.120:`** And sometimes there was like 10 minutes of silence between the song ending on the CD and the ghost track.
-
-**`00:05.200:`** And yeah, that's all well and good.
-
-**`00:05.200:`** But what I found is that, like, you know, if I have a keyword collection that has a lot of footage in it, like, for example, here I have one called
-
-**`00:05.200:`** It's that fact that you can go to an icon view and you can just move your mouse over and see what it's true.
-
-**`00:05.200:`** I mean, if it's a music video,
-
-**`00:05.200:`** And I was just looking I would at that point, I was literally dragging clips from one
-
-**`00:05.200:`** Right.
-
-**`00:05.200:`** That's weird.
-
-**`00:05.200:`** I mean, were there frustrations?
-
-**`00:05.200:`** No, I think I'll do it quickly.
-
-**`00:05.200:`** Yeah, it's a wonderful, wonderful, wonderful, wonderful thing, the Timeline Index.
-
-**`00:05.200:`** I think some of the power of it has yet to be fully realized and possibly
-
-**`00:05.200:`** All right.
-
-**`00:05.200:`** And th it's just not no company is going to do that.
-
-**`00:05.280:`** I will also say that I literally think
-
-**`00:05.280:`** It shouldn't be these days because at this point, like I totally agree.
-
-**`00:05.280:`** Good.
-
-**`00:05.280:`** I have not opened 10.
-
-**`00:05.280:`** Don't be corrupted.
-
-**`00:05.280:`** You log in 10 and cut in Premiere, but
-
-**`00:05.280:`** He goes, No, it's not.
-
-**`00:05.280:`** And it's just a matter of what your what floats your boat, I guess.
-
-**`00:05.280:`** But I think the point that we're getting at here is you took and you threw.
-
-**`00:05.280:`** The other weird thing was early on, like, you know, I had had my library on the raid itself.
-
-**`00:05.280:`** I think the one I used it the majority of the time was uh you know, speaking of uh Final Cut Team Grill, was uh FX Factory.
-
-**`00:05.360:`** And the test I did this test in Premiere where I said, all right, embed the metadata but no XML and I imported into Premiere and saw what all came across.
-
-**`00:05.360:`** And maybe JKL is shutting a little bit because you see more than if you're actually skimming.
-
-**`00:05.360:`** If you've only been exposed to this way of logging your footage,
-
-**`00:05.360:`** So, so yeah, I mean, and we've talked about this before on the last time you were on, I think, this show.
-
-**`00:05.360:`** But I chose not to because I couldn't keep it long enough.
-
-**`00:05.440:`** It's okay on this end, on the record end.
-
-**`00:05.440:`** I can't remember exactly.
-
-**`00:05.440:`** It's never been like just unusable at all.
-
-**`00:05.440:`** First one, very short.
-
-**`00:05.440:`** And if I don't respond back to you, I am asking you, bug me again.
-
-**`00:05.440:`** Well, it's like Sonic.
-
-**`00:05.520:`** So, yeah, being able to do that stuff on the set and getting that metadata.
-
-**`00:05.520:`** Yeah, because I've never noticed that there was a a sort that there was a pause at all.
-
-**`00:05.520:`** So I go into the kayaking keyword, for example, and I
-
-**`00:05.520:`** I mean, you could score it.
-
-**`00:05.520:`** And it's not necessarily a bad thing because what I may have saved in some of the tools I have access to here versus Premiere.
-
-**`00:05.520:`** Because there's many things I'm sure I want to talk about that we're not going to get to.
-
-**`00:05.520:`** And that's what's prompted that whole conversation with Austin.
-
-**`00:05.520:`** And I'm like, what the?
-
-**`00:05.520:`** So, like, things like that are kind of cool.
-
-**`00:05.520:`** So you rejected that topic idea.
-
-**`00:05.520:`** Okay, so the real close is
-
-**`00:05.600:`** You know, I was talking with Peter Dippry, a producer friend of mine, and he said that he is that
-
-**`00:05.600:`** Because what we have here is
-
-**`00:05.600:`** And like, I, as the editor, don't necessarily know
-
-**`00:05.600:`** But the fact that you have these extra few days of time when you're not really working
-
-**`00:05.600:`** I mean, not tremendously, it was still pretty big, but I did that one in Premiere.
-
-**`00:05.600:`** They do, yeah.
-
-**`00:05.600:`** And I wouldn't give up scheming and hover scrub for anything because I really like it.
-
-**`00:05.600:`** I import all 5,700 clips of this job in the same job into Premiere, and I can then go, all right, every time
-
-**`00:05.600:`** And you would sort of look at the activity monitor if I understand how to read that stupid thing right.
-
-**`00:05.600:`** So, like, you know, when I brought that stuff in,
-
-**`00:05.600:`** I still have a lot of timeline issues with
-
-**`00:05.600:`** Awesome.
-
-**`00:05.600:`** It does these gold electric
-
-**`00:05.600:`** At any rate, and she was saying that she had just started
-
-**`00:05.680:`** And I was just curious as to how one system would handle versus the other.
-
-**`00:05.680:`** There's a C one hundred.
-
-**`00:05.680:`** Yeah, and actually, that's really common for editors, and it's frustrating to me.
-
-**`00:05.680:`** It may be a bit intangible.
-
-**`00:05.680:`** So, like, it was like, wait a minute, we just did this test, and now it's not working.
-
-**`00:05.680:`** So pay attention now, because this is going to actually be something interesting now.
-
-**`00:05.680:`** That's where it gets interesting.
-
-**`00:05.680:`** Or in icon mode, which
-
-**`00:05.680:`** I grab that and grab that.
-
-**`00:05.680:`** I think at this point, because of the organization and log.
-
-**`00:05.680:`** Or I would let them merge overnight and they would have merged.
-
-**`00:05.680:`** Goodbye, everybody.
-
-**`00:05.680:`** Well, you had Austin doesn't use Final Cut 10.
-
-**`00:05.760:`** So like if I had you know if I was you know taking these multiple events and putting them into one, if I had biking and nine different events when they all merged into one
-
-**`00:05.760:`** So you know, just that pause sometimes is like, you're like, all right, come on, do your thing.
-
-**`00:05.760:`** Hang on, yeah, that's what I'm saying.
-
-**`00:05.760:`** I think we talked about it on that show.
-
-**`00:05.760:`** Yeah, no, I don't, I have no idea if you can get that detail, that sort of if this, then that, or, you know, if this, then not that thing.
-
-**`00:05.760:`** Yeah, agreed.
-
-**`00:05.840:`** I did not choose it ultimately.
-
-**`00:05.840:`** And you're talking about a whole summer worth of activities at a summer camp.
-
-**`00:05.840:`** Well, you know, what I have here in this, I have an event that's only my timelines and another editor helping me on a part of it, and I've got a
-
-**`00:05.840:`** And I mean, I'm a very slow music editor.
-
-**`00:05.840:`** I'm like, well, I've got to do this whole job.
-
-**`00:05.840:`** No, no, I have two different RAIDs that I would like to use.
-
-**`00:05.840:`** Blows me away.
-
-**`00:05.840:`** The ghost track is like a massive.
-
-**`00:05.840:`** He played at a show that I did.
-
-**`00:05.920:`** Yeah, I did a couple of tests, and we may have talked about this in the last time I was on this, but you know, kind of like
-
-**`00:05.920:`** You know, I think shooters and even
-
-**`00:05.920:`** Now, shifts like that reins and drag those to a bin.
-
-**`00:05.920:`** And the way that the importing worked is that I would get an event with Real 1, ACAM Real 1, BCAM Real 1.
-
-**`00:05.920:`** And I did not save the old version.
-
-**`00:05.920:`** I'm going to redraw your little render, your little render outlines, your little orange render lines.
-
-**`00:05.920:`** Yeah, we should.
-
-**`00:05.920:`** It's kind of like it does, it's kind of partway there for some stuff.
-
-**`00:05.920:`** We'll be back Monday with something.
-
-**`00:05.920:`** They get more money than FX Factory does.
-
-**`00:06.000:`** And it's a show that he has done multiple times.
-
-**`00:06.000:`** Was that you?
-
-**`00:06.000:`** So they were able to sort of keyword and log on set.
-
-**`00:06.000:`** You know, so if I had had, you know.
-
-**`00:06.000:`** I mean, yeah, there are, we get jobs sometimes where.
-
-**`00:06.000:`** Okay, so all I have seen is
-
-**`00:06.000:`** Right.
-
-**`00:06.000:`** That's ridiculous.
-
-**`00:06.000:`** And then you say, Yeah, relink, and it does.
-
-**`00:06.000:`** You know, there's 10 times that it doesn't.
-
-**`00:06.080:`** You've been working on it for how long?
-
-**`00:06.080:`** So if I had to work at home, I could jump on something there and make changes there, or if you know, if I needed to
-
-**`00:06.080:`** As in acquisition?
-
-**`00:06.080:`** And that is dynamic because if you switch to a different time line, it's a different example of what is unused.
-
-**`00:06.080:`** Yeah.
-
-**`00:06.080:`** I've had Music Good Yellows where I've had 100 takes of the song in multiple locations.
-
-**`00:06.080:`** Well, I've got one more really bad thing.
-
-**`00:06.080:`** If every single person was having the same kind of corruptions that you were having
-
-**`00:06.080:`** Like it w you know, I I would do it again.
-
-**`00:06.080:`** Your 200-meg Final Cut 7 project will zip down to 1 meg in the library.
-
-**`00:06.080:`** But, you know, there are multiple times I'm like, I just can't can't get what I need.
-
-**`00:06.080:`** Agreed.
-
-**`00:06.160:`** So I want to thank the people at Premium Beat for being so generous to
-
-**`00:06.160:`** It is I think it's about the same as we had last year.
-
-**`00:06.160:`** And, you know, and that categorizing thing is a simple thing, but like
-
-**`00:06.160:`** I mean, do that to do me as an editor.
-
-**`00:06.160:`** Okay, so so you mentioned bulletproof.
-
-**`00:06.160:`** You may be faster about getting to certain stuff, but I don't know
-
-**`00:06.160:`** But what didn't work well?
-
-**`00:06.160:`** Okay, so what delighted you?
-
-**`00:06.160:`** And it's like that's not even near as good as Premiere's dynamic trimming.
-
-**`00:06.160:`** You know, it's like, oh.
-
-**`00:06.160:`** We're going to make this happen.
-
-**`00:06.160:`** It clicks on, it analyzes.
-
-**`00:06.240:`** And so I
-
-**`00:06.240:`** Okay, so let me ask you a question because there's in my there are multiple ways to skim through.
-
-**`00:06.240:`** Now, the one thing that I miss with with the current way of doing it
-
-**`00:06.240:`** Yeah, I haven't dealt with Exas7 at all.
-
-**`00:06.240:`** I think probably within the next month or two, we're going to see an updated, refreshed version
-
-**`00:06.240:`** Okay, because my library right now, if I go back to so what I ended up doing was, and I was.
-
-**`00:06.240:`** I'm going to calculate library 346 megs.
-
-**`00:06.240:`** Apple marketing.
-
-**`00:06.320:`** And I don't exactly understand it because when you create your stuff in Bulletproof, you can say embed the metadata.
-
-**`00:06.320:`** Whereas when you have the Seticam running around in the middle of the soccer game,
-
-**`00:06.320:`** That's what skimming will miss.
-
-**`00:06.320:`** I guess I could have said don't include
-
-**`00:06.320:`** And yeah, that's great.
-
-**`00:06.320:`** 1.
-
-**`00:06.320:`** So the two totally kind of separate things.
-
-**`00:06.320:`** You know, it must have something new.
-
-**`00:06.320:`** Duh.
-
-**`00:06.400:`** You can.
-
-**`00:06.400:`** Something I downloaded a premium beat club just the other day.
-
-**`00:06.400:`** If I click on the um keyword collection
-
-**`00:06.400:`** I don't think most of us are dealing with projects that are quite that large.
-
-**`00:06.400:`** If I slowly skim it, that's as good as watching it, right?
-
-**`00:06.400:`** Oh, geez, there's still, you know, there's still like a hundred clips left.
-
-**`00:06.400:`** Oh, skip that card, go to this one.
-
-**`00:06.400:`** Okay, so does it have the ability to create
-
-**`00:06.400:`** I know.
-
-**`00:06.400:`** Yeah, just don't like it.
-
-**`00:06.400:`** No, it's not.
-
-**`00:06.400:`** You know, the multicam and Final Cut 10 is wonderful, but you know, Premiere's multicam is just as good.
-
-**`00:06.400:`** Yeah.
-
-**`00:06.400:`** Yeah.
-
-**`00:06.400:`** What goes where?
-
-**`00:06.400:`** So many people still think that.
-
-**`00:06.480:`** That's a clever idea.
-
-**`00:06.480:`** And there's two questions that I want to ask you.
-
-**`00:06.480:`** I mean, I've got some system system extensions in there for things I like to use.
-
-**`00:06.480:`** It will put like you get a bin of favorites, you get a bin with a subclip with keyword collections.
-
-**`00:06.480:`** I'm waiting for the next big job to really kind of dig into that little workflow because it was I think there was an update to
-
-**`00:06.480:`** It's like there are things that are just, you know, head and shoulders, wonderful.
-
-**`00:06.480:`** It takes me a long time to get them, you know, because I want to get them right.
-
-**`00:06.480:`** Because you make a comment like
-
-**`00:06.480:`** Say goodbye, Scott.
-
-**`00:06.480:`** Later, later.
-
-**`00:06.480:`** It's like, you know, and I'm like,
-
-**`00:06.480:`** Aww.
-
-**`00:06.560:`** Yeah, it's got it's a fun, it's a fun thing, actually.
-
-**`00:06.560:`** But yes, it's a big, big job, long time.
-
-**`00:06.560:`** Boom.
-
-**`00:06.560:`** But yeah, for whatever reason, that was the the
-
-**`00:06.560:`** 3 since then.
-
-**`00:06.560:`** It's 200 megs.
-
-**`00:06.560:`** So when you bring it up and you can put these controls on the screen
-
-**`00:06.560:`** So I wi through a series of rectangles, I was able to kind of
-
-**`00:06.560:`** So I think all this stuff is still going to come, but it's just.
-
-**`00:06.640:`** And all pieces are important.
-
-**`00:06.640:`** That's the trans codes.
-
-**`00:06.640:`** I I you know, I I understand that you don't set shoots or hectic, you don't always have time.
-
-**`00:06.640:`** So just categorizing is multiple days worth of time.
-
-**`00:06.640:`** But now let me ask you this question.
-
-**`00:06.640:`** I mean, it would be.
-
-**`00:06.720:`** I might.
-
-**`00:06.720:`** Were there things that could be better?
-
-**`00:06.720:`** I couldn't make the pucks.
-
-**`00:06.720:`** And I contacted you.
-
-**`00:06.800:`** Scott has just finished a giant long show.
-
-**`00:06.800:`** He's just doing a bunch of technical jumping through hoops and calling you and asking, what's this?
-
-**`00:06.800:`** You may not be able to quantify exactly why it's better, but
-
-**`00:06.800:`** And it's like, well, I don't know, as an editor, you should probably watch it.
-
-**`00:06.800:`** Yeah, it's exactly what you did for years.
-
-**`00:06.800:`** I do the same and don't think twice about it.
-
-**`00:06.800:`** 1.
-
-**`00:06.800:`** It opened up.
-
-**`00:06.800:`** Well, you can put subclips in multiple bins.
-
-**`00:06.800:`** You know, you push, you know, this and then that, and that, and that, and that, done.
-
-**`00:06.800:`** I mean I
-
-**`00:06.800:`** If I could sneak into Apple?
-
-**`00:06.800:`** And like, you know, I like g we make fun of like I like people that I can make fun of because they make fun of right with me right back.
-
-**`00:06.880:`** Correct.
-
-**`00:06.880:`** You know what I mean?
-
-**`00:06.880:`** So I can sort by
-
-**`00:06.880:`** You know, I think the responsible advice is: you're right, don't upgrade in the middle of a project.
-
-**`00:06.880:`** It was because any, and that you know, that's one thing doing it on both of them.
-
-**`00:06.880:`** He goes, No, I was hoping you would.
-
-**`00:06.880:`** So I don't think I've even seen this Hiawaki color one, and I am downloading it as we speak.
-
-**`00:06.880:`** You know, and it's like
-
-**`00:06.880:`** Wow.
-
-**`00:06.880:`** If you really think they were going to redesign into a new tool that didn't have some merit, there's a real naivete that
-
-**`00:06.960:`** So I put them in their own event.
-
-**`00:06.960:`** When you um
-
-**`00:06.960:`** Just and put it on the Dropbox, and I would call that like, you know.
-
-**`00:06.960:`** Because I, before in the past, I like tried it.
-
-**`00:06.960:`** I think those are out of order.
-
-**`00:06.960:`** So I could go into my timeline index.
-
-**`00:06.960:`** I would recommend it.
-
-**`00:07.040:`** It was a lot of GoPro and DSLR.
-
-**`00:07.040:`** So I get the drive.
-
-**`00:07.040:`** Yeah, which is great.
-
-**`00:07.040:`** So I don't think, I don't think, no, I don't think that happened here because I really, really, really needed.
-
-**`00:07.040:`** In a smart collection, when you dig into what you can do in a smart collection in Final Cut 10,
-
-**`00:07.040:`** But, like, m
-
-**`00:07.040:`** Okay.
-
-**`00:07.040:`** 2.
-
-**`00:07.040:`** If you're just looking at like what it looks like, like it's a fashion accessory, maybe, but it's not the same thing.
-
-**`00:07.040:`** Yes, you're correct.
-
-**`00:07.040:`** But that goes back to the architecture and how the software is utilizing the architecture.
-
-**`00:07.040:`** They do.
-
-**`00:07.040:`** And then, but then they would have to manually like move these connected clips.
-
-**`00:07.040:`** You have to kind of, you know.
-
-**`00:07.120:`** You know, different parameters in there.
-
-**`00:07.120:`** Because when you bring that stuff in from Bulletproof, the keyword collection is already there.
-
-**`00:07.120:`** So, you know, there are different feels to the shots.
-
-**`00:07.120:`** I mean, and I didn't because I did it, you know, I've done this job in.
-
-**`00:07.120:`** And that's why.
-
-**`00:07.120:`** Well, I mean, it depends.
-
-**`00:07.120:`** Lot slower to boot the big job on the old Mac Pro versus the laptop, that's for sure.
-
-**`00:07.120:`** Yeah.
-
-**`00:07.120:`** I was really impressed.
-
-**`00:07.120:`** And I did not realize this, but if you do it at the project level
-
-**`00:07.120:`** And what exactly is what?
-
-**`00:07.120:`** You know, don't sit on your iPhone, you targ.
-
-**`00:07.200:`** It seems to me just recently.
-
-**`00:07.200:`** I might.
-
-**`00:07.200:`** So I
-
-**`00:07.200:`** Go ahead.
-
-**`00:07.200:`** I don't know what it is.
-
-**`00:07.200:`** Okay.
-
-**`00:07.280:`** It's my second year doing it, and the first year in Final Cut 10.
-
-**`00:07.280:`** Like, but at its most proper sort of.
-
-**`00:07.280:`** I didn't even try 10.
-
-**`00:07.280:`** You got to go back in and, you know.
-
-**`00:07.280:`** You know, it's just like this whole
-
-**`00:07.280:`** I mean, you know, renders renders on the on the on the old tower are, you know, pretty fast.
-
-**`00:07.280:`** Do you like that too?
-
-**`00:07.280:`** Like, you know, I felt like I would grab a puck.
-
-**`00:07.360:`** Well, I mean, there are always rush, but then we had like this big pause.
-
-**`00:07.360:`** You can create categorizations and keywording and stuff of that nature.
-
-**`00:07.360:`** Keep doke.
-
-**`00:07.440:`** Yes, it was definitely me.
-
-**`00:07.440:`** I totally get that idea.
-
-**`00:07.440:`** But you know, I I skipped over your Premiere as a slow editing tool jab there.
-
-**`00:07.440:`** But, you know, I mean, when you get back to that sort of.
-
-**`00:07.440:`** It could be one of those kind of uh
-
-**`00:07.440:`** And that was actually a weird thing that happened early on because Final Tin One Two is supposed to have this better relinking stuff.
-
-**`00:07.440:`** Yeah, that's true.
-
-**`00:07.440:`** Oh, goodbye.
-
-**`00:07.440:`** And the way that.
-
-**`00:07.520:`** Yeah.
-
-**`00:07.520:`** I don't do that anymore.
-
-**`00:07.520:`** I mean, it's like, it is, it's.
-
-**`00:07.520:`** You know, and when you
-
-**`00:07.520:`** I think it's supposed to work that way, and it did not.
-
-**`00:07.600:`** Sure, sure.
-
-**`00:07.600:`** You prep before you make the update, and you don't, you know, if you're doing it right, you won't lose much even if it goes wrong.
-
-**`00:07.600:`** 12 and 10.
-
-**`00:07.600:`** I go, Oh, I would totally do it.
-
-**`00:07.600:`** Right.
-
-**`00:07.600:`** So, anyway, yeah, it's good to have conversations.
-
-**`00:07.600:`** So
-
-**`00:07.600:`** It's a ghost track.
-
-**`00:07.680:`** Oh, I know what I was going to ask you.
-
-**`00:07.680:`** But I think in this case, like the sorting, you know, it was, it was
-
-**`00:07.680:`** I don't know that, you know, hopefully everybody knows that by now, but
-
-**`00:07.680:`** Yeah.
-
-**`00:07.680:`** But the the issue is
-
-**`00:07.680:`** Ha ha That's a perfect tool.
-
-**`00:07.680:`** I guess I just don't feel like the need to fill that many render files up, even though I can delete them.
-
-**`00:07.680:`** Yeah, I don't know.
-
-**`00:07.680:`** I would recommend it to you.
-
-**`00:07.760:`** It's like, Are you kidding me?
-
-**`00:07.760:`** The same workflow on both of them, and I was able to kind of like sort of compare, you know.
-
-**`00:07.760:`** So I think it's a little bit, it's a bit buggy and wasn't a perfect workflow.
-
-**`00:07.760:`** Well, you know, that's.
-
-**`00:07.760:`** All right.
-
-**`00:07.760:`** There's three, you know, they make three separate.
-
-**`00:07.760:`** You're ready.
-
-**`00:07.840:`** Yeah, absolutely.
-
-**`00:07.840:`** Majority of the footage is from the A and the B camera, but those were offloaded.
-
-**`00:07.840:`** Scott Simmons said it was no big deal.
-
-**`00:07.840:`** You know, it's like, oh, well, this is this is a this is a good thing.
-
-**`00:07.840:`** I know you love music editing in Final Cut 10.
-
-**`00:07.840:`** I want to throw a master compressor on the entire track.
-
-**`00:07.840:`** So let's do okay.
-
-**`00:07.840:`** I mean, I did do a whole premiere show with Steve Martin.
-
-**`00:07.840:`** It's not so popular.
-
-**`00:07.920:`** Okay.
-
-**`00:07.920:`** Nope, can't watch that in real time, not ever going to happen.
-
-**`00:07.920:`** What did not work well?
-
-**`00:07.920:`** So that way, every clip that is baseball is not in five events.
-
-**`00:07.920:`** I mean, it's got a couple of features that actually I think makes it better.
-
-**`00:07.920:`** There you go.
-
-**`00:08.000:`** I don't know.
-
-**`00:08.000:`** But it would have taken me a week and a half to watch it all.
-
-**`00:08.000:`** Okay.
-
-**`00:08.000:`** And then I was
-
-**`00:08.000:`** But don't use the word should.
-
-**`00:08.000:`** But yeah, I would love to.
-
-**`00:08.000:`** And
-
-**`00:08.000:`** I actually have a few emails that some of you the
-
-**`00:08.080:`** And I used a few, but most of the times when I would create a smart collection, it was like.
-
-**`00:08.080:`** Like, you know, when you
-
-**`00:08.080:`** So
-
-**`00:08.080:`** That was a really bad thing.
-
-**`00:08.080:`** Really?
-
-**`00:08.080:`** A total side note: a client brought in a Final Cut 7 project yesterday.
-
-**`00:08.080:`** So I did.
-
-**`00:08.080:`** I don't get it.
-
-**`00:08.080:`** So, you know, it's all like
-
-**`00:08.080:`** I'm not going to move.
-
-**`00:08.080:`** Yeah.
-
-**`00:08.080:`** The default settings, great.
-
-**`00:08.160:`** Anyway, so I was just saying in the intro of the show that
-
-**`00:08.160:`** And the key thing I was able to get out of it was
-
-**`00:08.160:`** And it could be a thing where, like, you know, V, you know, those clips on V4 are like the absolute best superhero.
-
-**`00:08.160:`** If that is actually something that has been filtered.
-
-**`00:08.160:`** One click, I have a bin with that.
-
-**`00:08.160:`** So I've got, you know.
-
-**`00:08.160:`** So then
-
-**`00:08.160:`** Yeah.
-
-**`00:08.160:`** I was going to think we could just do the second half of this show Monday, but no, you're right.
-
-**`00:08.160:`** It's like, yeah, it's gonna bend if you just put it in your pocket and
-
-**`00:08.160:`** I said
-
-**`00:08.240:`** Now I just I just got to the office, just plugged everything in and Scott just
-
-**`00:08.240:`** Well, I want to I want to do a I want to plug
-
-**`00:08.240:`** Plus the the keywords, if if bulletproof is working properly, you're saying that the
-
-**`00:08.240:`** And I had this conversation with a
-
-**`00:08.240:`** And it was like, well, you don't.
-
-**`00:08.240:`** It's just, you know, it's just like it's a ludicrous way to work now that you're like, wait a minute.
-
-**`00:08.240:`** So that's why I would just do these hour-long merges and just let it go, and finally it would actually
-
-**`00:08.240:`** Now
-
-**`00:08.240:`** And I was working at the house that day, and I needed something I needed to get something out.
-
-**`00:08.240:`** 1.
-
-**`00:08.240:`** So when you zipped the 200 meg library, what did it zip down to?
-
-**`00:08.240:`** I just had an idea of a feature that may not be difficult to do.
-
-**`00:08.240:`** He was the secret guest artist.
-
-**`00:08.320:`** I know there's some good stuff on here.
-
-**`00:08.320:`** I don't
-
-**`00:08.400:`** Except for my computer.
-
-**`00:08.400:`** I've never heard of Premium Beat.
-
-**`00:08.400:`** It's like, okay, now that is an absolute
-
-**`00:08.400:`** So, how do you skim?
-
-**`00:08.400:`** Right.
-
-**`00:08.400:`** 3 on the
-
-**`00:08.400:`** 1.
-
-**`00:08.400:`** I'm gonna export that XML just in case something goes wrong.
-
-**`00:08.400:`** And the woman said
-
-**`00:08.480:`** Because one thing I did and I did for a couple of reasons was to basically mirror
-
-**`00:08.480:`** You know, like, oh, that's, you know, crafts, and that's
-
-**`00:08.480:`** So, I don't, we never did pinpoint.
-
-**`00:08.480:`** But so a basic thing like
-
-**`00:08.480:`** You know, you do it and you work for a few hours or a day.
-
-**`00:08.480:`** But were there things that helped the project along?
-
-**`00:08.480:`** Oh, God, no.
-
-**`00:08.480:`** But, you know, in Final Cut 10, you get this
-
-**`00:08.480:`** Unless you're 3D, but that's a whole other.
-
-**`00:08.480:`** Like when this one comes out, you wrap the show.
-
-**`00:08.480:`** I'm crazy, I guess.
-
-**`00:08.560:`** So, my old school way was through a timeline.
-
-**`00:08.560:`** And I would have an event
-
-**`00:08.560:`** Even if you make no money from the product, it's an important product.
-
-**`00:08.560:`** There are many that, yeah, there are still many that think that, yes.
-
-**`00:08.640:`** I mean, I
-
-**`00:08.640:`** You're doing range-based favorites.
-
-**`00:08.640:`** I don't blame you.
-
-**`00:08.640:`** I just don't feel that
-
-**`00:08.640:`** So I let them stay.
-
-**`00:08.640:`** All right.
-
-**`00:08.640:`** I think those are out of order too.
-
-**`00:08.640:`** If I got a dime, if I got one dime out of Apple, you could say that.
-
-**`00:08.640:`** But I don't have anything to do with that.
-
-**`00:08.720:`** Let's talk about just the sheer.
-
-**`00:08.720:`** Yes, 2.
-
-**`00:08.720:`** It's like nobody would think of putting this music with this kind of footage.
-
-**`00:08.720:`** I'm going to.
-
-**`00:08.720:`** And I may have not thought anything about it and hit now.
-
-**`00:08.720:`** 3.
-
-**`00:08.720:`** Yeah.
-
-**`00:08.720:`** Once I point into one file, it's going to see everything.
-
-**`00:08.720:`** Although, apparently, the
-
-**`00:08.800:`** So they have people on site
-
-**`00:08.800:`** But if you have the time to do it, you're better off doing it because that's when you're going to find the magic.
-
-**`00:08.800:`** But we had
-
-**`00:08.800:`** Yeah.
-
-**`00:08.800:`** I used Phillips.
-
-**`00:08.800:`** Keywording one, the magnetic timeline another.
-
-**`00:08.880:`** This is not dynamic trimming.
-
-**`00:08.880:`** Like some simple stuff that on the old Mac Pro Tower
-
-**`00:08.880:`** I'm still not 100% on it, but it
-
-**`00:08.960:`** Standby.
-
-**`00:08.960:`** The other one was you know 10.
-
-**`00:08.960:`** I just felt like it was going backwards.
-
-**`00:08.960:`** That would actually be a good thing to do now because I'm sure I'll.
-
-**`00:09.040:`** But the
-
-**`00:09.040:`** You discuss it with your editor.
-
-**`00:09.040:`** And depending on what you do, in
-
-**`00:09.040:`** But, you know, as they were shooting, they were shooting for multiple days-I don't know what, two and a half, three weeks, something like that.
-
-**`00:09.040:`** But you know, a lot of people
-
-**`00:09.040:`** You just call the drive exactly the same thing.
-
-**`00:09.120:`** And I think there's that temptation to do that.
-
-**`00:09.120:`** Now, you know, Premiere's got this search bin thing coming.
-
-**`00:09.120:`** Well, I don't know.
-
-**`00:09.120:`** Oh.
-
-**`00:09.120:`** Yeah, I mean, I have heard it said.
-
-**`00:09.120:`** No, no, no, no, no.
-
-**`00:09.120:`** Right now we're going to do the absolute wrap, and then I'll lift this out from your cough on.
-
-**`00:09.200:`** I mean, within the last two months.
-
-**`00:09.200:`** So you're still using 10.
-
-**`00:09.200:`** RAID's like really
-
-**`00:09.200:`** Okay, one last quick question, and this is going long.
-
-**`00:09.200:`** Have you seen the
-
-**`00:09.200:`** Okay.
-
-**`00:09.200:`** And they were on Cafe Batiste and Esther Fenwick.
-
-**`00:09.280:`** And if you have agreed as an editor to a flat rate
-
-**`00:09.280:`** There's too much of it anyway.
-
-**`00:09.280:`** I mean, I tried it I think three times.
-
-**`00:09.280:`** Because, like, last year I sent this out for color correction, but this year I did it myself.
-
-**`00:09.280:`** The masking's good.
-
-**`00:09.360:`** So
-
-**`00:09.360:`** What time is it?
-
-**`00:09.360:`** Applications unexpectedly quit.
-
-**`00:09.360:`** I would love to have an EMAC Pro, but I would still do it again on the old on this old tower.
-
-**`00:09.360:`** And that zips down to like, yeah, 50 megs or so.
-
-**`00:09.360:`** I'm like, screw that.
-
-**`00:09.360:`** I could search for the clip name.
-
-**`00:09.440:`** 1 terabytes all transcoded to ProRes LT.
-
-**`00:09.440:`** Now, I've never used it.
-
-**`00:09.440:`** I haven't written a good
-
-**`00:09.440:`** And I don't, you know, I don't
-
-**`00:09.440:`** I wouldn't overwrite it, I would actually zip it on both places.
-
-**`00:09.440:`** And now on the laptop, I kept the library in my movies folder.
-
-**`00:09.440:`** You could put half of the show in a ghost track.
-
-**`00:09.440:`** What's weird is like when you have a CD with a ghost track and you buy the digital version, you know, you've got all these short little files and the
-
-**`00:09.520:`** I trust the tools that are in the browser.
-
-**`00:09.520:`** And it would like
-
-**`00:09.520:`** And I have an event for audio, so I don't I guess I still sort of try to organize them like
-
-**`00:09.600:`** So I would then go in and you know, basically start.
-
-**`00:09.600:`** Exactly.
-
-**`00:09.600:`** But, um, no, they, um
-
-**`00:09.680:`** Are we recording now?
-
-**`00:09.680:`** Where when I got the media, it was like, oh, you know
-
-**`00:09.680:`** All right.
-
-**`00:09.680:`** What can I say?
-
-**`00:09.760:`** Yeah, I was going to say, it seems to me just recently.
-
-**`00:09.760:`** Okay.
-
-**`00:09.760:`** Shut up.
-
-**`00:09.760:`** That you can't do now.
-
-**`00:09.760:`** That's my question.
-
-**`00:09.760:`** I was just curious: is like, you know, what is the old Mac Pro
-
-**`00:09.760:`** Like, you know, you can't adjust individual, like, you know, lane.
-
-**`00:09.840:`** I don't want to be the guy that screwed up your career.
-
-**`00:09.840:`** Yeah.
-
-**`00:09.840:`** I hate it.
-
-**`00:09.840:`** Feel better like in Premiere
-
-**`00:09.920:`** But I mean, that's typical
-
-**`00:09.920:`** Anyway.
-
-**`00:09.920:`** But
-
-**`00:09.920:`** You know, there's just times when you physically can't do it.
-
-**`00:10.000:`** Same with the keyword collection, right?
-
-**`00:10.000:`** So, maybe there are things that I am not noticing.
-
-**`00:10.000:`** And I would have to jump into
-
-**`00:10.080:`** And the morning to you.
-
-**`00:10.080:`** But I think the point here is that
-
-**`00:10.080:`** So, what
-
-**`00:10.080:`** I think you're bringing up a really interesting part about.
-
-**`00:10.160:`** And he thought, you know, I think this year I'm ready to try this thing.
-
-**`00:10.160:`** But we will get to him in just a moment.
-
-**`00:10.160:`** Oh, I just told the story last week about a thing I did for BMW where.
-
-**`00:10.160:`** And you can put.
-
-**`00:10.160:`** 13 came out right in the middle.
-
-**`00:10.160:`** It's the same thing.
-
-**`00:10.160:`** Interesting.
-
-**`00:10.160:`** I'm going to, you know, resolve or, you know, no colorboard.
-
-**`00:10.160:`** Very cool.
-
-**`00:10.160:`** It needs tracking.
-
-**`00:10.240:`** If you've ever been in Premiere,
-
-**`00:10.240:`** But I personally wouldn't do that myself because that's a good chance to get to know the footage.
-
-**`00:10.240:`** Absolutely.
-
-**`00:10.240:`** Once the event stuff
-
-**`00:10.240:`** Like last year when I did this job in Premiere, like I was amazed how stable
-
-**`00:10.240:`** That was episode 74.
-
-**`00:10.240:`** And I think it would be cool if there was some sort of a keyboard
-
-**`00:10.240:`** So
-
-**`00:10.320:`** You could actually use the when you select range and hit delete.
-
-**`00:10.320:`** 1.
-
-**`00:10.400:`** And when you say two point one terabytes, does that include
-
-**`00:10.400:`** It was just amazingly stable.
-
-**`00:10.400:`** But anyway.
-
-**`00:10.560:`** 2?
-
-**`00:10.560:`** Yeah.
-
-**`00:10.560:`** I hate that word.
-
-**`00:10.560:`** So it's not like they're
-
-**`00:10.560:`** I find, you know, that's this, I don't have time to.
-
-**`00:10.560:`** Yeah.
-
-**`00:10.560:`** Get him on the show.
-
-**`00:10.640:`** Yeah, so I just took a 63-megabyte library and zipped.
-
-**`00:10.640:`** Yep.
-
-**`00:10.640:`** No, no, no, no, no.
-
-**`00:10.640:`** Do you want to come on and talk just about Premiere sometime?
-
-**`00:10.720:`** And what is the subject matter?
-
-**`00:10.720:`** I think our our a big project for me is probably only
-
-**`00:10.720:`** I mean, I think in our first conversations together, you said the first
-
-**`00:10.720:`** Yeah.
-
-**`00:10.720:`** We received nine complaints of people saying that their phone bent.
-
-**`00:10.800:`** or texting, what's that shot?
-
-**`00:10.800:`** You just don't have it in a timeline.
-
-**`00:10.800:`** I'm going to redraw your w
-
-**`00:10.800:`** It's like, yeah, let me.
-
-**`00:10.800:`** Yeah, I was just showing somebody the other day how in the colorboard you can gang up
-
-**`00:10.800:`** And I'm like.
-
-**`00:10.800:`** That's cool.
-
-**`00:10.880:`** And the common
-
-**`00:10.880:`** I think that's the responsible
-
-**`00:10.880:`** Yeah, this library is corrupted.
-
-**`00:10.960:`** Do you know the size of the data?
-
-**`00:10.960:`** That's what happened on the 10.
-
-**`00:10.960:`** And it's like they're never going to
-
-**`00:11.040:`** We're not talking about that now.
-
-**`00:11.040:`** Yeah, 10.
-
-**`00:11.040:`** And I tried it.
-
-**`00:11.040:`** That's still one screen.
-
-**`00:11.120:`** Last year we did it in Premiere.
-
-**`00:11.120:`** Correct.
-
-**`00:11.120:`** So the library was always the exact same name.
-
-**`00:11.200:`** And I mean, I
-
-**`00:11.200:`** It's less clicking and holding the mouse buttons and stuff like that, which is really good.
-
-**`00:11.200:`** .
-
-**`00:11.200:`** I don't know why.
-
-**`00:11.280:`** No, it's almost like if there was
-
-**`00:11.280:`** You can't do V1, V2, V3 because
-
-**`00:11.280:`** But I, you know, I think that.
-
-**`00:11.280:`** And it did not relink at all.
-
-**`00:11.280:`** I mean, see, it's.
-
-**`00:11.360:`** Yeah, I know, absolutely.
-
-**`00:11.360:`** You're not going to put out something that just
-
-**`00:11.360:`** Yeah.
-
-**`00:11.440:`** In the morning to you.
-
-**`00:11.440:`** I already did the plug in the intro.
-
-**`00:11.440:`** That could come through roles-based mixing.
-
-**`00:11.520:`** Whereas like using something like
-
-**`00:11.520:`** I think what I would do.
-
-**`00:11.520:`** 1.
-
-**`00:11.520:`** I have not tried to use it in a couple of years, but
-
-**`00:11.520:`** But I had
-
-**`00:11.600:`** Other than like having some templates.
-
-**`00:11.600:`** You know, I mean, yes, you
-
-**`00:11.600:`** The responsible thing is to not upgrade
-
-**`00:11.600:`** Different person on Monday.
-
-**`00:11.600:`** The point being is that.
-
-**`00:11.600:`** Do you like Pearl Jam?
-
-**`00:11.680:`** Okay, so hold on.
-
-**`00:11.680:`** I can say smart collection.
-
-**`00:11.680:`** I'm like, oh my God, that is so not the same thing.
-
-**`00:11.760:`** 2.
-
-**`00:11.760:`** Not just many as there used to be, but.
-
-**`00:11.840:`** So
-
-**`00:11.840:`** And yeah, it was just it was
-
-**`00:11.920:`** Now it's a little bit weird because like
-
-**`00:12.080:`** This is very true, but
-
-**`00:12.080:`** 1.
-
-**`00:12.080:`** I'm going to redraw those thumbnails.
-
-**`00:12.080:`** I mean, I don't
-
-**`00:12.160:`** I don't understand that shot.
-
-**`00:12.160:`** I want all baseball in one event.
-
-**`00:12.160:`** It was the um there's a lot of them in
-
-**`00:12.240:`** But the whole point.
-
-**`00:12.240:`** I don't know if you can do that or not.
-
-**`00:12.240:`** 3 update.
-
-**`00:12.240:`** It's like.
-
-**`00:12.320:`** Are you a Pearl Jam fan?
-
-**`00:12.400:`** Who knows what either.
-
-**`00:12.400:`** If you open up your
-
-**`00:12.480:`** How many
-
-**`00:12.480:`** And things like
-
-**`00:12.480:`** Anyway.
-
-**`00:12.560:`** And I showed the producer, and he goes,
-
-**`00:12.560:`** Yes, this is true.
-
-**`00:12.800:`** The 10.
-
-**`00:12.800:`** And I so I ended up
-
-**`00:12.880:`** And then as you transcode
-
-**`00:12.960:`** Was he was.
-
-**`00:13.040:`** I mean, I would love to.
-
-**`00:13.040:`** Is somebody backing a truck up to your office to?
-
-**`00:13.120:`** 1.
-
-**`00:13.200:`** We all know this, blah, blah, blah.
-
-**`00:13.360:`** 2
-
-**`00:13.440:`** You know what I mean?
-
-**`00:13.520:`** No.
-
-**`00:13.600:`** It's like
-
-**`00:13.840:`** It's not even funny.
-
-**`00:13.920:`** And then I did it
+**[`1:32:57.060`](https://cdn.fcp.cafe/grill/FCG086-Scott-Simmons.mp3#t=5577.06)** Sometimes there was like 10 minutes of silence between the song ending on the CD and the ghost track. That's a good idea. All right. So we'll do this. pick this up at the at the cough. Okay. Okay, so the real close is...
