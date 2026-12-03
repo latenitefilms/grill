@@ -8,7 +8,7 @@ The Library Model, XML, Resolve 10.1 & FCPX 10.1, Timeline Index, Markers, Pelic
 
 ## Audio
 
-The audio recording is currently unavailable. [Read the transcript below.](#transcription)
+The original recording, `FCG025.mp3`, is missing. [Read the transcript below.](#transcription)
 
 ---
 
@@ -20,6 +20,8 @@ The audio recording is currently unavailable. [Read the transcript below.](#tran
 ---
 
 ## Transcription
+
+The surviving transcript has lines out of order and its timestamps are unreliable. The original audio is missing.
 
 **`00:00.001:`** From there, you're going to clone that library probably directly in the Finder.
 

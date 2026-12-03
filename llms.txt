@@ -4,6 +4,7 @@
 
 - [Final Cut Grill](https://grill.fcp.cafe/readme.md): Final Cut Grill
 - [New YouTube Episodes](https://grill.fcp.cafe/new-episodes/index.md): Watch an episode, download its audio, or read the transcript. You can also listen in a podcast app using the Final Cut Grill RSS feed.
+- [Missing Final Cut Grill recordings](https://grill.fcp.cafe/missing-recordings.md): These 55 classic episodes still need audio. The filenames below come from the original podcast feed. Search by the episode number or guest as well, since a backup may have been renamed.
 - [Credits](https://grill.fcp.cafe/credits.md): Final Cut Grill has been created by Chris Fenwick.
 - [Privacy Policy](https://grill.fcp.cafe/privacy.md): This is the privacy policy for the Final Cut Grill podcast and related online services (such as our website and support channels).
 
@@ -219,7 +220,72 @@
 - [Episode 123](https://grill.fcp.cafe/episodes/121-to-130/episode-123.md): FCG123 - FCPX Creative Summit (feat. Jeff Greenberg)
 - [Episode 124](https://grill.fcp.cafe/episodes/121-to-130/episode-124.md): FCG124 - Frame.io for FCPX (feat. Emery Wells)
 - [Episode 125](https://grill.fcp.cafe/episodes/121-to-130/episode-125.md): FCG125 - Find Your Success (feat. Geoffrey Orthwein)
+- [Episode 126](https://grill.fcp.cafe/episodes/121-to-130/episode-126.md): FCG126 - Assemble in your Browser (feat. Ilyas Akhmedov)
+- [Episode 127](https://grill.fcp.cafe/episodes/121-to-130/episode-127.md): FCG127 - 90 Cooking Shows (feat. Matt Goddard)
+- [Episode 128](https://grill.fcp.cafe/episodes/121-to-130/episode-128.md): FCG128 - Daily VLOGing with FCPX (feat. Max Chesnut)
+- [Episode 129](https://grill.fcp.cafe/episodes/121-to-130/episode-129.md): FCG129 - FCPX 10.3 – Heat it Up! (feat. Sam Mestman)
+- [Episode 130](https://grill.fcp.cafe/episodes/121-to-130/episode-130.md): FCG130 - Trust your Instincts (feat. Thomas Grove Carter)
+
+### 131 to 140
+
+- [Episode 131](https://grill.fcp.cafe/episodes/131-to-140/episode-131.md): FCG131 - FCPX – The Tiny Details (feat. Joseph Linaschke)
+- [Episode 132](https://grill.fcp.cafe/episodes/131-to-140/episode-132.md): FCG132 - War on Keyframes and Self Lacing Shoes (feat. Tony Gallardo)
+- [Episode 133](https://grill.fcp.cafe/episodes/131-to-140/episode-133.md): FCG133 - Movie Trailers in FCPX (feat. Charlie Austin)
+- [Episode 134](https://grill.fcp.cafe/episodes/131-to-140/episode-134.md): FCG134 - Documentary Workflow (feat. J. Patrick Southern)
+- [Episode 135](https://grill.fcp.cafe/episodes/131-to-140/episode-135.md): FCG135 - The Future of Apple – Thunderbolt 3 (feat. Alex Gollner)
+- [Episode 136](https://grill.fcp.cafe/episodes/131-to-140/episode-136.md): FCG136 - Eye Nonsense (feat. Rory Cantwell)
+- [Episode 137](https://grill.fcp.cafe/episodes/131-to-140/episode-137.md): FCG137 - This Guy Edits (feat. Sven Pape)
+- [Episode 138](https://grill.fcp.cafe/episodes/131-to-140/episode-138.md): FCG138 - XML and Metadata and Bears, oh my! (feat. Philip Hodgetts)
+- [Episode 139](https://grill.fcp.cafe/episodes/131-to-140/episode-139.md): FCG139 - The Plug-In Ecosystem (feat. Ryan Welborn)
+- [Episode 140](https://grill.fcp.cafe/episodes/131-to-140/episode-140.md): FCG140 - Going Global with FCPX (feat. Ron Dawson)
+
+### 141 to 150
+
+- [Episode 141](https://grill.fcp.cafe/episodes/141-to-150/episode-141.md): FCG141 - Hardware Add-Ons & Stuff (feat. Scott Simmons)
+- [Episode 142](https://grill.fcp.cafe/episodes/141-to-150/episode-142.md): FCG142 - Piper’s Picks TV (feat. Adam Feinsilver)
+- [Episode 143](https://grill.fcp.cafe/episodes/141-to-150/episode-143.md): FCG143 - Consolidate Media (feat. Chris Steele)
+- [Episode 144](https://grill.fcp.cafe/episodes/141-to-150/episode-144.md): FCG144 - Everything Looks Familiar (feat. Geoffrey Orthwein)
+- [Episode 145](https://grill.fcp.cafe/episodes/141-to-150/episode-145.md): FCG145 - NAB 2017 (feat. LumaForge)
+- [Episode 146](https://grill.fcp.cafe/episodes/141-to-150/episode-146.md): FCG146 - Pre-Smart (feat. T. Payton)
+- [Episode 147](https://grill.fcp.cafe/episodes/141-to-150/episode-147.md): FCG147 - It’s Not Bad Stuff (feat. Brad Olsen)
+- [Episode 148](https://grill.fcp.cafe/episodes/141-to-150/episode-148.md): FCG148 - Dripping in Dongles – State of the Mac (feat. Steve Miller)
+- [Episode 149](https://grill.fcp.cafe/episodes/141-to-150/episode-149.md): FCG149 - NAB 2017 Insights (feat. Tony Gallardo)
+- [Episode 150](https://grill.fcp.cafe/episodes/141-to-150/episode-150.md): FCG150 - Water on the Floor (feat. Michael Cioni)
+
+### 151 to 160
+
+- [Episode 151](https://grill.fcp.cafe/episodes/151-to-160/episode-151.md): FCG151 - Check the Transcription (feat. Martin Baker)
+- [Episode 152](https://grill.fcp.cafe/episodes/151-to-160/episode-152.md): FCG152 - FCPX 10.4 – Color (Not) Undefinably Wrong (feat. Sam Mestman)
+- [Episode 153](https://grill.fcp.cafe/episodes/151-to-160/episode-153.md): FCG153 - Upgrade Nightmares? (feat. Carl Olson)
+- [Episode 154](https://grill.fcp.cafe/episodes/151-to-160/episode-154.md): FCG154 - 360 Video – Where’s Waldo? (feat. Alex Gollner)
+- [Episode 155](https://grill.fcp.cafe/episodes/151-to-160/episode-155.md): FCG155 - Do You Believe? (feat. Tony Gallardo)
+- [Episode 156](https://grill.fcp.cafe/episodes/151-to-160/episode-156.md): FCG156 - Adopted Events (feat. Brad Balfour)
+- [Episode 157](https://grill.fcp.cafe/episodes/151-to-160/episode-157.md): FCG157 - The Blame Thrower (feat. Steve Miller)
+- [Episode 158](https://grill.fcp.cafe/episodes/151-to-160/episode-158.md): FCG158 - FCPX Events – Part 1 (feat. Scott Simmons)
+- [Episode 159](https://grill.fcp.cafe/episodes/151-to-160/episode-159.md): FCG159 - FCPX Events – Part 2 – Folders with Benefits (feat. Thomas Grove Carter)
+- [Episode 160](https://grill.fcp.cafe/episodes/151-to-160/episode-160.md): FCG160 - Events in Focus – Events Part 3 (feat. Michael Matzdorff)
+
+### 161 to 170
+
+- [Episode 161](https://grill.fcp.cafe/episodes/161-to-170/episode-161.md): FCG161 - Events for Producers – Events Part 4 (feat. Sasha Williams)
+- [Episode 162](https://grill.fcp.cafe/episodes/161-to-170/episode-162.md): FCG162 - Off the Tracks is DONE! (feat. Brad Olsen)
+- [Episode 163](https://grill.fcp.cafe/episodes/161-to-170/episode-163.md): FCG163 - NAB2018 Preview (feat. Sam Mestman)
+- [Episode 164](https://grill.fcp.cafe/episodes/161-to-170/episode-164.md): FCG164 - Lumberjack Builder (feat. Philip Hodgetts)
+- [Episode 165](https://grill.fcp.cafe/episodes/161-to-170/episode-165.md): FCG165 - Fancy Pants Complicated Tools (feat. Josh Beal)
+- [Episode 166](https://grill.fcp.cafe/episodes/161-to-170/episode-166.md): FCG166 - FCPX 10.4.1 (feat. Alex Gollner)
+- [Episode 167](https://grill.fcp.cafe/episodes/161-to-170/episode-167.md): FCG167 - NAB 2018
+- [Episode 168](https://grill.fcp.cafe/episodes/161-to-170/episode-168.md): FCG168 - High Quality 3D Rendering in FCPX (feat. Szymon Masiak)
+- [Episode 169](https://grill.fcp.cafe/episodes/161-to-170/episode-169.md): FCG169 - The Future of Video is Text (feat. Alex Johnson)
+- [Episode 170](https://grill.fcp.cafe/episodes/161-to-170/episode-170.md): FCG170 - FCPX Creative Summit 2019 (feat. Jeff Greenberg)
 
 ### 171 to 180
 
+- [Episode 171](https://grill.fcp.cafe/episodes/171-to-180/episode-171.md): FCG171 - Better Educational Video (feat. Iain Anderson)
+- [Episode 172](https://grill.fcp.cafe/episodes/171-to-180/episode-172.md): FCG172 - Troubleshooting, Frame Rates and eGPUs (feat. Joseph Linaschke)
+- [Episode 173](https://grill.fcp.cafe/episodes/171-to-180/episode-173.md): FCG173 - Eco-WHAT??? (feat. Cirina Catania)
+- [Episode 174](https://grill.fcp.cafe/episodes/171-to-180/episode-174.md): FCG174 - Indeterminable Resolution (feat. Patrick Southern)
+- [Episode 175](https://grill.fcp.cafe/episodes/171-to-180/episode-175.md): FCG175 - Coming back to iPhone – A New Look (feat. Alister Robbie)
+- [Episode 176](https://grill.fcp.cafe/episodes/171-to-180/episode-176.md): FCG176 - Which editor is for you? (feat. Lee Herbet)
+- [Episode 177](https://grill.fcp.cafe/episodes/171-to-180/episode-177.md): FCG177 - Imposter Syndrome (feat. Sam Mestman)
+- [Episode 178](https://grill.fcp.cafe/episodes/171-to-180/episode-178.md): FCG178 - The Pursuit (feat. Josh Meyers)
 - [Episode 179](https://grill.fcp.cafe/episodes/171-to-180/episode-179.md): FCG179 - Cross Cast (feat. Richard Taylor)
