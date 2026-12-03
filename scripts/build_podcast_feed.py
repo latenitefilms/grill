@@ -24,6 +24,11 @@ EPISODE_TYPES = {
 }
 
 
+def page_url(path):
+    slug = path.relative_to(DOCS).with_suffix("").as_posix().replace(" ", "-")
+    return SITE + slug + "/"
+
+
 def catalog_notes():
     notes = {}
     for path in (DOCS / "episodes").glob("*/episode-*.md"):
@@ -40,23 +45,29 @@ def catalog_notes():
             raise ValueError(f"Missing archive title or show notes in {path}")
         title, description = match.groups()
         description = re.sub(r"\[([^\]]+)\]\(https?://[^)]+\)", r"\1", description)
-        link = SITE + path.relative_to(DOCS).with_suffix("").as_posix().replace(" ", "-") + "/"
         notes[number] = dict(title=title, description=description.strip() or title,
-                             episode=number, link=link)
+                             episode=number, link=page_url(path))
 
-    listing = (DOCS / "new-episodes.md").read_text(encoding="utf-8")
-    for section in re.split(r"^## ", listing, flags=re.MULTILINE)[1:]:
-        title, body = section.split("\n", 1)
-        video = re.search(r"^https://www\.youtube\.com/watch\?v=([\w-]{11})$", body, re.MULTILINE)
-        description = "\n".join(re.findall(r"^> ?(.*)$", body, re.MULTILINE)).strip()
-        if not video or not description:
-            raise ValueError(f"Missing video or description for {title}")
+    for path in (DOCS / "new-episodes").glob("*/*.md"):
+        if path.stem.lower() in {"readme", "index"}:
+            continue
+        body = path.read_text(encoding="utf-8").partition("\n## Transcription")[0]
+        heading = re.search(r"^# (.+)$", body, re.MULTILINE)
+        summary = re.search(r"^## Description\n(.*?)(?=^## |\Z)", body, re.MULTILINE | re.DOTALL)
+        video = re.search(r"^## Watch\s+https://www\.youtube\.com/watch\?v=([\w-]{11})$",
+                          body, re.MULTILINE)
+        if not heading or not summary or not video:
+            raise ValueError(f"Missing title, description or watch URL in {path}")
+        title = heading[1]
+        description = summary[1].strip().removesuffix("---").rstrip()
+        if not description:
+            raise ValueError(f"Empty episode description in {path}")
         identifier = video[1]
         if identifier in notes:
             raise ValueError(f"Duplicate video in show notes: {identifier}")
         number = re.match(r"^FCG-(\d+):\s*", title)
         notes[identifier] = dict(title=title[number.end():] if number else title,
-                                 description=description, link=video[0],
+                                 description=description, link=page_url(path),
                                  episode=int(number[1]) if number else None)
     return notes
 
