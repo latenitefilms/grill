@@ -10,9 +10,9 @@ FCPX is more similar to FCP7 than you think. That is the message that Scott Hart
 
 ---
 
-## Download
+## Audio
 
-- [MP3](https://cdn.fcp.cafe/grill/FCG023.mp3)
+The audio recording is currently unavailable. [Read the transcript below.](#transcription)
 
 ---
 

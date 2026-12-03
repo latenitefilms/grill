@@ -4,7 +4,7 @@ label: Episode 105
 
 # Episode 105
 
-**FCG105 - Shop Talk (feat. Ben Console)**
+**FCG105 - Shop Talk (feat. Ben Consoli)**
 
 Looking back on 2014 Ben Consoli and I touch on many topics. Hard drive tech and performance, Motion Graphics and tracking technology, Viral Marketing and we touched on the work of Tony Zhou. So much was discussed and covered in this freeform end of the year meltdown. Happy New Year from DCC and FCPX Grill! Elite Pro dual otherworld computing - just wasn’t the speed I wanted
 

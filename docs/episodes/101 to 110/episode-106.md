@@ -4,7 +4,7 @@ label: Episode 106
 
 # Episode 106
 
-**FCG106 - Cutting Animation (feat. Paul Newmann)**
+**FCG106 - Cutting Animation (feat. Paul Neumann)**
 
 Pirates Passages is a feature length animated film that was completed by PIP Animation Services. Paul Neumann was a technical advisor and responsible for training all the relevant people in the inner workings of FCPX for the entire workflow for the film, from the earliest animates thru the final assembly. Hear what worked great, and what worked, ok in this episode of The Grill.
 

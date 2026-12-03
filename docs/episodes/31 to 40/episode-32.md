@@ -4,9 +4,9 @@ label: Episode 32
 
 # Episode 32
 
-**FCG033 - The Organically Grown Career (feat. Alan Brazzell)**
+**FCG032 - Artist Profile (feat. Tad Wagner)**
 
-We discuss After Effects, Cinema 4D and Motion and Alan Brazzell goes into great lengths sharing how he made drop zone templates for one of his clients to reduce work load. Looking for work can be hard, Alan talks about how he turned a few strategically chosen jobs into a lucrative and fruitful relationship with his clients.
+Tad Wagner is an artist that inspires me. On this special episode of The Grill we're going to do something a little different. I want you to meet one of my close friends who has inspired me for nearly 30 years. He's a musician, a song songwriter, a painter, an editor and a photographer but most importantly he sees the world with a unique vision. We discuss the origins of "art" and find out what inspires my good friend Tad.
 
 ---
 
@@ -19,7 +19,7 @@ We discuss After Effects, Cinema 4D and Motion and Alan Brazzell goes into great
 ## Featuring
 
 - [Chris Fenwick](http://chrisfenwick.com)
-- Alan Brazzell - @brazzellvideo
+- [Tad Wagner](http://www.tadwagner.com)
 
 ---
 

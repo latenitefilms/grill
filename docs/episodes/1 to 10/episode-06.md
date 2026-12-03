@@ -4,7 +4,7 @@ label: Episode 6
 
 # Episode 6
 
-**FCG006 - Transcoding, Roll, and Stems  (feat. Anthony Moreschi)**
+**FCG006 - Transcoding, Rolls, and Stems (feat. Anthony Moreschi)**
 
 Changing our mindset and taking a slightly different look at things can totally change your viewpoint. Anthony and I discuss the use of Rolls and how they can help you when it comes to exporting individual stems at the end of a project. We also get into a bit of how to organize your FCPX Events and we both express our newfound love of the Timeline Index.
 

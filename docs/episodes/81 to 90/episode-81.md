@@ -4,7 +4,7 @@ label: Episode 81
 
 # Episode 81
 
-**FCG032 - Making Power Simpler (feat. Noam Kroll)**
+**FCG081 - Making Power Simpler (feat. Noam Kroll)**
 
 Noam likes to shake things ups and try something new once in a while, which frankly, makes most of us very uneasy. Recently he started taking a long hard look at the quality of the H264 files he was creating and realized that there was a difference between what he got out of FCPX and Compressor and the files he was creating with Media Encoder and the Adobe suite. Do you wanna guess which looked better? 22 and 23 of november camera workshop with color grading cinematic digital capture
 

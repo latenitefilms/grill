@@ -4,7 +4,7 @@ label: Episode 107
 
 # Episode 107
 
-**FCG107 - FCPX and Logic X (feat. Sam Westman)**
+**FCG107 - FCPX and Logic X (feat. Sam Mestman)**
 
 Logic X seems to potentially be a great tool for audio sweetening in FCPX and audio for video is always a topic for discussion. On this episode we hear how Sam Mestman, a recurring guest on The Grill, took a simple task of producing a podcast under his wing to learn a new tool to add to his post production arsenal.
 

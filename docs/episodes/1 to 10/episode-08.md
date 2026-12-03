@@ -4,7 +4,7 @@ label: Episode 8
 
 # Episode 8
 
-**FCG003 - FCPX 10.1 Mini Intro (feat. Alex Gollner)**
+**FCG008 - FCPX 10.1 Mini Intro (feat. Alex Gollner)**
 
 Well, Apple surprised us all with a midnight release and I headed into the studio to get Alex Gollner on the Skyper to get his first hand impressions of the new release. This is a very rough recording.
 

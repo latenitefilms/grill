@@ -4,6 +4,26 @@ You can find the latest episodes on [YouTube](https://www.youtube.com/@finalcutg
 
 ---
 
+## FCG-230: FCP 13, Finally here - Dylan, Rafael and Brad
+
+**Description:**
+
+> Dylan Bates, Rafael Ludwig, and Brad Olsen join Chris to compare first impressions of Final Cut Pro 13. The four editors discuss what the release offers and whether the subscription makes sense for their work.
+
+https://www.youtube.com/watch?v=4fFslPL4aFA
+
+---
+
+## FCG-229: It still does what I need - Alister Robbie
+
+**Description:**
+
+> Alister Robbie remembers getting his hands on Final Cut before its public release. He and Chris discuss why he still edits with it, what draws him to DaVinci Resolve for color grading, and where 32-bit float audio fits into his workflow.
+
+https://www.youtube.com/watch?v=Pc9SQOIeja0
+
+---
+
 ## FCG-228: BETTER FCP Multi-Cam - Fenwick
 
 **Description:**

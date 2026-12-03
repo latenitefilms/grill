@@ -4,7 +4,9 @@ label: Episode 4
 
 # Episode 4
 
-**FCG004 - Episode 4 (feat. Ben Consoli)**
+**FCG004 - FCPX Plugins and Audio Tricks (feat. Ben Consoli)**
+
+Ben Consoli is a Director and Editor in Boston and an early adopter of Final Cut Pro X. We discuss workflow in and out of FCPX as well as some Keyboard Shortcut Customization logic and Ben schools me on a keyboard shortcut I had been looking for to Toggle the Color Corrector on and off. We also get HYPER nerdy talking about Audio Editing in FCPX.
 
 ---
 
