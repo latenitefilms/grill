@@ -1,6 +1,6 @@
 # Episode 45
 
-**FCG045 - The Lazy Camelion (feat. Gordon Fleming)**
+**FCG045 - The Lazy Chameleon (feat. Gordon Fleming)**
 
 How do the clients see FCPX? Today I sit down with a long time client of mine and we discuss the path from FCP7 to Adobe Premiere to FCPX and how Gordon saw the advantages for his company as my client. We also revisit the whole, iMovie Pro discussion a bit. Gordon is the Vice President and Chief Marketing Officer (or something like that) of the company he works for and we have enjoyed a unique and long business relationship and friendship. I think you’re going to enjoy this conversation.
 

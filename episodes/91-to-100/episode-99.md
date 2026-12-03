@@ -1,6 +1,6 @@
 # Episode 99
 
-**FCG098 - Speakign Persuasively!!! (feat. Charles Silverman)**
+**FCG099 - Speaking Persuasively!!! (feat. Charles Silverman)**
 
 There are so many aspects of FCPX to discuss and you can’t talk about it without delving into the Mac OS as well. Charles Silverman and I had a lot of Skype problems one night and re-recorded a few days later… and this is what you get… Honestly, it was better the first night.
 

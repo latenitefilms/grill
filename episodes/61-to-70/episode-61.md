@@ -1,6 +1,8 @@
 # Episode 61
 
-**FCG061 - Episode 61 (feat. Alex Gollner)**
+**FCG061 - How Pro is Pro? (feat. Alex Gollner)**
+
+Looking to the past to discern the future. Alex Gollner has many tools at his disposal to predict the future of FCPX and as always, any conversation with him is amazing and fun-filled.  In this episode of The Grill we look at what happened in the decade prior to the suspension of development on FCP7 and what we’ve seen in the last 3 years of development of FCPX. Chris also invents the user interface of the new “Roles Mixer” that he expects to be implemented any day… (not really but you can dream, right?)
 
 ---
 

@@ -1,6 +1,6 @@
 # Episode 17
 
-**FCG017 - Exploring Metadata (feat. Brian Russell)**
+**FCG017 - Just Over the Fence (feat. Brian Russell)**
 
 A brand new user of FCPX, Brian Russell is the first guest we’ve had that never used 10.0.X. Brian held out on Final Cut 7 up until the release of 10.1 and inside of one month only has a list of 41 things he would like to see changed, but in this episode we actually knock that down a bit. Brian surely represents what I predict will be a growing demographic of users that switch to FCPX now that we have version 10.1
 

@@ -14,11 +14,11 @@
 - [Episode 1](https://grill.fcp.cafe/episodes/1-to-10/episode-01.md): FCG001 - Welcome to the Grill (feat. Carl Olson)
 - [Episode 2](https://grill.fcp.cafe/episodes/1-to-10/episode-02.md): FCG002 - FCPX 4K Workflow (feat. Sam Mestman)
 - [Episode 3](https://grill.fcp.cafe/episodes/1-to-10/episode-03.md): FCG003 - Reading the FCPX Tea Leaves (feat. Alex Gollner)
-- [Episode 4](https://grill.fcp.cafe/episodes/1-to-10/episode-04.md): FCG004 - Episode 4 (feat. Ben Consoli)
+- [Episode 4](https://grill.fcp.cafe/episodes/1-to-10/episode-04.md): FCG004 - FCPX Plugins and Audio Tricks (feat. Ben Consoli)
 - [Episode 5](https://grill.fcp.cafe/episodes/1-to-10/episode-05.md): FCG005 - Long Format Documentary (feat. David Fabelo)
-- [Episode 6](https://grill.fcp.cafe/episodes/1-to-10/episode-06.md): FCG006 - Transcoding, Roll, and Stems (feat. Anthony Moreschi)
+- [Episode 6](https://grill.fcp.cafe/episodes/1-to-10/episode-06.md): FCG006 - Transcoding, Rolls, and Stems (feat. Anthony Moreschi)
 - [Episode 7](https://grill.fcp.cafe/episodes/1-to-10/episode-07.md): FCG007 - Teaching the Kids (feat. Chip Dizard)
-- [Episode 8](https://grill.fcp.cafe/episodes/1-to-10/episode-08.md): FCG003 - FCPX 10.1 Mini Intro (feat. Alex Gollner)
+- [Episode 8](https://grill.fcp.cafe/episodes/1-to-10/episode-08.md): FCG008 - FCPX 10.1 Mini Intro (feat. Alex Gollner)
 - [Episode 9](https://grill.fcp.cafe/episodes/1-to-10/episode-09.md): FCG009 - FCPX Workgroup Workflow (feat. John Davidson)
 - [Episode 10](https://grill.fcp.cafe/episodes/1-to-10/episode-10.md): FCG010 - FCPX Not for Everyone? (feat. Art Guglielmo)
 
@@ -28,9 +28,9 @@
 - [Episode 12](https://grill.fcp.cafe/episodes/11-to-20/episode-12.md): FCG012 - Old Guys and FCPX (feat. Mike Savino)
 - [Episode 13](https://grill.fcp.cafe/episodes/11-to-20/episode-13.md): FCG013 - Same Day Edits (feat. Alban Egger)
 - [Episode 14](https://grill.fcp.cafe/episodes/11-to-20/episode-14.md): FCG014 - 10.1 Break Down (feat. Scott Simmons)
-- [Episode 15](https://grill.fcp.cafe/episodes/11-to-20/episode-15.md): FCG015 - Episode 15 (feat. Scott Simmons)
+- [Episode 15](https://grill.fcp.cafe/episodes/11-to-20/episode-15.md): FCG015 - 10.1 Beat Down (feat. Scott Simmons)
 - [Episode 16](https://grill.fcp.cafe/episodes/11-to-20/episode-16.md): FCG016 - Exploring Metadata (feat. Jon Chappell)
-- [Episode 17](https://grill.fcp.cafe/episodes/11-to-20/episode-17.md): FCG017 - Exploring Metadata (feat. Brian Russell)
+- [Episode 17](https://grill.fcp.cafe/episodes/11-to-20/episode-17.md): FCG017 - Just Over the Fence (feat. Brian Russell)
 - [Episode 18](https://grill.fcp.cafe/episodes/11-to-20/episode-18.md): FCG018 - Welcome to the Garber Shop (feat. Michael Garber)
 - [Episode 19](https://grill.fcp.cafe/episodes/11-to-20/episode-19.md): FCG019 - All New MacPro’s and FCPX (feat. Tony Gallardo)
 - [Episode 20](https://grill.fcp.cafe/episodes/11-to-20/episode-20.md): FCG020 - I Can Let It Go (feat. Kes Akalaonu)
@@ -51,8 +51,8 @@
 ### 31 to 40
 
 - [Episode 31](https://grill.fcp.cafe/episodes/31-to-40/episode-31.md): FCG031 - Shared Responsibility (feat. Stephen Luksic)
-- [Episode 32](https://grill.fcp.cafe/episodes/31-to-40/episode-32.md): FCG033 - The Organically Grown Career (feat. Alan Brazzell)
-- [Episode 33](https://grill.fcp.cafe/episodes/31-to-40/episode-33.md): FCG033 - Episode 33 (feat. Alan Brazzell)
+- [Episode 32](https://grill.fcp.cafe/episodes/31-to-40/episode-32.md): FCG032 - Artist Profile (feat. Tad Wagner)
+- [Episode 33](https://grill.fcp.cafe/episodes/31-to-40/episode-33.md): FCG033 - The Organically Grown Career (feat. Alan Brazzell)
 - [Episode 34](https://grill.fcp.cafe/episodes/31-to-40/episode-34.md): FCG034 - Like a Little Child (feat. Chris Hocking)
 - [Episode 35](https://grill.fcp.cafe/episodes/31-to-40/episode-35.md): FCG035 - A Premiere User Gets Grilled (feat. Steve Miller)
 - [Episode 36](https://grill.fcp.cafe/episodes/31-to-40/episode-36.md): FCG036 - NAB with FCPX (feat. Sam Mestman and Michael Garber)
@@ -67,7 +67,7 @@
 - [Episode 42](https://grill.fcp.cafe/episodes/41-to-50/episode-42.md): FCG042 - Ripple Delete (feat. Steve Navrat)
 - [Episode 43](https://grill.fcp.cafe/episodes/41-to-50/episode-43.md): FCG043 - The iPhone of Editors? (feat. Sean Lander)
 - [Episode 44](https://grill.fcp.cafe/episodes/41-to-50/episode-44.md): FCG044 - The Corner of the Ham (feat. Julian Faras)
-- [Episode 45](https://grill.fcp.cafe/episodes/41-to-50/episode-45.md): FCG045 - The Lazy Camelion (feat. Gordon Fleming)
+- [Episode 45](https://grill.fcp.cafe/episodes/41-to-50/episode-45.md): FCG045 - The Lazy Chameleon (feat. Gordon Fleming)
 - [Episode 46](https://grill.fcp.cafe/episodes/41-to-50/episode-46.md): FCG046 - Grace Kelly & Charles Eames (feat. Terry Fenwick)
 - [Episode 47](https://grill.fcp.cafe/episodes/41-to-50/episode-47.md): FCG047 - Wind Breaks or Wind Mills (feat. Joe Gill)
 - [Episode 48](https://grill.fcp.cafe/episodes/41-to-50/episode-48.md): FCG048 - It’s Cancer On Your Toast (feat. Anthony Baird)
@@ -89,7 +89,7 @@
 
 ### 61 to 70
 
-- [Episode 61](https://grill.fcp.cafe/episodes/61-to-70/episode-61.md): FCG061 - Episode 61 (feat. Alex Gollner)
+- [Episode 61](https://grill.fcp.cafe/episodes/61-to-70/episode-61.md): FCG061 - How Pro is Pro? (feat. Alex Gollner)
 - [Episode 62](https://grill.fcp.cafe/episodes/61-to-70/episode-62.md): FCG062 - Obvious Speculation (feat. Joseph Linaschke)
 - [Episode 63](https://grill.fcp.cafe/episodes/61-to-70/episode-63.md): FCG063 - Folder Aliasing Terminal Thing (feat. John Davidson)
 - [Episode 64](https://grill.fcp.cafe/episodes/61-to-70/episode-64.md): FCG064 - Corporate is OK! (feat. Rob Terry)
@@ -115,9 +115,9 @@
 
 ### 81 to 90
 
-- [Episode 81](https://grill.fcp.cafe/episodes/81-to-90/episode-81.md): FCG032 - Making Power Simpler (feat. Noam Kroll)
+- [Episode 81](https://grill.fcp.cafe/episodes/81-to-90/episode-81.md): FCG081 - Making Power Simpler (feat. Noam Kroll)
 - [Episode 82](https://grill.fcp.cafe/episodes/81-to-90/episode-82.md): FCG082 - TED Cuts in FCPX? (feat. Michael Glass)
-- [Episode 83](https://grill.fcp.cafe/episodes/81-to-90/episode-83.md): FCG083 - FCP Features (feat. Michael Matzdorff)
+- [Episode 83](https://grill.fcp.cafe/episodes/81-to-90/episode-83.md): FCG083 - FCPX Features (feat. Michael Matzdorff)
 - [Episode 84](https://grill.fcp.cafe/episodes/81-to-90/episode-84.md): FCG084 - Its just a joke. (feat. James Branch)
 - [Episode 85](https://grill.fcp.cafe/episodes/81-to-90/episode-85.md): FCG085 - FCPX on the Road (feat. Dean Sherwood)
 - [Episode 86](https://grill.fcp.cafe/episodes/81-to-90/episode-86.md): FCG086 - What I Did Last Summer (feat. Scott Simmons)
@@ -130,13 +130,13 @@
 
 - [Episode 91](https://grill.fcp.cafe/episodes/91-to-100/episode-91.md): FCG091 - From Audio to Picture (feat. Micha Schmidt)
 - [Episode 92](https://grill.fcp.cafe/episodes/91-to-100/episode-92.md): FCG092 - New Muscle Memory (feat. Bill Davis)
-- [Episode 93](https://grill.fcp.cafe/episodes/91-to-100/episode-93.md): Stuart had 309 Twitter Followers
+- [Episode 93](https://grill.fcp.cafe/episodes/91-to-100/episode-93.md): FCG093 - Resolution Independence (feat. Stuart Moore)
 - [Episode 94](https://grill.fcp.cafe/episodes/91-to-100/episode-94.md): FCG094 - Small Business - Big Money (feat. Andrew Coons)
 - [Episode 95](https://grill.fcp.cafe/episodes/91-to-100/episode-95.md): FCG095 - Lets Talk Motion (feat. Alex Gollner)
 - [Episode 96](https://grill.fcp.cafe/episodes/91-to-100/episode-96.md): FCG096 - The New Premium Beat (feat. Danny Greer)
 - [Episode 97](https://grill.fcp.cafe/episodes/91-to-100/episode-97.md): FCG097 - Allowing Mistakes to Happen (feat. Vid Price)
 - [Episode 98](https://grill.fcp.cafe/episodes/91-to-100/episode-98.md): FCG098 - The Last 2% (feat. Paul Koblik)
-- [Episode 99](https://grill.fcp.cafe/episodes/91-to-100/episode-99.md): FCG098 - Speakign Persuasively!!! (feat. Charles Silverman)
+- [Episode 99](https://grill.fcp.cafe/episodes/91-to-100/episode-99.md): FCG099 - Speaking Persuasively!!! (feat. Charles Silverman)
 - [Episode 100](https://grill.fcp.cafe/episodes/91-to-100/episode-100.md): FCG100 - An Incredible Year (feat. Cast of Regulars)
 
 ### 101 to 110
@@ -145,9 +145,9 @@
 - [Episode 102](https://grill.fcp.cafe/episodes/101-to-110/episode-102.md): FCG102 - 4K for Instagram (feat. Joseph Linaschke)
 - [Episode 103](https://grill.fcp.cafe/episodes/101-to-110/episode-103.md): FCG103 - Proxy Problems? (feat. Ron Dawson)
 - [Episode 104](https://grill.fcp.cafe/episodes/101-to-110/episode-104.md): FCG104 - FCPX Change Agent (feat. Ben Brodbeck)
-- [Episode 105](https://grill.fcp.cafe/episodes/101-to-110/episode-105.md): FCG105 - Shop Talk (feat. Ben Console)
-- [Episode 106](https://grill.fcp.cafe/episodes/101-to-110/episode-106.md): FCG106 - Cutting Animation (feat. Paul Newmann)
-- [Episode 107](https://grill.fcp.cafe/episodes/101-to-110/episode-107.md): FCG107 - FCPX and Logic X (feat. Sam Westman)
+- [Episode 105](https://grill.fcp.cafe/episodes/101-to-110/episode-105.md): FCG105 - Shop Talk (feat. Ben Consoli)
+- [Episode 106](https://grill.fcp.cafe/episodes/101-to-110/episode-106.md): FCG106 - Cutting Animation (feat. Paul Neumann)
+- [Episode 107](https://grill.fcp.cafe/episodes/101-to-110/episode-107.md): FCG107 - FCPX and Logic X (feat. Sam Mestman)
 - [Episode 108](https://grill.fcp.cafe/episodes/101-to-110/episode-108.md): FCG108 - Motion Templates in FCPX (feat. Szymon Masiak)
 - [Episode 109](https://grill.fcp.cafe/episodes/101-to-110/episode-109.md): FCG109 - Experience or Baggage (feat. Michael Towe)
 - [Episode 110](https://grill.fcp.cafe/episodes/101-to-110/episode-110.md): FCG110 - FCPX gets Big Boy Pants (feat. Alexander Snelling)
@@ -172,3 +172,7 @@
 - [Episode 123](https://grill.fcp.cafe/episodes/121-to-130/episode-123.md): FCG123 - FCPX Creative Summit (feat. Jeff Greenberg)
 - [Episode 124](https://grill.fcp.cafe/episodes/121-to-130/episode-124.md): FCG124 - Frame.io for FCPX (feat. Emery Wells)
 - [Episode 125](https://grill.fcp.cafe/episodes/121-to-130/episode-125.md): FCG125 - Find Your Success (feat. Geoffrey Orthwein)
+
+### 171 to 180
+
+- [Episode 179](https://grill.fcp.cafe/episodes/171-to-180/episode-179.md): FCG179 - Cross Cast (feat. Richard Taylor)

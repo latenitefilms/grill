@@ -6,9 +6,9 @@ The Library Model, XML, Resolve 10.1 & FCPX 10.1, Timeline Index, Markers, Pelic
 
 ---
 
-## Download
+## Audio
 
-- [MP3](https://cdn.fcp.cafe/grill/FCG025-Sam-Mestman.mp3)
+The audio recording is currently unavailable. [Read the transcript below.](#transcription)
 
 ---
 

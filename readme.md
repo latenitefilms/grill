@@ -3,3 +3,5 @@
 **Final Cut Grill** is a podcast by Chris Fenwick.
 
 It originally started as a podcast that you'd find on Apple Podcasts, but in 2026 has relaunched on [YouTube](https://www.youtube.com/@finalcutgrill).
+
+To listen in Apple Podcasts, choose **Follow a Show by URL** and paste the [podcast RSS feed address](https://cdn.fcp.cafe/grill/feed.xml). You can use the same feed in other podcast apps.

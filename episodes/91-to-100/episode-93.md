@@ -1,8 +1,8 @@
 # Episode 93
 
-**Stuart had 309 Twitter Followers**
+**FCG093 - Resolution Independence (feat. Stuart Moore)**
 
-FCG093 - Resolution Independence (feat. Stuart Moore) Resolution Independence is maybe one of the least talked about features of FCPX 10.1, however, if you do work in off-resoltions, its AMAZING!. In this episode of The Grill we talk with Stuart Moore about some of the ultra hi-res 360 degree video projects that he’s cut in FCPX and compare his workflow today with what it was just one year ago. 6400x720   1280*5=6400 - giant canvas, cut it into 5 files 5 folders, each folder has the right file for that projector
+Resolution Independence is maybe one of the least talked about features of FCPX 10.1, however, if you do work in off-resoltions, its AMAZING!. In this episode of The Grill we talk with Stuart Moore about some of the ultra hi-res 360 degree video projects that he’s cut in FCPX and compare his workflow today with what it was just one year ago. 6400x720   1280*5=6400 - giant canvas, cut it into 5 files 5 folders, each folder has the right file for that projector
 
 ---
 
@@ -16,6 +16,7 @@ FCG093 - Resolution Independence (feat. Stuart Moore) Resolution Independence is
 
 - [Chris Fenwick](http://chrisfenwick.com)
 - Stuart Moore - sundog.co.uk - @sundogme
+  (Stuart had 309 Twitter Followers)
 
 ---
 

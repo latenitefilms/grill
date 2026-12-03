@@ -1,6 +1,8 @@
 # Episode 15
 
-**FCG015 - Episode 15 (feat. Scott Simmons)**
+**FCG015 - 10.1 Beat Down (feat. Scott Simmons)**
+
+A brutally honest look at Final Cut Pro X. We try very hard not to be seen as “Fan Boys” at FCPX Grill so, ss we are known to do from time to time we take the gloves off and are completely honest and frank about misgivings and short comings of the application. Scott Simmons is extremely well versed in Avid, Adobe and Final Cut, both X and Classic. Because of this has a unique ability to see thru the hype, Scott can ask questions about functionality that very few people can.
 
 ---
 

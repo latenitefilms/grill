@@ -1,12 +1,21 @@
 # Episode 33
 
-**FCG033 - Episode 33 (feat. Alan Brazzell)**
+**FCG033 - The Organically Grown Career (feat. Alan Brazzell)**
+
+We discuss After Effects, Cinema 4D and Motion and Alan Brazzell goes into great lengths sharing how he made drop zone templates for one of his clients to reduce work load. Looking for work can be hard, Alan talks about how he turned a few strategically chosen jobs into a lucrative and fruitful relationship with his clients.
 
 ---
 
 ## Download
 
 - [MP3](https://cdn.fcp.cafe/grill/FCG033-Alan-Brazzell.mp3)
+
+---
+
+## Featuring
+
+- [Chris Fenwick](http://chrisfenwick.com)
+- Alan Brazzell - @brazzellvideo
 
 ---
 
