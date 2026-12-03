@@ -1,6 +1,10 @@
-# New YouTube Episodes
+# Video Episodes
 
-Watch an episode, download its audio, or read the transcript. You can also listen in a podcast app using the [Final Cut Grill RSS feed](https://cdn.fcp.cafe/grill/feed.xml).
+Watch an episode, download its audio, or read the transcript.
+
+You can also listen in a podcast app using the [Final Cut Grill RSS feed](https://cdn.fcp.cafe/grill/feed.xml).
+
+---
 
 ## Episodes 221–230
 
@@ -16,6 +20,8 @@ Watch an episode, download its audio, or read the transcript. You can also liste
 - <span id="fcg-222-nostalgia-and-video-production---doc-rock"></span>[FCG-222: Nostalgia and Video Production - Doc Rock](<221 to 230/episode-222.md>)
 - <span id="fcg-221-final-cut-pro-and-ai---mark-spencer"></span>[FCG-221: Final Cut Pro and AI - Mark Spencer](<221 to 230/episode-221.md>)
 
+---
+
 ## Episodes 211–220
 
 - <span id="fcg-220-from-premiere-to-final-cut-for-reasons---josh-laplap"></span>[FCG-220: From Premiere to Final Cut for Reasons - Josh Laplap](<211 to 220/episode-220.md>)
@@ -28,6 +34,8 @@ Watch an episode, download its audio, or read the transcript. You can also liste
 - <span id="fcg-212-future-of-final-cut-pro---matthew-obrien"></span>[FCG-212: Future of Final Cut Pro - Matthew O’Brien](<211 to 220/episode-212.md>)
 - <span id="fcg-211-photojoseph-on-fcp-and-resolve"></span>[FCG-211: PhotoJoseph on FCP and Resolve](<211 to 220/episode-211.md>)
 - <span id="apple-releases-final-cut-pro-123"></span>[Apple Releases Final Cut Pro 12.3](<211 to 220/final-cut-pro-12-3.md>)
+
+---
 
 ## Episodes 201–210
 
@@ -42,6 +50,8 @@ Watch an episode, download its audio, or read the transcript. You can also liste
 - <span id="fcg-203-social-media-tutorial"></span>[FCG-203: Social Media Tutorial](<201 to 210/episode-203-social-media-tutorial.md>)
 - <span id="fcg-202-the-final-cut-grill-is-back"></span>[FCG-202: The Final Cut Grill is Back!!!!](<201 to 210/episode-202.md>)
 - <span id="fcg-201-john-ternus-dont-forget-to-change-the-world"></span>[FCG-201: John Ternus, Don’t forget to Change the World](<201 to 210/episode-201.md>)
+
+---
 
 ## Episode 200
 

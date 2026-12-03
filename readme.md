@@ -1,8 +1,8 @@
 # Final Cut Grill
 
-**Final Cut Grill** is a podcast by Chris Fenwick.
+**Final Cut Grill** is a podcast by **Chris Fenwick**.
 
-It originally started as a podcast that you'd find on Apple Podcasts, but in 2026 has relaunched on [YouTube](https://www.youtube.com/@finalcutgrill).
+It originally started as a podcast that you'd find on Apple Podcasts, but in 2026 it has relaunched on [YouTube](https://www.youtube.com/@finalcutgrill).
 
 Browse the [YouTube episodes](new-episodes/) for recordings, credits, and transcripts.
 
