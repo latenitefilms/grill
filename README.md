@@ -6,7 +6,7 @@ Website for Chris Fenwick's Podcast.
 
 The public feed is [Final Cut Grill RSS](https://cdn.fcp.cafe/grill/feed.xml). The media, cover and feed live under `grill/` in the `fcp-cafe` Cloudflare R2 bucket. The cover uses the existing `docs/static/fcp-grill.jpg`.
 
-The [missing recordings checklist](podcast/missing-recordings.md) lists the 55 original episodes still missing audio (23, 25 and 126–178). Episode 179 uses the guest’s live video edition. Its show notes identify the difference from the original podcast edit.
+The [missing recordings checklist](docs/missing-recordings.md) lists the 55 original episodes still missing audio (23, 25 and 126–178). Episode 179 uses the guest’s live video edition. Its show notes identify the difference from the original podcast edit.
 
 To add a YouTube episode, copy the structure of a recent page in `docs/new-episodes/` into the appropriate ten-episode folder. Use a distinct filename for companion episodes that share a number. The feed uses the page heading as its title, the text under `## Description` as its summary, and the video ID under `## Watch` to match it to the audio. Include the episode’s download link, credits, and transcript on the page.
 
