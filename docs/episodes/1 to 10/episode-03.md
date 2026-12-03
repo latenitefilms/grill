@@ -25,1864 +25,398 @@ Many people know Alex as a plugin writer for FCPX but his real background is as 
 
 ## Transcription
 
-**`00:00.001:`** It's as different as that, weirdly enough.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** iMovie is going to be given away free for the from now on, and there's going to be millions of new people wanting to learn how to use it.
+**[`00:00.420`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=0.42)** So welcome to episode 3 of the Final Cut Grill. First of all, I want to apologize to everybody for all the confusion I had with the feeds or last weekend. Um, I'm not good at WordPressing and I'm not good at internetting. And so, um, there was a whole lot of confusion, and I apologize for that.
 
-**`00:00.001:`** I have no links to Apple, they have never linked to my site, and they they don't know me, they probably never will after doing this, after spoiling the party.
+**[`00:21.780`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=21.78)** At any rate, today, the conversation continues. Tonight, we're going to talk with or today. I don't know what time you're going to listen to this. But we're going to talk with Alex Gollner. Now, if you haven't heard of Alex Gollner, you're going to, you're going to love this interview, Alex runs a website called Alexfortd.com, and not only is he an accomplished and experienced editor, been doing, been in the business for quite some time, he actually has a history of, um, well, you know, I'm going to let him tell about that, but the guy goes back to, you know, he, he owned, or at least his parents bought, uh, one of the very 1st Macs in 1984.
 
-**`00:00.001:`** You can now have your, you can choose where these things go.
+**[`01:00.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=60.06)** So we're going to hear all about that. Also, he's a, he's a programmer. He writes plug-ins, but I want to make a distinction here because I've said on the show, and I've said publicly that I really want to talk to editors. Um, I have nothing against, uh, you know, the vendors and the and the programmers and the people that write plug-ins and things like that, because, except for the fact that there's a lot of accusation amongst the community that the only people that, uh, you'll hear this.
 
-**`00:00.080:`** Avid aren't going to do it because they're too entrenched with their hardware and making too much margin on that.
+**[`01:30.720`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=90.72)** The only people that like Final Cut Pro are the ones that write programs for it or write plug-ins for it. And you know what? That is a logical accusation to make. However, if you do a little digging, like I've done, actually, not that much digging.
 
-**`00:00.080:`** Bug puts off with all this stuff to do with the final cut protense.
+**[`01:45.480`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=105.48)** You'll find tons of people that are using Final Cut Pro by choice and very much enjoying it. So I've kind of set out to find actual users and not, you know, not developers. Mark Spencer, Steve Martin, don't take it personal. I definitely want to talk to you, but I want to, I'm trying to prove to the to the world that there's a lot of people using Final Cut Pro that aren't writing plug-ins for it.
 
-**`00:00.160:`** You'll hear this.
+**[`02:10.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=130.50)** Now, that being said, Alex is known for his plug-ins, but it's a very important distinction to find out as I did in this interview. Alex's vocation is not a plug-in writer. He does it because he's wicked smart, and he just whips out these plug-ins when he has something that he needs.
 
-**`00:00.160:`** Although he writes plugins, he's primarily an editor and a designer.
+**[`02:27.600`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=147.60)** He then takes those plug-ins and miraculously just post them free on his website. So you'll find that out. I'm spoiling it, but I also want to make this disclaimer that Alex, although he writes plug-ins. He's primarily an editor and a designer. So, let's go to the interview.
 
-**`00:00.160:`** Okay, so just listen to this.
+**[`02:46.020`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=166.02)** You're gonna dig Alex.
 
-**`00:00.160:`** is called Geneva because it's the capital of Switzerland, which is another name for Helvetica, Helvetia.
+**[`02:50.040`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=170.04)** Hello, Alex. Hello, how are you doing? I'm doing very well. I was just chatting with Carl Olson from Digital Convergence. There you go. So Alex, I'm going to play a sound clip for you. I want to know if you've ever heard this discussion.
 
-**`00:00.160:`** introduced desktop publishing uh and graphic design using Macs to London, I suppose.
+**[`03:05.760`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=185.76)** Okay, so just listen to this. What a very different. It's a typeface that are generated by a desire of having a better legibility, it is a modern time. It is a very clear type. is good for everything, pretty much. You can say, I love you. And you can say, with a Vedic extra light, if you want to be really fancy, or you can say, with the extra bone, if it's really intensive and passionate, you know, and it might work.
 
-**`00:00.160:`** And things like that because they gave them director names for their beta testing.
+**[`03:37.740`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=217.74)** Anyway, yeah, I see the smile on your face. You recognize where that's from? Absolutely, the funny thing is, a good friend of mine has lent me that documentary, and I've had it in the DVD and draw for maybe even a year or something like that, and I haven't actually watched it yet, even though I'm... Oh, my goodness, I'm shocked because, you know, on your website, alex4d.com.
 
-**`00:00.160:`** we kind of came up with that and doing little animated titles and moments and things like that.
+**[`03:57.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=237.06)** you have the whole thing about the London tube diagram and how you've sort of reimagined it and repurposed it. And Massimo Vignelli, who that's the voice that you just heard. He's the guy who drew the New York City uh, subway map, which is very reminiscent of this sort of, you know, modern postmodern look at, you know, the way all the tunnels work.
 
-**`00:00.160:`** external costs making exact a very similar beautiful animation well done in After Effects.
+**[`04:21.240`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=261.24)** And I just assumed you would have to have seen this. Like any, any designer has to, has to see this thing. The silly thing is that I used to be in a design company I used to work at. People said, okay, what typeface is that?
 
-**`00:00.160:`** Who's not very good, which is me.
+**[`04:36.000`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=276.00)** You basketball. What timepace is that? Times New Roman. What type of face is that? Bembo. And I actually be the person I could just look at any one character of any typeface, know what it is. Right. I am one of those kind of guys.
 
-**`00:00.160:`** I do these you may have heard me talk about them in the past, these giant screens.
+**[`04:47.700`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=287.70)** Well, I promise you it is 2 hours of your life that you will absolutely cherish. And there's a, if you have the DVD, there's a, there's another 2 plus hours of interviews that didn't make the final cut of the movie, maybe just 2 hours about the period.
 
-**`00:00.160:`** And the programming language in Macromedia Director is like HyperCard.
+**[`05:05.220`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=305.22)** Which, as you know, is a square. Yeah, and I just rectangle. I just realized I haven't said the name of it. It's a whole documentary called Hellvetica. It is a, and yes, it is about the font. And if you think that people would be crazy for sitting around and talking for 2 hours about a font, then you obviously don't understand the mind of a designer. And of course, the original Mac typeface.
 
-**`00:00.160:`** They may actually re refer to them as unnecessary characters.
+**[`05:29.340`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=329.34)** Geneva is called Geneva because it's the capital of Switzerland, which is another name for Helvetica, Helvetia. Yes, exactly. Very good. very good. You know all the stuff, but you haven't seen the movie. Go watch the movie. I should stop this interview right now.
 
-**`00:00.160:`** You will be working in Final Cut Pro 8, but when Final Cup Pro 9 comes along, it won't work, so you've got a year or maybe two years.
+**[`05:44.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=344.52)** Hey, so, um, this is, uh, as you know, Final Cut 10 Grill, uh, it just went live in the, um, the feeds uh, the other night and uh, you were like at the top of the list of people I wanted to talk to.
 
-**`00:00.160:`** Yeah, I don't really know what I'm going to produce, but I have to give me six hours and you think, whoa, I've done a lot of work and all I've done is put some, you know, particle generators in there and flirt the camera around a bit and then afterwards I've gone
+**[`05:58.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=358.38)** And it took me a while to find your email address buried away on your website. So, Alex, tell me, how long have you been involved in this business? Well, I got into using, well, I got into using a Mac. I found an old diary actually from 1984 and I found a very date that I mentioned that my parents sent off the check for the 1st Macintosh.
 
-**`00:00.160:`** Yeah, but these are plug-ins that are inspired by your own needs, correct?
+**[`06:23.760`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=383.76)** I think it was April 1984. was one of the 1st that came to the UK. And I've been using a Mac for quite a long time, almost 30 years. Wow. And then at university, I started using a Mac there because I'd worked at Apple dealership and I got both student and a dealer discount on my 1st Mac.
 
-**`00:00.160:`** in the previous version of File Cup Pro before ten point nerve by nine or ten point naught by eight, and it was more difficult to copy attributes and stuff like that.
+**[`06:43.080`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=403.08)** Basically paid you to take it home. So I had a big rucksack and I carried that mackintosh SE to and from where I was living to the lab I was working at. I had one of those bags that I carried a Mac SE around it with.
 
-**`00:00.160:`** In videos I was thinking, well, I know that people like to creep in clips or pull out clips slightly.
+**[`06:58.260`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=418.26)** I know the bag, yes. And so I was did the poster design for the film society in the radio station and stuff like that. And I taught myself graphic design by understanding desktop publishing, really, on the Mac then. And when I left university, I went and introduced desktop publishing in graphic design using Max to London, I suppose.
 
-**`00:00.160:`** In Final Cut Pro 10, the kind of color correction that you do in Photoshop, those kind of things.
+**[`07:20.880`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=440.88)** Well, it felt like that at the time anyway, because nobody else had heard of it. Right. Oh, that's really interesting. I had no idea that was your background. So when did you get into video production? Well, I went into conference design and stuff like that in 1993 and it was doing things in Macromedia director and me and my friend used to test, be to test Macromedia director, various versions such as purple and a spike and Hitchcock and things like that because they gave for them director names for their beta testing.
 
-**`00:00.160:`** close-up of one guy and then g one gal and then lower thirds and I thought, okay, so I did learn how to do this.
+**[`07:51.000`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=471.00)** And, um, When the conference industry started to change from using Mac comedian directive for presentations to PowerPoint, it was like, what are we going to do? We can't make as much margin on making PowerPoint presentations. So we got after effects 3 or maybe 3.one to do title sequences for conferences.
 
-**`00:00.160:`** And after a while I kind of came up with some guesses to why Apple had have done this, to do something that I think to some extent editors are use lots of reasons to say they don't like Final Cut Pro tend to do with features not being professional and
+**[`08:07.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=487.80)** So we kind of came up with that and doing little animated titles and moments and things like that. So they paid just as much for the title sequence that they would have done that would have been shot on DGB. SD, using a 2 day shoot and a little type edit, and that could be one guy in a with no external costs, making a very similar beautiful animation, well done in After Effects.
 
-**`00:00.160:`** I think the people who are insecure think what I'm good at is using a bit of editing software really quick when they really should be thinking I'm really good at telling stories.
+**[`08:31.620`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=511.62)** So I got into After effects. And then got into video relatively late compared to other Final Cup, people probably, I think, Final Cup, 4, really. Australia, my 1st did it in After Effects. I was doing edits and after effects, which is very silly, because I ended up with, you know, 100s of liars, which I had a cliff in.
 
-**`00:00.160:`** If you're a film editor, you don't want the barrier to entry to be a pair of scissors.
+**[`08:47.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=527.28)** I've done the same thing. I still do a lot of editing in after effects when I'm doing. I do these, you may have heard me talk about them in the past, these giant screens. My current project that I'm starting right now is 10,557 pixels by 1080.
 
-**`00:00.160:`** worry about them, that's part of your job.
+**[`09:07.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=547.50)** It's like an 8 to one aspect ratio. It is for an automobile company. So you got into video. So how much do you edit? I'm curious about that. I do edit quite a lot. I mean, I still do presentations and do presentations, but I do 2 kinds of videos.
 
-**`00:00.160:`** That's not fair.
+**[`09:25.620`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=565.62)** I go to do, well, 3 kinds of videos. I do make videos for charities mostly and on things like the UK HIV AIDS charity, the charity can distrust. I make videos for them, for instance, and also a few other charities, which means going to places and meeting people and making videos that help support people in what they need to know and make similar videos like that for corporations.
 
-**`00:00.160:`** You know, if your none of my clients know which app I'm using, you know.
+**[`09:48.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=588.96)** So that's essentially me being a videographer. So I see myself as an editor who is forced to work with a quite a good cameraman, but could be better. And sadly, that cameraman is me.
 
-**`00:00.160:`** it doesn't have layers, or there's no multicam, or um I can't open previous versions of Final Cup profiles.
+**[`10:01.980`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=601.98)** And the other videographies, it goes the other way around. I'm quite a good cameraman, but sadly, I have to work with this editor who's not very good, which is me. So I'm on the editing side of things. Then the other thing that I do is I do do a complex odd ratio, videos for people using Final Cut Pro and motion.
 
-**`00:00.160:`** version ten point naught.
+**[`10:19.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=619.38)** So I would do the, you know, 3840 by 886 video or something like that. But do those on site. I would actually go to someplace in the world, like early this year, I was in Miami, and took my MacBook Pro with me, and I did a very 20 minute long video and lots of video clips, lots of stills, and I've been finding that actually Final Cut Pro is a really good at doing motion graphics and multiple layers.
 
-**`00:00.160:`** Trouble, but shh, don't tell anyone.
+**[`10:43.140`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=643.14)** You can, give them the fact there's no rendering and it works really well, even a MacBook Pro. So it's being clear. And to be clear, when you say Final Cut Pro, you're talking about Final Cut Pro 10. Absolutely, yeah. I mean, I think maybe in December or maybe soon we can just call it Final Cut Pro, and then if you want to make a distinction, you can actually call it the old one, you'll find a cup pro classic, because I think it's maybe that's a bad time for that.
 
-**`00:00.160:`** There, okay, we'll put the multicam feature in there.
+**[`11:06.120`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=666.12)** Anyway, probably not for a while, but I think I'm, I usually say I'll cut pro and then people can say 10. Yeah, final cup of 10. Right. Okay. Just want just want to double check. Yeah, I think my only complaint about doing things that are more than about 4 or 5 layers high in of 10 timeline is I don't feel like I have as much flexibility to change the view.
 
-**`00:00.160:`** Hey, cool, we've got no threat from those guys.
+**[`11:34.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=694.80)** Like, for example, I know editors that in either 7 or in premiere, they work in a dual monitor setup where literally one monitor is just the timeline, because they stack stuff so high and they want to see it, you know, so, um, so deep.
 
-**`00:00.160:`** it's worth it.
+**[`11:51.840`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=711.84)** So, for example, if you were going to do a, um, you know, an animated lower 3rd where the bar slides out and stuff, you would do a lot of that in Final 5? No, in fact, given the fact that I do not do no motion quite well.
 
-**`00:00.160:`** Yeah, I mean because who cares you know, 'cause you know, my tweets are gonna last forever and I could end up being wrong.
+**[`12:05.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=725.58)** I probably would make and instantly make my own motion template to do that. Yeah. Given the fact that I make plug-ins all the time and I quite half the plug-ins and I make them based on just me going, oh, I think I need that right now.
 
-**`00:00.160:`** And they'll go like like monsters, you know, done in using Adobe After Effects and Adobe as Premiere and they'll go and say, I know it's not professional, but hey, I want to make this into a feature film and people will say
+**[`12:18.300`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=738.30)** And then 20 minutes later, I've kind of partially made it. Okay, so most people don't want to hear that. Right. So I want to talk I want to talk about your plug-ins. So, um, I'm kind of late to the Alex 4D world.
 
-**`00:00.160:`** there's a good chance they'll use a not very well copy protected app that works on lots of different Macs that lots of people have got access to.
+**[`12:34.140`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=754.14)** But when I mentioned to somebody, yeah, I'm going to, I'm going to talk to Alex Gollner, they were like, oh, yeah, he's great. You know, I've been I've been using his plug-ins for years. I'm like, okay, I feel really bad. I haven't come across them.
 
-**`00:00.160:`** Twitter followers do stuff about Twitter all the time and Final Cut Pro.
+**[`12:46.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=766.92)** So how do you get from being a desktop publisher to a macro media director, programmer, to a after effects editor, to a plug-in maker? You've obviously been digging around under the hood of your max for a long time? Yeah, I mean, I'm, when I, my degree was in electronic engineering and computer science and I was a terrible, terrible programmer.
 
-**`00:00.160:`** It's how much it costs, who's got access to it, and what they're likely to be doing in the future.
+**[`13:11.940`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=791.94)** I was just terrible at it, but I was able to translate between the world of the real world and the technologists around me who couldn't really understand why people use computers, but I learned understood a bit of scripting. And then when Hypercard came along, I did a bit of hyperscript.
 
-**`00:00.160:`** Hmm, okay, it's not just a little bit better than the other ones, it just blows all the other ones out of the water and it's like, okay.
+**[`13:25.980`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=805.98)** And the programming language in Macromedia Director is like Hypercard. is just a scripting language, my Apple script. So I was using Final Cut Pro probably 5 and a bit or maybe 6 when I discovered a bug in something I was doing. I wanted to lay out some closing credits, and I found that I wanted to use a character that was wasn't a common character.
 
-**`00:00.160:`** there's a little bit more to it than having a shared disk somewhere with some shared clips.
+**[`13:47.640`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=827.64)** It wasn't a letter from A to Zero, and it wasn't a normal bit of punctuation, but it was, I think, the pound sign, the British pound sterling sign in the scroning list. And there was a bug in the display. It didn't actually display properly.
 
-**`00:00.160:`** And I made some blog posts about it.
+**[`13:59.400`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=839.40)** There was an error message on the screen. I thought, error message and I thought, oh yes, of course. FireCut Pro 6 transitions and generators and things like that and all that are created using AE scripting language called FX scripts. So I thought, well, I think I could dig around inside here and see if I can find out what the bug is and fix it.
 
-**`00:00.160:`** But inside there are special files, bits of text and strings and code that are used to customize the app very quickly.
+**[`14:20.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=860.28)** And luckily enough for me, about 15 minutes later, I'd actually found a bug in Apple's plug-in, which I'd probably been there for about, I don't know, 4 or 5 years at that point. And I fixed it and I uploaded it for my blog, which was about a year old at the time, and I thought, well, I might as well upload it because I found the problem.
 
-**`00:00.160:`** Because the only way you plugins work in Final Cut Pro 10 is there's a hidden user interface, non-user interface version of motion in there that can plug the plugins back.
+**[`14:38.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=878.58)** And then suddenly I got this message from a Russian site and a French site and all these people that used non-normal athletics. You fixed my Cyrillic alphabet. Yeah, and it works, and it instantly worked for all those, what Apple would have thought of non-normal characters, which is pretty strange because they may actually refer to them as unnecessary characters.
 
-**`00:00.160:`** So that's in motion.
+**[`15:02.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=902.58)** Yes, which is really strange because the 1st ever Mac had no lettering on it whatsoever, because the whole point was it was supposed to work internationally. It only had icons and all the connectors on the back and stuff like that back in 1984.
 
-**`00:00.160:`** It's a pity, because why not tell people what I've discovered?
+**[`15:14.220`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=914.22)** It's very strange. Yeah, so I thought, hey, this is good. Then I came up with more ideas for plug-ins. And that was quite hard to do them. It took like a, you know, a day to make a new plug-in or to modify a plug.
 
-**`00:00.160:`** From the FileCode Pro Temp point of view, keywords to files.
+**[`15:27.720`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=927.72)** It took me a day. Good grief. That's modest. I say that because a plug in for Final Cut Pro 10 and onwards probably takes about an hour to do, maybe two. It's so much easier and faster, the new way. Yeah. But so I created I had a plug, I started building up plug-ins for a cup of over 6 and 7 plug-ins on my blog.
 
-**`00:00.160:`** Show me the parts of files which match this tag and have them visible all at once.
+**[`15:50.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=950.52)** And then, and my friend said, well, you know, that won't work in the next version of Final Cut, and I thought, yeah, of course it will. Apple always give people at least one version and, you know, they say, overlap. Yeah, I think we'll be depreciating this.
 
-**`00:00.160:`** I don't know, maybe find a COP Pro 10.
+**[`16:03.240`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=963.24)** It will be working at Final Cut Pro eight, but when Final Cut Pro, 9 comes on, it won't work, so you've got a year or maybe 2 years. No, eight, 9 don't happen. Yeah, it doesn't happen and 9 doesn't happen and this new app comes long.
 
-**`00:00.160:`** You know, especially if it's even worse with motion graphics, you spend 97% of your time preparing and then the last 3% you actually get your timeline to work.
+**[`16:14.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=974.82)** And I thought, whoa. Now, my reaction was fantastic. That's absolutely cool. Great. And when people said it doesn't have this feature, it doesn't have that feature. That's terrible. And I thought, oh, well, maybe I can make a plug-in to do that. I don't mind.
 
-**`00:00.160:`** Clips, you know, connected clips and filters and effects and stuff like that.
+**[`16:30.840`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=990.84)** I could probably manage things like a diptocolor dissolve. And I thought, oh, and then I tinkered with motion a little bit, but then when, you know, this new motion 5 comes along with Final Cut Pro, I thought, oh, I really can get it now.
 
-**`00:00.160:`** don't see the benefit of that.
+**[`16:43.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1003.80)** I've actually can really get motion. I really couldn't got it. It's kind of got it in my bones now. It was before I was just going, well, I can get a good result, but I can't repredict the results I'm getting because it's such a crazy app.
 
-**`00:00.160:`** Hey, Alex, this has been really awesome.
+**[`16:53.340`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1013.34)** You just go, hey, client, I can't give you a story. Hope you like this. Yeah, I don't really know what I'm going to produce, but I have to give me 6 hours. And you think, whoa, I've done a lot of work, and all I've done is put some, you know, particle generators in there, flown the camera around a bit, and then afterwards I've gone, well, that looks like quite a lot of work.
 
-**`00:00.160:`** we'll sort of do a postmortem of the things that you saw, what is actually a feature and possibly what is maybe a ten point one point one feature.
+**[`17:10.860`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1030.86)** And the client goes, wow, you must have done such a lot. I go, well, as long as you don't ask me to do it again. Don't modify it at all. Yes. That was my Adventures of Motion 2 and 3. And then when 5 comes up, it's like, oh, I've now seen the light.
 
-**`00:00.160:`** Very cool.
+**[`17:24.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1044.96)** I can understand how it works because I've got a specific toast to create. I can make a plug-in. And then as the days went by, you know, in, you know, June, July, 2011. I was thinking, oh, another plug-in. I can do this.
 
-**`00:00.240:`** So I've kind of set out to find actual users and not, you know, not developers.
+**[`17:35.880`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1055.88)** I can do a, you know, a sound pre-lap or post-lap transition, just the very everyday, straightforward kind of things that editors will not use every day. Those are the kind of planes I really like. Yeah, but these are like... These are plug-ins that are inspired by your own needs, correct?
 
-**`00:00.240:`** And I apologize for that.
+**[`17:53.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1073.52)** Because you are an editor. You do have to sit down and cut. You just happen to sort of be on the side just like, oh, yeah, here's a plug-in I should make. Exactly. It's pretty silly. I mean when I'm doing motion graphics, Okay, I'll go 8 images that I'm going to have across this widescreen thing.
 
-**`00:00.240:`** And I've said publicly that I really want to talk to editors.
+**[`18:09.420`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1089.42)** And I wanna make it so they all move up at the same time. Now, in the previous version of 5 Cup Pro before 10.0.9 or 10.8, it was more difficult to copy attributes and stuff like that. But I thought, well, I can create a plug-in that if you apply that plug-in over to these other ones, then instead of it moving up, um, all these things moving to the same place and moving upwards, it'll just move upwards 100 pixels.
 
-**`00:00.240:`** And miraculously just post them free on his website.
+**[`18:32.760`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1112.76)** So I can make it. So each clip will move up a 100 pixels. So everything moves in parallel. So I was creating little, the very small little elements that would be used for motion graphics, that I could just very quickly apply to lots of different elements in a presentation.
 
-**`00:00.240:`** Steve Martin, don't take it personal.
+**[`18:47.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1127.52)** Oh, sorry, ha, ha, ha, ha, in the long, long, complex bit of emotion graphics. Or in videos, I was thinking, well, I know that people like to creep in clips or pull out clips slightly. Oh, I can come up with a plug-in. All you do is put the percentage in saying, okay, I want to start at 100%.
 
-**`00:00.240:`** Hello, Don.
+**[`19:04.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1144.92)** And whenever this clip finishes, I want it to be scaled up to 103% to 106%, you know, slowly creep a clip in when doing, it's quite heavy. You have this plugin? Yeah. Oh, that's awesome. That's so cool because literally, you know, I'm sure you know Mark Spencer.
 
-**`00:00.240:`** for maybe even a year or something like that, and I haven't actually watched it yet, even though I'm not sure.
+**[`19:19.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1159.50)** I had a need for that plug-in a couple of weeks ago and I shot off an email. Mark, somebody should make this. He goes, that's a good idea. And I was like, and I was like, uh, I would have loved to have had that plug-in about a month ago.
 
-**`00:00.240:`** and how you've sort of reimagined it and repurposed it.
+**[`19:33.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1173.96)** And there's an extra little bonus feature that you can choose the center point of what it scales in on. So you just do. Yeah, so you can put it on the bridge of somebody's nose, and then as they're talking, slowly... So this is very, this is very interesting because, um, at this date, it is what, uh, November 20th, I have released exactly one episode of the show.
 
-**`00:00.240:`** the New York City subway map, which is very reminiscent of this sort of modern, postmodern look at the way all the tunnels work.
+**[`19:55.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1195.38)** I've recorded six. this is now my 6th episode of recorded. Um, because frankly, people are just lining up, and I've never, it's never been so easy to find guests for a show. But, um, I've already got, with one episode posted on iTunes.
 
-**`00:00.240:`** one character of any typeface know what it is.
+**[`20:10.560`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1210.56)** I've already gotten complaints from one person saying, ah, yeah, probably just people that, you know, that have a vested interest in the success of Final Cut 10, because they either A, sell plug-ins or B, they sell third-party add-ons that Final Cut should have had anyway.
 
-**`00:00.240:`** and talking for two hours about a font, then you obviously don't understand the mind of a designer.
+**[`20:28.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1228.92)** So is your plug-in, I'm going to say business. Is it a, I, I, and I apologize. I don't even know. Is this a big money maker for you or are your most of your plug-ins very inexpensive or free? No, they're all free.
 
-**`00:00.240:`** The silly thing is that I used to be in the design company I used to work at.
+**[`20:41.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1241.52)** I've got like 60 or 7 free plug-ins for the final. Are you kidding? Really? Yeah. I mean, I must admit, I'm like 30 of them are very quick features of motion that I very quickly republished in Final Cut Pro 10. So those are very straightforward.
 
-**`00:00.240:`** for the first Macintosh, I think it was April 1984.
+**[`20:54.840`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1254.84)** such as the color balanced ones or levels control. Those kind of kind of things you get in in, they're available in motion that take 15, 20 seconds to make available in Final Cut Pro 10, the kind of color correction that you do in Photoshop, those kind of things.
 
-**`00:00.240:`** taught myself graphic design by understanding desktop publishing really on on the Mac then.
+**[`21:11.460`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1271.46)** Right, right. So those are available. So I even, instead of call them the Alex 4D plug-ins, I call them A4D plug-ins, because they're so simple. But very useful, you know, in certain situations. Because to take the time to type A, LEX, plug-in.
 
-**`00:00.240:`** And then at university I started using a Mac there because I'd worked at an Apple dealership and I got both student and dealer discount on my first.
+**[`21:28.980`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1288.98)** those 3 extra letters would mean it would take twice as long to make the plug-in. Well, it's more than I didn't want to take a credit for something that I didn't, all I'm doing is getting a thing that's already emotion and just pressing, clicking a few buttons and typing a name in, whereas the other plug-ins I do, I put some time in.
 
-**`00:00.240:`** Margin on making PowerPoint presentations.
+**[`21:43.260`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1303.26)** I put almost an hour in. Yeah. But it's interesting because you're touching on one of the real big benefits of Final Cut 10. We'll get to that. So when did you adopt the application? When did you 1st start using it and what was your 1st impression of it?
 
-**`00:00.240:`** I do edit quite a lot.
+**[`22:01.620`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1321.62)** Well, I started on the day it came out, I started using it because I thought, um, this is quite hard to relearn, but I don't mind starting learning a new editing software from scratch. I knew it was a new piece of software that happened to have the same name.
 
-**`00:00.240:`** videos for charities mostly and on things like the UK HIV AIDS trust charity, the Terrance Secrets Trust, I make videos for them, for instance.
+**[`22:17.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1337.58)** There was hardly any link between the previous version. So I thought, um, even if I don't like it, I should go for it because being a professional is about using the new tool and using the right tool for each job. So I'm not going to say I'm going to now I don't edit with art effects.
 
-**`00:00.240:`** So, I see myself as an editor who is forced to work with quite a good cameraman, but could be better.
+**[`22:31.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1351.80)** I do certain kind of motion graphics and artifacts, and I do most motion graphics in motion. Um, and I've got a creative cloud version of Adobe premiere and I used to use avid. So I've used those tools. And I thought, well, I should learn Final Cut Pro 10 because it may be the right tool for a certain kind of job.
 
-**`00:00.240:`** very twenty minute long video and lots of video clips and lots of stills.
+**[`22:49.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1369.92)** So I jumped in with both feet and thought, hey, I might as well start doing it. And for the 1st few straightforward, I was doing straight pieces to camera and simple interviews, you know, cut to, you know, close up at one guy and then at one gal and then lower thirds and I thought, okay, I started to learn how to do this.
 
-**`00:00.240:`** And then people can say 10.
+**[`23:06.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1386.96)** My impression was, it's very strange. And there must be a deep philosophical reason why they've made it, they've decided to throw away something like lots of, like a thing that lots of editors have come used to. And I thought, I don't know what it is, but I'm going to go with it for a while.
 
-**`00:00.240:`** they work in a dual monitor setup where literally one monitor is just the time line because they stack stuff so high and they want to see it so um so deep.
+**[`23:23.460`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1403.46)** And after a while, I kind of came up with some guesses to why Apple have done this to do something that, I think, to some extent, editors are used lots of reasons to say they don't like Final Cup Prey tend to do with features, not being professional, and lots of other things to do compatibility, but I think it's very threatening to people's what their skill base really is and what they think they're good at, and I think the people who are insecure think what I'm good at is using a bit of editing software really quick, when they really should be thinking, I'm really good at telling stories.
 
-**`00:00.240:`** translate between the world of the real world and the technologists around me who couldn't really understand what why people use computers.
+**[`23:52.680`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1432.68)** And if necessary, I'll use a newticle to do it. Now, people don't really want to hear that, because they want to, you know, and also the barrier digital entry is too low for final cut protein. They don't, lots of people, which, you know, entrenched kind of, if you are the film cutter, you don't want the barrier to entry for making a feature film to be as cheap as $75,000 for an abbot.
 
-**`00:00.240:`** five and a bit or maybe six when I discovered a bug in something I was doing.
+**[`24:15.540`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1455.54)** Yeah, or I like to say, if you're a film editor, you don't want the barrier to entry to be a pair of scissors, you know? There's nice, it's nice to have, you know, a little distance between you and what I like to refer to as the soccer dad, you know, that's making videos of their kids' soccer or, excuse me, football matches.
 
-**`00:00.240:`** I think I'm gonna dig around inside here and see if I can find out what the bug is and fix it.
+**[`24:36.180`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1476.18)** Well, I mean, the thing is that my position is, I think that these days, with technology, you can't use the technology barrier or the money barrier to say, okay, I don't have to worry about those guys. Just say, worry about them. That's part of your job.
 
-**`00:00.240:`** I found the problem and then suddenly I got this message from a Russian site and a French site and all these people that used non-Nussian.
+**[`24:49.200`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1489.20)** Just be any good and let them compete with you. And, you know, it's your sense of the industry, your sense of how to sit next to somebody and know what the political situation is and know what the person says is not necessarily what they want and understand those kind of things.
 
-**`00:00.240:`** And then and my friend said, Well, you know, that that won't work in the next version of Final Cut.
+**[`25:03.240`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1503.24)** The psychology and creativity and politics of the editing room or even if nobody's sitting next to me, the politics of the notes that I get about how to change things or how to interpret what people want, those kind of things. That doesn't change, you know, whether I use iMovie or, you know, quick time player or, you know, Microsoft Word, it doesn't actually matter from that point of view, from a creativity point of view, it's about identification and interpretation.
 
-**`00:00.240:`** Tinkered with motion a little bit, but then when you know this new motion 5 comes along with Final Cut Pro, I thought, oh, I've really can get it now.
+**[`25:27.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1527.06)** And but if you think, well, you know, I can go so fast, I can edit, you know, I know it will keyboard shortcast. We got all this muscle memory that I've got to change and it's very, you don't want to be put in the same position.
 
-**`00:00.240:`** Whoa.
+**[`25:38.460`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1538.46)** Wait a minute, I'm starting at the same position right now today on June the 21st of 2011. If I'm starting the same day, somebody else who finds this app, I've got to compete against a load of people like that, that's terrible. I can't have that.
 
-**`00:00.240:`** Well, that looks like quite a lot of work.
+**[`25:51.780`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1551.78)** Then the app only cost a few $100. That's not fair. I don't like it. No, it's not professional. No, it's not that's it. It's not professional. I can't handle it because it's amateur. Yes. I'll stick to what I'm doing. What is Apple doing?
 
-**`00:00.240:`** Oh, I've now seen the light.
+**[`26:03.420`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1563.42)** It can't be professional. It doesn't have layers. I'm thinking is based around layers. How can you not have that? No, okay. Next thing you know, they're short circuiting at the at their cerebral cortex and they don't know what to do. Yeah, no, I mean, the thing is, you know, I, lots of people could accuse me of post-rationalization of something, you know, essentially there's some most psychological problem there.
 
-**`00:00.240:`** And whenever this clip finishes, I want it to be scaled up to 103% to 106%, you know, slowly creep a clip in when doing it's quite handy.
+**[`26:25.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1585.80)** So I post-rationalize it with my clever brain and go, um, it doesn't have layers or there's no multicam or um, I can't open previous versions of Final Cup profiles. This is absolutely terrible. And it's perfectly understandable. You know, you might as well understand people's position there.
 
-**`00:00.240:`** From one person saying, Ah, yeah, probably just people that, you know, that have a vested interest in the success of Final Cut 10 because they either A
+**[`26:40.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1600.38)** And my position is, hey, you know, don't move to it. I'll go up and go out of the head and see what I can learn and then I'll send out messages if you're interested, but I'm not saying you're wrong for not using Final Cup per 10.
 
-**`00:00.240:`** sell plugins or B, they sell third party add-ons that Final Cut should have had anyway.
+**[`26:51.540`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1611.54)** You know, if you're, none of my clients know where to have, I'm using, you know, um, you know, the only clients who particularly care what Apple music is, they sit next to me and it takes too long to do something that they thought, wait a minute, all I've done is ask them to do this.
 
-**`00:00.240:`** I put some time in.
+**[`27:04.080`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1624.08)** How come it's taking so long, then maybe the relevance of which app you're using becomes relevant, but they certainly can't tell or know or care which app I'm using. So, you know, Final Cut Pro 7 still works. Brilliant. So let me ask you, let me ask you this.
 
-**`00:00.240:`** So when did you adopt the application?
+**[`27:17.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1637.82)** At what point, as you 1st began dabbling in Final Cut 10, did you sort of have that kind of aha moment where you just went, oh, wow, oh, this is awesome.
 
-**`00:00.240:`** that happened to have the same name.
+**[`27:31.080`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1651.08)** I think is the bit when I said, um, rendering, I seems different. you know, and then I thought, okay, what if I turned off background rendering? What if it does, I thought, what does, who cares about rendering? There's no need for it.
 
-**`00:00.240:`** And there must be a deep philosophical reason why they've made it they've decided to throw away something that lots of like a thing that lots of editors have come used to.
+**[`27:44.040`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1664.04)** It seems to just be playing anything anyway? Whether I just drag put it on the timeline and off it goes and I'm thinking, wow, this is, this is sadly a bit of an nerdy thing, it's all in a GPU. It's just motion, but for video, which I know, it's terrible.
 
-**`00:00.240:`** know what the person says is is not necessarily what they want, and understand those kind of things, the psychology and creativity and politics of the editing room or
+**[`27:56.100`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1676.10)** It's not the kind of insight that most people have. It's just the thing I thought, wait a minute, this is a, we seem to be on, this is a version, this is like fun. This is like, um, OS 10 version 10.0. you know, I'm not going to recommend it to lots of people.
 
-**`00:00.240:`** Even if nobody's sitting next to me, the politics of the notes that I get about how to change things, or how to interpret what people want, those kind of things.
+**[`28:10.200`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1690.20)** Right. But if you want to get into iOS 10 and you want to know what it is for a completely rewritten operating system that has a finder that looks a bit like the finder, but everything else doesn't really work and it's a lot slur to do anything and stuff like that.
 
-**`00:00.240:`** identification and interpretation.
+**[`28:20.400`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1700.40)** But to be pretentious, it's what it means that counts. It means something different. That means, you know, you can either. I mean, the way I thought about it the 1st couple of weeks was, I can bet all the marketing people, you know, the other the other A's, you know, have it in Adobe gang.
 
-**`00:00.240:`** Yeah, no, I mean the thing is that I lots of people could have accused me of post-rationalization of something.
+**[`28:36.600`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1716.60)** Well, hey, it's fantastic. They really, they've screwed the pooch. We can do what we want now. We can, either of us can, you know, Adobe can create Final Cut Pro 8 and that's going to be cool and I haven't got any threats for a couple of years.
 
-**`00:00.240:`** And my position is, hey, don't move to it.
+**[`28:50.640`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1730.64)** That's really cool. Fantastic. So all the marketing people, the production, you know, product manager is fantastic, but the programmer programmers are going, oh, no. Oh, no. We weren't competing with him with enough, and now they're really screwed us because now they've created an app that can do everything anyone would want for the next 15 years, and we're still stuck with the code from the 1980s.
 
-**`00:00.240:`** all I've done is asked them to do this.
+**[`29:11.040`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1751.04)** and 1990s. So we're really in deep trouble, but... Don't tell anyone else will be okay. It'll be all right. We just keep on adding features to the UI until UI becomes totally encrusted with a load of stuff and like, hmm. It's avid.
 
-**`00:00.240:`** You know, that's making videos of their kids' soccer or f excuse me football matches.
+**[`29:26.160`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1766.16)** Where should we put the multicam feature? We seem to have some hamburger. We could put it in somewhere. Oh, about there? There. Okay, we'll put the multicam future in there. That doesn't make any sense. Yeah, we'll just tell them it's there. And after that, people won't care where the user interest is because they'll have the future they want.
 
-**`00:00.240:`** Brilliant.
+**[`29:40.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1780.92)** Oh okay. Fantastic. Good. So, you know, avid is a kind of tape-to-tape editing UI that's been well adapted to work with film, and now they're having to keep on adding stuff because the entrenched establishment is saying, well, we can't change the UI because that's what you are, you or your UI.
 
-**`00:00.240:`** Wow, this is this is sadly a bit of an idea.
+**[`29:59.160`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1799.16)** That, what we love. The catch was that I have it and Adobe, obviously, we're not competing with Apple properly enough. They weren't threatening them enough. So, you know, Final Cut Pro 6 was the last proper version of Final Cut Pro. 2 years later, 7 comes out and all that is, it's just a few bug fixes and one new filter.
 
-**`00:00.240:`** I can bet all the marketing people at the other A's, Avid and Adobe are going, Woah!
+**[`30:16.080`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1816.08)** That's all it is. read, you know, I've said that for a year. There was no update there. There was no update there. Well, they had colored markers. Yeah. And there's essentially the alpha transitions, that actually worked. You could actually use that same plug-in. Load up Final Cut Pro 6 and use the plug-in and Final Cut Pro 6, the same, the big new feature.
 
-**`00:00.240:`** Hmm.
+**[`30:32.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1832.82)** And that's then 2 years after that, nothing was happening. And yet despite that, Adobia just going, dumby, dumby, dum, you know, we're just, we've got our fantastic suite, and everybody has to buy everything, even if they don't want premiere, they're going to buy it because it just comes with everything, and then we've got lots of people using premiere, supposedly.
 
-**`00:00.240:`** Fantastic, good.
+**[`30:48.540`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1848.54)** And now they're going, well, you know, we've got our shared disc system. That's what multi-user is. We've got a big disk somewhere and we can share that. That's what everyone will ever want to do with the oil to user stuff. No threat.
 
-**`00:00.240:`** And now they're having to keep on adding stuff because the entrenched establishment is saying, well, we can't change the UI because that's what you are, you are your UI, that's what we love.
+**[`30:58.980`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1858.98)** And Apple are going, cool. Well I think we've got a bit of an umbrella now. First, we've got 3 years in which we don't have to update final cup brokers. People are still buying it and sharing it. Stuff like that, no problem.
 
-**`00:00.240:`** either of us can you know, Adobe can create Final Cut Pro eight and that's going to be cool.
+**[`31:10.140`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1870.14)** And then Adobe and Apple, you know, and hey, cool. We've got no threat from those guys. I think we've got another couple of years in which, you know, Adobe and no effort to get a after us, but hey, who cares? We've got the next generation, dudes.
 
-**`00:00.240:`** Yes.
+**[`31:22.260`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1882.26)** It doesn't really matter what they do. It's going to be so far ahead. There's no problem, so it's okay to be behind for a couple of years. Yes, I totally agree with everything that you're saying. And frankly, it's only somebody, like yourself, who is not on the dole with some big company that can actually speak freely and actually say this exactly the way it is.
 
-**`00:00.240:`** supposedly.
+**[`31:40.200`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1900.20)** And it's, I totally agree. And that's awesome. Okay, so, so you've been, so suffice it to say, it didn't take you that long before you said, yep, this is the, this is the tool for me. You actually prefer to cut in Final Cut 10, correct?
 
-**`00:00.240:`** Cool.
+**[`31:56.460`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1916.46)** Absolutely. I mean, what it was, if the 1st month or so, I was thinking, I don't I can't do these things as fast. I don't like it as much, but I will like it as much, I'm just going to push on through.
 
-**`00:00.240:`** and it's worth it.
+**[`32:05.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1925.28)** It's a bit like when you 1st learn to drink booze or smoke. You just go, well, it's worth it. I don't like it, but I got, I mean, there's other pressures upon me to make me learn the fact that, hey, I'll call, eventually does learn to actually taste quite nice, but the 1st few sips is like, yeah.
 
-**`00:00.240:`** Early Mac 2s, they were like, really?
+**[`32:19.440`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1939.44)** So, you know, Fal Cup pretend was a little bit like that. But I thought, well, logically, I'm going to take a chance and I think that, you know, I sound like a total idiot, Apple fan, but I go, hey, whatever Apple do, I'll just do it like I'm an idiot.
 
-**`00:00.240:`** Why would I pay all that extra money for a Macintosh?
+**[`32:33.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1953.06)** So, I mean, it sounds a bit like that, but I just thought there's something about this that I really kind of get. and it's worth it. And I know because I'm learning a new app. It's like learning motion graphic stuff to being an editor or learning editing enough to be a motion graphics guy.
 
-**`00:00.240:`** Go to the iPhone 5 what's the cheap one?
+**[`32:46.020`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1966.02)** You just go, well, it's as different as that weirdly enough. It's not like you're using an U editor. It's actually using a slightly different kind of app because it doesn't have, you know, fixed layers and everything slides over everything else. And I thought, okay, fine.
 
-**`00:00.240:`** I don't know anything about post-production, but I got a really good link of Paramount and they really like my film Paranormal Activity or to go further back, The Blue Witch Project, or you know, films that completely change the way that films are made.
+**[`32:58.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1978.38)** And so my position was, I'm going to use it whether I like it or not. I know that's nutty, but that's just my position on it. Yeah. Yeah, that that position is not, it's interesting. You know, for many years, Apple has been a very, you know, popular company and a popular tool.
 
-**`00:00.240:`** Apple doesn't implement the new feature until it's actually any good or a lot or very good.
+**[`33:19.320`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=1999.32)** Um, but people love to jump on something when it appears that it's not doing well. You know, if you look back at the history of Apple and you point to, you know, some of the early, you know, Mac 2s, they were like, really?
 
-**`00:00.240:`** Oh, there seems to be some text for dialogue boxes referring to things that to do things that aren't published yet.
+**[`33:37.740`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2017.74)** That's way too expensive, that's a crap computer, or if you look at the mid 90s with the advent of Windows, oh, Apple's dead, Apple's dead. You know, Windows is exactly like Apple now. Why would I pay all that extra money for a Macintosh?
 
-**`00:00.240:`** Right-click the icon or control-click the icon and G-Show Package of Contents.
+**[`33:52.140`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2032.14)** And then, you know, you have this. It's like, oh, final cut 10. Let's all jump on the, you know, we hate Apple, uh, you know, bandwagon. And frankly, I find it interesting right now to see all the articles that are propping, cropping up about, um, go to the iPhone 5 What's the cheap one, the C, 5 C?
 
-**`00:00.240:`** If I had to change that, then I have to change where the code refers to save as.
+**[`34:14.940`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2054.94)** Oh, they're closing down the plants. They're not making the sea. Apple is dying on the vine. You know? The funny thing is that the... his look at it this way. I've made a point over the last couple of years on Twitter and I've got Twitter followers, do his stuff about Twitter all the time and Final Cut Pro.
 
-**`00:00.240:`** From the code that it uses it, and put them in a special directory in that special folder that looks like an app to everybody.
+**[`34:34.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2074.38)** I've made a point on Twitter not to tell people that they're wrong for not using pile gut protein because they're not wrong. They're actually right for using whatever app that works for them. That's a good stance to take. Yeah, I mean, because you care, you know, because, you know, my tweets are going to last forever.
 
-**`00:00.240:`** found, somebody pointed out, and I thought, oh, it's interesting.
+**[`34:46.560`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2086.56)** I could end up being wrong. I just it isn't right for me, but it may not be right for anyone who's reading my tweets. But the thing is, even if even if Firecop Pro 10 is just not very good. The thing is, the young people or the new people going into the film industry and making films and having the cool idea, guess what tool they're going to be going into post-production suites to online and stuff like that.
 
-**`00:00.240:`** That's the next version of XML that's going to be used in File Cup Pro 10.
+**[`35:09.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2109.06)** They'll just go, I don't know, thing about post-production, but I got a really good link of Paramount and they really like my film Paranormal Activity, or to go further back. The Blair Witch Project, or, you know, films that completely change the way that films are made.
 
-**`00:00.240:`** File Cut Pro 10, and so what INUV is, is File Cut Pro 10 with a different user interface on it.
+**[`35:22.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2122.80)** And they'll go, like monsters, you know, done in, using Adobe After Effects, and Adobe Premier, they'll go and say, I know it's not professional, but hey, I want to make this into a feature film and people will say, okay, I'm a post facility.
 
-**`00:00.240:`** I started trying to wrap my head around this, and it's very interesting because when Final Cat 100 came out, or to borrow your vernacular, 10 not.
+**[`35:38.520`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2138.52)** I guess I'm just going to, even if it's not professional, we're going to have to make the we're going to have to make prints out of this. So the new mainstream is influenced by the underground and the underground isn't necessarily going to use premiere.
 
-**`00:00.240:`** Although it might use some of the same principles, you know, mentally.
+**[`35:51.540`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2151.54)** They're not going to use Abbeys. There's a good chance they'll use a not very well copy protected app that works on lots of different Macs that lots of people have got access to. And it's exactly how FireCut Pro did it in 199 to 200, you know, 8 or 2009 is like, hey, it's not copy protected.
 
-**`00:00.240:`** Your little sleuth thing, if you will, your package content sleuth thing has really uncovered what you're saying is
+**[`36:08.100`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2168.10)** Lots of people have got max and that's what we're going to do. So it doesn't even, the actual quality of the app itself and what its features are is not relevant. It's how much it costs, who's got access to it and what they likely be doing in the future.
 
-**`00:00.240:`** If we can control all that, then we can do lots more cool things.
+**[`36:20.040`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2180.04)** But I think weirdly enough, that's what counts. Yeah, but I think what we should also add, though, is that, you know, there's a lot of us, and I'm going to say us who, despite all those other things, have still found, it's a very powerful, very efficient editing platform to work on.
 
-**`00:00.240:`** Click update all to create a new library for the projects and events on each connected hard disk.
+**[`36:39.780`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2199.78)** Oh yeah, it's completely ridiculous. Ridiculously great when they, when a new feature, it's just multicam isn't on there. And then multicam comes along, it's like, okay, it's not just a little bit better than the other ones. It just blows all the other ones out of the water and it's like, okay.
 
-**`00:00.240:`** we're going to you're going to eventually gonna be using iOS.
+**[`36:52.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2212.50)** So it's a bit like, instead of, it's a bit like copy and paste on the iPhone. It takes years to come along. When it comes along. Oh, it's pretty good. It's not great. You know, but Apple doesn't implement a new feature until it's actually any good or a lot, oh, very good.
 
-**`00:00.240:`** So we use disk images and lots of other techniques in order to get around that.
+**[`37:06.120`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2226.12)** So maybe multi-user editing, there's a little bit more to it than having a shared disk somewhere with some shared clips. And that's been good enough for the last 13 or 14 years. I keep on going over to the avid site and thinking.
 
-**`00:00.240:`** That says inside iMovie, in Final Cup Pro 10.
+**[`37:17.940`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2237.94)** Surely there's more to their multi-user editing than this than having locked timelines. What? That seems so like, you know, UNIX in the 1980s and 1990s. What do you really? Is that what multi-user editing is? And of course, as there's been the real competition there, it's like average orthodoxies, yeah.
 
-**`00:00.240:`** Exactly, because hey, Adobe are really good at time based metadata.
+**[`37:33.660`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2253.66)** And I, you know, as I saw in the 1st month or so, I looked inside Final Cut Pro 10.0 and thought, oh, there seem to be some text for dialogue boxes referring to things that to do things that aren't published yet. That's kind of odd.
 
-**`00:00.240:`** Who knows?
+**[`37:48.420`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2268.42)** And I made some blog posts about it. Oh, look, there's a thing called, there's XML references in there, there was no XML in the 1st version, and there's other bits and pieces, and including things called guards, and guards looked a lot like stuff to do with this part of the timeline has been, you know, somebody else's editing.
 
-**`00:00.240:`** You know, Launchpad makes it look makes my Mac look like an iPad.
+**[`38:04.740`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2284.74)** It's got a guard on it. I thought, that sounds a little bit more like what the future of multi-user seems to be like, you know. Multi-use editing could be like that, or it could be like it is on, you know, the new I work.
 
-**`00:00.240:`** Bit of time-de-based metaphor, or multi-dimensional metadata.
+**[`38:15.000`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2295.00)** You know, multiple people on the same web browsers, seeing multiple curses going, oh, I think I'll change this. I'll change that or that kind of thing, which is what you can now do in keynote and pages and numbers. So multi-use editing is more than just having a shared something on a sand.
 
-**`00:00.240:`** and that, you know, once every ten years somebody walks out with their cane and their purple hat and they invite the kids in to see all the new toys in the Chocolate River.
+**[`38:30.840`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2310.84)** I think there's much more to it. And I think, who's your mind going to trust is going to bring the new thing. Adobe's done pretty well with Adobe anywhere, and that looks really cool, in which use essentially like client server computing, in which the UI is on the local machine, and then put all the extra encodings done elsewhere, using a big machine, but somewhere else on your local network.
 
-**`00:00.240:`** or duplicate open project a snapshot.
+**[`38:47.400`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2327.40)** It's pretty cool. Evid aren't going to do it because they're too intrench for their hardware making too much margin on that. Maybe Apple have got some quite good thinking on that. But we'll see. So, you know, this this is amazing. I wish I had more time.
 
-**`00:00.240:`** Maybe they were paying attention.
+**[`39:02.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2342.28)** The main reason I sought you out is your recent posts about cracking open iMovie 2013 and seeing that the package contents of I'm, tell me if I got this right. The package contents of 2013 look oddly similar to the package contents of Final Cut Pro 1009.
 
-**`00:00.240:`** we are now we have to resort to going, hmm, we have to read the TVs on that, or we have to sacrifice a ghost and have a look at the entrails and work out about the new features of the XML or something like that.
+**[`39:28.200`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2368.20)** Yes? Absolutely. Okay. But before I let you go, the other thing I want to say is that, um, because this is a little nerdy and, um, I don't think most video editors are gonna ever do this. But if you right click on an application in, uh, a Macintosh application.
 
-**`00:00.240:`** ridiculous, but um this is where we find ourselves at the moment.
+**[`39:49.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2389.38)** One of the things that pops up underneath your window, your mouse is a command called open or show package contents, I believe it says. Now, show package shows. Basically, what you're doing is you are looking behind the curtain and you're seeing the wizard back there when you open, when you show package contents.
 
-**`00:00.240:`** Nothing we can do.
+**[`40:07.200`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2407.20)** And that's what you've done and you've noticed something very interesting. Why don't you explain that? Yes. So it used to be back in the in the 80s, there used to be a thing called Resedit, because the idea was one Mac app could actually be used with different text in different countries.
 
-**`00:00.240:`** works, then hey, Premiere Pro looks like a really cool solution.
+**[`40:22.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2422.38)** So the same Mac app running in different places could have different bits of text in English and French and Spanish. These days it's done in a different way. OS 10 applications are special directories that look like applications to a normal user, but if you right click the icon or control, click the icon and you show package contents.
 
-**`00:00.240:`** I didn't go to Avid because Avid is not going to work for being able to do that from anything above HD.
+**[`40:40.560`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2440.56)** It just opens up a new window that looks like a folder. But inside their special files, bits of text and strings and code that are used to customize the app very quickly. So instead of having to recode everything, serving me having to, if I inserted the text from a dialogue box right in the middle of a code to say, you know, save as, if I had to change that, then I have to change where all the code refers to save as.
 
-**`00:00.240:`** I'd love to, yes.
+**[`41:02.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2462.58)** So the idea is what Apple does. Okay, let's keep all the text and all the pictures separate from the code that it uses it and put them in a special directory in that special folder that looks like an app to everybody. So that's what a package is.
 
-**`00:00.240:`** that won't be even in the first version, 10.
+**[`41:13.080`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2473.08)** And then recently I found, somebody pointed out, and I thought, oh, it's interesting. It looks like I can put one of my plug-ins for Final Cup Protein, and I can put my plug-in on a special place deep inside iMovie, and suddenly my plug-in works an iMovie, and I thought, whoa, that's really strange because what that means is iMovie must have a copy of motion inside it, because the only way you plug-ins work in Final Cup Prayer Tend is there's a hidden user interface, non-user interface version of motion in there, um, that can play the plug-ins back.
 
-**`00:00.240:`** So anyway, I obviously don't know anything about writing plugins.
+**[`41:46.440`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2506.44)** How Final Cut Pro 10 does it. So sorry, it's getting nerdy. I thought, okay, no, no, that's okay. Yeah, that's fantastic. That means my plug-ins, I can create special person, my plug-ins that will also work in iMovie, and, you know, iMovie is going to be given away free from now on, and there's going to be 1000000s of new people wanting to learn how to use it.
 
-**`00:00.240:`** I want to encourage you to tell your friends.
+**[`42:05.340`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2525.34)** Good. My plug-ins could be used by them as well. Fantastic. And then I had a close look and realize, wait a minute. That part of iMovie looks a bit like the part in Final Cut Pro 10 that does this. And there's the timeline thing that organizes the timeline, there's a thing that sorts out the important export of files.
 
-**`00:00.240:`** and to hear the type of work that they're doing with it.
+**[`42:20.580`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2540.58)** Now, wait a minute. And then I looked at the sizes of all the files and I realized, iMovie 2013, or iMovie tennis is sometimes called, it seems, if I look at each part, the actual file sizes are really similar, to iMovie, to Final Cup Protein, to point 0.9, and motion, combined together in one big thing.
 
-**`00:00.240:`** I think they use that ratings as part of the way that they rank things.
+**[`42:41.700`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2561.70)** But it seems to have the, I'm a new, I'm moving interface. Fantastic. So I did an investigation. And then, wait a minute, I found the bit insides, iMovie, it's the new version of XML, the new version of XML that is not available yet for my Final Cut Pro 10.9.
 
-**`00:00.320:`** And not only is he an accomplished and experienced editor, been doing been in the business for quite some time, he actually has a history of
+**[`43:00.120`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2580.12)** That's the next version of XML that's going to be used in Final Cut Pro 10.one that isn't out yet. What's going on here? And I realized inside iMovie is lots of text and lots of dialogue that refers to commands and features and that isn't visible in final in iMovie, but seem to be relevant to the next version of Final Cut Pro.
 
-**`00:00.320:`** But we're going to talk with Alex Gallner.
+**[`43:21.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2601.06)** So, I worked out that hidden inside, where the way it seems is that hidden inside iMovie is an unreleased version of Final Copper 10, maybe not the next one, but certainly lots of elements of Final Cut Pro 10. And so what iMovie is, is Final Cut Pro 10 with a different user interface on it.
 
-**`00:00.320:`** plug-ins and things like that because except for the fact that there's a lot of accusation uh amongst the community that the only people that ri uh
+**[`43:39.480`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2619.48)** Right. I think that's an important distinction to make. You know, one of the things, because after I read your blog post, I started, you know, trying to wrap my head around this. And it's very interesting because when Final Cut 10-0 came out or to borrow your vernacular 10 knot, the accusation is that Final Cut is iMovie Pro.
 
-**`00:00.320:`** Now that being said, Alex is known for his plugins, but it's a very important distinction to find out, as I did in this interview.
+**[`44:03.420`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2643.42)** But you're familiar enough with, you know, dissecting those package contents, and you've shown on your website, the Final Cut 10 was not iMovie Pro, but what we are beginning to see is that the newest iMovie is actually built on. So Final Cut 10 was not built on old iMovie, although it might use some of the same principles, you know, mentally, but the new iMovie is indeed built on the new, as of yet unreleased, Final Cut 10.one.
 
-**`00:00.320:`** Well, you know, I'm going to let him tell about that.
+**[`44:41.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2681.82)** Is that what you're saying? Or speculating? Yes, I'm speculating. I have no, I only have the evidence of an app that I bought or got from Apple, and I can look inside, it's all publicated available, and anyone can look inside by just dragging these elements and drag them onto the text edit.
 
-**`00:00.320:`** In Alvetica, and you can say it with Alvetica extra light if you want to be really fancy, or you can say it with the extra bold if it's really intensive and passionate, you know, and it might work.
+**[`44:56.460`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2696.46)** So I have no, I have no links to Apple. They have never linked to my site and they don't know me. They probably never will. After doing this, after spoiling the party. But I thought, well, it's right there. And if people knew that I knew that and didn't tell them that would be a bit, it's a pity because why not tell people what I discovered.
 
-**`00:00.320:`** you will absolutely cherish.
+**[`45:13.800`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2713.80)** Well, it is interesting, and I think I think your discoveries have caused a lot of buzz and a lot of conversation. Your little sleuthing, if you will. Your package content sleuthing has really uncovered. What you're saying is more than likely going to be the next Final Cut 101.
 
-**`00:00.320:`** Which as you know is a square.
+**[`45:32.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2732.28)** And frankly, it's caused a lot of buzz. A lot of people are talking about your blog post and the things that you're finding. No, I mean, it is interesting. I kind of, there's things that I found that are very strange, such as the good news for people.
 
-**`00:00.320:`** And also a few other charities, which means going to places and meeting people and making videos that help support people in what they need to know, and make similar videos like that for corporations.
+**[`45:45.780`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2745.78)** Like, for example, Father Cup pretend the thing that lots of people didn't like is the fact that Apple don't really like people having to deal with the file system. They don't like the idea of people having to put things into folders and choosing where the projects go and stuff like that.
 
-**`00:00.320:`** And then if you want to make a distinction, you can actually call it the old one or Final Cut Pro Classic, because I think maybe that's about time for that.
+**[`45:57.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2757.96)** And of course, Abbott don't like that much either. Those applications like to say, well, if we can control all that, then we can do lots more cool things. But over the last couple of years, 2.5 years. People are saying no, we do need to control where things are.
 
-**`00:00.320:`** Yeah, I mean, I'm when I my degree was in electronic engineering and computer science, and I was a terrible, terrible programmer.
+**[`46:11.160`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2771.16)** We've got multiple jobs, multiple clients. We don't want clients seeing each other's work and stuff like that. So we use disk images and lots of other techniques in order to get around that. So, we see iMovie comes along and it's got this thing saying libraries. and it turns out that you can put your files wherever you want and you can combine final cup projects and events in the same um fitting called a library.
 
-**`00:00.320:`** That wasn't a common character, it wasn't a letter from A to Z, and it wasn't a normal bit of punctuation, but it was, I think, the pound sign, the British pound sterling sign in the scrolling list.
+**[`46:31.740`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2791.74)** So that's in motion. So I did the post thing, hey, good news that if iMovie's doing this, then maybe they'll be doing it in Final Cut Pro 10. But then, after doing my sleuthing, I see some actual text that says inside iMovie, in Final Crop Pro, 10.0.one, and later, sorry, 10.one, I should say.
 
-**`00:00.320:`** transitions and generators and things like that, and all that are created using a scripting language called FXScript.
+**[`46:50.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2810.82)** In Final Cut Pro, 10.one, and later, projects and events are contained in a library. Take update all to create a new library for the projects and events on each connected hard disk. Pretty cool. So it's affected from that text, it's gonna, it's very likely that would file a cup rate 10.one because it's actually hidden inside iMovie, and that's really good, so that means you can now have, you can choose where these things go, and it shows that Apple isn't necessarily being all philosophically strict and saying, look, we're going to, you're going to eventually going to be using iOS.
 
-**`00:00.320:`** I don't know, four or five years at that point.
+**[`47:22.020`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2842.02)** So who cares about files and polls and directories and disks because those don't exist that I'll be on iCloud, stuff like that. But we're going, you know, very interesting that you say that because this is one of my philosophies that I've noticed over the last couple of OS releases, that they're continually adding features and hints that tell me that the macOS is evolving into the iOS.
 
-**`00:00.320:`** Hey, this is good.
+**[`47:44.760`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2864.76)** They've, you know, they added the launchpad. You know, the launchpad makes it makes my Mac look like an iPad. Um, they added the, I think one of the ones that's really curious is they added um, all my files. You know, in the finder sidebar, all my files.
 
-**`00:00.320:`** That's modest.
+**[`48:02.880`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2882.88)** Why in the world would I want to look at all my files unorganized? That seems stupid, especially the way so many files are, you know, named. And then you realize, well, what they want me to do is they're trying to get me to think about searching for files as opposed to looking for files.
 
-**`00:00.320:`** Well, I can get a good result, but I can't really predict the result I'm getting because it's such a crazy app.
+**[`48:24.060`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2904.06)** And using the power of the computer, and using the power of spotlight, and using the power, you know, of the little fine dialogue, to search for the things I'm looking for, as opposed to look for them, which is like digging into folders.
 
-**`00:00.320:`** all these things moving to the same place and moving upwards, it'll just move upwards 100 pixels.
+**[`48:38.640`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2918.64)** No, Maverick comes out and Mavericks is announced that WWDC and they say, we've got these things called tags. And I said, keywords for files. You know, from a final card, pro 10, from the final card, for a 10 point of view, keywords to files.
 
-**`00:00.320:`** balance ones or levels control, those kind of kind of things you get in in that are available in motion that take fifteen or twenty seconds to make available.
+**[`48:52.020`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2932.02)** And eventually, in a couple of versions, Istanbul say, no, let's give a tag to a paragraph and a document. So why have the tag have the whole document because we're used to having, you know, favorites and we're having keywords in specific clips, but range-based keywords, yes.
 
-**`00:00.320:`** And using the right tool for each job.
+**[`49:06.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2946.96)** Exactly, you know, because, hey, Adobe are really good at time-based metadata, they've really taken that ball and run with it because it didn't look like Apple were doing it properly and they've shown the way. So you know, Apple need to catch up with that.
 
-**`00:00.320:`** Now, people don't really want to hear that because they they want you know and also the barrier to entry is too low for File Cup Protein.
+**[`49:19.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2959.50)** So a bit of time debased metaphor or mult-dimensional metadata, essentially, we've got this files of lots of different kinds on the Mac and go, oh, show me the parts of files which smack this tag and have them visible all at once. It's just the open dock reference if you want to go back there first.
 
-**`00:00.320:`** Cutter, you don't want the barrier to entry for making a feature film to be as cheap as $75,000 for an Abbot.
+**[`49:34.680`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2974.68)** Right, right. But yeah, so I'm, I think, I think OS 10 will all survive. It'll be a different kind of thing, but, and it may be the, the, I made a reference to the iPad Pro, which could be like a desk that you lean upon and stuff like that, that eventually will write Final Cut Pro.
 
-**`00:00.320:`** that doesn't change whether I use iMovie or QuickTime Player or Microsoft Word.
+**[`49:51.720`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=2991.72)** Who knows? But I think there's a lot to, I think that there's probably enough power in the new iPads to run, I don't know, maybe find a cop pro 10 point naught, or probably they could actually run it using AB Foundation. But it'll still be a bit slow, but it's on its way there in terms of what would that mean in terms of a UI, not having a mouse and not having the keyboard shortcuts.
 
-**`00:00.320:`** You don't want to be put in the same position.
+**[`50:15.660`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3015.66)** I mean, people are going to go crazy when that kind of thing happens and how that's going to work. I mean, I, so I'm waiting for that. I just like the idea of File Cup Protein, you know, libraries are good, but also good news for people who are good, you know, editing is organizing.
 
-**`00:00.320:`** If I'm starting the same day as somebody else use finds this app, I've got to compete against a load of people like that.
+**[`50:30.660`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3030.66)** Now, one of the big things that people forget about editing is, hey, we have to be good organizers. We have to be good managers, we have to spend 80% of our time preparing, so people look and go, you haven't been doing any work.
 
-**`00:00.320:`** I think this is the bit when I s said, the rendering seems different.
+**[`50:40.440`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3040.44)** There's no edit there and you say, well, I think the last 10% of my time will suddenly look like I've done 90% of the work. The people don't get that, you know, especially if it's even worse with motion graphics. You spend 97% of your time preparing and then the last 3% you actually get your timeline to work.
 
-**`00:00.320:`** But a minute, this is our we seem to be on this is version this is like file this is like OS 10
+**[`50:53.280`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3053.28)** But, you know, Final Cut Pro, 10.one, it looks like it's got, you know, duplicate project is snapshot. Or duplicate open project as a snapshot. That means with snapshotting, you've got versioning in projects that they're inside libraries in Final Cup Retain. Fantastic. So it's a pity Apple's weird kind of, you know, they're up on a mountain and there's some weird religion and there's no connection between us and we're mortals and Apple and stuff like that.
 
-**`00:00.320:`** Oh no.
+**[`51:19.500`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3079.50)** It's a bit sad that we eventually we just go, well, maybe they were paying attention. I can't, whining and complaining. I call it the Willy Wonka syndrome. I think Apple Apple would have us believe that the software is made by little orange oompa lumpas and that, you know, once every 10 years, somebody walks out with their cane and their purple hat and they invite the kids in to see all the new toys in the chocolate river.
 
-**`00:00.320:`** Adobe are just going, dumbbe, dumbbe, dumb, you know, we've just we've got our fantastic suite and everybody has to buy everything.
+**[`51:45.480`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3105.48)** It is an odd and weird policy, but on the other hand, hey, this is what we have. You know, I'm not saying whatever, the Apple's policy and everything is perfect. And essentially, we are now, we have to resort to going, hmm, we have to read the teelies on that or we have to sacrifice a ghost and have a look at the entrails and work out about the new features of the XML or something like that.
 
-**`00:00.320:`** like yourself, who is not on the dole with some big company that can actually speak freely and actually say this exactly the way it is.
+**[`52:06.000`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3126.00)** I mean it's ridiculous. But this is where we find ourselves at the moment. And there's not enough pressure on Apple to do anything different from anybody. So they're not getting the right competition to be any different from that. Nothing we can do about that.
 
-**`00:00.320:`** Awesome.
+**[`52:17.160`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3137.16)** But the bottom line is today, right now, even at 10.0.9, I'm convinced that this is the best tool for me. And I love your philosophy of not coming where you said, you got to the point where you said, man, I'm not going to tell you what you're doing is wrong.
 
-**`00:00.320:`** Absolutely.
+**[`52:31.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3151.38)** But what I will tell you is what I'm doing is very, very right for me. Exactly. You know, the thing is that if somebody says, it's just not professional. All it is is iMovie. And then, of course, now these days, if you look at iMovie, you know, you've got keywording and you've got, you know, clips, you know, connected clips and filters and effects and stuff like that.
 
-**`00:00.320:`** I'm going to take a chance and I think that and you know, I sound like a total idiot Apple fan.
+**[`52:49.920`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3169.92)** You got background, exporting and, you know, background importing and stuff like that. It does a lot more. And of course, the thing is that people don't see the benefit of that. It's not a big feature, but putting that aside, the great thing about the integration of premiere and after effects and Photoshop, it's a fantastic combination that works for lots of people.
 
-**`00:00.320:`** Fine.
+**[`53:13.620`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3193.62)** And if you want layers and you don't want to let go of layers and the way that layers work for you works, then, hey, Premier Pro looks like a really cool solution. Whereas, and it's got multiple resolutions, you know, as soon as I saw that timeline, you mentioned, I went into motion and saying, oh, I'll try an odd number prime.
 
-**`00:00.320:`** you know, if you look back at the history of Apple and you point to you know some of the
+**[`53:30.660`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3210.66)** Okay, works in motion. Woken after effects. Fantastic. It's really good, but I didn't go to avid because avid is... Not because it's too well for being able to do that. Yeah, from anything above HD. Hey, Alex, this has been really awesome. Would you be willing to come back and do another episode after 10.
 
-**`00:00.320:`** The thing is, the young people or the new people going into the film industry and making films and having the cool idea, guess what tool they're going to be going into post-production suites, to onlines and stuff like that?
+**[`53:49.260`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3229.26)** is released. I'd love to, yes. I think I think what I'm going to do is give you a week or 2 to pound on it with your with your big head there. And I'd love to have you come back and we'll sort of do a postmortem of the things that you saw, what is actually a feature, and possibly what is maybe, you know, a 10.one.
 
-**`00:00.320:`** The new mainstream is influenced by the Underground, and the Underground isn't necessarily going to use Premiere.
+**[`54:11.820`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3251.82)** one feature. You know, some, because I'm willing to bet that there's certain things that you are seeing that won't be even in the 1st version, 10.one. Absolutely, because 10.0.0 was exactly like that because I found things that weren't going to come around for another 6 or 7 months or something like that.
 
-**`00:00.320:`** Surely there's more to their multi-user editing than this, to having locked time lines.
+**[`54:27.300`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3267.30)** interesting. Interesting. All right. Well, we'll do that again. Cool. Tell everybody where they can find about all your stuff. Cool. So, um, you can get my, my 10 most recent free plug-ins for Final Cut Pro 10 at Alex 4d.com. So that's A-L-E-X number four, the letter d.com, Alex 4d.com.
 
-**`00:00.320:`** you know, multiple people on the same web browser see multiple curses going, Oh, I think I'll change this, I'll change that, or that kind of thing, which is what you can now do in Keynote.
+**[`54:47.640`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3287.64)** And you can see the plug-ins there and also Alex 4D notes is where my new blog posts are with all this stuff to do with the Final Cut Pro 10s. So check that out and then follow me on Twitter if you like.
 
-**`00:00.320:`** Adobe's done pretty well with Adobe anyway, and that looks really cool.
+**[`54:58.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3298.38)** Alex 4D. Very cool. Alex Gollner, you've been grilled. Thanks for being here. Thank you.
 
-**`00:00.320:`** Now basically what you're doing is you are looking behind the curtain and you're seeing the wizard back there when you open when you show package contents.
+**[`55:05.400`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3305.40)** So that, my friends, is Alex Gollner, the man with the big brain. Impressive. I think that when he when he said, oh, yeah, some of these plug-ins, they only, you know, the ones that take me a long time, like a day. I was like, really?
 
-**`00:00.320:`** And you've noticed something very interesting.
+**[`55:18.960`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3318.96)** So anyway, I obviously don't know anything about writing plug-ins. Maybe it's really easy, but, you know, Alex sure makes it sound easy. At any rate, thanks again for listening to the Final Cut 10 Grill. I want to encourage you to, you know, tell your friends.
 
-**`00:00.320:`** And suddenly my plugin works in iMovie and I thought, whoa, that's really strange, because what that means is iMovie must have a copy of motion inside it.
+**[`55:34.680`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3334.68)** This is a great resource to hear how different people are using the application and to hear the type of work that they're doing with it. I hope you enjoyed the conversation with Alex as much as I did, and we will have him back on the show after 10.one is released.
 
-**`00:00.320:`** But then, wait a minute, I found the bit inside iMovie that is the new version of XML, the new version of XML that is not available yet for Final Cut Pro 10.
+**[`55:49.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3349.38)** I'm actually really looking forward to that and getting sort of that postmortem meltdown. If you enjoy, if you're enjoying the show, please go to iTunes. Um, you know, give us a good rating. That actually does help. It helps the it helps the show.
 
-**`00:00.320:`** So I worked out that Hidden Inside well the way it seems is that Hidden Inside iMovie is an unreleased version of Final Cut Pro 10.
+**[`56:03.720`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3363.72)** get well get more well known. I think they use that ratings as part of the way that they rank things. So next week we'll have something else. Cool. I'm not sure which show I'm going to push out, but, you know, I got I got a bunch more shows just sitting here waiting to go.
 
-**`00:00.320:`** but you're familiar enough with dissecting those package contents, and you've shown on your website the Final Cut X was not
-
-**`00:00.320:`** Yes, I'm speculating.
-
-**`00:00.320:`** more than likely going to be the next Final Cut 10.
-
-**`00:00.320:`** OS X will survive.
-
-**`00:00.320:`** good you know, file editing is organizing.
-
-**`00:00.320:`** You haven't been doing any work, there's no edit there, and you said, Well, I think the last 10% of my time will suddenly look like I've done 90% of the work.
-
-**`00:00.320:`** Exactly.
-
-**`00:00.320:`** Photoshop, it's a fantastic combination that works for lots of people.
-
-**`00:00.320:`** So that's A-L-E-X number for the letter D.
-
-**`00:00.320:`** Impressive.
-
-**`00:00.400:`** feeds uh last weekend.
-
-**`00:00.400:`** Also, he's a programmer, he writes plugins.
-
-**`00:00.400:`** Yeah, I see the smile on your face.
-
-**`00:00.400:`** And I just assumed you would have to have seen this.
-
-**`00:00.400:`** Hey, so um this is uh as you know Final Cut 10 Grill.
-
-**`00:00.400:`** You know, an animated lower third where the bar slides out and stuff.
-
-**`00:00.400:`** I'm going to talk to Alex Gallner.
-
-**`00:00.400:`** In the display.
-
-**`00:00.400:`** Yeah, and it works.
-
-**`00:00.400:`** the new way.
-
-**`00:00.400:`** Exactly.
-
-**`00:00.400:`** And there's an extra little bonus feature that you can choose the center point of what it scales in on.
-
-**`00:00.400:`** Yeah.
-
-**`00:00.400:`** But very useful in certain situations.
-
-**`00:00.400:`** Jumped in with both feet and thought, hey, I might as well start doing it.
-
-**`00:00.400:`** Two years later, seven comes out, and all that is is just a few bug fixes and one new filter.
-
-**`00:00.400:`** Doesn't really matter what they do.
-
-**`00:00.400:`** Yeah, that that position is not it's interesting.
-
-**`00:00.400:`** Okay, I'm I'm a post facility.
-
-**`00:00.400:`** Oh yeah, it's completely ridiculous.
-
-**`00:00.400:`** Hey, it's not copy protected.
-
-**`00:00.400:`** pages and numbers.
-
-**`00:00.400:`** Um the main reason I I sought you out is your recent posts about cracking open iMovie 2013.
-
-**`00:00.400:`** Could have different bits of text in English and French and Spanish.
-
-**`00:00.400:`** of Final Cut Pro 1009.
-
-**`00:00.400:`** right-click on an application in uh a Macintosh application, one of the things that pops up underneath your window, uh your mouse, is a is a command called open or show package contents, I believe it says.
-
-**`00:00.400:`** to iMovie to to Final Cut Pro 10 to 0.
-
-**`00:00.400:`** The new as of yet unreleased, Fanalcut 10.
-
-**`00:00.400:`** And it turns out that you can put your files wherever you want and you can combine file corporate projects and events in the same thing called a library.
-
-**`00:00.400:`** adding features and hints that tell me that the Mac OS is evolving into the iOS.
-
-**`00:00.400:`** And using the power of the computer and using the power of spotlight and using the power of the little find dialogue to to search for the things I'm looking for as opposed to look for them, which is like digging into folders.
-
-**`00:00.400:`** not having the keyboard shortcuts.
-
-**`00:00.400:`** No, it is an odd and weird policy.
-
-**`00:00.480:`** So, welcome to episode three of the Final Cut Grill.
-
-**`00:00.480:`** Actually, not that much digging.
-
-**`00:00.480:`** And it took me a while to find your email address buried away on your website.
-
-**`00:00.480:`** Well, I got into usi well, I got into using a Mac.
-
-**`00:00.480:`** 3840 by 886 video or something like that, but do those on site.
-
-**`00:00.480:`** is I don't feel like I have as much flexibility to change the view.
-
-**`00:00.480:`** to a Macromedia Director Programmer, to a After Effects Editor, to a Plugin Maker.
-
-**`00:00.480:`** Well, maybe I can't make a plugin to do that.
-
-**`00:00.480:`** they're very small little elements that would be used for motion graphics that I could just very quickly apply to lots of different different elements in a presentation.
-
-**`00:00.480:`** Did you sort of have that kind of aha moment where you just went, oh, wow, oh, this is awesome?
-
-**`00:00.480:`** avid orthodoxies, yeah.
-
-**`00:00.480:`** stuff to do with this part of the time line has been you know, somebody else is editing it.
-
-**`00:00.480:`** That part of iMovie looks a bit like the part in File Cut Pro 10 that does this.
-
-**`00:00.480:`** and that isn't visible in File Cup in iMovie, but seemed to be relevant to the next version of File Cut Pro.
-
-**`00:00.480:`** People having to deal with the file system.
-
-**`00:00.480:`** No, Maverick comes out, and Maverick has announced the WWDC.
-
-**`00:00.480:`** And I love your philosophy of not coming where you said you got to the point where you said, Man, I'm not going to tell you what you're doing is wrong.
-
-**`00:00.560:`** by ten eighty.
-
-**`00:00.560:`** Works really well, even a MacBook Pro.
-
-**`00:00.560:`** that are more than about four or five layers high in a 10 timeline
-
-**`00:00.560:`** I had a need for that plug-in a couple of weeks ago and I shot off an email, Mark, somebody should make this.
-
-**`00:00.560:`** How can you not have that?
-
-**`00:00.560:`** company and a popular tool.
-
-**`00:00.560:`** Because this is a little nerdy and I don't think most video editors are going to ever do this.
-
-**`00:00.560:`** Yeah, that's fantastic.
-
-**`00:00.560:`** iMovie 2013, or iMovie 10 as it's sometimes called, it seems if I looked at each part, the actual file sizes are really similar
-
-**`00:00.560:`** No, I mean it is interesting.
-
-**`00:00.560:`** Very interesting that you say that because this is one of my philosophies that I've noticed over the last couple of OS releases, that they're continually
-
-**`00:00.560:`** And then you realize, well, what they want me to do is they're trying to get me to think about searching for files as opposed to looking for files.
-
-**`00:00.640:`** Well, I went into conference design and stuff like that in nineteen ninety three and was doing things in Macromedia Director and me and my friend used to test meta test Macromedia Director various versions such as Purple and Spike and Hitchcock.
-
-**`00:00.640:`** Really, after I did my first edit in After Effects, I was doing edits in After Effects, which is very silly because I ended up with hundreds of layers of each layer.
-
-**`00:00.640:`** because the whole point was it was supposed to work internationally.
-
-**`00:00.640:`** Because frankly, people are just lining up.
-
-**`00:00.640:`** And I apologize, I don't even know.
-
-**`00:00.640:`** And I've got a Creative Cloud version of Adobe Premiere and I used to use Avid, so I've used those tools.
-
-**`00:00.640:`** To be pretentious, it's what it means that counts.
-
-**`00:00.640:`** and seeing that the package contents of I'm uh tell me if I got this right.
-
-**`00:00.640:`** You know, in the Finder sidebar, all my files.
-
-**`00:00.640:`** So why have the tag have the whole document?
-
-**`00:00.640:`** And I'm sure you're going to enjoy them as much as I did having the conversations.
-
-**`00:00.720:`** SD using a two-day shoot and a lot of edit, and that could look be one gyner in a with no
-
-**`00:00.720:`** I mean, I must admit, like thirty of them are very quick features of motion that are very quickly republished in Final Cut Pro Ten.
-
-**`00:00.720:`** And those essentially the alpha transitions, that actually worked.
-
-**`00:00.720:`** Well, I think we've got a bit of an umbrella now.
-
-**`00:00.720:`** Alex Golner, you've been grilled.
-
-**`00:00.800:`** It is a modern time.
-
-**`00:00.800:`** Yeah.
-
-**`00:00.800:`** lots of other things to do with compatibility, but I think it's very threatening to people's what their skill base really is and what they think they're good at.
-
-**`00:00.800:`** Who cares about rendering?
-
-**`00:00.800:`** The catch was that Adavid and Adobe obviously were not competing with Apple properly enough.
-
-**`00:00.800:`** I don't like it, but I got um you know, there's other pressures on me upon me to make me learn the fact that, hey, alcohol eventually does learn to actually taste quite nice, but the first few sips is like, ugh.
-
-**`00:00.880:`** How are you doing?
-
-**`00:00.880:`** I put almost an hour in.
-
-**`00:00.880:`** I don't like it.
-
-**`00:00.880:`** iMovie Pro.
-
-**`00:00.880:`** So I did the post thing.
-
-**`00:00.960:`** And so I was the poster design for the Film Society and the radio station and stuff like that.
-
-**`00:00.960:`** I don't want to hear that.
-
-**`00:00.960:`** It's avid.
-
-**`00:00.960:`** I mean, what it was, if the first month or so, I was thinking, I can't do these things as fast.
-
-**`00:00.960:`** But I think there's a lot to I think that there's probably enough power in the new um iPads to run
-
-**`00:01.040:`** The only people that like Final Cut Pro are the ones that write programs for it or write plug-ins for it.
-
-**`00:01.040:`** It's terrible.
-
-**`00:01.040:`** This is quite hard to relearn, but I don't mind starting learning a new editing software from scratch.
-
-**`00:01.040:`** Okay, so so you've been so suffice it to say, it didn't take you that long before you said, yep, this is the tool for me.
-
-**`00:01.040:`** You know, the thing is that if somebody says it's just not professional, all it is is iMovie.
-
-**`00:01.040:`** We'll do that again.
-
-**`00:01.120:`** So I had a big heavy rucksack and I carried that Macintosh SE to and from um where I was living to the lab I was working at.
-
-**`00:01.120:`** a sound prelap or postlap transition, just the very everyday, straightforward kind of things that editors will not use every day.
-
-**`00:01.120:`** So let me ask you let me ask you this.
-
-**`00:01.120:`** And I know because I'm learning a new app, it's like learning learning motion graphics stuff to be an editor, or learning editing art to be a motion graphics guy.
-
-**`00:01.120:`** The funny thing is that the here's look at it this way.
-
-**`00:01.120:`** I t I think that that when he w when he said, Oh, yeah, some of these plugins, they only you know, the the ones that take me a long time, like a day, I was like, Really?
-
-**`00:01.200:`** Alex's vocation is not a plug-in writer.
-
-**`00:01.200:`** And Avid are going, Well, you know, we've got our h shared disk system.
-
-**`00:01.280:`** And it w it instantly worked for all those what Apple would have thought of non-normal characters, which is pretty strange because
-
-**`00:01.280:`** Now my reaction was fantastic.
-
-**`00:01.280:`** But the bottom line is, today, right now, even at 10.
-
-**`00:01.280:`** It's a pity Apple's weird kind of, you know, they're up on a mountain and there's some weird religion, and there's no connection between us and we're mortals and Apple and stuff like that.
-
-**`00:01.360:`** Given the fact that I make plugins all the time and half the plugins I make are based on just me going, oh, I think I need that right now.
-
-**`00:01.360:`** These days with technology, you can't use the technology barrier or the money barrier to say, okay, I don't have to worry about those guys.
-
-**`00:01.360:`** And so my position was I'm going to use it whether I like it or not.
-
-**`00:01.440:`** No, it's not professional.
-
-**`00:01.440:`** There's a lot of us, and I'm going to say us, who, despite all those other things, have still found it's a very powerful, very efficient editing platform to work on.
-
-**`00:01.440:`** I have no I only have the evidence of the app that I bought or got from Apple, and I can look inside.
-
-**`00:01.440:`** It's not a big feature.
-
-**`00:01.520:`** I mean, oh if y I still do presentations and do presentations, but I uh do two kinds of videos.
-
-**`00:01.520:`** That means I'd my plugins.
-
-**`00:01.600:`** I'm doing well very well.
-
-**`00:01.600:`** It's fairly silly.
-
-**`00:01.600:`** So Avid is a kind of tape to tape editor UI that's been well adapted to work with film.
-
-**`00:01.600:`** bandwagon.
-
-**`00:01.600:`** If you're enjoying the show, please go to iTunes.
-
-**`00:01.680:`** It didn't actually display properly.
-
-**`00:01.680:`** At this date, it is what, November 20th, I have released exactly one episode of the show.
-
-**`00:01.680:`** Just be any good and let them compete with you.
-
-**`00:01.680:`** We're going to be so far ahead.
-
-**`00:01.680:`** Oh, look, there's a thing called X there's XML references in there, and there was no XML in the first version, and there's other bits and pieces, and including things called guards.
-
-**`00:01.760:`** One of the things is the typeface that was generated by a desire of having a better legibility.
-
-**`00:01.760:`** Do you recognize where that's from?
-
-**`00:01.760:`** Those three extra letters would mean it would take twice as long to make the plug-in.
-
-**`00:01.760:`** I'm not going to recommend it to lots of people.
-
-**`00:01.840:`** Yeah.
-
-**`00:01.840:`** There's no need for it.
-
-**`00:01.840:`** Where should we put the multicam feature?
-
-**`00:01.840:`** 0 or it probably they could actually run it using A V Foundation, but it'll still be a bit slow.
-
-**`00:01.920:`** Oh no.
-
-**`00:01.920:`** I kind of there's things that I found that are very strange, such as the good news for people.
-
-**`00:01.920:`** I mean, people are going to go crazy when that kind of thing happens and how that's going to work.
-
-**`00:02.000:`** So I'm not going to say I'm going to do, now I don't edit with After Effects.
-
-**`00:02.000:`** It's not like you're using a new editor, it's actually using a slightly different kind of app because it doesn't have fixed layers and everything slides over everything else.
-
-**`00:02.000:`** Lots of people have got Macs, and that's what we're going to do.
-
-**`00:02.000:`** So multi user editing is more than just having a shared bit something on a sand.
-
-**`00:02.080:`** Then I came up with more ideas for plugins, and it was quite hard to do them.
-
-**`00:02.080:`** Is this a big money maker for you?
-
-**`00:02.080:`** There was hardly any link between the previous versions.
-
-**`00:02.080:`** How come it's taking it so long?
-
-**`00:02.080:`** That doesn't make any sense.
-
-**`00:02.080:`** I think we've got another couple of years in which you know Adobe and Effort are going to look after us, but hey, who cares?
-
-**`00:02.080:`** It's ridiculously great when a new feature is just Multi-Cam isn't on there.
-
-**`00:02.080:`** And I you know, as I saw in the first month or so, I looked inside Final Cut Pro 10.
-
-**`00:02.160:`** I say that because a plug-in for FileCup Pro 10 and onwards probably takes about an hour to do, or maybe two.
-
-**`00:02.160:`** But so so I I created I had a plug uh I started building up plugins for cup of six and seven plugins on my blog.
-
-**`00:02.160:`** Hey, good news that if iMovie is doing this, then maybe they'll be doing it in File Cut Pro 10.
-
-**`00:02.160:`** It'll be a different kind of thing.
-
-**`00:02.160:`** Cool.
-
-**`00:02.240:`** But the guy goes back to, you know, he he owned, or at least his parents bought, one of the very first Macs in 1984.
-
-**`00:02.240:`** Right.
-
-**`00:02.240:`** I guess I'm just going to even if it's not professional, we're going to have to make distribution we're going to have to make prints out of this.
-
-**`00:02.240:`** Why don't you explain that?
-
-**`00:02.320:`** Right.
-
-**`00:02.400:`** So we go out After Effects 3 or maybe 3.
-
-**`00:02.400:`** I mean, when I'm doing motion graphics, it's like, okay, I've got eight images that I've got to have across this widescreen thing.
-
-**`00:02.400:`** And but if you think, well, you know, I can go so fast, I can edit, you know, I know we've got keyboard shortcuts, but all this muscle memory that I've got to change, and it's very
-
-**`00:02.400:`** And frankly, I find it interesting right now to see all the articles that are c propping cropping up about
-
-**`00:02.480:`** No, it's not prof that's it.
-
-**`00:02.480:`** But what we are beginning to see is that the newest iMovie is actually built on so Final Cut X was not built on old iMovie.
-
-**`00:02.480:`** They don't like the idea of people having to put things into folders and choosing where the projects go and stuff like that.
-
-**`00:02.480:`** Now one of the big things that people forget about editing is, hey, we have to be good organizers, we have to be good managers, we have to spend eighty percent of our time preparing.
-
-**`00:02.480:`** But I putting that aside, the great thing about the integration of Premiere and After Effects and
-
-**`00:02.480:`** I think what I'm going to do is I'm going to give you a week or two to pound on it with your big head there.
-
-**`00:02.560:`** At any rate, today the contin the conversation continues.
-
-**`00:02.560:`** Now, if you haven't heard of Alex Gallner, you're going to love this interview.
-
-**`00:02.560:`** And there's a if you have the D V D, there's another two plus hours of interviews that didn't make the final cut of the movie.
-
-**`00:02.560:`** So I'm on the editing side of things.
-
-**`00:02.560:`** Yeah.
-
-**`00:02.560:`** I don't mind.
-
-**`00:02.560:`** I can understand how it works because I've got a specific task to create.
-
-**`00:02.560:`** Because we're used to having favorites and we're having keywords in specific clips.
-
-**`00:02.560:`** That means with snapshotting, you've got versioning in projects that are inside libraries in Final Cup Protein.
-
-**`00:02.560:`** Thanks for being here.
-
-**`00:02.560:`** I hope you enjoyed the conversation with Alex as much as I did, and we will have him back on the show after Ten Point One is released.
-
-**`00:02.640:`** They were like, oh, yeah, he's great.
-
-**`00:02.640:`** It only had icons and all the connectors on the back and stuff like that back in 1984.
-
-**`00:02.640:`** Tell everybody where they can find about all your stuff.
-
-**`00:02.720:`** You'll find tons of people that are using Final Cut Pro by choice and very much enjoying it.
-
-**`00:02.720:`** I definitely want to talk to you, but I'm trying to prove to the world that there's a lot of people using Final Cut Pro that aren't writing plug-ins for it.
-
-**`00:02.720:`** Wait a minute.
-
-**`00:02.720:`** It seems to just be playing anything anyway, whether I just drag, put it on the timeline, and off it goes.
-
-**`00:02.720:`** That will be okay.
-
-**`00:02.720:`** The accusation is that Final Cut is iMovie Pro.
-
-**`00:02.800:`** And to be clear, to be clear, when you say Final Cut Pro, you're talking about Final Cut Pro 10.
-
-**`00:02.800:`** Final cup for 10.
-
-**`00:02.800:`** Because to take the time to type A L E X
-
-**`00:02.800:`** That's way too expensive.
-
-**`00:02.800:`** I can spit create special version of my plugins that will also work in iMovie.
-
-**`00:02.880:`** Um, I'm not good at word pressing and I'm not good at internetting, and so um there was a whole lot of confusion.
-
-**`00:02.880:`** It's like an eight to one aspect ratio.
-
-**`00:02.880:`** And the client goes, Wow, you must have done such a lot.
-
-**`00:02.880:`** Yeah, yeah.
-
-**`00:02.880:`** There's no problem.
-
-**`00:02.880:`** Would you be willing to come back and do another episode after 10.
-
-**`00:02.880:`** 1.
-
-**`00:02.960:`** It was one of the first that came to the UK.
-
-**`00:02.960:`** It just there was an error message on the on the screen.
-
-**`00:02.960:`** When did you first start using it?
-
-**`00:02.960:`** It's all in the GPU.
-
-**`00:02.960:`** Yeah, we'll just tell them it's there.
-
-**`00:02.960:`** First, we've got three years in which we don't have to update Final Cut Pro because people are still buying it and sharing it and stuff like that, no problem.
-
-**`00:02.960:`** So who cares about files and folders and directories and disks because those don't exist.
-
-**`00:03.040:`** Right.
-
-**`00:03.040:`** So I want to talk about your plugins.
-
-**`00:03.040:`** 1.
-
-**`00:03.120:`** We weren't competing with them enough, and now they've really screwed us because now they've created an app that can do everything anyone would want for the next 15 years.
-
-**`00:03.120:`** And eventually, in a couple of versions, Tim will say, no, let's give a tag to a paragraph in a document.
-
-**`00:03.200:`** I was just chatting with Carl Olson from Digital Convergence.
-
-**`00:03.200:`** It is a very clear time.
-
-**`00:03.200:`** It's never been so easy to find guests for a show.
-
-**`00:03.200:`** I'll go up go ahead and see what I can learn and then I'll send out messages if you're interested.
-
-**`00:03.200:`** Then maybe the relevance of which app you're using becomes relevant, but they cut certainly can't tell or know or care which app I'm using.
-
-**`00:03.200:`** Well, it is interesting, and I think your discoveries have caused a lot of buzz and a lot of conversation.
-
-**`00:03.200:`** Maybe it's really easy, but Alex sure makes it sound easy.
-
-**`00:03.280:`** I am that one of those kind of guys.
-
-**`00:03.280:`** And I fixed it and I uploaded it for my blog, which was about a year old at the time.
-
-**`00:03.280:`** I'm starting at the same position right now, today, on June 21st of 2011.
-
-**`00:03.280:`** And which uses essentially like client server computing, which the UI is on the local machine and don't put all the extra encoding is done elsewhere using a big machine but somewhere else on your local network.
-
-**`00:03.280:`** You've got background exporting and background importing and stuff like that.
-
-**`00:03.360:`** And it shows that Apple isn't necessarily being all philosophically strict and saying, look.
-
-**`00:03.360:`** com, Alex4D.
-
-**`00:03.440:`** Was at what point, as you first began dabbling in Final Kat X
-
-**`00:03.440:`** 1 that isn't out yet.
-
-**`00:03.440:`** And frankly, it's caused a lot of buzz.
-
-**`00:03.520:`** And Massimo Vignelli, who th that's the voice that you just heard, he's the guy who drew
-
-**`00:03.520:`** I could probably manage things like dip to color dissolve.
-
-**`00:03.520:`** No, okay.
-
-**`00:03.520:`** I've made a point on Twitter not to tell people that they're wrong for not using Final Cut Pro 10 because they're not wrong.
-
-**`00:03.520:`** 0.
-
-**`00:03.520:`** Thank you.
-
-**`00:03.600:`** It's not professional.
-
-**`00:03.600:`** I don't know.
-
-**`00:03.600:`** The C?
-
-**`00:03.600:`** Why in the world would I want to look at all my files unorganized?
-
-**`00:03.600:`** But on the other hand, hey, this is what we have.
-
-**`00:03.600:`** Check that out and them follow me on Twitter if you like.
-
-**`00:03.680:`** Absolutely.
-
-**`00:03.680:`** It's okay to be behind for a couple of years.
-
-**`00:03.680:`** That's a crap computer.
-
-**`00:03.680:`** And then you have this.
-
-**`00:03.680:`** And uh there's not enough pressure on Apple to do anything different from anybody.
-
-**`00:03.760:`** People said, Okay, what typeface is that?
-
-**`00:03.760:`** Or are your most of your plugins very inexpensive or free?
-
-**`00:03.760:`** But over the last couple of years, two point five years, people are saying no, we do need to control where things are.
-
-**`00:03.760:`** Essentially, we got this files of lots of different kinds on the Mac, and go, oh
-
-**`00:03.760:`** And if you want layers and you don't want to let go of layers and the way that layers work for you
-
-**`00:03.840:`** I just realized I haven't said the name of it.
-
-**`00:03.840:`** But it's interesting because you're touching on one of the real big benefits of Final Cut 10.
-
-**`00:03.840:`** It means something different.
-
-**`00:03.840:`** It looks like I can put one of my plugins for FileCut Pro 10 and I can put my plugin in a special place deep inside iMovie.
-
-**`00:03.840:`** Whereas and it's got multiple resolutions.
-
-**`00:03.920:`** Right.
-
-**`00:03.920:`** It's just motion, but for video.
-
-**`00:03.920:`** But people love to jump on something when it appears that it's not doing well.
-
-**`00:03.920:`** Yes.
-
-**`00:04.000:`** But I want to make a distinction here because I've said on the show
-
-**`00:04.000:`** He does it because he's wicked smart and he just whips out these plug-ins when he has something that he needs.
-
-**`00:04.000:`** And for the first few, it was straightforward.
-
-**`00:04.000:`** And I haven't haven't got any threats for a couple of years, that's really cool.
-
-**`00:04.000:`** These days it's done in a different way.
-
-**`00:04.000:`** 9 and Motion combined together in one big thing, but but it seems to have a just the iMovie iMovie interface.
-
-**`00:04.080:`** But if you want to get into OS ten and you want to know what it is to do a completely rewritten operating system that looks has a finder that looks a bit like the finder, but everything else doesn't really work and it's a lot slower to do anything and stuff like that.
-
-**`00:04.080:`** So the idea is what Apple does is, okay, let's keep all the text and all the pictures separate.
-
-**`00:04.080:`** Yes?
-
-**`00:04.080:`** I call it the Willy Wonka syndrome.
-
-**`00:04.160:`** Okay.
-
-**`00:04.160:`** So we see iMovie comes along and it's got this thing saying libraries
-
-**`00:04.160:`** 0.
-
-**`00:04.160:`** This is a great resource to hear how different people are using the application.
-
-**`00:04.240:`** The funny thing is a good friend of mine has lent me that documentary, and I've had it in the DVD in drawer.
-
-**`00:04.240:`** It's just a scripting language like AppleScript.
-
-**`00:04.240:`** We seem to have some handbook that we could put it in somewhere.
-
-**`00:04.240:`** 5C?
-
-**`00:04.240:`** Maybe Apple have got some quite good thinking on that.
-
-**`00:04.240:`** Absolutely, because 10.
-
-**`00:04.320:`** So you'll find that out.
-
-**`00:04.320:`** So they paid just as much for the title sequence that it would have done that would have shot would have been shot on Digibeta.
-
-**`00:04.320:`** And um I've been finding that actually Final Cut Pro is a really good at doing motion graphics in multiple layers.
-
-**`00:04.320:`** You would do a lot of that in Final Cut?
-
-**`00:04.320:`** I wanted to lay out some uh closing credits and I found that I wanted to use a character
-
-**`00:04.320:`** I can't handle it because it's
-
-**`00:04.320:`** That's what multi-user is.
-
-**`00:04.320:`** But I think that's what counts.
-
-**`00:04.320:`** This is the open doc reference if you want to go back that photo.
-
-**`00:04.320:`** But and it may be the the I made a reference to the iPad Pro, which could be like a desk that you lean upon and stuff like that, that eventually will run Final Cut Pro.
-
-**`00:04.400:`** That's absolutely cool.
-
-**`00:04.400:`** And it's your sense of the industry, your sense of how to sit next to somebody and know what the political situation is and
-
-**`00:04.400:`** The only clients who particularly care what app I'm using is if they sit next to me and it takes too long to do something that they thought what I'm at
-
-**`00:04.400:`** You could actually use that same plugin, load up FileCard Pro six and use the plugin in FileCard Pro six, the same the big new feature.
-
-**`00:04.400:`** So it used to be back in the 80s, there used to be a thing called ResEdit because the idea was that one Mac app could actually be used with different text in different countries.
-
-**`00:04.400:`** It just opens up a new window that looks like a folder.
-
-**`00:04.480:`** And after that, people won't care where the user interest is because they'll have the feature they want.
-
-**`00:04.480:`** It's got a guard on it.
-
-**`00:04.480:`** com.
-
-**`00:04.560:`** First of all, I want to apologize to everybody for all the confusion I had with the
-
-**`00:04.560:`** Then the other thing that I do is I do do a complex odd ratio videos for people using Final Cut Pro and Motion.
-
-**`00:04.560:`** And I thought, Nah, of course it will.
-
-**`00:04.560:`** What?
-
-**`00:04.560:`** But the new iMovie is indeed built on
-
-**`00:04.560:`** 0.
-
-**`00:04.640:`** Next thing you know, they're short circuiting at their cerebral cortex and they don't know what to do.
-
-**`00:04.640:`** It'll be all right.
-
-**`00:04.640:`** 1 and later, sorry, 10.
-
-**`00:04.640:`** They added the I think one of the ones that's really curious is they added sh all my files.
-
-**`00:04.640:`** We'll see you next time.
-
-**`00:04.720:`** So, um, let's go to the interview.
-
-**`00:04.720:`** You know, I've been using his plugins for years.
-
-**`00:04.720:`** Yes, which is really strange because the first ever Mac had no lettering on it whatsoever.
-
-**`00:04.720:`** You just go Hey client, I can't give you a story.
-
-**`00:04.720:`** So I thought, even if I don't like it, I should go for it because being a professional is about using the new tool.
-
-**`00:04.720:`** You know, for many years, Apple has been a very you know popular
-
-**`00:04.720:`** And that's been good enough the last thirteen or fourteen.
-
-**`00:04.720:`** They've really taken that ball and run with it because it didn't look like Apple were doing it properly, and they've shown the way.
-
-**`00:04.720:`** Give us a good rating.
-
-**`00:04.800:`** I have nothing against the vendors and the programmers and the people that write.
-
-**`00:04.800:`** Oh my goodness, I'm shocked because, you know, on your website, alex4d.
-
-**`00:04.800:`** Well, yeah.
-
-**`00:04.800:`** I found an old diary actually from 1984, and I found the very date that I mentioned that my parents set off the check.
-
-**`00:04.800:`** So I got into After Effects and and then got into video relatively late compared with other Final Cut people, probably I think Final Cut for
-
-**`00:04.800:`** My current project that I'm starting right now is 10,557 pixels.
-
-**`00:04.800:`** And what was your first impression of it?
-
-**`00:04.800:`** Or if you look at the mid 90s with the advent of Windows, oh, Apple's dead.
-
-**`00:04.880:`** 1 to do title sequences for conferences.
-
-**`00:04.880:`** So I can make it so each clip will move up 100 pixels, so everything moves in parallel.
-
-**`00:04.880:`** Yes.
-
-**`00:04.880:`** 1.
-
-**`00:04.880:`** And you can see the plugins there and also Alex4D Notes.
-
-**`00:04.960:`** Uh it just went live in the feeds the other night and you were like at the top of the list of people I wanted to talk to.
-
-**`00:04.960:`** I thought error message.
-
-**`00:04.960:`** And luckily enough for me, about fifteen minutes later I actually found the bug in Apple's uh plugin, which had probably been there for about
-
-**`00:04.960:`** So it doesn't even the actual quality of the app itself and what its features are is not relevant
-
-**`00:04.960:`** What's going on here?
-
-**`00:04.960:`** Cool.
-
-**`00:05.040:`** And uh and when I left university I went and
-
-**`00:05.040:`** Just wanted to double check.
-
-**`00:05.040:`** I know that's nutty, but that's just my position on it.
-
-**`00:05.040:`** And they say, we've got these things called tags.
-
-**`00:05.040:`** 9, I'm convinced that this is the best tool for me.
-
-**`00:05.120:`** Well, it felt like that at the time anyway, because nobody else had heard of it.
-
-**`00:05.120:`** I do certain kind of motion graphics and After Effects, and I do most motion graphics in motion.
-
-**`00:05.120:`** That seems so like Unix in the 1980s and 1990s.
-
-**`00:05.120:`** Absolutely.
-
-**`00:05.120:`** So next week we'll have something else cool.
-
-**`00:05.200:`** It is for um an automobile company.
-
-**`00:05.200:`** It took like a day to make a new plugin or took a little bit.
-
-**`00:05.200:`** Because you are an editor.
-
-**`00:05.200:`** Well, it's more than I didn't want to take a credit for something that I didn't, all I'm doing is getting a thing that's already in motion and just pressing, clicking a few buttons and typing a name in.
-
-**`00:05.200:`** That means you know, you can either I mean, the way I thought about it the first couple of weeks was
-
-**`00:05.200:`** I just it for it isn't right for me, but it's not may not be right for anyone who's reading my tweets.
-
-**`00:05.200:`** Is that what you're saying?
-
-**`00:05.280:`** So I've been using a Mac for quite a long time, almost 30 years.
-
-**`00:05.280:`** That's all it is.
-
-**`00:05.280:`** So that's what a package is.
-
-**`00:05.280:`** Pretty cool.
-
-**`00:05.280:`** 0.
-
-**`00:05.280:`** So you can get my 10 most recent free plugins for Final Cut Pro 10 at alex4d.
-
-**`00:05.360:`** New Basketville.
-
-**`00:05.360:`** Essentially, there's some psychological problem there, so I post-rationalize it with my clever brain and go
-
-**`00:05.360:`** We'll just keep on adding features to the UI until the UI becomes totally encrusted with a load of stuff.
-
-**`00:05.360:`** Even if they don't want Premiere, they're going to buy it because it just comes with everything.
-
-**`00:05.360:`** And then of course now these days, if you look at iMovie, you know, you've got keywording and you've got, you know
-
-**`00:05.440:`** I'm spoiling it, but I also want to make this disclaimer that Alex
-
-**`00:05.440:`** This is this is absolutely terrible.
-
-**`00:05.440:`** They weren't threatening enough.
-
-**`00:05.520:`** I promise you it is uh two hours of your life that
-
-**`00:05.520:`** And suddenly, that cameraman is me.
-
-**`00:05.520:`** And I go, Well, as long as you don't ask me to do it again, don't modify it at all.
-
-**`00:05.520:`** I can make a plugin.
-
-**`00:05.520:`** We've got a big disk somewhere, we can share that.
-
-**`00:05.520:`** Yes, I totally agree with everything that you're saying.
-
-**`00:05.520:`** Oh, they're closing down the plants.
-
-**`00:05.520:`** So it's a bit like instead of it's a bit like copy and paste on the iPhone, it takes years to come along.
-
-**`00:05.600:`** My impression was it's very strange
-
-**`00:05.600:`** Well, I mean the thing is that my position is I think that
-
-**`00:05.600:`** I thought, that sounds a little bit more like what the future of multi-user seems to be like.
-
-**`00:05.680:`** I don't like it as much, but I will like it as much.
-
-**`00:05.680:`** So maybe multi-user editing
-
-**`00:05.680:`** Right, and I think that's an important distinction to make.
-
-**`00:05.680:`** 0 was exactly like that, because I found things that weren't going to come around for another six or seven months or something like that.
-
-**`00:05.760:`** Well, I go, Hey, whatever Apple do, I'll just do it like I'm an idiot.
-
-**`00:05.840:`** Like any designer has to see this thing.
-
-**`00:05.840:`** So I would actually go to some place in the world, like earlier this year, I was in Miami, and took my MacBook Pro with me, and I did a
-
-**`00:05.840:`** And I thought, oh yes, of course.
-
-**`00:05.840:`** That's terrible.
-
-**`00:05.840:`** It's like, oh, Final Cut 10.
-
-**`00:05.840:`** And then Multicam comes along, it's like
-
-**`00:05.840:`** Okay, and but before I let you go, the other thing I want to say is that
-
-**`00:05.920:`** So I'm kind of late to the Alex 4D world.
-
-**`00:05.920:`** But I learned under understood a bit of scripting and then when HyperCard came along I did a bit of HyperScript.
-
-**`00:05.920:`** Amateur, yes.
-
-**`00:05.920:`** And there's the time line thing that organizes the time line.
-
-**`00:06.000:`** Yes, exactly.
-
-**`00:06.000:`** And I thought, oh.
-
-**`00:06.000:`** I've made a point over the last couple of years on Twitter, and I've got
-
-**`00:06.000:`** A lot of people are talking about your blog post and the things that you're finding.
-
-**`00:06.000:`** So, that, my friends, is Alex Golner, the man with the big brain.
-
-**`00:06.080:`** It's good for everything, pretty much.
-
-**`00:06.080:`** It's it's a whole documentary called Helvetica.
-
-**`00:06.080:`** Yeah, I think my only complaint about doing things.
-
-**`00:06.080:`** Great.
-
-**`00:06.080:`** I think Apple would have us believe that the software is made by little orange oompa loompas
-
-**`00:06.160:`** Alex runs a website called alex4d.
-
-**`00:06.160:`** So Alex, tell me, how long have you been involved in this business?
-
-**`00:06.160:`** And when the conference industry started to change from using Macomedia Director for presentations to PowerPoint, it was like, what are we going to do?
-
-**`00:06.160:`** Later.
-
-**`00:06.240:`** What timeface is that?
-
-**`00:06.240:`** Apple always give people at least one version and you know, they say overlap.
-
-**`00:06.240:`** Yes, so you can put it on the bridge of somebody's nose, and then as they're talking, you slowly push it in.
-
-**`00:06.240:`** It's terrible.
-
-**`00:06.240:`** File OS X applications are special directories that look like applications to a normal user, but if you
-
-**`00:06.320:`** But I've already got I've with one episode posted on iTunes, I've already gotten complaints.
-
-**`00:06.320:`** I mean, I so I'm waiting for that.
-
-**`00:06.320:`** That actually does help.
-
-**`00:06.400:`** I was just terrible at it, but I was able to
-
-**`00:06.400:`** I was doing straight pieces to camera and simple interviews, you know, cut to, you know.
-
-**`00:06.400:`** That's that's kind of odd.
-
-**`00:06.400:`** So instead of having to recode everything, instead of me having to if I inserted the text from a dialogue box right in the middle of a code to say, you know, save as,
-
-**`00:06.400:`** And you know
-
-**`00:06.400:`** Or speculating?
-
-**`00:06.400:`** So it's effective from that text, it's gonna, it's very likely that would file copyright 10.
-
-**`00:06.400:`** 1, I should say, in Final Cut Pro 10.
-
-**`00:06.480:`** And of course, the original Mac typeface Geneva.
-
-**`00:06.480:`** And then then as the days went by, you know, in June, July 2011, I was thinking, oh, another plugin.
-
-**`00:06.480:`** I can't have that.
-
-**`00:06.480:`** 1 is released?
-
-**`00:06.560:`** So those are available.
-
-**`00:06.560:`** And then I thought, okay, what if I turn off background rendering?
-
-**`00:06.560:`** Yeah, but I think what we should also add, though, is that
-
-**`00:06.560:`** So but we'll see.
-
-**`00:06.560:`** I as soon as I saw that timeline you mentioned, I went into motion and said, oh, I'll try an odd number prime.
-
-**`00:06.640:`** Mark Spencer.
-
-**`00:06.640:`** There you go.
-
-**`00:06.640:`** Like, for example, I know editors that in either 7 or in Premiere
-
-**`00:06.640:`** 8 and 9 don't happen.
-
-**`00:06.640:`** The people don't get that.
-
-**`00:06.640:`** So they're not getting the right competition to be any different from that.
-
-**`00:06.640:`** Alex4D
-
-**`00:06.720:`** And I
-
-**`00:06.720:`** You do have to sit down and cut.
-
-**`00:06.720:`** Oh, I can come up with a plugin that all you do is put the percentage in, saying, Okay, I want to start at 100%
-
-**`00:06.720:`** And I realized inside iMovie is lots of text and lots of dialogue that refers to commands and features
-
-**`00:06.800:`** You're gonna dig Alex.
-
-**`00:06.800:`** I go to do well, three kinds of videos.
-
-**`00:06.800:`** And I'll be on cloud and stuff like that.
-
-**`00:06.800:`** I'm not saying what ev Apple's policy and everything is perfect.
-
-**`00:06.880:`** And you know what?
-
-**`00:06.880:`** I'm like, okay, I feel really bad.
-
-**`00:06.880:`** So it's very strange.
-
-**`00:06.880:`** I'll stick to what I'm doing.
-
-**`00:06.880:`** And I'm thinking
-
-**`00:06.880:`** It's not the kind of insight that most people have.
-
-**`00:06.960:`** And when people said it doesn't have this feature, it doesn't have that feature, that's terrible.
-
-**`00:06.960:`** No, they're all free.
-
-**`00:06.960:`** It doesn't actually matter from that point of view, from a creativity point of view.
-
-**`00:06.960:`** You know, I've said that first.
-
-**`00:07.040:`** Anyway, probably not for a while, but I think I'm I usually say Final Cut Pro.
-
-**`00:07.040:`** So I was using Final Cut Pro probably for
-
-**`00:07.040:`** Oh, about there.
-
-**`00:07.040:`** And recently I
-
-**`00:07.120:`** Very good.
-
-**`00:07.120:`** No, in fact, given the fact that I do not do know motion quite well, I probably would instantly make my own motion template video.
-
-**`00:07.120:`** He goes, that's a good idea.
-
-**`00:07.120:`** So is your plugin I'm going to say business, is it a
-
-**`00:07.120:`** And the app only costs a few hundred dollars.
-
-**`00:07.120:`** This is fantastic.
-
-**`00:07.120:`** The package contents of twenty thirteen look oddly similar to the package contents
-
-**`00:07.120:`** At any rate, thanks again for listening to the Final Cut 10 Grill.
-
-**`00:07.200:`** Tonight we're going to talk with, or today, I don't know what time you're going to listen to this.
-
-**`00:07.200:`** Times New Roman.
-
-**`00:07.200:`** Do you have this plug-in?
-
-**`00:07.200:`** They're not going to use Abbeys
-
-**`00:07.200:`** I keep on going over to the avid site thinking
-
-**`00:07.200:`** And good my plugins could be used by them as well.
-
-**`00:07.200:`** It's all publicly available, and anyone can look inside by just dragging these elements and dragging them onto the text edit.
-
-**`00:07.200:`** For example, Fallacy Protein, the thing that lots of people didn't like is the fact that Apple don't really like
-
-**`00:07.200:`** And I said, keywords for files.
-
-**`00:07.280:`** And it's perfectly understandable.
-
-**`00:07.280:`** So, you know, FileCut Pro 6 was the last proper version of File Cut Pro.
-
-**`00:07.280:`** We've got the next generation, dudes
-
-**`00:07.280:`** And it's exactly how File Cut Pro did it in 1999 to 2008 or 2009.
-
-**`00:07.280:`** 0.
-
-**`00:07.280:`** But what I will tell you is what I'm doing is very, very right for me.
-
-**`00:07.360:`** Filecut Pro 6
-
-**`00:07.360:`** But I thought, well, I can create a plugin that if you apply that plug in over to these other ones, then instead of it moving up um
-
-**`00:07.360:`** There's much more to it.
-
-**`00:07.440:`** And then I'd
-
-**`00:07.440:`** It's nice to have a little distance between you and what I like to refer to as the soccer dad.
-
-**`00:07.440:`** That's what everyone will ever want to do with the multi-user stuff.
-
-**`00:07.440:`** But then, after doing my sleuth thing, I see some actual text.
-
-**`00:07.440:`** I'm not sure which show I'm going to push out, but I got a bunch more shows just sitting here waiting to go.
-
-**`00:07.520:`** So Alex, I'm going to play a sound clip for you.
-
-**`00:07.520:`** So, I can't complain.
-
-**`00:07.520:`** And I thought, well, I might as well upload it because
-
-**`00:07.520:`** And I want to make it so they all move up at the same time.
-
-**`00:07.520:`** So those are very straightforward, such as the color
-
-**`00:07.520:`** I knew it was a new piece of software.
-
-**`00:07.520:`** And of course, Avid don't like that much either.
-
-**`00:07.520:`** But it's on its way there in terms of what would that mean in terms of a UI, not having a mouse and
-
-**`00:07.600:`** Absolutely, yeah.
-
-**`00:07.600:`** Fantastic.
-
-**`00:07.680:`** That is a logical accusation to make.
-
-**`00:07.680:`** Well, I started it on the day it came out, I started using it because I thought
-
-**`00:07.680:`** And I thought, well, I should learn Filecut Pro 10 because it you may be the right tool for a certain kind of job.
-
-**`00:07.680:`** You just go, well
-
-**`00:07.680:`** But if you
-
-**`00:07.680:`** Range based keywords, yes.
-
-**`00:07.760:`** Very good.
-
-**`00:07.760:`** Let's all jump on the We Hate Apple.
-
-**`00:07.760:`** They're actually right for using whatever app that works for them.
-
-**`00:07.840:`** I've actually can really get motion.
-
-**`00:07.840:`** I've recorded six this is now my sixth episode I've recorded.
-
-**`00:07.840:`** 0 and thought
-
-**`00:07.840:`** You know, one of the things, because after I read your blog post,
-
-**`00:07.840:`** They've they added the launch pad.
-
-**`00:07.920:`** I've got like 60 or 70 free plugins for crowdsourcing.
-
-**`00:07.920:`** Yeah.
-
-**`00:07.920:`** But I thought, well, it's right there, and if people knew that I knew that and didn't tell them, that would be a bit
-
-**`00:07.920:`** This is where my new
-
-**`00:08.000:`** It's so much easier and faster.
-
-**`00:08.000:`** And if necessary, I'll use a new tool to do it.
-
-**`00:08.000:`** But, you know, File Cut Pro 10.
-
-**`00:08.080:`** What typeface is that?
-
-**`00:08.080:`** So you got into video.
-
-**`00:08.080:`** What is Apple doing?
-
-**`00:08.080:`** I'm just going to push on through.
-
-**`00:08.080:`** And I think who do I'm going to trust who's going to bring the new thing?
-
-**`00:08.160:`** Yeah.
-
-**`00:08.160:`** And frankly, it's only somebody.
-
-**`00:08.160:`** And it's I totally agree.
-
-**`00:08.160:`** Yeah, so I think
-
-**`00:08.320:`** You you know all the stuff, but you haven't seen the movie.
-
-**`00:08.320:`** So I even instead of calling them the Alex 4D plugins, I call them A4D plugins because they're so simple.
-
-**`00:08.320:`** But I'm not saying you're wrong for not using Final Cut Protein.
-
-**`00:08.320:`** And then we've got lots of people using Premiere.
-
-**`00:08.400:`** And then 20 minutes later, I've kind of partially made it.
-
-**`00:08.400:`** They don't lots of people if you're an entrenched kind of if you're the film
-
-**`00:08.400:`** There's the thing that sorts out the import and export of files.
-
-**`00:08.480:`** I mean, I think maybe in December or maybe soon, we can just call it Final Cut Pro.
-
-**`00:08.480:`** So I thought, well
-
-**`00:08.480:`** So all the marketing people, production, product managers, fantastic.
-
-**`00:08.480:`** Fantastic.
-
-**`00:08.560:`** So I was creating little
-
-**`00:08.560:`** Just say
-
-**`00:08.560:`** They're not making the C.
-
-**`00:08.560:`** So you know, this ah, this is amazing.
-
-**`00:08.640:`** Right.
-
-**`00:08.640:`** Oh, that's awesome.
-
-**`00:08.640:`** And I was like, and I was like, oh, I would have loved to have had that plug-in about a month ago.
-
-**`00:08.640:`** It's just the thing I thought.
-
-**`00:08.640:`** It helps the show get more well known.
-
-**`00:08.720:`** You can say I love you.
-
-**`00:08.720:`** Yeah, 8 doesn't happen, and 9 doesn't happen, and this new app comes along.
-
-**`00:08.720:`** You know, you might as well understand people's position there.
-
-**`00:08.720:`** What are you really?
-
-**`00:08.720:`** It seems stupid, especially the way so many files are named.
-
-**`00:08.800:`** You just happen to sort of be on the side, just like, oh, yeah, here's a plug-in I should make.
-
-**`00:08.800:`** Oh, sorry, haha, I've already in slept.
-
-**`00:08.800:`** That's
-
-**`00:08.800:`** But we're going, you know.
-
-**`00:08.880:`** I haven't come across them.
-
-**`00:08.880:`** Yeah, so I thought
-
-**`00:08.960:`** com, you have the whole thing about the London Tube diagram.
-
-**`00:08.960:`** I do make um
-
-**`00:09.040:`** Bembo.
-
-**`00:09.040:`** Oh, okay.
-
-**`00:09.040:`** There was no update there.
-
-**`00:09.040:`** We've got multiple jobs, multiple clients.
-
-**`00:09.120:`** Wow.
-
-**`00:09.120:`** It's a bit like when you first learn to drink booze or smoke.
-
-**`00:09.120:`** I just like the idea of File Cup Protein.
-
-**`00:09.120:`** So
-
-**`00:09.200:`** It can't be professional, it doesn't have layers.
-
-**`00:09.200:`** Fantastic.
-
-**`00:09.200:`** So
-
-**`00:09.200:`** And I'd love to have you come back and
-
-**`00:09.280:`** So we're going to hear all about that.
-
-**`00:09.280:`** It is a and yes, it is about the font.
-
-**`00:09.280:`** That's the kind of plugins I really like.
-
-**`00:09.360:`** I've done the same thing.
-
-**`00:09.360:`** I really can got it.
-
-**`00:09.360:`** So File Cut Press 7 still works.
-
-**`00:09.360:`** I you you actually prefer to cut in Final Cut 10, correct?
-
-**`00:09.440:`** So uh I had one of those bags that I carried a Mac SE around it with.
-
-**`00:09.440:`** What if it just I thought
-
-**`00:09.440:`** But the thing is, even if even the Final Cut protein is just not very good.
-
-**`00:09.440:`** So people look and go
-
-**`00:09.520:`** Oh, that's really interesting.
-
-**`00:09.520:`** And I thought, okay.
-
-**`00:09.520:`** And guards looked a lot like
-
-**`00:09.600:`** And I actually be the person I could just look at any
-
-**`00:09.600:`** And that's
-
-**`00:09.600:`** 1 and later, projects and events are contained in a library.
-
-**`00:09.680:`** He then takes those plug-ins.
-
-**`00:09.680:`** We'll get to that.
-
-**`00:09.680:`** So I mean, it sounds a bit like that, but I just thought there's something about this that I really kind of get.
-
-**`00:09.680:`** And then I had a close look and realised, wait a minute.
-
-**`00:09.760:`** It's about
-
-**`00:09.760:`** Apple's dead.
-
-**`00:09.760:`** Apple is dying on the vine.
-
-**`00:09.760:`** That's how Final Cut Pro 10 does it.
-
-**`00:09.760:`** It does a lot more.
-
-**`00:09.840:`** So that's essentially me being a videographer.
-
-**`00:09.840:`** When it comes along, oh, it's pretty good.
-
-**`00:09.840:`** 1 looks like it's got in a duplicate project a snapshot.
-
-**`00:09.920:`** com.
-
-**`00:09.920:`** So how much do you edit?
-
-**`00:09.920:`** Yes.
-
-**`00:09.920:`** That's so cool because literally you know I'm sure you know Mark Spencer.
-
-**`00:09.920:`** And I thought, I don't know what it is, but I'm willing to go with it for a while.
-
-**`00:09.920:`** Cool.
-
-**`00:09.920:`** Maybe not the next one, but certainly lots of elements of
-
-**`00:09.920:`** And essentially
-
-**`00:10.000:`** Is that what multi-user editing is?
-
-**`00:10.080:`** Those applications like to say, well,
-
-**`00:10.160:`** It's kind of got it in my bones now.
-
-**`00:10.160:`** They've really screwed the pooch.
-
-**`00:10.160:`** It's a bit sad that we eventually we just go, well.
-
-**`00:10.240:`** You can given the fact there's no rendering and it
-
-**`00:10.240:`** And I thought, oh
-
-**`00:10.240:`** Well, they had colored markers.
-
-**`00:10.240:`** And that's what you've done.
-
-**`00:10.320:`** You've obviously been digging around under the hood of your Macs for a long time.
-
-**`00:10.320:`** Yeah, we'll be depreciating this.
-
-**`00:10.320:`** I'm kidding.
-
-**`00:10.320:`** And then Adobe and Apple you know, and
-
-**`00:10.320:`** Some because I'm I'm willing to bet that there's certain things that you are seeing.
-
-**`00:10.400:`** So how do you get from being a desktop publisher
-
-**`00:10.400:`** I'm actually really looking forward to that and getting sort of that post mortem meltdown.
-
-**`00:10.480:`** And we're still stuck with the code from the 1980s and 1990s.
-
-**`00:10.560:`** That was my adventures with motion two and three.
-
-**`00:10.560:`** And that was then two years after that, nothing was happening.
-
-**`00:10.560:`** So that, you know, File Cup Pretend was a little bit like that, but I thought, well, logically
-
-**`00:10.560:`** That's a good stance to take.
-
-**`00:10.560:`** Multi-user editing could be like that, or it could be like it is on the new i work.
-
-**`00:10.560:`** So Apple need to catch up with that.
-
-**`00:10.640:`** I want to know if you've ever heard this discussion.
-
-**`00:10.640:`** Right.
-
-**`00:10.640:`** And wait a minute.
-
-**`00:10.720:`** However, if you do a little digging, like I've done,
-
-**`00:10.720:`** Other videographies, it goes the other way around.
-
-**`00:10.720:`** And of course, the things that people don't
-
-**`00:10.800:`** Hello, Alex.
-
-**`00:10.800:`** I still do a lot of editing in After Effects when I'm doing.
-
-**`00:10.800:`** And there was a bug.
-
-**`00:10.800:`** Now
-
-**`00:10.800:`** We don't want clients seeing each other's work and stuff like that.
-
-**`00:10.880:`** Basically paid you to take it home.
-
-**`00:10.880:`** I had no idea that was your background.
-
-**`00:10.880:`** It took me a day.
-
-**`00:10.880:`** And a long, long, close, complex bit of motion graphics.
-
-**`00:10.960:`** No threat.
-
-**`00:10.960:`** 0.
-
-**`00:10.960:`** Interesting.
-
-**`00:11.120:`** So.
-
-**`00:11.280:`** Maybe just two hours about the period.
-
-**`00:11.280:`** So this is very interesting because
-
-**`00:11.360:`** Really?
-
-**`00:11.360:`** My editing thinking is based around layers.
-
-**`00:11.360:`** Windows is exactly like Apple now.
-
-**`00:11.360:`** So sorry, it's getting nerdy.
-
-**`00:11.440:`** Go watch the movie.
-
-**`00:11.440:`** And of course, as there's been the real competition there, it's like
-
-**`00:11.440:`** I I wish I had more time.
-
-**`00:11.520:`** And I thought.
-
-**`00:11.520:`** 9
-
-**`00:11.520:`** 1 because it's actually hidden inside iMovie, and that's really good.
-
-**`00:11.520:`** You know, libraries are good, but also good news for people who are
-
-**`00:11.600:`** So for example, if you were going to do a um
-
-**`00:11.600:`** But when I mentioned to somebody, yeah, I'm going to.
-
-**`00:11.600:`** As before, I was just going
-
-**`00:11.600:`** You just go, well
-
-**`00:11.600:`** Oh, yeah, it works in motion, works in after effects.
-
-**`00:11.680:`** Anyway.
-
-**`00:11.680:`** And if you think that people would be crazy for sitting around
-
-**`00:11.680:`** And Apple are going
-
-**`00:11.680:`** Fantastic.
-
-**`00:11.760:`** It's not great, it's you know, but
-
-**`00:11.760:`** com.
-
-**`00:11.840:`** Okay, so those people do.
-
-**`00:11.840:`** Interesting.
-
-**`00:11.920:`** We can do what we want now.
-
-**`00:11.920:`** And then I looked at the sizes of all the files and I realized
-
-**`00:12.000:`** It was pretty cool.
-
-**`00:12.080:`** So I have had no
-
-**`00:12.160:`** But the programmer programmers are going
-
-**`00:12.240:`** So I did a bit of investigation.
-
-**`00:12.320:`** Good grief.
-
-**`00:12.400:`** So when did you get into video production?
-
-**`00:12.480:`** I should stop this interview right now.
-
-**`00:12.480:`** I'm quite a good cameraman, but sadly, I have to work with his editor.
-
-**`00:12.480:`** All right.
-
-**`00:12.560:`** They'll just go
-
-**`00:12.640:`** I'm curious about that.
-
-**`00:12.720:`** Now I can do this.
-
-**`00:12.720:`** It's like
-
-**`00:12.800:`** So I would do the, you know.
-
-**`00:12.880:`** So I
-
-**`00:12.960:`** Well, uh
-
-**`00:13.040:`** So
-
-**`00:13.120:`** And then when Five comes along, it's like
-
-**`00:13.200:`** We can figure out what's going on.
-
-**`00:13.280:`** And yet despite that,
-
-**`00:13.280:`** So the same Mac app running in different places.
-
-**`00:13.520:`** I can do a you know
-
-**`00:13.520:`** Fantastic, it's really good.
-
-**`00:13.600:`** Yeah.
-
-**`00:13.680:`** I know the bag, yes.
-
-**`00:13.680:`** So we're really in deep trouble.
-
-**`00:13.760:`** Whereas the other plugins I do.
-
-**`00:13.920:`** But
-
-**`00:14.080:`** We can't make as much.
-
-**`00:14.240:`** Or
-
-**`00:14.480:`** But
+**[`56:19.380`](https://cdn.fcp.cafe/grill/FCG003-Alex-Gollner.mp3#t=3379.38)** Um, and I'm sure you're going to enjoy them as much as I did having the conversations. We'll see you next time. Later.

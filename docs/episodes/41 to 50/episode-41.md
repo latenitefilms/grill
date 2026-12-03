@@ -20,2228 +20,427 @@ You can’t get time back, it is the one resource that we can’t buy. Efficienc
 
 - [Chris Fenwick](http://chrisfenwick.com)
 - Darren Roark -  darren@fcpworks.com
-- Darren Roark - @twitter
+
+---
+
+## Sponsors
+
+- PremiumBeat
 
 ---
 
 ## Transcription
 
-**`00:00.001:`** So I tell people all the time, you should really try and figure out what it is you want to do and start climbing that ladder.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** 20 years ago.
+**[`00:00.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=0.88)** Hello and welcome to another episode of Final Cut Grill. Hey, my name is Chris Fenwick and uh this is episode 041 and this evening we're going to talk with Darren Roark. Now, Darren is a guy I met at NAB this year, and uh he was working for FCP Works, uh, do and he was demoing in their demo suite.
 
-**`00:00.001:`** And I find who gave me this cold at NAB, which I still have.
+**[`00:22.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=22.08)** He also got tapped to do a bunch of demos at in the red booth. So if you went by the red booth and sa saw some guy over there with a crowd of people around him uh showing off Final Cut ten and how you could ingest media, uh Tuesday, Wednesday, and Thursday, that would have been Darren.
 
-**`00:00.160:`** We will go to our interview with Darren Rourke from FCP Works.
+**[`00:39.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=39.52)** So I contacted him, I said, hey, come be on the show, and he was he was like all into that. So um that's that. Uh before we get going, I want to mention and I want to thank from the from the bottom of my heart, uh, the people at uh Premium Beats, um, premiumbeat.com, uh, for sponsoring the show and supporting what we're doing here because they believe in Final Cut 10.
 
-**`00:00.160:`** are you sure I can't come at ten?
+**[`01:01.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=61.44)** Um, so much so that they have asked me to do a series of of uh tutorials. Now, I've submitted the first one. I don't know what the process is going to be, you know, if uh if they're gonna post that right away, but there's a couple of tutorials coming about the best way to integrate your temp files into your full productions.
 
-**`00:00.160:`** Right.
+**[`01:21.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=81.60)** And there it's some pretty cool tricks and there's some things that I've been doing for years and years and I wanted to share that with you and Premium Beats is going to put that on their website. So when I know for certain that it's there, I'll t probably tweet it over the show Twitter account.
 
-**`00:00.160:`** At least enough about everybody's job so you can actually communicate things.
+**[`01:39.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=99.60)** And I think you're going to dig that stuff. So if you've ever been in a situation where you're like you're done with your edit and you go, oh wait, the watermark is still there, you know, that guy in the background going premiumbeats.com. uh This is the bomber trick about how to swap that music out literally in seconds, regardless of any fades you've done, regardless of any EQ adjustments you've done, regardless of any editing and stretching and shortening of the cut to make it fit your piece better, you're gonna dig this
 
-**`00:00.160:`** one of the first um you know state rebates for production and so yes so that really kind of you know
+**[`02:12.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=132.00)** trick. So it's a it's a couple of tutorials and I love premium beats. Enough of that. Let's move forward and we will go to our interview with Darren Roark from FCP Works
 
-**`00:00.160:`** Boy, when you put it like, what was my logic?
+**[`02:24.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=144.88)** How you been? It was fun seeing you at uh at the NAB. Yeah, it was. My nice to have met you in person. Um heard a lot about you, heard the podcast a bunch of times. It's kind of a nice little oasis of sanity. The oasis of sanity.
 
-**`00:00.160:`** It's inconsequential which ladder you choose to start climbing.
+**[`02:43.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=163.84)** Hold on, I gotta write that down. That might be the name of the episode, right in the first sentence. You don't have to write it down because it's recorded. Yeah, but I'll oasis of sanity. I like that. Um, okay, so how did we uh how did we meet?
 
-**`00:00.160:`** The people that I work with and friends with, and now most of them live here.
+**[`02:58.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=178.48)** I think I met you for the first time at time at the FCP works uh suite, the demo suite, is that correct? Yes. Yeah, they were um we were still getting set up and you uh dropped by that was I crashed the party. I I had um contacted uh Michael Garber and I said, are you sure I can't come at 10?
 
-**`00:00.160:`** I'm not using my creative energy on other people's hopes and dreams anymore.
+**[`03:18.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=198.16)** He's like, okay, fine, come at 10. So yeah, I think you guys were still wiring things when I walked in. Yeah, it's um, you know, it's it's quite a big, you know, undertaking to have to put together that much uh, you know, computer hardware. And I mean it was just yeah, it's uh it's a little, you know, and and you're in Vegas at the same time.
 
-**`00:00.160:`** the guy got really frustrated with how many layers he had and so he just rendered it out and brought it back in and got rid of all his work and just started cutting over it.
+**[`03:41.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=221.28)** Right. So there's that. Okay, well we'll get to that and I wanna I wanna talk about all the stuff that you were setting up there and the things that you guys were demoing, but first I think it's more important that um people understand just your background in this business.
 
-**`00:00.160:`** for anything I've made.
+**[`03:54.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=234.88)** How did you get started in this business? Oh boy, that's a tough one. Um you know, I just had always been making little dumb short films with my friends when I was a kid and when I realized you could actually um do that for a living I was, okay, sign me up for that.
 
-**`00:00.160:`** you know, where avid cutters have brought in the computer and showed them Final Cut and they're just like this is the most ridiculous thing.
+**[`04:17.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=257.12)** So I got One of my first jobs I worked at in the 90s, it was a well, it was really like a sound mixing house, but the guy I worked for did everything. He had every piece of equipment and I was in film school at the time and that he, you know, visiting his shop was part of the uh, you know, it was like a field trip, I guess.
 
-**`00:00.160:`** Yeah, but it was only four grand at the time.
+**[`04:41.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=281.76)** And when I met him and he was super arrogant but super intelligent and I said, I want to work for this guy. So I did and he he was kind of like grad school. Wow. Okay, and um so in the grand scheme of things, was he a filmmaker or was it video production?
 
-**`00:00.160:`** It was like, well, this will be great.
+**[`05:02.320`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=302.32)** how would you classify that experience for you? Um, he was well, you know, it's it's funny because, you know, I had this, um, it's a very Midwestern way of looking at things, which is, you know, if you want to be a filmmaker, you better learn at least enough about everybody's job.
 
-**`00:00.160:`** It facilitates you making bad decisions quicker.
+**[`05:21.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=321.12)** See, you know know, can actually communicate things. But since I, you know, after living in New York for a few years and now here, it's um boy how wrong was I. But are you y wait, are you saying that you were you were wrong in terms of the need to understand everybody's job?
 
-**`00:00.160:`** He always starts that and for the first time I actually answered you know after like 10.
+**[`05:41.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=341.60)** Well, I I don't think I was I I wasn't wrong for my own uh, you know, for what I wanted out of that situation, it it's just more I I think it's almost like the less you know, uh, the higher up you can get in some ways.
 
-**`00:00.160:`** There are bugs that I would definitely want to.
+**[`05:58.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=358.16)** But that's a that's a whole different topic. No, but he was he was more of like the you know the post production you know man on the mountain that you you know went to when you have problems and he was you know he was amazing. So the the guy that you were working for, what was his name?
 
-**`00:00.160:`** I why didn't I think of this?
+**[`06:19.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=379.84)** Uh Dennis O'Rourke. He passed away about seven years ago, sadly. But uh and you lived and you lived where in the Midwest? Uh, Minneapolis. Okay. That's um yeah, and it like around the 90s is when uh, you know, they had a lot of um feature films being made in Minnesota because they had a one of the first um, you know, state rebates for production and so
 
-**`00:00.160:`** it makes it easier to make that website transportable.
+**[`06:46.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=406.64)** so that really kind of, you know that really kind of jumpstarted um me realizing that you could actually make a living at this. So yeah, that's a really controversial topic. Um And it has been it has been a a big deal like in the um uh the VFX community.
 
-**`00:00.160:`** I don't really want people like work-related reading my actual Twitter necessarily.
+**[`07:08.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=428.16)** We've been trying to do we're we have a whole show we're gonna do about that on Digital Cinema Cafe and we've been trying to line up the guests for that. But that's a whole nother topic. so you Yeah, this was in the this was in the 90s though when um you know it was what was it the the road to hell is paved with good intentions.
 
-**`00:00.160:`** And Facebook is just a cobwebsite that I only retain so other people named Chris Fenwick can't get Facebook.
+**[`07:26.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=446.16)** Nobody really foresaw the, you know, the future impact and how this would actually affect anything. And yeah. Um, they've since stopped it um in Minnesota and so now uh films that were written and set there now are shot in Detroit or wherever else um looks enough like like even the Fargo TV show is now being shot in Canada.
 
-**`00:00.160:`** But I've helped out on a lot of other things.
+**[`07:48.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=468.80)** Really interesting. Yeah, you know, and if people don't know about this, I would really recommend you you delve a little into the um the whole idea of tax sub tax credits and subsidies and what it means, you know, if if you're in that community, it's it might be good for you.
 
-**`00:00.240:`** To do a bunch of demos in the Red Booth.
+**[`08:08.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=488.56)** Um but if it but it can also be really bad. So it's it's not a slam dunk either way, I don't think. Um but it's it again, like I said, it's a topic that we're gonna do on an upcoming episode of Digital Cinema Cafe and it's um it's a huge it's a huge issue.
 
-**`00:00.240:`** It's kind of a nice little oasis of sanity.
+**[`08:26.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=506.80)** So at any rate, we won't get into the politics of all of that. Um so then how did you get from Minneapolis out to Hollywood? Well, um, gosh, see Darren, the answer is by car, plane, or bus. No, I'm kidding. Well that you know, that's a that's actually a harder question because I kinda went to New York okay.
 
-**`00:00.240:`** But you don't have to write it down because it's recorded.
+**[`08:51.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=531.76)** It wasn't The mid the mid-aughts or whatever you call them. What were you doing in New York? Pretty much what I'm doing now, which is, you know, freelance uh editing and, you know, I had an HVX 200 at the time and um did a lot of shoots with that and so just you know kind of a one-man band type person and the Then the writers' guild strike happened and a lot of my, uh, you know, work went away, so I said, Well, it's probably gonna be easier to fight up for
 
-**`00:00.240:`** Boy, how wrong was I.
+**[`09:25.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=565.28)** work when uh you don't have to worry about paying your heating bill. So came to LA So In about 2008. Okay, so that's really interesting. I would think that would be the time to be getting out of Hollywood. What was your logic there? Boy, when you put it like what was my logic?
 
-**`00:00.240:`** being shot in Canada.
+**[`09:46.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=586.24)** Um I d I don't mean to to ruin everything for you, but it's it you know, I mean I remember when that happened and there was a whole lot of picketing and a lot of you know it it's really interesting, I think, that when, you know, Hollywood people start picketing and complaining about their life, you know, from the outside, everybody goes, ah, shut up.
 
-**`00:00.240:`** It's a huge, it's a huge issue.
+**[`10:09.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=609.12)** you make movies and TV shows. How hard could your life be? Of course, when you when you look at it from the inside, it is very difficult. Um, but you chose to move to LA right, you know, as the strike was getting, you know, was a big deal.
 
-**`00:00.240:`** their life, you know, from the outside, everybody goes, ah, shut up.
+**[`10:25.920`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=625.92)** Well if you're gonna if you're gonna shake the tree, um, you might as well um get as close to the roots as possible. You know the okay, I got too. So because, you know, here um all the managers, all the everybody live here, they have offices in New York, but that's not where they make everything happened.
 
-**`00:00.240:`** During the strike.
+**[`10:46.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=646.72)** And because New York, I mean, I I realized, you know, I'm working I started working suddenly with people that worked on Saturday Night Live, um, that were just desperate to try to get work. Huh. During the strike. And I'm like, well, it's probably gonna be easier to make less money in Los Angeles.
 
-**`00:00.240:`** Yeah, I mean, I've said to people all the time, especially young kids getting into the business and trying to find their footing, that what we do is we climb ladders.
+**[`11:05.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=665.36)** And I was right about that, so Yeah, I mean I've said to people all the time, especially young kids getting into the business and trying to find their footing that what we do is we climb ladders and and this is true for our business as as well as any others and you know if you look at two A-frame ladders that are touching each other at the feet they they fan out away from each other as you climb those ladders.
 
-**`00:00.240:`** Like I finally came to that realization about myself.
+**[`11:30.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=690.72)** And when you're standing at the bottom between the ladders, it's inconsequential which ladder you choose to start climbing. Now that's as you climb up those ladders, you get three, four, five rungs up, it's really difficult to step across. You might actually have to go backwards, cross over, and then go back up.
 
-**`00:00.240:`** And I'm kind of in a way I'm like a hands-off post-production supervisor.
+**[`11:47.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=707.60)** So I tell people all the time, you should really try and figure out what it is you want to do and start climbing that ladder. You know, I mean, if you want to make feature films, you might want to go to to LA. If you wanna do soap operas, you might want to go to New York.
 
-**`00:00.240:`** more about the people that they at least want to get the film, say, 80% of the way there, and then brings in an editor.
+**[`12:04.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=724.00)** If you I mean there's there's if you want to work on Broadway, you gotta be in New York. but but find the ladder that you want to to climb and s start climbing, you know? Be patient, one step at a time. But it's really hard to change to change uh ladders midstream.
 
-**`00:00.240:`** Trail of breadcrumbs.
+**[`12:22.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=742.40)** Yeah, it's true, but you know, what's interesting is a lot of people I knew in New York now live here and, you know, that that just kinda, you know, it is really kinda surprising because I was one of the first of the people that I work with and was friends with and now most of them live here.
 
-**`00:00.240:`** A self-contained QuickTime movie with nothing.
+**[`12:42.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=762.40)** So I guess I made the right call. yeah. so what type of work, um, and I'm talking about your editorial work and w and whatnot, what type of work are you doing these days? Well, it kind of is divided into um, you know, my personal work, which, you know, I I direct short films and um done a lot of music videos over the years.
 
-**`00:00.240:`** Resolving issue, third-party mobile devices, playback incorrectly, addresses stability issues caused by changing the start time on a compound clip.
+**[`13:09.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=789.52)** And as far as editing, I've kind of been evolving into being more of um like what my former boss was, which was the guy who would fix everything when people would people would start off, you know, with, like I said, you know, that phrase again, the best of intentions, and not, you know, think that they can do it and then when they can't, then they call somebody like me.
 
-**`00:00.240:`** I literally just told my clients I don't crumb a key.
+**[`13:36.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=816.24)** Right. So that's kind of because, you know, it's hard it's it's it's a lot easier for me to work in that capacity with people than um editing somebody else's footage. Like I finally came to that realization about myself. Explain explain what you're saying there. Um
 
-**`00:00.240:`** Harder on yourself.
+**[`14:00.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=840.08)** well, I mean I guess this segues nicely into uh, you know, the the other topic which is found at 10 but a lot of um like I'm working on about three documentaries right now okay and other than giving you know overall story suggestions, I really have nothing creative to do with them.
 
-**`00:00.240:`** Pretty much, yeah.
+**[`14:20.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=860.16)** I'm just keeping them on track. Right. And, you know, helping them avoid making costly mistakes and and it's kind of nice because I'm not using my creative energy on other people's hopes and dreams anymore, but yet I'm still serving a, you know, useful purpose. right, right.
 
-**`00:00.240:`** And he was saying that somebody at his job came into his office and said, Hey, are you using Final Cut 10?
+**[`14:43.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=883.28)** I see what you're saying. So you're offering y you're offering, you know, technical advice and counseling and direction, but you're not necessarily emotionally attached to the story. Right. Because it, you know, it's it's interesting that when when I made that decision to specialize in, you know, I'm kind of in a way I'm like a hands-off post-production supervisor.
 
-**`00:00.240:`** I said, oh, probably a few hours.
+**[`15:10.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=910.56)** Like I come in when I'm needed, I check in on things, and if I have to, you know, if I have to do anything or actually fix anything, then that's how I know I failed at that point. But I still, you know, can usually, most often, you know, fix things.
 
-**`00:00.240:`** I guess that's a feature that they're coming out with that supposedly makes it a little closer, but it's still not as
+**[`15:28.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=928.08)** It's just works out a lot better for people because, you know, people are, you know, it's starting to get to a point now where people don't want to have somebody that's just over, you know, staring at a screen and they have to sit in the couch and tell them what to do.
 
-**`00:00.240:`** And he pauses and he puts his mouth down for a second and he looks at the audience and he says, Hey, let's face it, some ideas are worth taking.
+**[`15:46.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=946.00)** Right. Like it's going away from that. And there are also people that just can't, you know, would never know how to be an editor and they, you know, they you know, they need to work with editors, but I'm more about the people that they at least want to get the film, say, 80% of the way there and then bring in an editor afterwards.
 
-**`00:00.240:`** This matters if you're using Final Cut 7, please.
+**[`16:09.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=969.28)** And that works really well in documentaries. Yeah, it's really hard for uh you know, I know myself and I don't do documentaries, I don't do features, I don't do television programming. Um, I just find it really difficult when I get have to get thrust into somebody else's messy hard drive and start making heads or tails of it and it's it's just uh it's just such a nightmare for me.
 
-**`00:00.240:`** And again, this has nothing to do with Final Cut 10.
+**[`16:29.920`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=989.92)** I I I have a lot of respect for people that do that all the time. I, you know, they deserve, you know, huge kudos for for being able to deal with it and do deal that uh do that. Yeah, there there have definitely been there been things I've seen recently that I never knew anybody would ever even think to do that.
 
-**`00:00.240:`** So if you plan ahead and dis and maybe rejigger the way you're arranging things or marking things or rendering things or
+**[`16:50.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1010.00)** You know. I I have a film where the the guy got really frustrated with how many layers he had and so he just rendered it out and brought it back in and got rid of all his work and just started cutting over it. Oh my goodness.
 
-**`00:00.240:`** You'll never have to relay a piece into a timeline again after you've laid it once.
+**[`17:06.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1026.08)** Oh yeah. I like I I I don't know. And he lost lost all his time code. Oh yeah, no trail of breadcrumbs. So I was like, hmm. Oh, I love that phrase. Trail of breadcrumbs. You know what? that's a really powerful thing. I talk about that, I've never used that phrase, but any file in a timeline, there should be a way to trace it back to the to the application that created it, you know?
 
-**`00:00.240:`** It's terrible.
+**[`17:32.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1052.88)** And you should be able to follow all of those steps. Yeah, this was a a self contained quick time movie with nothing. So and a lot of them too. So I'm still putting that one back together. Crazy. Okay, so now from an edit hardware standpoint, what systems have you worked on in your career?
 
-**`00:00.240:`** It's like, no, you know how to work an avid.
+**[`17:55.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1075.76)** Um, well, gosh, my first nonlinear editor was a Marconi eight plate. So that's a there's that. That's a film film bed editor thing yeah yeah okay way back so you've you've cut on avid i have um i haven't touched avid pretty much in i don't know ten years okay as far as using it it for anything I've made.
 
-**`00:00.240:`** That was just a thing.
+**[`18:23.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1103.36)** Gotcha. So and then prior and then after that you did um and and again the whole point of this is I'm trying to figure out where you came from. Were you a uh a final cut classic editor? Did you oh yeah that's where i mean what's funny is I was um I worked at a post house in would have been 99 to 2000 was after I left the first place I mentioned.
 
-**`00:00.240:`** I've never actually seen this, but I will tell the story nonetheless at a well-known post facility.
+**[`18:50.320`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1130.32)** Um and I bought the blue and white G three and final cut and brought it in. I was, you know, I was kind of I was a I was like an assistant editor slash uh Telecine assistant. So I was kind of a floater because I had experience in both.
 
-**`00:00.240:`** Those are the easiest to convince to use Francaten, though, by the way.
+**[`19:08.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1148.00)** And the guys that, you know, were avid cutters that brought in the computer and showed them final cut and they're just like, this is the most ridiculous thing. Why did you spend that much money on this? You know, this is like a joke.
 
-**`00:00.240:`** Uh, yeah, it looks like this is gonna be about ten minutes.
+**[`19:23.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1163.12)** Yeah. Yeah. So So yeah, that and then they were like, yeah, we pay we obviously pay you too much too, so it didn't go so well. Yeah. Yeah, that's interesting. Oh, we pay you enough that you can buy your own edit system. Maybe, uh, maybe we need to rethink that.
 
-**`00:00.240:`** oh, you need to look at these three emails and deal with them.
+**[`19:38.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1178.40)** Yeah, but it was only four grand at the time. That was, you know, yeah pretty unbelievable. But yeah, I've been I kinda never looked back once I started using that. Okay, so let's get into Final Cut 10 then. Uh when did you first start uh looking at it slash using it.
 
-**`00:00.240:`** I'm a visual person.
+**[`19:55.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1195.28)** Um first day it came out, I mean I guess there was that um that little like bootleg YouTube video that got leaked um where they introduced it and I was like that looks pretty cool and I hated it at first. I just couldn't understand and you know I I ruined projects because I didn't um I didn't read the manual, which, you know, I that's my fault, but yeah, I moved folders, you know, out of places I shouldn't have and I mean it was just, yeah, horrible.
 
-**`00:00.240:`** Return.
+**[`20:30.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1230.72)** So I put it down for a few months and then I was doing something for funnier die and I decided to give it another shot because of the um because of the chroma key are working so quickly. Oh yeah, yeah, yeah. And by then they had, you know, there was like I think two updates by that point.
 
-**`00:00.240:`** It's getting to the point where I realize I really am working faster.
+**[`20:50.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1250.96)** And boy, it was, you know, a lot to get my head around, but after I did, you know, it really snapped into place and I kinda haven't wanted to use anything else since. I actually have uh one of the listeners has sent me a chart with the dates and the release numbers and the features of all of the various um uh releases, I guess I'm trying to say.
 
-**`00:00.240:`** It's just the people that are good at what they do can just do it quicker and not have to think about all the
+**[`21:20.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1280.72)** And uh let me think, two updates would be 1002, fixes issues in which the title may revert, resolving issue, third-party mobile devices, playbacking correctly, addresses stability issues caused by changing the start time on a compound clip. Anyway, yeah, I think uh I think the um I have gotten to the point where I am really in love with the chroma keer myself now.
 
-**`00:00.240:`** So there.
+**[`21:48.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1308.96)** Yeah. Yeah, it's great. I mean to literally not have to even do anything. You just drag it on. And I mean for the first time I was able to chroma a key as fast as I could edit. Like I didn't even have to think about it anymore.
 
-**`00:00.240:`** you know, you could do five different versions, but why not just spend the time really knowing the footage and do it right in the first place by spending more time actually
+**[`22:04.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1324.08)** it's really crazy. Yeah. I mean if you have if you have a good plate that somebody has shot with a nice background, it's astonishing how well it works. I'm totally amazed by it. And, you know, if I look at the way I used to edit green screen shoots, you know, a bunch of talking heads, it was, you know, cut it in seven and export the tongue the timeline and go into the after effects and keynote or key light whatever it just yeah that was the only that was the only thing
 
-**`00:00.240:`** Is that Tribeca like two years ago?
+**[`22:35.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1355.12)** that could really chroma key DV footage oh yeah actually you know what I never I never, I totally avoided DV. I think for the era of DV, that five or six years, whatever, I literally just told my clients, I don't chroma key. You missed all the fun then.
 
-**`00:00.240:`** But it's all about digital versus film.
+**[`22:54.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1374.16)** No. No, I did not. You know, when you you swing two bats to make it harder on yourself and then when you actually get up to the plate. yeah. Yeah, it it's it's kinda like that. Whereas if you can key chroma key if you can chroma key DV footage, you can do anything.
 
-**`00:00.240:`** And then he realized, now I'm going to switch to computers eventually.
+**[`23:12.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1392.40)** That's true. That's true. But I just was, you know, I had done plenty of green screen work with, you know, the Media 100 and I just I was never happy with it and I was just like, ugh, I don't want to do this. I understand why we're shooting on DV, but yeah, I avoided it, um, like the plague for a long, long time.
 
-**`00:00.240:`** just get better at shooting with your red camera or your black magic or Alexa or DSLR or whatever you're shooting with.
+**[`23:35.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1415.20)** The keychain format, that was the uh that was the that was what its nickname was back then. The keychain format, I don't know, I've never heard that term. Because of the size of the tape, but I don't think anybody realized how small an SD card was going to be.
 
-**`00:00.240:`** The reason he was sitting there is he had proven himself to be worthy of the responsibility of driving that room and that equipment.
+**[`23:52.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1432.24)** I know. Perspective. That was my that was my biggest beef when we went from, you know, beta SP to DV is like the label was too small to actually write anything on it. You know? And yeah, and now we're dealing with SD cards, which are just a joke.
 
-**`00:00.240:`** Oh, yeah, because that room was very expensive.
+**[`24:10.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1450.40)** Yeah. I know. It's like tic-tacks that have footage on them. very valuable tic-tacs. Mm-hmm. Oh yeah. Especially the little mini ones that go in the audio recorders. Okay, so let's get this back on track. So So um you did the funnier die pieces. You mentioned the Chromachia was very powerful and it editing green screen at the at the same speed of just cutting normal footage.
 
-**`00:00.240:`** You know, it just didn't happen.
+**[`24:38.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1478.56)** What were those what were those things where it just like blew your mind and you're like, oh, why isn't everybody using this? You know, it's funny, I I didn't I didn't have that feeling until I had to go back to Final Cut 7 and work on something.
 
-**`00:00.240:`** and slamming together some different shots that he shot on his iPhone.
+**[`24:57.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1497.04)** I had to work on I um actually took a freelance editing gig on a big uh kind of like infotainment documentary thing. And boy, did I really feel it then. It hadn't really occurred to me. It was just like, this is my preference. I kind of like this better now.
 
-**`00:00.240:`** And he takes an old at-at toy that was his when he was a kid.
+**[`25:18.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1518.64)** Yeah, there were still a couple things that you couldn't do yet that I needed it, you know, needed to have it working. But yeah, it was when I when I had to go back to Final Cut 7, it was like editing with one hand tied behind my back and wearing a mitten on the other.
 
-**`00:00.240:`** You know, maybe he's not a big Hollywood player stop motion guy.
+**[`25:35.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1535.28)** Pretty much, yeah. Exactly. And that that was when, you know, because had I been on Final Cut 10 on this job, I would have been able to run circles around what I was able to get done. Right. I think that's the thing that's really frustrating. We've and and I've talked I've spoken with a lot of people who have been saying to me, oh my goodness, I really wish I could I could use this at my job.
 
-**`00:00.240:`** Camera specs at NAB that year.
+**[`26:02.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1562.16)** I mean it it very is it very much is kind of like 99, 2000, 2001, where people were like using using this at old the old Final Cut at home or, you know, on their personal projects and then they're like, can I just I know I can do this.
 
-**`00:00.240:`** the Infinite Loop or whatever building the programmers are working on, Final Cut 10 up in Cupertino, and you could uh get them to make you one feature, what would you ask them to do?
+**[`26:16.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1576.80)** Can I just, you know, I'll bring you I'll even bring my own computer if you let me. But I'm talking to people that are having those experiences. I got a tweet just, I think it was this morning from Black uh Mark Bach, who I interviewed on the last show, and he was saying that somebody at his job came into his office and said, hey, are you using Final Cut 10?
 
-**`00:00.240:`** Awesome picture.
+**[`26:42.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1602.96)** And they had heard him on the podcast. And so, um, he's like, yeah. And it's like, okay, we need to talk. And now, like, there's this whole movement afoot, if you will, where people are, you know, more and more, they're starting to give it, you know, a a more serious look.
 
-**`00:00.240:`** It just has to keep track of where I am relative or where that thing is relative to where I am.
+**[`27:01.680`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1621.68)** And it's interesting when you have those conversations where people, you know, I call it the aha moment. It's like, oh, I get that. Now, I know that you're doing some work with FCP Works and you guys are doing um what would how would you describe what FCP Works is?
 
-**`00:00.240:`** This is my best final cut project slash library slash media slash whatever.
+**[`27:23.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1643.36)** Well we're a workflow specialist. Um and we, you know, specialize in Final Cut 10, just like the name of the company. It's a good name. Yeah. And I mean, you know, that's that's the whole thing is uh, you know, we we believe Final Cut 10 works and we're not you know, we're not ashamed to say it.
 
-**`00:00.240:`** Many times.
+**[`27:46.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1666.96)** So Right. So are you seeing um people people approach you guys who are kind of on that fence like, okay, we've heard we've heard people talking about this and we have a few last questions to get answered. You know, when I was at um, I spent most of my time at the Red Booth um demoing Final Cut 10 workflow at NAB.
 
-**`00:00.240:`** was completely different by 10.
+**[`28:15.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1695.12)** And what was um what was interesting is these are all people that came to see the red booth. Right. And
 
-**`00:00.240:`** Final Cut 10 allows you to do it.
+**[`28:27.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1707.44)** they were just, you know, a lot of the people that came up at night, you know, did the demo and showed them um how fast you could actually get editing um red epic footage in Final Cut 10, it blew their minds. Yeah. So most people, if they saw that I was using Final Cut 10, some of them would do the whole, oh, are you using Final Cut 10?
 
-**`00:00.240:`** even though it says no, it's like, you know, this is different and this has audio and that one didn't.
+**[`28:48.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1728.16)** And I was like, yeah. I love. I love I love having those conversations with people now. Yeah. they used to be a lot less fun, I'll say that. Um But this this one group of uh young filmmakers, I said, okay, well, with what you're using now, I'm not gonna say names, um, how long would it take you to get eight hours of uh red epic footage before you could start making selects and, you know, doing rough assemblies and string outs?
 
-**`00:00.240:`** Yeah, like an expert mode.
+**[`29:17.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1757.28)** I said, oh, probably a few hours. Yeah. And I just dragged in the folders and boom within 15 seconds and their jaws dropped.
 
-**`00:00.240:`** Uh-oh.
+**[`29:28.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1768.88)** Couldn't believe it. And you were scrubbing through the actual red footage at that point? Oh yeah. Yeah, this is re R3D Red Epic footage uh right in. I'm gonna ask you a question and and and if you want to cut this out because you don't want to answer this, that's totally fine.
 
-**`00:00.240:`** Well, I've done a few shorts with a guy named John Daly.
+**[`29:46.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1786.96)** But you know, and and this is just something I I just thought of. I've never even thought to to verbalize this. Um, you know, I have friends that work at Adobe and uh I have seen many an Al Mooney demo. Uh I've seen many a, you know, a um a premiere demo where they speak very candidly about being able to drag in native R3D files into their timeline.
 
-**`00:00.240:`** Anyway, he was amazing to talk to at NAB and I really wanted to get him on the show.
+**[`30:14.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1814.16)** What is the difference between the way the Mercury playback engine works and Apple's AV Foundation works? what are the pros and cons on those two on those two fronts. Uh I can't I I can't speak to that now 'cause I don't want to. I would I just don't completely know under the hood Okay.
 
-**`00:00.240:`** those comments really help the show get noticed, and it actually makes it rank higher when you comment.
+**[`30:37.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1837.04)** uh how those things work. However, what I was referring to was in Final Cut 10 that just getting it into the app is drag and drop and it's quick. Whereas um In the case of um Creative Cloud as of now, Right. Um, you know, it has to analyze things and it takes quite a while.
 
-**`00:00.240:`** Get to find out about the show and all that.
+**[`31:02.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1862.48)** I mean, it's still playing them back natively. I guess that's a feature that they're coming out with that supposedly makes it a little closer, but it's still not as fast as I mean, eight hours of footage from the folder into the app and you're cutting in 15 seconds.
 
-**`00:00.240:`** That work is not safe for other work.
+**[`31:21.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1881.84)** That's crazy. Yeah, okay. Yes, there's obviously stuff about the cloud I don't um totally understand and I will be the first to say to say that, you know, I get accused on occasion of coming off coming across like an Apple fanboy and a Final Cut fanboy, and I can understand that um accusation.
 
-**`00:00.240:`** Also, go to the iTunes where you subscribe to the podcast.
+**[`31:41.920`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1901.92)** Maybe the thing maybe, you know what? I'm I will ask this to the audience. I wonder if I could get Al Mooney to come and be a guest on this show. I bet he would do that and answer some of those questions. You know, I I I know that I remember watching him demo uh the Creative Cloud last year when he demoed the um they call it hover scrub we call it skimming and uh and it was it was it was actually pretty funny the way he did it.
 
-**`00:00.240:`** So, thanks for listening.
+**[`32:13.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1933.84)** It was actually pretty funny the way he did it. He uh he took his mouse and he started hovering over some of the clips in the in the bins and he goes, and look, we can hover scrub and you can skim through your stuff. And he And he pauses and he puts his mouse down for a second and he looks at the audience and he says, Hey, let's face it, some ideas are worth taking.
 
-**`00:00.320:`** And I wanted to share that with you.
+**[`32:36.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1956.64)** You know, or I can't remember the exact words, but he said basically he was saying, Oh yeah, we saw that on Apple and we thought, yeah, it's a good idea, we should do that. Which kind of makes you wonder, are these things not, are these ideas not patented, but whatever.
 
-**`00:00.320:`** Regardless of any editing and stretching and shortening of the cut to make it fit your piece better, you're going to dig this trick.
+**[`32:50.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1970.88)** Yeah, that's a that's a whole nother conversation. The pat the the patented features of Final Cut 10? Yeah, because I mean I'd really be interested in knowing more about that, but you know, it's it's one of those things where I don't really have to worry about that because as long as um, you know, the 300 bucks that I spent on the software does those things, then you really shouldn't worry too much about the why.
 
-**`00:00.320:`** We were still getting set up and you dropped by.
+**[`33:18.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=1998.80)** Somebody said to me a few months ago, he goes, I don't care how it works so long as it keeps working. Yeah, exactly. I mean that to me though, I mean, which you asked earlier about why aren't more people using this, it's it does boggle my mind that it it all the excuses are kind of gone now, you know, XML w works amazingly.
 
-**`00:00.320:`** Well, I I don't think I was I I wasn't wrong for my own you know for what I wanted out of that situation.
+**[`33:45.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2025.76)** All the all the pro stuff is it works now. I mean there's really n noth I can't, you know, I can't think of anything that it can't do um with the exception of uh, you know, uh gang sync. Can't do that. That's the only thing. And I haven't What is this feature you're calling?
 
-**`00:00.320:`** Was it the road to hell is paved with good intentions?
+**[`34:08.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2048.80)** It's well, you know, it's um so you can match frame things so you can run to to uh you know playback in the viewer at the same time so you can lock them. gotcha. So you can So you can see it's it's it's for, you know, inserting special effect shots and composites uh without, you know, time code.
 
-**`00:00.320:`** Went to New York.
+**[`34:32.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2072.16)** gotcha. Yeah, you know what? That's a that's an interesting topic I would love to talk about that someday I will I'm gonna just go on off on a little mini rant here um there are There are a lot of workflow things that we do or have done in the past.
 
-**`00:00.320:`** pretty much what I'm doing now, which is, you know, freelance editing and, you know, I had an HPX200 at the time and did a lot of shoots with that.
+**[`34:50.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2090.56)** and this, and honestly, this has nothing to do with Final Cut 10. This matters if you're using Final Cut 7, please. Uh, Premier, I'm sure it matters with it it it it makes sense with Avid and it certainly makes sense with Final Cut 10. But I see this, you know, uh much of the work that we do here is cutting, cutting, cutting, creating elements and after effects, whether they be keyable or full frame, bringing them into my bins or my keyword collections, you know, my my event, dropping them into my
 
-**`00:00.320:`** work went away, so I said, Well, it's probably going to be easier to fight up for work when uh you don't have to worry about paying your heating bill.
+**[`35:22.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2122.40)** timeline, but but invariably there are Excuse me, invariably there are revisions and iterations that happen. And I see this happen all the time where people, they'll render a new version of something and because they were kind of casual, I will say, with the in point and the outpoint of something coming out of After Effects, and then And they have to align it and match frame it back in and like, oh, am I in sync?
 
-**`00:00.320:`** Was a big deal.
+**[`35:55.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2155.28)** And like I find that kind of stuff, frankly, infuriating because it doesn't have to be that way. And there's so often, and again, this has nothing to do with Final Cut 10. This is just standard workflow things. So often, if we would just take a half step back from where we were and reexamine some of our workflow issues, we will find that there are ways that we can work where we won't we we would never have to do those kind of eye match things again.
 
-**`00:00.320:`** And if you look at two A-frame ladders that are touching each other at the feet, they fan out away from each other as you climb those ladders.
+**[`36:30.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2190.72)** No. You know, I I know it is it is slo it's it's sloppy operating. I I think that there is th um and I've I was got into a big discussion with a friend of mine today just about this. There are times when
 
-**`00:00.320:`** So what type of work and I'm talking about your editorial work and whatnot.
+**[`36:45.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2205.60)** you're under the gun and you just, and I quote, have to get it done. And when you have to get it done, sometimes the way that feels the fastest is the way that you choose. However, if you would take, again, just a half step back, you would realize that just because it feels faster, it isn't.
 
-**`00:00.320:`** You know, technical advice and counseling and direction, but you're not necessarily emotionally attached to the story.
+**[`37:13.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2233.60)** Because anybody who does one revision of something is probably going to have to do two or three. So if you plan ahead and des- and maybe re-jigger the way you're arranging things or marking things or rendering things or, you know, whatever, that that you could plan plan ahead so that the second, third, and fourth revision would actually go quicker.
 
-**`00:00.320:`** There are also people that just can't, you know, would never know how to be an editor, and they, you know, they need to work with editors.
+**[`37:39.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2259.84)** You might spend a little bit more time now, but just it just clean up your workflow. And, you know, um actually I get into this a little bit on one of the tutorials I did on my website about, I call it the uh faux man poor man's dynamic link between After Effects and Final Cut 10 and showing how in my workflow that if you do things a certain way, you'll never have to relay a piece into a timeline again after you've laid it once.
 
-**`00:00.320:`** Afterwards.
+**[`38:12.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2292.80)** Right. You know? And you can there are ways that you can render more efficiently and kick things out more efficiently and place things more efficiently to the point where making little changes on things take you literally a fraction of the amount of time. Anyway, so I I'm just I'm just rambling here, but but it has a lot to do with this sort of concept of just because you did it this way for the last ten years doesn't mean it's the best way.
 
-**`00:00.320:`** Um, I just find it really difficult when I get have to get thrust into somebody else's messy hard drive and start making heads or tails of it.
+**[`38:46.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2326.48)** What it is, is it's the way you know how to do it right now yeah it is um it is pretty i it's challenging for me to um get into discussions with people where
 
-**`00:00.320:`** Started using that.
+**[`39:04.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2344.24)** you know they will literally say, well, if it's if it ain't broke, why fix it? And oh, well, don't you want to go home earlier or get more done and not have to stay late all the time? I mean, that to me should be enough of a motivator, but people get very stubborn Um when the people come for, you know, they come after the tools that they've been used to using for so long and I don't know if you heard about soft homage um being EOL'd today.
 
-**`00:00.320:`** Couldn't understand and you know, I I ruined projects because I didn't I didn't read the manual, which you know, I
+**[`39:41.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2381.44)** Yeah so there's a whole big brouhahaha in that. You know, help me out here. I don't even know why I would care about soft image. What does it do? It's one of the oldest and, you know, most mature 3D animation apps. And I I shy away from 3D.
 
-**`00:00.320:`** I was doing something for Funnier Die, and I decided to give it another shot because of the chroma keyer working so quickly.
+**[`40:00.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2400.40)** So whatever oh yeah, me too. It's not for me. But it's it's interesting to consider though the difference in changing an editing program and somebody that's used to a particular 3D animation app, it is like multiplied by a hundred and how difficult it is to adapt to another one.
 
-**`00:00.320:`** It really snapped into place and I kind of haven't wanted to use anything else since.
+**[`40:26.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2426.64)** right, right. So, you know, there is that. But I mean they they have like two years left of support. Right. But still it's just it is. It's like the same argument that, you know, Final Cut 7 was quote unquote end of EOLed uh when Final Cut 10 came out, which just really just really isn't true because it still runs on the 12 core Mac Pro that we have, you know, just fine.
 
-**`00:00.320:`** And the release numbers and the features of all of the various um uh
+**[`40:55.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2455.84)** So I don't know. It's uh it is interesting though how how stubborn people get though when What do you Darren, what do you say when when you're having those conversations with people where I mean the I I will just say I look at some people and there's there's a certain point where you I just say, you know what, you're really happy where you are and I'm just gonna, you know, let myself out the back door.
 
-**`00:00.320:`** Releases, I guess I'm trying to say.
+**[`41:27.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2487.36)** You know, I mean, w how do you how do you come how do you s I don't even know what I'm trying to say here. How do you approach the conversations when you see somebody who somebody who could benefit from Final Fit 10.
 
-**`00:00.320:`** Anyway, yeah, I think the I have gotten to the point where I am really in love with the chroma gear.
+**[`41:45.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2505.28)** You know, it's hard to say without sounding like I'm a cult recruiter or something. I had somebody say that to me. Basic I won't say the exact words or the what he said to me. But yeah, I got accused of something like that just the other day.
 
-**`00:00.320:`** For the first time, I was able to chrome a key as fast as I could edit.
+**[`42:03.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2523.04)** Yeah, it really does come, it has to always come from a place of sincerity that you really do, you know, want to help somebody, you know, and if they're not asking for the help or they're not even curious, it's really, you know, not going to do a whole lot of good.
 
-**`00:00.320:`** Chromaky DV footage.
+**[`42:23.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2543.04)** But there are people that are, you know, the, the ones that are furthest away from the, you know, uh being open-minded but still have a little bit of open-mindedness are the ones that just wonder why in the hell do I even like it at all, you know?
 
-**`00:00.320:`** I just was never happy with it.
+**[`42:42.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2562.80)** Right. Oh, they're ask they're asking you, they're asking Darren why why, you know, it's terrible. Why would you even, you know, like if they're at least that curious, sometimes I can still at least, you know, have 'em give it a shot. Right. Um, but what it comes down to for me is
 
-**`00:00.320:`** But I don't think anybody realized how small an SD card was going to be.
+**[`43:05.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2585.44)** it it really is. It's painful to for me to watch people waste their time, you know, doing things the way they, you know, feel like they have to do it that way, you know, because that's just what they're used to. And they don't want to think that maybe, you know, maybe the people that can make Mac pros like also might be able to make an editing software again and knock it out of the park you know okay so if you're if you're having a discussion with somebody who is working in
 
-**`00:00.320:`** Yeah, there were still a couple things that you couldn't do yet that I needed it, you know, needed to have it working, but
+**[`43:39.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2619.04)** a bigger facility who is not using Final Cut 10, and that person comes to you and he says, dude, how do I explain it to my boss? You know, wha w what are the things that I need to show my boss so they'll uh so they'll come around?
 
-**`00:00.320:`** Who have been saying to me, Oh my goodness, I really wish I could use this at my job.
+**[`43:55.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2635.20)** what kind of advice do you give people? Well, it really comes down to um
 
-**`00:00.320:`** Using this at the old final cut at home or on their personal projects.
+**[`44:03.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2643.20)** if you're training in somebody that hasn't edited before, that's a big cost savings that it's a lot easier to train somebody in this than anything else. Okay. That also can be seen as a bad thing. We all know the people that are worried about losing their jobs.
 
-**`00:00.320:`** But I'm talking to people that are having those experiences.
+**[`44:24.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2664.16)** Unfortunately. Yeah, I you know That's a whole nother that's a whole nother argument, which is, you know, it it really is like the playing field is now finally leveled to the point where, you know, if you wanted to make a film in the 90s, you better have an editor knew how to use a chem, you know, an eight plate flatbed editor.
 
-**`00:00.320:`** You know, I call it the aha moment.
+**[`44:48.320`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2688.32)** Right. And but they had to know how to tell a story and they knew how, you know, they had to know those things. But there was also the big steep um, you know, the big barra the big barrier was the fact you had to own all this equipment and know how to use it, keep it maintained.
 
-**`00:00.320:`** And you guys are doing what would how would you describe what FCP Works is?
+**[`45:08.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2708.96)** So then avids became all of a sudden $50,000 instead of $150,000. And then all these people in Minneapolis ran out and bought an avid. And we're like, I'm an editor now. It's like, no, you know how to work an avid. That doesn't make you an editor.
 
-**`00:00.320:`** We've heard people talking about this, and we have a few last questions to get answered.
+**[`45:25.680`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2725.68)** So well, actually it could be as as bad as saying, no, you know how to buy an avid. That's true. They did It doesn't make you an editor. Yeah, and some of them got good and other ones didn't, but it didn't matter because they just had people over their shoulders telling them exactly where they wanted them to cut.
 
-**`00:00.320:`** How long would it take you to get eight hours of Red Epic footage before you could start making selects and doing rough assemblies and string outs?
+**[`45:43.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2743.84)** But peop but now, I mean, anybody can edit. um it's can they do it well and that's to me that's if you if you're just looking at the bottom line as a business um you'd probably want people to be able to get their job done better in the same amount of time.
 
-**`00:00.320:`** I bet he would do that and answer some of those questions.
+**[`46:06.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2766.72)** Because deadlines, you know, they just keep getting quicker, it seems like. And there is that push-pull because you used to have to like wait a day for all the renders to happen. Right. Ten years ago. That was just a thing. Now any client that's waiting for a render is a client you're probably not going to have any anymore.
 
-**`00:00.320:`** When he demoed the they call it hover scrub.
+**[`46:28.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2788.40)** Yeah, exactly. Yeah, we used to do 24 hour renders all the time. Yeah, and it Especially like the early days of H264 when it the the stability wasn't there. Yeah, and you get glitches and you'd have to redo it. And I mean, there's all kinds of things that people just take for granted now.
 
-**`00:00.320:`** He took his mouse and he started hovering over some of the clips in the bins.
+**[`46:46.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2806.80)** The whole time we're looking at ourselves going, what are we doing? This doesn't work. This stuff does not work. Well the the only thing I miss about rendering is it was the only time I could ever justify taking a lunch break, you know. That was that's the only thing I miss about it.
 
-**`00:00.320:`** Which kind of makes you wonder, are these things not are these ideas not patented?
+**[`47:03.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2823.28)** Yeah, no, I actually, um there's a a rather famous story and I've I've never actually seen this, but I will tell the story nonetheless at a well-known post facility in San Francisco, there was an editor who created an MOV that filled his desktop with a random timeline and a 10-minute render bar on his on his avid.
 
-**`00:00.320:`** You really shouldn't worry too much about the why.
+**[`47:33.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2853.52)** And periodically he would open up that file, play it full screen, and turn to the producer and go, uh, yeah, it looks like this is going to be about 10 minutes, I'll be right back. And he would go out and have a smoke. You know, and it was his it was his trick.
 
-**`00:00.320:`** It works now.
+**[`47:48.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2868.72)** Not that he didn't probably didn't have plenty of things that he actually did need to render, but yeah, no, I'm I think that I think that the um I think that the
 
-**`00:00.320:`** So you can match frame things so you can run two playback in the viewer at the same time.
+**[`48:01.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2881.52)** there is a promise. We have been promised something when it came to computers, and we have been lied to, I say, for the last 25 or 30 years. and that promise was these magic computer boxes will make our life better. And if we look We look at how we work today versus how we used to work 20 years ago, and granted there's a lot of kids that are young enough that, you know, they didn't have a job 20 years ago, I understand, but I'm just here I'm the old guy in
 
-**`00:00.320:`** Time conference.
+**[`48:32.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2912.40)** the room, so I'm telling you. Those are the easiest to convince to use Final Cut 10 though, by the way. Really? Older people? Younger. People that didn't have a job 20 years ago. Ah, okay, yeah. Because okay, I got you. So, but the promise was that these computers are going to make our life better, and yet we work longer, we are bothered by our bosses more.
 
-**`00:00.320:`** But I see this, you know, uh much of the work that we do here is cutting, cutting, cutting, creating
+**[`48:54.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2934.40)** You know, this perpetual connection thing means that people are getting, you know, called into the office, or not even called into the office, but just contacted in the middle of s, you know, Saturday afternoon with your kids. Oh, you need to, you know, look at these three emails and deal with them.
 
-**`00:00.320:`** elements and After Effects, whether they be keyable or full frame, bringing them into my bins or my keyword collections, my event.
+**[`49:13.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2953.20)** But the promise that the comp these computer boxes were gonna make our life easier is has by and large been a lie. And if we look at what nonlinear editing was going to do for us, if we go back 25 years in the fur in the beginning of the uh avid, it was like, well this is this will be great.
 
-**`00:00.320:`** in point and the out point of something coming out of After Effects, and then they have to align it and match frame it back in and like, oh, am I in sync?
+**[`49:32.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2972.00)** We'll be able to make decisions quicker. We'll be able to, you know, it does it's not the end of the world. If you want to add a shot in the first five first five minutes and ripple everything down. And I think everybody thought that, oh, you know, we're gonna actually, you know, work will be easier.
 
-**`00:00.320:`** No, you know, it is sloppy.
+**[`49:50.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=2990.00)** And it hasn't been. And it the reason it hasn't been is that we've been given so many options and quite often, I hate to say it, working for people that don't know how to make a decision. So they wanna well can you just why don't you just make me all four versions?
 
-**`00:00.320:`** You know, whatever that you could plan ahead so that the second, third, and fourth revision would actually go quicker.
+**[`50:05.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3005.52)** Because I need I'm a visual person. I need to see it. Nonlinear editing on a computer is uh it didn't help people make decisions faster. It just allows, it just facilitates making lots of bad decisions quicker. That's the th Darren, that is the best way of putting it.
 
-**`00:00.320:`** But just it just clean up your workflow.
+**[`50:24.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3024.40)** You much more eloquently said exactly what I was trying to say. Yes, it facilitates you making bad decisions quicker And then and then, you know, like a million monkeys on a million typewriters, one of them eventually is going to type Shakespeare. Eventually one of us one of these bad decisions will actually yield, or after d taking all these bad decisions will actually yield a a somewhat acceptable return.
 
-**`00:00.320:`** render more efficiently and kick things out more efficiently and place things more efficiently to the point where making little changes on things
+**[`50:48.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3048.96)** But I think, and this is my own theory, that Final Cut 10 is kind to me, I'm just gonna say to me, it's getting to the point where I realize I really am working faster. There are s and I'm st I'm just literally scratching the surface of finding ways that I can use the software more intelligently.
 
-**`00:00.320:`** and how difficult it is to adapt to another one.
+**[`51:10.880`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3070.88)** Um and I am actually working, I I'll say this, I'm working so much less I can produce three hours of podcasts a week. So there. Well, that's good. I mean, I mean that's that's that to me right there is, I mean, to answer the earlier question, though I had some time to actually think of it, um, it it really is, like that should be the goal, because you know, you can always get money again, you can never get time back.
 
-**`00:00.320:`** worried about losing their jobs, unfortunately.
+**[`51:41.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3101.44)** That's that's ultimately, you know, that's to me to saving time is always more valuable to me than trying to save money. And I don't know, it it that's that's the real um interesting thing though with the whole debate
 
-**`00:00.320:`** But they had to know how to tell a story and they knew how you know, they had to know those things.
+**[`52:05.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3125.36)** is that people don't really want to see, you know, the you know, they see themselves as the man behind the curtain and Wizard of Oz, and then everybody can actually do the technical like button pushing, then everybody gets scared. Right. That now everybody can do their job, but it's just not true.
 
-**`00:00.320:`** Then Avids became all of a sudden $50,000 instead of $150,000.
+**[`52:28.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3148.64)** Yeah. It's just the people that are good at what they do can just do it quicker and not have to think about all the technical stuff. stuff. I mean Yeah, I mean regardless of regardless of how easy the tool is to operate, a good editor will still be faster than a bad editor.
 
-**`00:00.320:`** That's true.
+**[`52:50.320`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3170.32)** Yeah, I mean Or somebody who should not be editing at all? Yeah, one of the one of the guys I used to work for when I was, you know, a an actual like assistant to like on film editing, um, and the avid started becoming affordable and then final cut came out and you know they would the the one guy would say is like, I can cut faster on a chem than most people can cut on an avid because you have to think about what you're gonna do.
 
-**`00:00.320:`** Yeah, and it it especially like the early days of H.
+**[`53:21.040`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3201.04)** And he was right up to a point. And then he realized, no, I'm I'm gonna switch to computers eventually. But because, you know, his argument was, well, you know, it's all in your head and you have to creatively, you know, think things through, but what you were saying earlier about how, you know, you could do five different versions, but why not just spend the time really knowing the footage and do it right in the first place by spending more time actually trying to pre-imagine it.
 
-**`00:00.320:`** redo it.
+**[`53:52.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3232.56)** Right, I guess. But yeah, I mean it's the same thing with like digital now replacing film, which there did you ever see that film side by side? No. What is that? Uh it's a documentary and it's it's awesome. Is that Tribeca like two years ago? It's you you can get it on iTunes, but uh it's about people, tons of, you know, big, huge filmmakers like Soderberg and George Lucas and Oh, is this the one that Keanu Reeves produced?
 
-**`00:00.320:`** This doesn't work.
+**[`54:26.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3266.64)** That's the one, yeah. he he does the interviewing. He's actually quite good in it. Um, but it's all about digital versus film. Right. And all the digital people, they haul have the same arguments and praise for it. They're almost like reading off their own internal script.
 
-**`00:00.320:`** And we have been lied to, I say, for the last 25 or 30 years.
+**[`54:45.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3285.52)** Whereas the film people, it's just this romanticized, you know, fairy dust and master. kind of you know just completely irrational but yet they're right too you know and that's to me it's what was interesting about the film was you know they're talking about things on this level of, um, well, you know, at digital they just shoot a lot more bad takes and crap and waste more time and film you really have to, you know, it's more precious to you, so you're gonna take it more seriously, and that's why it's always
 
-**`00:00.320:`** you know, this perpetual connection thing means that people are getting, you know, called into the office, or not even called into the office, but just contacted in the middle of Saturday afternoon with your kids.
+**[`55:21.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3321.36)** gonna be better. And, you know, my opinion about that is just, well, just get better at shooting with, you know, your red camera, your black magic, or Alexa or DSLR or whatever you're shooting with, just apply the same discipline and craft that you would if you were shooting film.
 
-**`00:00.320:`** And I think everybody thought that, oh, you know, we're going to actually, you know, work will be easier.
+**[`55:41.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3341.12)** But I I think there I mean there there's certainly something to that. I mean if you if you go back twenty years and you looked at the guy who was sitting in the big edit suite, the reason he was sitting there is he had proven himself to be worthy of the of the responsibility of driving that room and that equipment.
 
-**`00:00.320:`** Of finding ways that I can use the software more intelligently.
+**[`55:58.640`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3358.64)** Oh yeah, because that room was very expensive. That room was very expensive. And you didn't just let some kid say, hey, I got some ideas. Let me add that thing. You know, it just didn't happen. And I think that there's there is an upside to having a kid sit down at his laptop and and slamming together some different different shots that he shot on his iPhone.
 
-**`00:00.320:`** technical like button pushing, then everybody gets scared.
+**[`56:24.000`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3384.00)** There's a good there's a good side to that. I think there is a bad side, but I believe that the good outweighs the bad. You know, I'm I'm glad that more people are making, you know, digital shorts or whatever you want to call them. I mean, um, I'm gonna, I'm gonna, uh, let me let me find a guy's name here because I spent about a half a half hour today, he made a piece called, this was fairly well viewed a a while back.
 
-**`00:00.320:`** Or somebody who should not be editing at all.
+**[`56:55.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3415.84)** It was called at Day Afternoon. Okay? And it's made by a guy named, let me get his name for you, Patrick Balvin, B-O-L-V-I-N. And at at Day Afternoon is a guy who's shooting with, I think he shot it with a DSLR and he takes an old at at toy that was his when he was a kid.
 
-**`00:00.320:`** It's more precious to you, so you're going to take it more seriously, and that's why it's always going to be better.
+**[`57:20.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3440.48)** This is three years old now, it's been viewed, well, at least three million times. Um Um and he does a bunch of stop motion stuff. And then and actually what's mo what's more interesting than the piece is to watch his making of and and how simple some of the effects that he did were.
 
-**`00:00.320:`** But I don't know what Patrick Bolvin's background is.
+**[`57:41.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3461.20)** But I don't know what Patrick Bulvin's background is. He might be, you know, a world-class stop-motion artist that works on major Hollywood films and he does these things for fun. But he has done some great pieces and if you go to Patrick Bulvin on the YouTube channel thing, you can see he does Ironman vs.
 
-**`00:00.320:`** But he has done some great pieces.
+**[`58:04.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3484.24)** Bruce Lee, which was quite good. Oh yeah, I've seen those. I actually have seen some of those. Yeah. So yeah, I know who he is. Yeah. He did that one. He also did Dragon Baby, which is this little kid doing kung fu against this walking dragon stuff toy.
 
-**`00:00.320:`** You can see he does Iron Man versus Bruce Lee, which was quite good.
+**[`58:23.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3503.36)** He did a thing called Iron Baby, which is a takeoff of Iron Man with his kids. yeah. That was great. And so I look at stuff like that and this is a guy with oh well over a hundred million views collectively on his on his YouTube channel.
 
-**`00:00.320:`** Because he's absolutely killing it out there with the work that he's doing, and he's doing it outside of the system.
+**[`58:37.440`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3517.44)** Actually wait, YouTube will tell me that somewhere. Okay, he has uh nearly two million views in four years. Here's a guy that's had, I mean, you know, he's got he's got some cloud out there. He's got a lot of people looking at his work. And I don't know, and again, Patrick, if you are listening to this, I don't know if you will, um, but if you uh p please don't I'm just speaking out of ignorance as I always do, but um if you if you take a guy like Patrick Balvin
 
-**`00:00.320:`** Because it allows people like Patrick Baldwin to get his work in front of my eyeballs.
+**[`59:13.280`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3553.28)** and, you know, maybe he's not a big Hollywood player, stop motion guy. And I almost hope that he isn't, because he's absolutely killing it out there with the work that he's doing and he's doing it outside of the system. And I love that stuff like that happens.
 
-**`00:00.320:`** I worked on a bunch of films that were submitted to Sundance.
+**[`59:30.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3570.40)** That's why I'm I'm a I'm a huge fan of YouTube. I have been for a long time because it allows people like Patrick Bulvin to get his work in front of my eyeballs and I love that. I just love it. Yeah, I mean, you know, it's it's interesting that, you know, the like what a film festival was is now YouTube in some ways.
 
-**`00:00.320:`** you know, it is.
+**[`59:53.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3593.60)** Except for the fact that um you know about oh 15, 14 years ago, I worked on a bunch of films that were submitted to Sundance, one I guess actually got in. Um, but there at the time there were like 300 submissions. Right. In the feature, you know, for features.
 
-**`00:00.320:`** There at the time there were like 300 submissions in the feature, you know, for features.
+**[`1:00:15.920`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3615.92)** Okay. And now there's like 3,000 or 4,000, I guess, is how many they get every year.
 
-**`00:00.320:`** Right.
+**[`1:00:25.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3625.52)** But, you know, it is. It's it is the content explosion, but it it's it's like when word processors, you know, became essentially free with purchase of any computer, you know, there were there were there's been no more no more um you know great novels written as a result.
 
-**`00:00.320:`** bizarro world.
+**[`1:00:46.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3646.56)** It's the same thing with film. It's just, you know, the cream does rise to the top. But there's a lot more books that were being written in the 80s, but there's just weren't, you know, there wasn't like an influx of better ones necessarily. Right. So I I kind of, you know, it's kind of the same thing.
 
-**`00:00.320:`** Thing that's under the Final Cut Pro menu.
+**[`1:01:08.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3668.16)** Just everybody can make a movie. Do they do it well? Not usually. Right. But it's awesome when they do, you know, and and the fact that it has democratized it to the point where, you know, anybody can show something um to anybody in the world. Right.
 
-**`00:00.320:`** A relative address would be if you're already on ChrisFundrick.
+**[`1:01:33.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3693.52)** I mean that 2006 changed everything. Uh the the the person. So before there was no distribution. Yeah. Right. I mean that's that to me, it's like it that is the day it really changed. 'Cause, you know, I owned an HBX 200 when it came out. As soon as that, you know, when I saw that camera specs um at NAB that year, I'm like, I'm buying that camera.
 
-**`00:00.320:`** And this is used all the time in web development because when people make a web page with relative links,
+**[`1:02:01.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3721.52)** And it really did change, you know, like the the level of quality I could deliver on my personal work um because I was able to shoot a lot more without it costing me money. Right. I didn't have to buy film because like my first music videos um I would do a music video shot on film for a thousand bucks.
 
-**`00:00.320:`** But the library file is relative.
+**[`1:02:24.960`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3744.96)** That was how I turned and burned those. Right. Because it would be two rolls of 16 and I would have to, you know, map out all the shots that I did. I mean, I almost like, I didn't edit in camera, but I definitely knew how long I would ever use a shot for.
 
-**`00:00.320:`** When you're looking for this MOV, look on drive, you know, Hap, you know, happy feet, or, you know, look on Nemo slash all my Final Cut Pro projects slash
+**[`1:02:43.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3763.20)** Right. And that's all I would shoot. I would shoot a couple takes of a four-second long shot. And that would be it. No slates, nothing, because that wasted film. and and now I don't have to worry about those things, but there's still like the habits that are kind of in my brain now.
 
-**`00:00.320:`** all of that relinking when you move a job from drive A to drive B would be a thing of the past.
+**[`1:03:01.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3781.76)** Yep. That's I mean that but I mean to kinda to s sum this up though, it it it is um we're in a very interesting time now which is looking at the future, there's anybody can do this, it's just gonna be a normal thing. Whereas if you made films when I was a kid, that was like bizarro world.
 
-**`00:00.320:`** And what that did is certain files, because this is a documentary, and there's footage from sources that before you should never have put on a timeline.
+**[`1:03:30.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3810.40)** You know And now anybody can do it, and so now it's not as special, but I think that could ultimately be a good thing. Let me ask you one last question, Darren. If you had the ability to sneak into the infinite loop or whatever building the programmers are working on, Final Cut 10 up in Cupertino, and you could uh get them to make you one feature, what would you ask them to do?
 
-**`00:00.320:`** Take that take the training wheels off and just let it deal with it, you know Let it relink to it
+**[`1:03:58.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3838.48)** You know, that's a that's a tough question because um I was on fcp.co and um I I'm forgetting the gentleman's name that always starts the um, you know, final cut ten of whatever the next incremental release, you know, pre-release discussion. I would it be Richard Taylor?
 
-**`00:00.320:`** you know, Bill Cosby and Charles Bukowski got Frankenstein together in a lightning storm and, you know, he was formed.
+**[`1:04:18.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3858.08)** Uh, is it disproportionate pictures? Oh no, I don't know this one. Yeah, he's uh I forget his name, but um, his actual name, but uh he always starts that and um for the first time I actually answered. You know, after like 10.1, I was pretty happy with kind of where it's at right now.
 
-**`00:00.320:`** Thank you.
+**[`1:04:40.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3880.16)** I don't necessarily know that I I can't think of like I literally can't think of anything I would need it to do
 
-**`00:00.320:`** One, support Premium Beats.
+**[`1:04:49.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3889.20)** at this point. Yeah, I see what you're saying. It's really weird. I there has always been things like, you know, I really wanted to be able to have a centralized uh you know, uh project file and now we have libraries. Right. That was that was my big last gripe.
 
-**`00:00.320:`** The thing is, it is about work.
+**[`1:05:10.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3910.24)** Right. And they kind of fixed it. So I don't know. What would you want to have? What I mean, if you've answered this on other shows, I mean Uh, you know what? I uh don't put me on the spot like that because I I'm the guy who asked the questions, damn it.
 
-**`00:00.320:`** Uh what are some of the big hit things on funnier funnier die you worked on that I might that I might uh know?
+**[`1:05:25.120`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3925.12)** No. Um No, uh I actually have not really formulated my thought on that, and I will do that by the next episode. Um I know that there's a few little bugs that I'm dealing with. Um there's the audio EQ bug which is bugging me like crazy.
 
-**`00:00.400:`** Yeah, it was.
+**[`1:05:42.800`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3942.80)** There are bugs that I would definitely want. And I know that that stuff is happening. You know, it has to. And I will say this once again because I have been told by people inside Apple that they would love it if we get the message out to tell people please use the the feature request thing that's under the Final Cut Pro menu.
 
-**`00:00.400:`** I was in film school at the time, and that, you know, visiting his shop was part of the, you know, it was like a field trip, I guess.
+**[`1:06:06.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3966.40)** I remember. Okay. I remember. Oh, you have you have a feature? I have one thing, yes. Yeah, so so at at any rate, use that thing because there are people whose only job is to read that and to and to sort and correlate and report on those feature requests.
 
-**`00:00.400:`** on Digital Cinema Cafe and we've been trying to line up the guests for that.
+**[`1:06:20.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=3980.40)** So anyway, what yeah, this is what I've read. The feature requests that I would wish that they would give um has actually been semi-addressed by somebody, uh some genius that actually made an app. But it would be to actually be able to relink files if everything, you know you know, wasn't exactly like, you know, it was supposed to.
 
-**`00:00.400:`** the whole idea of tax credits and subsidies and what it means.
+**[`1:06:46.160`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4006.16)** You're bringing up something. I I know exactly uh come to think of it, I I why didn't I think of this? I am actually keeping a list in case I ever do run into a guy and he goes, hey, what feature do you want I actually now have a list in my phone and the number one thing on my list, I had forgot I made that list, is what I would call the difference between an absolute and a relative path structure.
 
-**`00:00.400:`** Um but if it but it can also be really bad.
+**[`1:07:09.680`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4029.68)** Yep. Okay, and d does that make sense if I say it that way to you? Uh not quite. Okay, so and and this this harkens to web development. When you give somebody a web address, I will tell you that the image that I want you to look at is at, you know, chrisvenwick.com slash gfx slash awesome picture.jpg, okay?
 
-**`00:00.400:`** Interesting.
+**[`1:07:35.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4055.76)** Right. That is a absolute address. It starts with the www. Okay. A relative address would be if you're already on Chrisfenwick.com, a relative address says slash graphics slash awesomepicture.jpg. Okay, it doesn't need to have the preamble, so to speak, or the the entire URL. It just has to keep track of where I am relative or where that thing is relative to where I am.
 
-**`00:00.400:`** I've kind of been evolving into being more of like what my former boss was, which was the guy who would fix everything when people would start off, you know, with
+**[`1:08:12.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4092.08)** Okay? And this is used all the time in web development because when people make a web page with relative links, it makes it easier to make that website transportable. I can move it from here to there or here to there, whatever. But if you use absolute links, when you move a website from one box to another, you have to change everything and it's ridiculous.
 
-**`00:00.400:`** Like I said, that phrase again, the best of intentions, and not, you know, think that they can do it, and then when they can't, then they call somebody like me.
+**[`1:08:34.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4114.24)** Okay, so when you move a project from drive A to drive B and you go to open it, you have to relink everything. But the library file is relative. It's in a rel assuming you're using some sort of a a job folder, which I do, that library file it has the same relative path to all of the media files that are linked to it.
 
-**`00:00.400:`** just works out a lot better for people because, you know, people are, you know, it's starting to get to a point now where people won't want to have somebody that's just
+**[`1:09:00.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4140.40)** So if if Final Cut 10's database had relative paths as opposed to absolute paths that said, when you're looking for this MOV, look on drive, you know, hap, you know, happy feet or, you know, look on Nemo slash all my Final Cut Pro projects, slash this is my best Final Cut Pro project, slash library, slash media, slash whatever.
 
-**`00:00.400:`** you know, they deserve huge kudos for being able to deal with it and do that.
+**[`1:09:27.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4167.36)** Okay, so, but it, but by using um relative links, all of that relinking when you move a job from drive A to drive B would be a thing in the past. Yeah, I mean that would be useful. What I'm kind of talking about is like for example, on all the documentaries, uh, one of them has been edited in every version of Final Cut since like 10.0.1.
 
-**`00:00.400:`** I was a I was like an assistant editor slash telecinni assistant.
+**[`1:09:53.840`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4193.84)** Really? Okay Yeah. And so it's it's been upgraded Through all of them. And it has wreaked havoc on this project file, and I'm finally getting rid of all the gremlins. Interesting. Because the way that Final Cut originally started handling um, you know, uh the file structure within the app was completely different by 10.0.3 and then changed again in 10.0.6 and now obviously with 10.1 completely different again.
 
-**`00:00.400:`** Would have been 99 to 2000 after I left the first place I mentioned.
+**[`1:10:32.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4232.72)** And what that did is certain files, um, because this is, you know, a documentary and there's uh footage from sources that before you should never put on a timeline, but Final Cut 10 allows you to do it. It's like Jurassic Park, you know, just because you can do it doesn't mean you necessarily should.
 
-**`00:00.400:`** Yeah.
+**[`1:10:54.080`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4254.08)** But people did it. And those particular files, um, when they get changed from from one version of Final Cut 10 to the next, the timing changes and then they go offline and there is no good way to actually relink them. Gotcha. So it's it's the feature that I would want is take that take the training wheels off and just let it deal with it you know let it relink to it even though it says no it's like you know this is different and this has audio and that one didn't it's
 
-**`00:00.400:`** That's my fault, but yeah, I moved folders, you know, out of places I shouldn't have, and I mean, it was just, yeah, horrible.
+**[`1:11:26.480`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4286.48)** like just do what I ask you know, that's that's really that's the big one. I think that makes perfect sense. Yeah, if they just like, you know, you you have a little uh you know, like the break glass in case of emergency. Like if they just have a setting that allows you to, you know, do it anyway.
 
-**`00:00.400:`** And boy, did I really feel it then.
+**[`1:11:44.720`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4304.72)** Yeah, like in expert mode. Like if I hold down the control key, that means give me more control. Yeah, just something like that. But that's that's the big gripe and that's that's really the one thing that does um affect what I do. Right. You know? right.
 
-**`00:00.400:`** Run the circles around what I was able to get done.
+**[`1:12:03.680`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4323.68)** But Very cool. Um Jaren, I'm gonna let you go. I know you're not feeling well, and I hope you feel better sometime in the future when you're feeling better. Let's do this again. When I find who gave me this cold at NAB, which I still have, it's one of the 800 or 900 people.
 
-**`00:00.400:`** You know, a more serious look.
+**[`1:12:20.400`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4340.40)** Um, if you're listening and you gave me a cold, you have to apologize. Send him a note on Twitter. Hey, Darren, if people are trying to find you online, what's the best way to uh hook up with you? Oh, um, well, I mean, Darren at fcpworks.com is my email address.
 
-**`00:00.400:`** I spent most of my time at the Red Booth demoing Final Cut 10 workflow at NAB and
+**[`1:12:37.600`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4357.60)** Um Uh-oh. Yeah, asking you know, having people ask me. Are you on Twitter or Facebook or anything like that? I am on Twitter and I um because I direct comedy shorts and things like that, I I'm really reluctant to actually I might have to make up a new Twitter, like on top of the one that I have, because I'm like, I don't really want people like work-related reading my actual Twitter necessarily.
 
-**`00:00.400:`** Yeah.
+**[`1:13:03.200`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4383.20)** Now that's very interesting because to me Twitter is all about work and Facebook is just a cob website that I only retain so other people named Chris Venomick can't get Facebook.com slash Chris Fenwick. But it is, I mean, but the thing is, it is about work to me.
 
-**`00:00.400:`** You know, and this is just something I just thought of.
+**[`1:13:17.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4397.76)** It's just a different side of it. Like the things I've done, the things I've done for funnier die, I I wouldn't recommend anybody watch them at work. So it that was still work though. It's just that work is not safe for other work. Let's just leave it there.
 
-**`00:00.400:`** in the case of Creative Cloud as of now, it has to analyze things and it takes quite a while.
+**[`1:13:33.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4413.76)** Let me ask you this and I I don't, you know, a bad interview. I did not realize I I I k I knew you mentioned Funnier Die. Uh what are some of the big hit things on Funnier Funnier Die you worked on that I might that I might uh know?
 
-**`00:00.400:`** You know, or I can't remember the exact words, but he said basically he was saying, Oh yeah, we saw that on Apple, and we thought, Yeah, it's a good idea, we should do that.
+**[`1:13:49.360`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4429.36)** Uh well I Well, I've done a few shorts with a guy named John Daly. He's um he's on Kroll Show on Comedy Central. We made up a character called Bill Cosby Bukowski. which is um, you know, Bill Cosby Cosby and Charles Bukowski got Frankenstein together in a lightning storm and, you know, he was formed.
 
-**`00:00.400:`** I don't really have to worry about that because as long as the $300 that I spent on the software does those things, then
+**[`1:14:11.520`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4451.52)** Gotcha. that did pretty like a couple of those did pretty well. Um, but I've helped out on a lot of other things and those are the ones that I I directed that I actually put on the front page. So cool. That was very nice of them.
 
-**`00:00.400:`** and re examine some of our workflow issues, we will find that there are ways that we can work where we won't we would never have to do those kind of I match things again.
+**[`1:14:24.560`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4464.56)** Darren, we will talk again. Thank you so much for taking the time to chat tonight. Thank you. That was fun. Take care. So that was Darren. I hope you enjoyed uh our chat. Um Darren had told me after after we stopped the recording, he said, uh, yeah, kind of on a little bit of medication.
 
-**`00:00.400:`** sometimes the way that feels the fastest is the way that you choose.
+**[`1:14:41.680`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4481.68)** I hope it came across okay. Anyway, was uh he was amazing to talk to at NAB and I really wanted to get him on the show. So if you think of it and you have a little extra time, I want to ask a a favor of you.
 
-**`00:00.400:`** the people come for you know, they come after the tools that they've been used to using for so long.
+**[`1:14:54.320`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4494.32)** One, support premium beats. They've been great to me and I want all of us to support them. I love their music and we're going to talk about them a lot in the in the future. Also, go to the iTunes where you subscribe to the podcast. There's a little place where you can leave comments and stars and those comments really help the show get noticed and it it actually makes it rank higher when you comment.
 
-**`00:00.400:`** not have to stay late all the time.
+**[`1:15:17.760`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4517.76)** Um so that's cool and then that way more people get to find out about the show and all that. So and and you know, it's been amazing. I really appreciate all of the uh support and love that we get there. So thanks for listening. We will be back what day is today?
 
-**`00:00.400:`** two years left of support.
-
-**`00:00.400:`** You know, let myself out the back door.
-
-**`00:00.400:`** Okay, so if you're if you're having a discussion with somebody who is working in a bigger facility, who is not using Final Cut 10, and that person comes to you and he says
-
-**`00:00.400:`** Dude, how do I explain it to my boss?
-
-**`00:00.400:`** That's a big cost savings that it's a lot easier to train somebody in this than anything else.
-
-**`00:00.400:`** better in the same amount of time.
-
-**`00:00.400:`** And quite often, I hate to say it, working for people that don't know how to make a decision.
-
-**`00:00.400:`** You know, they're talking about things on this level: well, you know, at digital, they just shoot a lot more bad takes and crap and waste more time, and film, you really have to, you know.
-
-**`00:00.400:`** like what a film festival was is now YouTube in some ways.
-
-**`00:00.400:`** It has democratized it to the point where anybody can show something to anybody in the world.
-
-**`00:00.400:`** Everything, you know, wasn't exactly like, you know, you're bringing up something.
-
-**`00:00.400:`** Okay, so when you move a project from drive A to drive B and you go to open it, you have to relink everything.
-
-**`00:00.400:`** To all of the media files that are linked to it.
-
-**`00:00.400:`** Originally started handling the file structure within the app.
-
-**`00:00.400:`** All the documentaries.
-
-**`00:00.400:`** That's the big one.
-
-**`00:00.400:`** Send him a note on Twitter.
-
-**`00:00.480:`** And he was working for FCP Works do and he was demoing in their demo suite.
-
-**`00:00.480:`** Premiumbeat.
-
-**`00:00.480:`** The best way to integrate your temp files into your full productions.
-
-**`00:00.480:`** Um no, but he was he was more of like the you know the post production you know man on the mountain that you you know
-
-**`00:00.480:`** Went to when you have problems.
-
-**`00:00.480:`** Yeah, like around the 90s is when they had a lot of feature films being made in Minnesota because they had a
-
-**`00:00.480:`** Other than giving overall story suggestions, I really have nothing creative to do with them.
-
-**`00:00.480:`** There have been things I've seen recently that I never knew anybody would ever even think to do that.
-
-**`00:00.480:`** To the application that created it, you know?
-
-**`00:00.480:`** Hardware standpoint, what systems have you worked on in your career?
-
-**`00:00.480:`** That little like bootleg YouTube video that got leaked where they introduced it.
-
-**`00:00.480:`** The keychain format, that was the uh that was the that was what its nickname was back then.
-
-**`00:00.480:`** Yeah, it was when I had to go back to Final Cut 7, it was like editing with one hand tied behind my back and wearing a mitten on the other.
-
-**`00:00.480:`** specialize in Final Cut 10.
-
-**`00:00.480:`** We're not, you know, we're not ashamed to say it.
-
-**`00:00.480:`** Yeah, they used to be a lot less fun.
-
-**`00:00.480:`** Fast is, I mean, eight hours of footage from the folder into the app, and you're cutting in 15 seconds.
-
-**`00:00.480:`** Yeah, because I mean I'd really be interested in knowing more about that, but you know it's it's one of those things where
-
-**`00:00.480:`** Just because it feels faster, it isn't.
-
-**`00:00.480:`** Take you literally a fraction of the amount of time.
-
-**`00:00.480:`** Being EOL'd today.
-
-**`00:00.480:`** And somebody that's used to a particular 3D animation app, it is like multiplied by a hundred.
-
-**`00:00.480:`** Just because you did it this way for the last ten years doesn't mean it's the best way.
-
-**`00:00.480:`** Quote unquote end of EOL'd when Final Cut 10 came out, which just really isn't true because it still runs on the 12 Core Mac Pro that we have.
-
-**`00:00.480:`** you know, want to help somebody, you know, and if they're not asking for the help or they're not even curious, it's really, you know, not going to do a whole lot of good.
-
-**`00:00.480:`** In San Francisco, there was an editor who created an MOV that filled his desktop with a random timeline.
-
-**`00:00.480:`** And if we look at how we work today versus how we used to work twenty years ago, and granted, there's a lot of kids that are young enough that they didn't have a job twenty years ago, I understand.
-
-**`00:00.480:`** You know, that's to me saving time is always more valuable to me than trying to save money.
-
-**`00:00.480:`** Is that people don't really want to see, you know, the you know, if they see themselves as the man behind the curtain and Wizard of Oz, and then everybody can actually do the
-
-**`00:00.480:`** Most people can cut on an avid 'cause you have to think about what you're going to do.
-
-**`00:00.480:`** trying to pre-imagine it.
-
-**`00:00.480:`** You know, I'm glad that more people are making digital shorts or whatever you want to call them.
-
-**`00:00.480:`** And he does a bunch of stop-motion stuff.
-
-**`00:00.480:`** And so I look at stuff like that, and this is a guy with well over 100 million views collectively on his YouTube channel.
-
-**`00:00.480:`** Yeah.
-
-**`00:00.480:`** That was how I turned and burned those.
-
-**`00:00.480:`** four second long shot and that would be it no slights nothing because that wasted film exactly and and now I don't have to worry about those things but there's still like the habits that
-
-**`00:00.480:`** you know, Final Cut 10 of whatever the next incremental release, you know, pre-release discussion.
-
-**`00:00.480:`** that they would love it if we get the message out to tell people, please use the the feature request
-
-**`00:00.480:`** Use that thing because there are people whose only job is to read that and to sort and collate and report on those feature requests.
-
-**`00:00.480:`** Slash graphics slash awesome picture.
-
-**`00:00.480:`** Because I direct comedy shorts and things like that, I'm really reluctant to actually.
-
-**`00:00.560:`** And I think you're going to dig that stuff.
-
-**`00:00.560:`** Put together that much computer hardware.
-
-**`00:00.560:`** When I realized you could actually do that for a living, I was okay, sign me up for that.
-
-**`00:00.560:`** Well, it was really like a sound mixing house, but the guy I worked for did everything.
-
-**`00:00.560:`** I think it's almost like the less you know, the higher up you can get in some ways.
-
-**`00:00.560:`** That really kind of jump-started me realizing that you could actually make a living at this.
-
-**`00:00.560:`** So, just, you know, kind of a one-man band type person.
-
-**`00:00.560:`** You know, it's really interesting, I think, that when you know Hollywood people start picketing and complaining about
-
-**`00:00.560:`** Start climbing, you know, be patient, one step at a time.
-
-**`00:00.560:`** Right.
-
-**`00:00.560:`** Over, you know, staring at a screen, and they have to sit in the couch and tell them what to do.
-
-**`00:00.560:`** Updates by that point.
-
-**`00:00.560:`** Myself now.
-
-**`00:00.560:`** It was, you know, cut it in seven and export the timeline and go into the After Effects and Keynote or Keylight, whatever.
-
-**`00:00.560:`** You know?
-
-**`00:00.560:`** Especially the little mini ones that go in the audio recorders.
-
-**`00:00.560:`** And so, um, he's like, Yeah.
-
-**`00:00.560:`** Right in.
-
-**`00:00.560:`** Was in Final Cut 10 that just getting it into the app is drag and drop and it's quick.
-
-**`00:00.560:`** Frankly, infuriating because it doesn't have to be that way.
-
-**`00:00.560:`** It's one of the oldest and most mature 3D animation apps.
-
-**`00:00.560:`** How do you approach the conversations when you see somebody who could benefit from Final Fit 10?
-
-**`00:00.560:`** You know, it's hard to say without sounding like I'm a cult recruiter or something.
-
-**`00:00.560:`** That just wonder why in the hell do I even like it at all?
-
-**`00:00.560:`** The way they, you know, feel like they have to do it that way, you know, because that's just what they're used to.
-
-**`00:00.560:`** Yeah, no, I'm I think that I think that the um I think that the there is a promise.
-
-**`00:00.560:`** I'm gonna I'm gonna uh let me let me find a guy's name here because I spent about a half hour today.
-
-**`00:00.560:`** Okay?
-
-**`00:00.560:`** 3,000 or 4,000, I guess.
-
-**`00:00.560:`** But there's a lot more books, you know, that were being written in the 80s, but there just weren't, you know, there wasn't like an influx of better ones necessarily.
-
-**`00:00.560:`** So I kind of, you know, it's kind of the same thing.
-
-**`00:00.560:`** I didn't edit in camera, but I definitely knew how long I would ever use a shot for.
-
-**`00:00.560:`** Looking at the future, there's anybody can do this.
-
-**`00:00.560:`** pretty happy with kind of where it's at right now.
-
-**`00:00.640:`** You know, I just had always been making little dumb short films with my friends when I was a kid.
-
-**`00:00.640:`** And when I met him, and he was super arrogant but super intelligent, and I said, I want to work for this guy.
-
-**`00:00.640:`** Dennis O'Rourke.
-
-**`00:00.640:`** And it has been a big deal like in the VFX community.
-
-**`00:00.640:`** And, you know, helping them avoid making costly mistakes.
-
-**`00:00.640:`** I have.
-
-**`00:00.640:`** A Final Cut classic editor?
-
-**`00:00.640:`** That's true.
-
-**`00:00.640:`** Totally understand.
-
-**`00:00.640:`** it does boggle my mind that it it all the excuses are kind of gone now.
-
-**`00:00.640:`** There are a lot of workflow things that we do or have done in the past.
-
-**`00:00.640:`** They'll render a new version of something, and because they were kind of casual, I will say, with the
-
-**`00:00.640:`** Between After Effects and Final Cut 10, and showing how, in my workflow, that if you do things a certain way,
-
-**`00:00.640:`** Yeah, it is um it is pretty it's challenging for me to um get into discussions with people where
-
-**`00:00.640:`** Where, I mean, I will just say, I look at some people, and there's a certain point where I just say, you know what, you're really happy where you are, and I'm just going to
-
-**`00:00.640:`** If you wanted to make a film in the 90s, you better have an editor who knew how to use a chem, you know, an eight-plate flatbed editor.
-
-**`00:00.640:`** But peop but now, I mean, anybody can edit.
-
-**`00:00.640:`** and a ten minute render bar on his Avid.
-
-**`00:00.640:`** They're almost like reading off their own internal script.
-
-**`00:00.640:`** I mean that 2006 changed everything.
-
-**`00:00.640:`** Are kind of in my brain now.
-
-**`00:00.640:`** It it is, um we're in a very interesting time now, which is
-
-**`00:00.640:`** Is it disproportionate pictures?
-
-**`00:00.640:`** Wish that they would give has actually been semi-addressed by somebody, some genius.
-
-**`00:00.640:`** Is what I would call the difference between an absolute and a relative path structure.
-
-**`00:00.640:`** That does um affect what I do.
-
-**`00:00.720:`** So much so that they have asked me to do a series of tutorials.
-
-**`00:00.720:`** Wow.
-
-**`00:00.720:`** Gosh, see.
-
-**`00:00.720:`** to LA.
-
-**`00:00.720:`** Yeah, it's true.
-
-**`00:00.720:`** You know, my personal work, which, you know, I direct short films and done a lot of music videos over the years.
-
-**`00:00.720:`** I've seen many a Premiere demo where they speak very candidly about being able to drag in native R3D files into their timeline.
-
-**`00:00.720:`** What is the difference between the way the Mercury playback engine works and Apple's A V Foundation works?
-
-**`00:00.720:`** Accusation.
-
-**`00:00.720:`** dropping them into my time line.
-
-**`00:00.720:`** you know, they will literally say, well, if it ain't broke, why fix it?
-
-**`00:00.720:`** But yeah, I got accused of something like that just the other day.
-
-**`00:00.720:`** And there is that push-pull because you used to have to like wait a day for all the renders to happen ten years ago.
-
-**`00:00.720:`** And if we look at what nonlinear editing was going to do for us, if we go back 25 years in the beginning of the AVID,
-
-**`00:00.720:`** Technical stuff.
-
-**`00:00.720:`** Craft that you would if you were shooting film.
-
-**`00:00.720:`** Nearly two million views in four years.
-
-**`00:00.720:`** change, you know, like the level of quality I could deliver on my personal work because I was able to shoot a lot more without it costing me money.
-
-**`00:00.720:`** you know, a project file, and now we have libraries.
-
-**`00:00.720:`** No, uh I actually have not really formulated my thought on that, and I will do that by the next episode.
-
-**`00:00.720:`** Darren, I'm going to let you go.
-
-**`00:00.800:`** Um, he was well, you know, it's it's funny because, you know, I had this um it's a very Midwestern way of looking at things, which is, you know, if you want to be a filmmaker, you better learn
-
-**`00:00.800:`** So 2008.
-
-**`00:00.800:`** I don't know.
-
-**`00:00.800:`** That was my biggest beef when we went from, you know, beta sp to D V is like the label was too small to actually write anything on it.
-
-**`00:00.800:`** Couldn't believe it.
-
-**`00:00.800:`** They were just, you know, a lot of the people that came up at night, you know, did the demo and showed them how fast you could actually get editing Red Epic footage in Final Cut 10, it blew their minds.
-
-**`00:00.800:`** What do you, Darren, what do you say when when you're having those conversations with people?
-
-**`00:00.800:`** Just completely irrational, but yet they're right too, you know.
-
-**`00:00.800:`** This was fairly well viewed a while back.
-
-**`00:00.800:`** And I don't know, and again, Patrick, if you are listening to this, I don't know if you will, but if you
-
-**`00:00.800:`** Which is this little kid doing kung fu against this walking dragon stuffed toy?
-
-**`00:00.880:`** That's that.
-
-**`00:00.880:`** Tuesday, Wednesday, and Thursday, that would have been Darren.
-
-**`00:00.880:`** In Minnesota.
-
-**`00:00.880:`** Well, I mean, I guess this segues nicely into the other topic, which is Final Cat 10.
-
-**`00:00.880:`** It's astonishing how well it works.
-
-**`00:00.880:`** So most people, if they saw that I was using Final Cut 10, some of them would do the whole, oh, are you using Final Cut 10?
-
-**`00:00.880:`** You're under the gun, and you just, and I quote, have to get it done.
-
-**`00:00.880:`** Well, it really comes down to if you're training in somebody that hasn't edited before
-
-**`00:00.880:`** Okay, yeah.
-
-**`00:00.880:`** Please don't.
-
-**`00:00.880:`** Not usually.
-
-**`00:00.880:`** I didn't have to buy film because like my first music videos, I would do a music video shot on film for a thousand bucks.
-
-**`00:00.880:`** And they kind of fixed it.
-
-**`00:00.960:`** People understand just your background in this business.
-
-**`00:00.960:`** You mentioned the ChromaKear was very powerful, and it editing green screen at the same speed of just cutting normal footage.
-
-**`00:00.960:`** Gang sync.
-
-**`00:00.960:`** So, I don't know.
-
-**`00:00.960:`** It really is like that should be the goal.
-
-**`00:00.960:`** Tons of big, huge filmmakers like Soderbergh and George Lucas.
-
-**`00:00.960:`** I will tell you that the image that I want you to look at is at you know chrisvanderwick.
-
-**`00:00.960:`** Through all of them.
-
-**`00:01.040:`** Actually, I took a freelance editing gig on a big kind of like infotainment documentary thing.
-
-**`00:01.040:`** Yeah, exactly.
-
-**`00:01.040:`** For me.
-
-**`00:01.040:`** But I think, and this is my own theory, that Fanuka Ten is kind to me.
-
-**`00:01.040:`** Did you ever see that film side by side?
-
-**`00:01.040:`** At this point.
-
-**`00:01.040:`** Not quite.
-
-**`00:01.040:`** That actually made an app.
-
-**`00:01.120:`** Hello, and welcome to another episode of Funnel Cut Grill.
-
-**`00:01.120:`** Okay, well, we'll get to that, and I want to talk about all the stuff that you were setting up there and the things that you guys were demoing.
-
-**`00:01.120:`** But you chose to move to LA right, you know, as the strike was getting, you know,
-
-**`00:01.120:`** Why would you even, you know, like if they're at least that curious, sometimes I can still at least, you know, have them give it a shot.
-
-**`00:01.120:`** It does a big editor.
-
-**`00:01.120:`** just facilitates making lots of bad decisions quicker.
-
-**`00:01.120:`** I know that there's a few little bugs that I'm dealing with.
-
-**`00:01.120:`** Yeah, asking, you know, having people ask me.
-
-**`00:01.120:`** That was fun.
-
-**`00:01.200:`** This is the bomber trick about how to swap that music out literally in seconds, regardless of any fades you've done, regardless of any EQ adjustments you've done.
-
-**`00:01.200:`** How did we meet?
-
-**`00:01.200:`** Because it's a lot easier for me to work in that capacity with people than editing somebody else's footage.
-
-**`00:01.200:`** Because, you know, it's it's interesting that when I made that decision to specialize in
-
-**`00:01.200:`** And then when you actually get up to the plate, yeah, it it's it's kind of like that.
-
-**`00:01.200:`** And yeah.
-
-**`00:01.200:`** Gotcha, gotcha.
-
-**`00:01.200:`** The ones that are furthest away from the being open-minded, but still have a little bit of open-mindedness, are the ones
-
-**`00:01.200:`** Maybe the people that can make Mac Pros like also might be able to make an editing software again and knock it out of the park, you know.
-
-**`00:01.200:`** If you're just looking at the bottom line as a business, you probably want people to be able to get their job done
-
-**`00:01.200:`** I mean, there's all kinds of things that people just take for granted now.
-
-**`00:01.280:`** And I'm like, well, it's probably going to be easier to make less money in Los Angeles.
-
-**`00:01.280:`** So that's a film film bed editor thing.
-
-**`00:01.280:`** What were those things where it just like blew your mind and you're like, ugh, why isn't everybody using this?
-
-**`00:01.280:`** You know, it's funny.
-
-**`00:01.280:`** It's for, you know, inserting special effect shots and composites without, you know.
-
-**`00:01.280:`** Right.
-
-**`00:01.280:`** jpg, okay?
-
-**`00:01.360:`** But it's it again, like I said, it's a topic that we're going to do on an upcoming episode of Digital Cinema Cafe.
-
-**`00:01.360:`** eventually one of a one of these bad decisions will actually yield or after d taking all these bad decisions will actually yield a somewhat acceptable
-
-**`00:01.360:`** And it's made by a guy named let me get his name for you Patrick Balvin, B-O-L-V-I-N.
-
-**`00:01.440:`** And he lost all his time code.
-
-**`00:01.440:`** Yeah.
-
-**`00:01.440:`** The big barrier was the fact you had to own all this equipment and know how to use it, keep it maintained.
-
-**`00:01.440:`** Now, any client that's waiting for a render is a client you're probably not going to have anymore.
-
-**`00:01.440:`** And the Avids started becoming affordable and then Final Cut came out and you know they would the the one guy would say, he's like, I can cut faster on a chem than
-
-**`00:01.520:`** And he's like, Okay, fine, come at ten So yeah, I think you guys were still wiring things when I walked in.
-
-**`00:01.520:`** Okay, I got you.
-
-**`00:01.520:`** Okay, so let's get into Final Cut 10 then.
-
-**`00:01.520:`** Exactly.
-
-**`00:01.520:`** But what it comes down to for me is it really is.
-
-**`00:01.520:`** I need to see it.
-
-**`00:01.600:`** Okay.
-
-**`00:01.600:`** Oh, it's not like the mid the mid-aughts or whatever you call them.
-
-**`00:01.600:`** Because New York, I mean, I I realized, you know, I'm working I started working suddenly with people that worked on Saturday Night Live that were just desperate to try to get work.
-
-**`00:01.600:`** You know what?
-
-**`00:01.600:`** Maybe the thing, maybe, you know what?
-
-**`00:01.600:`** Well, that's good.
-
-**`00:01.600:`** It is the content explosion, but it it's it's like when word processors, you know, became essentially free with purchase of any computer, you know
-
-**`00:01.600:`** There's been no more great novels written as a result.
-
-**`00:01.600:`** I think that makes perfect sense.
-
-**`00:01.600:`** Like if I hold down the control key, that means give me more control.
-
-**`00:01.680:`** com for sponsoring the show and supporting what we're doing here because they believe in Final Cut 10.
-
-**`00:01.680:`** But Are you you wait, are you saying that you were wrong in terms of the need to understand everybody's job?
-
-**`00:01.680:`** Well, if you're going to shake the tree, you might as well get as close to the roots as possible.
-
-**`00:01.680:`** If you want to do soap operas, you might want to go to New York.
-
-**`00:01.680:`** I'm going to ask you a question.
-
-**`00:01.680:`** I mean, there's really nothing I can't, you know, I can't think of anything that it can't do with the exception of, you know.
-
-**`00:01.680:`** That's a whole other argument, which is, you know, it really is like the playing field is now finally leveled to the point where
-
-**`00:01.680:`** That's the only thing I miss about it.
-
-**`00:01.680:`** When they get changed from one version of Final Cut 10 to the next, the timing changes and then they go offline and there is no good way to actually relink them.
-
-**`00:01.760:`** If I have to do anything or actually fix anything, then that's how I know I failed at that point.
-
-**`00:01.760:`** And it works really well in documentaries.
-
-**`00:01.760:`** And you were scrubbing through the actual red footage at that point?
-
-**`00:01.760:`** Because deadlines, you know, they just keep getting quicker, it seems.
-
-**`00:01.760:`** Because, okay, I got you.
-
-**`00:01.760:`** I mean, yeah, I mean, regardless of how easy the tool is to operate, a good editor will still be faster than a bad editor.
-
-**`00:01.760:`** Yep.
-
-**`00:01.760:`** Hey, Darren, if people are trying to find you online, what's the best way to hook up with you?
-
-**`00:01.760:`** We will be back.
-
-**`00:01.840:`** Really?
-
-**`00:01.840:`** But, you know, what's interesting is a lot of people I knew in New York now live here.
-
-**`00:01.840:`** I haven't touched Avid pretty much in, I don't know, ten years as far as using it.
-
-**`00:01.840:`** Gotcha.
-
-**`00:01.840:`** And now we're dealing with SD cards, which is just a joke.
-
-**`00:01.840:`** I can't speak to that not because I don't want to.
-
-**`00:01.840:`** And I will be the first to say that I get accused on occasion of coming off coming across like an Apple fanboy and a Final Cut fanboy, and I can understand that.
-
-**`00:01.840:`** I'm just speaking out of ignorance, as I always do.
-
-**`00:01.840:`** You know, that's a tough question because I was on fcp.
-
-**`00:01.840:`** To me, it's just a different side of it.
-
-**`00:01.920:`** He passed away about seven years ago, sadly.
-
-**`00:01.920:`** This stuff does not work.
-
-**`00:01.920:`** I am actually keeping a list in case I ever do run into a guy and he goes, hey, what feature do you want?
-
-**`00:01.920:`** One of them has been edited in every version of Final Cut since like 10.
-
-**`00:02.000:`** I think I met you for the first time at the FCP Works suite, the demo suite.
-
-**`00:02.000:`** Darren, the answer is by car, plane, or bus.
-
-**`00:02.000:`** It's uh it is interesting though how how stubborn people get though when
-
-**`00:02.000:`** You know?
-
-**`00:02.000:`** Okay, so and this hearkens to web development.
-
-**`00:02.000:`** I know you're not feeling well, and I hope you feel better.
-
-**`00:02.000:`** Take care.
-
-**`00:02.080:`** And so, in the grand scheme of things, was he a filmmaker or was it video production?
-
-**`00:02.080:`** That was, you know, pretty unbelievable.
-
-**`00:02.080:`** That's true.
-
-**`00:02.080:`** And I was just like, ugh, I don't want to do this.
-
-**`00:02.080:`** Just like the name of the company.
-
-**`00:02.080:`** We'll be able to make decisions quicker.
-
-**`00:02.080:`** And I think that there is an upside to having a kid sit down at his laptop.
-
-**`00:02.080:`** And I know that that stuff is happening.
-
-**`00:02.080:`** 0.
-
-**`00:02.160:`** So yeah, that's and then they were like, Damn, we pay we obviously pay you too much too, so it didn't go so well.
-
-**`00:02.160:`** I mean that to me though, I mean, which you asked earlier about why aren't more people using this is
-
-**`00:02.160:`** I'll be right back.
-
-**`00:02.240:`** Before we get going, I want to mention and I want to thank from the bottom of my heart the people at Premium Beats.
-
-**`00:02.240:`** I mean, that's that to me, it's like it, that is the day it really changed.
-
-**`00:02.320:`** Interesting.
-
-**`00:02.320:`** That's a really powerful thing.
-
-**`00:02.320:`** Yeah.
-
-**`00:02.320:`** Can't do that.
-
-**`00:02.320:`** That's the real interesting thing, though, with the whole debate.
-
-**`00:02.320:`** You can get it on iTunes, but it's about people
-
-**`00:02.400:`** So, if you've ever been in a situation where you're like, you're done with your edit and you go, oh, wait, the watermark is still there.
-
-**`00:02.400:`** And so now films that were written and set there now are shot in Detroit or wherever else.
-
-**`00:02.400:`** So, at any rate, we won't get into the politics of all of that.
-
-**`00:02.400:`** Yeah, you know what?
-
-**`00:02.400:`** It's like Jurassic Park, you know, just because you can do it doesn't mean you necessarily should.
-
-**`00:02.400:`** And those are the ones that I directed that I actually put on the front page.
-
-**`00:02.480:`** And he was, you know, he was amazing.
-
-**`00:02.480:`** It's like, oh, I get that.
-
-**`00:02.480:`** What was interesting is these are all people that came to see the Red Booth.
-
-**`00:02.480:`** Yeah.
-
-**`00:02.480:`** I mean, that to me should be enough of a motivator, but people get very stubborn when
-
-**`00:02.480:`** That room was very expensive.
-
-**`00:02.480:`** So I don't know.
-
-**`00:02.480:`** Let's just leave it there.
-
-**`00:02.560:`** And Premium Beats is going to put that on their website.
-
-**`00:02.560:`** But but invariably there are excuse me, invariably there are revisions and iterations that happen.
-
-**`00:02.560:`** And you know, actually, I get into this a little bit on one of the tutorials I did on my website about, I call it the poor man's dynamic link.
-
-**`00:02.560:`** They've been great to me, and I want all of us to support them.
-
-**`00:02.640:`** Okay, so that's really interesting.
-
-**`00:02.640:`** This is just standard workflow things.
-
-**`00:02.640:`** That doesn't make you an editor.
-
-**`00:02.640:`** Right.
-
-**`00:02.640:`** 3 and then changed again in 10.
-
-**`00:02.720:`** I'm like, I'm buying that camera.
-
-**`00:02.800:`** So if you went by the Red Booth and saw some guy over there with a crowd of people around him showing off Final Cut 10 and how you could ingest media.
-
-**`00:02.800:`** Nice to have met you in person.
-
-**`00:02.800:`** Yeah, but I'll oasis of sanity.
-
-**`00:02.800:`** Yeah, it's great.
-
-**`00:02.800:`** Oh, yeah.
-
-**`00:02.800:`** I've never even thought to verbalize this.
-
-**`00:02.800:`** But it's interesting to consider, though, the difference in changing an editing program.
-
-**`00:02.800:`** Right.
-
-**`00:02.800:`** 264 when it the stability wasn't there yeah and you get glitches and you have to
-
-**`00:02.800:`** Nonlinear editing on a computer is uh it didn't help people make decisions faster.
-
-**`00:02.800:`** What day is today?
-
-**`00:02.880:`** And let me think, two updates would be 10.
-
-**`00:02.880:`** Somebody said to me a few months ago, he goes, I don't care how it works so long as it keeps working.
-
-**`00:02.880:`** That is an absolute address.
-
-**`00:02.960:`** So and then prior and then after that you did um and and again the whole point of this is I'm trying to figure out where you came from.
-
-**`00:02.960:`** But I just was you know, I had done plenty of green screen work with, you know, the Media 100 and
-
-**`00:02.960:`** You know, what what are the things that I need to show my boss so they'll come around?
-
-**`00:02.960:`** And then and then, like a million monkeys on a million typewriters, one of them eventually is going to type Shakespeare.
-
-**`00:02.960:`** And if you go to Patrick Bolvin on the YouTube channel thing
-
-**`00:02.960:`** Yep.
-
-**`00:02.960:`** Yeah, I see what you're saying.
-
-**`00:02.960:`** I remember.
-
-**`00:02.960:`** And it has wreaked havoc on this project file.
-
-**`00:03.040:`** Yeah, and you know, and if people don't know about this, I would really recommend you you delve a little into the um
-
-**`00:03.040:`** And it's like, okay, we need to talk.
-
-**`00:03.040:`** That's the only thing.
-
-**`00:03.040:`** Wow.
-
-**`00:03.120:`** And if you want to cut this out because you don't want to answer this, that's totally fine.
-
-**`00:03.120:`** It's sloppy operating.
-
-**`00:03.120:`** I guess.
-
-**`00:03.120:`** I can move it from here to there or here to there, whatever.
-
-**`00:03.200:`** Did you?
-
-**`00:03.200:`** And boy, it was, you know, a lot to get my head around, but after I did, you know.
-
-**`00:03.200:`** And that that was when, you know, because had I been on Final Cut 10 on this job, I would have been able to
-
-**`00:03.200:`** I'll say that.
-
-**`00:03.200:`** But still, it's just it is.
-
-**`00:03.200:`** You know, I mean, well, how do you, how do you come?
-
-**`00:03.200:`** Yeah, no, I actually, there's a rather famous story, and I've
-
-**`00:03.200:`** Oh no, I don't know this one.
-
-**`00:03.200:`** Yeah, if they just like, you know, you you have a little you know, like the break glass in case of emergency.
-
-**`00:03.280:`** And you should be able to follow all of those steps.
-
-**`00:03.280:`** And I just dragged in the folders and boom, within fifteen seconds, and their jaws dropped.
-
-**`00:03.280:`** Yeah.
-
-**`00:03.280:`** Yeah.
-
-**`00:03.280:`** Right.
-
-**`00:03.280:`** What would you want to have?
-
-**`00:03.280:`** But it would be to actually be able to relink files if
-
-**`00:03.280:`** jpg.
-
-**`00:03.280:`** So, and you know, it's been amazing.
-
-**`00:03.360:`** And he would go out and have a smoke.
-
-**`00:03.360:`** That's how many they get every year.
-
-**`00:03.440:`** Nobody really foresaw the future impact on how this would actually affect anything.
-
-**`00:03.440:`** You make movies and TV shows.
-
-**`00:03.440:`** Actually, you know what?
-
-**`00:03.440:`** Okay, so let's get this back on track.
-
-**`00:03.440:`** Right.
-
-**`00:03.440:`** So, but the promise was that these computers are going to make our life better.
-
-**`00:03.440:`** Right.
-
-**`00:03.520:`** Here all the managers, all the everybody live here, they have offices in New York, but that's not where they make everything happen.
-
-**`00:03.520:`** Right.
-
-**`00:03.520:`** I mean, that's that's that to me, right there is.
-
-**`00:03.520:`** It was called At At Day Afternoon.
-
-**`00:03.600:`** We call it skimming and and it was it was it was actually pretty funny the way he did it It was actually pretty funny the way he did it he
-
-**`00:03.600:`** That's an interesting topic.
-
-**`00:03.600:`** Premiere, I'm sure it matters with it it makes sense with Avid, and it certainly makes sense with Final Cut 10.
-
-**`00:03.600:`** Anyway, so I'm just rambling here, but it has a lot to do with this sort of concept of
-
-**`00:03.600:`** And then, and actually, what's more interesting than the piece is to watch his making of and how simple some of the effects that he did were.
-
-**`00:03.680:`** So there's a whole big brouhaha in that.
-
-**`00:03.680:`** Well, the the only thing I miss about rendering is it was the only time I could ever justify taking a lunch break, you know
-
-**`00:03.680:`** Right, but I think there, I mean, there's certainly something to that.
-
-**`00:03.680:`** Okay, I remember.
-
-**`00:03.680:`** It's in a reli assuming you're using some sort of a job folder, which I do.
-
-**`00:03.680:`** Right.
-
-**`00:03.680:`** I don't even know.
-
-**`00:03.760:`** Yeah, it's really hard for a you know, I know myself, and I don't do documentaries, I don't do features, I don't do television programming.
-
-**`00:03.760:`** Oh, yeah.
-
-**`00:03.760:`** When did you first start looking at it slash using it?
-
-**`00:03.760:`** I mean, to literally not have to even do anything.
-
-**`00:03.760:`** And it's interesting when you have those conversations where people
-
-**`00:03.760:`** And some of them got good, and other ones didn't, but it didn't matter because they just had people over their shoulders telling them exactly where they wanted to cut.
-
-**`00:03.760:`** No.
-
-**`00:03.760:`** Like the things I've done, the things I've done for Funnier Die, I wouldn't recommend anybody watch them at work.
-
-**`00:03.840:`** Because anybody who does one revision of something is probably going to have to do two or three.
-
-**`00:03.840:`** And now anybody can do it and so now it's not as special, but I think that could ultimately be a good thing.
-
-**`00:03.840:`** I don't necessarily know that I I can't think of like, I literally can't think of anything I would need it to do
-
-**`00:03.920:`** I don't mean to ruin everything for you, but it's, you know, I mean, I remember when that happened, and there was a whole lot of picketing and a lot of.
-
-**`00:03.920:`** I talk about that.
-
-**`00:04.000:`** That was I crashed the party.
-
-**`00:04.000:`** So it's it's not a slam dunk either way, I don't think.
-
-**`00:04.000:`** I'm totally amazed by it.
-
-**`00:04.000:`** You missed all the fun then.
-
-**`00:04.000:`** It's a good name.
-
-**`00:04.000:`** Right, right, right.
-
-**`00:04.000:`** Because you can always get money again.
-
-**`00:04.000:`** Whereas the film people, it's just this romanticized, you know, fairy dust and magic kind of, you know.
-
-**`00:04.000:`** Are you on Twitter or Facebook or anything like that?
-
-**`00:04.000:`** Let me ask you this, and I don't, you know, a bad interviewer.
-
-**`00:04.080:`** Hey, my name is Chris Fenwick, and this is episode 041.
-
-**`00:04.080:`** So, are you seeing people approach you guys who are kind of on that fence, like, okay, we've heard.
-
-**`00:04.080:`** But because his argument was, well, it's all in your head and you have to creatively think things through.
-
-**`00:04.160:`** The oasis of sanity.
-
-**`00:04.160:`** Oh, yeah.
-
-**`00:04.160:`** So perspective.
-
-**`00:04.160:`** I didn't have that feeling until I had to go back to Final Cut 7 and work on something.
-
-**`00:04.160:`** But whatever.
-
-**`00:04.160:`** Yeah, one of the one of the guys I used to work for when I was an actual like assistant to on film editing
-
-**`00:04.160:`** Here's a guy that's had I mean, you know, he's got some cloud out there.
-
-**`00:04.160:`** Okay, it doesn't need to have the preamble, so to speak, or the entire URL.
-
-**`00:04.240:`** I never, I totally avoided DV.
-
-**`00:04.240:`** I think that's the thing that's really frustrating.
-
-**`00:04.240:`** What is that?
-
-**`00:04.240:`** Because it would be two rolls of 16, and I would have to, you know, map out all the shots that I did.
-
-**`00:04.240:`** And so just do what I ask.
-
-**`00:04.240:`** It's one of the 800 or 900 people.
-
-**`00:04.240:`** It's Thursday night, Friday.
-
-**`00:04.320:`** So I contacted him.
-
-**`00:04.320:`** How did you get started in this business?
-
-**`00:04.320:`** That's where I I mean, what was funny is I was um I worked at a post house in
-
-**`00:04.320:`** I understand why we're shooting on DV.
-
-**`00:04.400:`** Now, I've submitted the first one.
-
-**`00:04.400:`** But it's really hard to change ladders midstream.
-
-**`00:04.400:`** Really older people?
-
-**`00:04.400:`** There's a good side to that.
-
-**`00:04.400:`** So if Final Cut 10's database had relative paths as opposed to absolute paths that said,
-
-**`00:04.480:`** Oh, yeah.
-
-**`00:04.480:`** But that's a whole nother topic.
-
-**`00:04.480:`** You know, I know that I remember watching him demo the Creative Cloud last year.
-
-**`00:04.480:`** We'll be able to, you know, it's not the end of the world if you want to add a shot in the first five minutes and ripple everything down.
-
-**`00:04.480:`** What I mean, if you've answered this on other shows, I mean.
-
-**`00:04.480:`** Right, right.
-
-**`00:04.480:`** He's on Kroll Show on Comedy Central.
-
-**`00:04.480:`** So that was Darren.
-
-**`00:04.560:`** It hadn't really occurred to me.
-
-**`00:04.560:`** Oh, yeah, I've seen those.
-
-**`00:04.640:`** Like I come in when I'm needed, I check in on things and
-
-**`00:04.640:`** I will ask this to the audience.
-
-**`00:04.640:`** And all the digital people, they hall have the same arguments and praise for it
-
-**`00:04.640:`** There's the audio EQ bug which is bugging me like crazy.
-
-**`00:04.720:`** Now as you climb up those ladders, you get three, four, five rungs up.
-
-**`00:04.720:`** No trail of breadcrumbs.
-
-**`00:04.720:`** And a lot of them, too.
-
-**`00:04.720:`** And now, like, there's this whole movement afoot, if you will, where people are, you know, more and more, they're starting to give it.
-
-**`00:04.720:`** And you didn't just let some kid say, Hey, I got some ideas.
-
-**`00:04.720:`** Oh, you have a feature?
-
-**`00:04.800:`** But yeah, I've been I kinda never look back once I
-
-**`00:04.800:`** Yeah, it really does come it has to always come from a place of sincerity.
-
-**`00:04.800:`** Sometime in the future, when you're feeling better, let's do this again.
-
-**`00:04.800:`** There's a little place where you can leave comments and stars.
-
-**`00:04.880:`** I mean, it was just, yeah, it's a little, you know, and you're in Vegas at the same time.
-
-**`00:04.880:`** I mean, there's there's if you want to work on Broadway, you got to be in New York.
-
-**`00:04.880:`** But the promise that the comp these computer boxes were going to make our life easier is has by and large been a lie.
-
-**`00:04.880:`** He might be a world-class stop-motion artist that works on major Hollywood films and he does these things for fun.
-
-**`00:04.880:`** It's just going to be a normal thing.
-
-**`00:04.960:`** Explain explain what you're saying there.
-
-**`00:04.960:`** I've never used that phrase, but any file in a timeline, there should be a way to trace it back to the
-
-**`00:04.960:`** And then all these people in Minneapolis ran out and bought an Avid and were like, I'm an editor now.
-
-**`00:04.960:`** Well, actually, it could be as bad as saying, no, you know how to buy an avid.
-
-**`00:05.040:`** How hard could your life be?
-
-**`00:05.040:`** I didn't even have to think about it anymore.
-
-**`00:05.040:`** I would love to talk about that someday.
-
-**`00:05.040:`** But yeah, I mean, it's the same thing with like digital now replacing film, which
-
-**`00:05.040:`** Yeah, he's uh I forget his name, um his actual name, but uh
-
-**`00:05.040:`** It starts with the www.
-
-**`00:05.120:`** No, I'm kidding.
-
-**`00:05.120:`** Just everybody can make a movie.
-
-**`00:05.120:`** And it really did
-
-**`00:05.200:`** So when I know for certain that it's there, I'll probably tweet it over the show Twitter account.
-
-**`00:05.200:`** I would think that would be the time to be getting out of Hollywood.
-
-**`00:05.200:`** But yet I'm still serving a, you know, useful purpose.
-
-**`00:05.200:`** Now, I know that you're doing some work with FCP Works.
-
-**`00:05.200:`** It's like the same argument that, you know, Final Cut 7 was
-
-**`00:05.200:`** It's really weird.
-
-**`00:05.200:`** Right.
-
-**`00:05.280:`** I said, hey, come be on the show.
-
-**`00:05.280:`** I got a tweet just, I think it was this morning from Mark Bach, who I interviewed on the last show.
-
-**`00:05.280:`** I just don't completely know under the hood how those things work.
-
-**`00:05.280:`** So they want to, well, can you just, why don't you just make me all four versions?
-
-**`00:05.360:`** So, um, you did the funnier die pieces.
-
-**`00:05.360:`** Oh, yeah.
-
-**`00:05.360:`** And I almost hope that he isn't.
-
-**`00:05.440:`** 02 fixes issues in which the title may revert.
-
-**`00:05.440:`** It's can they do it well?
-
-**`00:05.440:`** Right.
-
-**`00:05.440:`** You know, it has to.
-
-**`00:05.440:`** I might have to make up a new Twitter, like on top of the one that I have, because I'm like
-
-**`00:05.520:`** And he goes, And look, we can hover scrub, and you can skim through your stuff.
-
-**`00:05.520:`** So often, if we would just take a half step back from where we were.
-
-**`00:05.520:`** So, you know, there is that.
-
-**`00:05.520:`** The whole time we're looking at ourselves going, what are we doing?
-
-**`00:05.520:`** One, I guess, actually got in.
-
-**`00:05.520:`** I hope you enjoyed our chat.
-
-**`00:05.520:`** I really appreciate all of the support and love that we get there.
-
-**`00:05.600:`** Hold on, I got to write that down.
-
-**`00:05.600:`** What were you doing in New York?
-
-**`00:05.600:`** Yeah.
-
-**`00:05.600:`** And then they're like, Can I just, I know I can do this.
-
-**`00:05.600:`** Yeah, I you know
-
-**`00:05.600:`** But there was also the big steep, you know
-
-**`00:05.600:`** But if you take a guy like Patrick Baldwin and
-
-**`00:05.600:`** And I love that.
-
-**`00:05.600:`** That was that was my big last gripe.
-
-**`00:05.600:`** I know exactly, come to think of it.
-
-**`00:05.680:`** Yeah.
-
-**`00:05.680:`** I think that there is, and I've got into a big discussion with a friend of mine today just about this.
-
-**`00:05.680:`** Oh, is this the one that Kiano Reed produced?
-
-**`00:05.760:`** How you been?
-
-**`00:05.760:`** And you lived where in the Midwest?
-
-**`00:05.760:`** And then the Writers' Guild strike happened, and a lot of my, you know.
-
-**`00:05.760:`** So I guess I made the right call.
-
-**`00:05.760:`** Right.
-
-**`00:05.760:`** Younger.
-
-**`00:05.760:`** There are and I'm just literally scratching the surface.
-
-**`00:05.760:`** So, this is the Friday show.
-
-**`00:05.840:`** Heard a lot about you, heard the podcast a bunch of times.
-
-**`00:05.840:`** I don't know what the process is going to be, if they're going to post that right away.
-
-**`00:05.840:`** You know, right.
-
-**`00:05.840:`** And he was right up to a point
-
-**`00:05.840:`** It's a documentary and it's awesome.
-
-**`00:05.920:`** I like that.
-
-**`00:05.920:`** But this one group of young filmmakers, I said, okay, well, with what you're using now, I'm not going to say names.
-
-**`00:05.920:`** What is this feature you're calling?
-
-**`00:05.920:`** And you know, my opinion about that is just whoa
-
-**`00:05.920:`** But if you use absolute links, when you move a website from one box to another, you have to change everything and it's ridiculous.
-
-**`00:05.920:`** 0.
-
-**`00:05.920:`** Now that's very interesting because to me, Twitter is all about work.
-
-**`00:06.000:`** So I'm still putting that one back together.
-
-**`00:06.000:`** It was just like, this is my preference.
-
-**`00:06.000:`** And periodically he would open up that file, play it full screen and turn to the producer and go
-
-**`00:06.000:`** Right.
-
-**`00:06.080:`** So, then, how did you get from Minneapolis out to Hollywood?
-
-**`00:06.080:`** What type of work are you doing these days?
-
-**`00:06.080:`** Like, it's going away from that.
-
-**`00:06.080:`** So I was like, hmm.
-
-**`00:06.080:`** I know.
-
-**`00:06.080:`** You know, I have friends that work at Adobe, and I have seen many an Al Mooney demo.
-
-**`00:06.080:`** And that promise was, these magic computer boxes will make our life better.
-
-**`00:06.080:`** This is three years old now.
-
-**`00:06.080:`** I actually have seen some of those.
-
-**`00:06.080:`** Except for the fact that, you know, about oh fifteen, fourteen years ago
-
-**`00:06.080:`** Right.
-
-**`00:06.080:`** When you give somebody a web address
-
-**`00:06.160:`** Um, well, gosh, my first nonlinear editor was a Marconi 8-plate.
-
-**`00:06.160:`** Right.
-
-**`00:06.160:`** And that's to me, it's what was interesting about the film was
-
-**`00:06.160:`** com slash Chris Fenwick.
-
-**`00:06.240:`** And it's kind of nice because
-
-**`00:06.240:`** I actually have one of the listeners has sent me a chart with the dates.
-
-**`00:06.240:`** No, no, I did not.
-
-**`00:06.240:`** But yeah, I avoided it like the plague for a long, long time.
-
-**`00:06.240:`** Well, we're a workflow specialist.
-
-**`00:06.240:`** I think there is a bad side, but I believe that the good outweighs the bad.
-
-**`00:06.240:`** Okay, so but it but by using um relative links
-
-**`00:06.320:`** I had contacted Michael Garber and I said
-
-**`00:06.320:`** I'm just going to say to me
-
-**`00:06.400:`** And if I look at the way I used to edit green screen shoots, a bunch of talking heads.
-
-**`00:06.400:`** And I mean, you know, that's that's the whole thing is, you know, we believe Final Cut 10 works.
-
-**`00:06.400:`** Yeah, that's a whole other conversation.
-
-**`00:06.400:`** You know, and it was his it was his trick.
-
-**`00:06.400:`** And that's all I would shoot.
-
-**`00:06.400:`** But very cool.
-
-**`00:06.400:`** So if you think of it and you have a little extra time, I want to ask a favor of you.
-
-**`00:06.400:`** I love their music, and we're going to talk about them a lot in the future.
-
-**`00:06.480:`** He had every piece of equipment and
-
-**`00:06.480:`** So I was kind of a floater because I had experience in both.
-
-**`00:06.480:`** Whereas if you can key chroma key if you can chroma key DV footage, you can do anything.
-
-**`00:06.480:`** It's like tic tacs that have footage on.
-
-**`00:06.480:`** And oh, well, don't you want to go home earlier or get more done?
-
-**`00:06.480:`** Yeah, exactly.
-
-**`00:06.480:`** Yep.
-
-**`00:06.560:`** And I was right about that.
-
-**`00:06.560:`** I mean, it very is it very much is kind of like 99, 2000, 2001, where people were like
-
-**`00:06.560:`** You know?
-
-**`00:06.560:`** To sum this up, though, it
-
-**`00:06.560:`** 6 and now obviously with 10.
-
-**`00:06.560:`** You know, that's that's really
-
-**`00:06.560:`** Yeah, just something like that.
-
-**`00:06.640:`** I'm just keeping them on track.
-
-**`00:06.640:`** It's painful for me to watch people waste their time, you know, doing things
-
-**`00:06.640:`** People that didn't have a job.
-
-**`00:06.640:`** I just love it.
-
-**`00:06.640:`** co and I'm forgetting the gentleman's name that always starts the
-
-**`00:06.640:`** Oh, well, I mean, Darren at fcpworks.
-
-**`00:06.720:`** And he was like all into that.
-
-**`00:06.720:`** So, the guy that you were working for, what was his name?
-
-**`00:06.720:`** Yeah, this was in the 90s though when it was
-
-**`00:06.720:`** Yeah, yeah.
-
-**`00:06.720:`** But it's awesome when they do, you know, and the fact that
-
-**`00:06.720:`** There has always been things like, you know, I really wanted to be able to have a centralized
-
-**`00:06.720:`** I am on Twitter and I um
-
-**`00:06.720:`** So that's cool.
-
-**`00:06.800:`** And I was like, that looks pretty cool.
-
-**`00:06.800:`** I think for the era of DV, that five or six years, whatever.
-
-**`00:06.800:`** And this and honestly, this has nothing to do with Final Cut 10.
-
-**`00:06.800:`** And I'm actually working.
-
-**`00:06.800:`** com, a relative address says
-
-**`00:06.800:`** Yeah, I mean, that would be useful.
-
-**`00:06.880:`** It was fun seeing you at the NAB.
-
-**`00:06.880:`** And it's
-
-**`00:06.880:`** The keychain format.
-
-**`00:06.880:`** I wonder if I could get Al Mooney to come and be a guest on this show.
-
-**`00:06.880:`** And there's so often
-
-**`00:06.880:`** That now everybody can do their job.
-
-**`00:06.880:`** I mean, to answer the earlier question, I had some time to actually think of it.
-
-**`00:06.880:`** Do they do it well?
-
-**`00:06.960:`** Of course, when you look at it from the inside, it is very difficult.
-
-**`00:06.960:`** But I still can usually most often fix things.
-
-**`00:06.960:`** Yeah, this was a
-
-**`00:06.960:`** And I bought the blue and white G3 and final cut and brought it in.
-
-**`00:06.960:`** Our 3D Red Epic footage.
-
-**`00:06.960:`** And I love that stuff like that happens.
-
-**`00:06.960:`** Okay.
-
-**`00:06.960:`** Because, you know, I owned an HVX 200 when it came out.
-
-**`00:06.960:`** Yeah, so so at any rate
-
-**`00:06.960:`** com slash gfx slash
-
-**`00:07.040:`** Is that correct?
-
-**`00:07.040:`** If you're in that community, it might be good for you.
-
-**`00:07.040:`** Yeah, there've definitely been
-
-**`00:07.040:`** However, if you would take, again, just a half step back, you would realize that
-
-**`00:07.040:`** And yet, we work longer, we are bothered by our bosses more.
-
-**`00:07.040:`** Darren, that is the best way of putting it.
-
-**`00:07.040:`** So that was very nice of them.
-
-**`00:07.120:`** But that's a whole different topic.
-
-**`00:07.120:`** I mean, if you go back 20 years and you looked at the guy who was sitting in the big edit suite.
-
-**`00:07.200:`** That might be the name of the episode, right in the first sentence.
-
-**`00:07.200:`** Okay, so.
-
-**`00:07.200:`** But a lot of like I'm working on about three documentaries right now.
-
-**`00:07.200:`** Oh, I love that phrase.
-
-**`00:07.200:`** And you can, there are ways that you can
-
-**`00:07.200:`** How do you God?
-
-**`00:07.200:`** Okay, and does that make sense if I say it that way to you?
-
-**`00:07.200:`** 0.
-
-**`00:07.280:`** So I got one of my first jobs I worked at in the 90s, it was a
-
-**`00:07.280:`** Yeah, that's a really controversial topic.
-
-**`00:07.280:`** It's really crazy.
-
-**`00:07.280:`** And I'm like, yeah.
-
-**`00:07.280:`** Oh, they're asking you, they're asking Darren why, yeah.
-
-**`00:07.280:`** You can never get time back.
-
-**`00:07.280:`** And now there's like
-
-**`00:07.280:`** And I'm finally getting rid of all the gremlins.
-
-**`00:07.280:`** We're going to have another show for you Monday.
-
-**`00:07.360:`** You know.
-
-**`00:07.360:`** And I've talked, I've spoken with a lot of people.
-
-**`00:07.360:`** Okay.
-
-**`00:07.360:`** It's been viewed, well, at least three million times.
-
-**`00:07.360:`** And I will say this once again because I have been told by people inside Apple.
-
-**`00:07.360:`** Okay.
-
-**`00:07.360:`** Uh
-
-**`00:07.440:`** And it's some pretty cool tricks, and there's some things that I've been doing for years and years.
-
-**`00:07.440:`** But first, I think it's more important that
-
-**`00:07.440:`** But since I, you know, after living in New York for a few years and now here, it's um
-
-**`00:07.440:`** You know.
-
-**`00:07.440:`** But it isn't me, but
-
-**`00:07.520:`** Yeah, it's um you know, it's it's quite a big, you know, undertaking to have to
-
-**`00:07.520:`** Yeah.
-
-**`00:07.520:`** Would it be Richard Taylor?
-
-**`00:07.600:`** That's crazy.
-
-**`00:07.600:`** But people did it.
-
-**`00:07.600:`** We made up a character called Bill Cosby Bukowski.
-
-**`00:07.680:`** Oh boy, that's a tough one.
-
-**`00:07.680:`** Well, that, you know, that's a that's actually a harder question because I kind of
-
-**`00:07.680:`** Okay.
-
-**`00:07.680:`** Why did you spend that much money on this?
-
-**`00:07.680:`** I kind of like this better now.
-
-**`00:07.680:`** XML works amazingly all the pro stuff is
-
-**`00:07.680:`** If you're listening and you gave me a cold, you have to apologize.
-
-**`00:07.680:`** And then that way more people
-
-**`00:07.760:`** Yeah, we used to do 24-hour renders all the time.
-
-**`00:07.760:`** Just apply the same discipline and
-
-**`00:07.760:`** Whereas if you made films when I was a kid, that was like
-
-**`00:07.840:`** And
-
-**`00:07.840:`** You know, when I was at
-
-**`00:07.840:`** What it is, is it's the way you know how to do it right now.
-
-**`00:07.840:`** I had somebody say that to me.
-
-**`00:07.840:`** And they don't want to think that maybe
-
-**`00:07.840:`** And at at Day Afternoon is a guy who's shooting with, I think he shot it with a DSLR.
-
-**`00:07.840:`** So, yeah, I know who he is.
-
-**`00:07.840:`** But
-
-**`00:07.840:`** 1.
-
-**`00:07.920:`** So.
-
-**`00:07.920:`** And that just kind of, you know, it's really kind of surprising because I was one of the first of
-
-**`00:07.920:`** That also can be seen as a bad thing.
-
-**`00:07.920:`** And that's to me, that's
-
-**`00:07.920:`** Gotcha.
-
-**`00:07.920:`** Darren had told me after we stopped the recording, he said, yeah, kind of on a little bit of medication.
-
-**`00:08.000:`** Yes.
-
-**`00:08.000:`** It's well, you know, it's
-
-**`00:08.000:`** I shy away from 3D.
-
-**`00:08.000:`** But, I mean, they they have like
-
-**`00:08.000:`** Um he made a piece called
-
-**`00:08.080:`** So it's a couple of tutorials, and I love premium beads.
-
-**`00:08.080:`** Right.
-
-**`00:08.080:`** And it hasn't been.
-
-**`00:08.080:`** So, anyway, what's the point?
-
-**`00:08.080:`** I did not realize.
-
-**`00:08.160:`** It it's just more
-
-**`00:08.160:`** We've been trying to do we have a whole show we're going to do about that.
-
-**`00:08.160:`** Yeah.
-
-**`00:08.160:`** But
-
-**`00:08.160:`** I would shoot a couple takes of.
-
-**`00:08.160:`** 1 I was
-
-**`00:08.160:`** I actually now have a list in my phone, and the number one thing on my list, I had forgotten I made that list.
-
-**`00:08.240:`** You just drag it on.
-
-**`00:08.240:`** Help me out here.
-
-**`00:08.240:`** It's the same thing with film.
-
-**`00:08.240:`** You know what?
-
-**`00:08.320:`** And they had heard him on the podcast.
-
-**`00:08.320:`** I'm going to just go on a funnel little mini rant here.
-
-**`00:08.320:`** What kind of advice do you give people?
-
-**`00:08.320:`** He did a thing called Iron Baby, which is a takeoff of Iron Man with his.
-
-**`00:08.320:`** But that's that's the big gripe, and that's that's really the one thing.
-
-**`00:08.400:`** So I did, and he was kind of like grad school.
-
-**`00:08.400:`** Yeah, yeah.
-
-**`00:08.400:`** Yeah, I mean, if you have a good plate that somebody has shot with a nice background.
-
-**`00:08.400:`** And when you have to get it done,
-
-**`00:08.400:`** And I don't know if you heard about soft homage
-
-**`00:08.400:`** Really?
-
-**`00:08.400:`** That did pretty like a couple of those did pretty well.
-
-**`00:08.480:`** He also got tapped
-
-**`00:08.560:`** Yeah.
-
-**`00:08.560:`** It's really difficult to step across.
-
-**`00:08.560:`** I mean, if you want to make feature films, you might want to go to
-
-**`00:08.560:`** It's it's just uh it's just such a nightmare for me.
-
-**`00:08.560:`** You know, when you swing two bats to make it
-
-**`00:08.560:`** It just
-
-**`00:08.560:`** I mean, you know, it's interesting that, you know, the
-
-**`00:08.640:`** And this evening, we're going to talk with Darren Rourke.
-
-**`00:08.640:`** You know, that guy in the background going, premiumbeats.
-
-**`00:08.640:`** Um
-
-**`00:08.640:`** Crazy.
-
-**`00:08.640:`** And I don't know, it.
-
-**`00:08.640:`** Actually, wait, YouTube will tell me that somewhere.
-
-**`00:08.720:`** Way back.
-
-**`00:08.720:`** I don't know, I've never heard that term.
-
-**`00:08.720:`** Can I just, you know, I'll bring it, I'll even bring in my own computer if you let me.
-
-**`00:08.720:`** Yeah.
-
-**`00:08.720:`** I don't even know what I'm trying to say here.
-
-**`00:08.720:`** That's the one.
-
-**`00:08.800:`** First day it came out.
-
-**`00:08.880:`** So
-
-**`00:08.880:`** You much more eloquently said exactly what I was trying to say.
-
-**`00:08.880:`** Yeah, this is what I've read.
-
-**`00:08.960:`** They were.
-
-**`00:08.960:`** And this is true for our business as well as any others.
-
-**`00:08.960:`** But it's just not true.
-
-**`00:08.960:`** That library file has the same relative path.
-
-**`00:09.040:`** Yeah, that's interesting.
-
-**`00:09.040:`** Okay.
-
-**`00:09.040:`** So you can lock them.
-
-**`00:09.040:`** So
-
-**`00:09.040:`** Right.
-
-**`00:09.040:`** Okay.
-
-**`00:09.120:`** Whereas
-
-**`00:09.120:`** You might spend a little bit more time now.
-
-**`00:09.120:`** That's why I'm a huge fan of YouTube.
-
-**`00:09.120:`** What I'm kind of talking about is, like, for example, on
-
-**`00:09.200:`** Minneapolis.
-
-**`00:09.200:`** And the reason it hasn't been is that we've been given so many options
-
-**`00:09.280:`** So I came to LA.
-
-**`00:09.280:`** Well, it kind of is divided into
-
-**`00:09.280:`** I have a film where the
-
-**`00:09.280:`** And
-
-**`00:09.280:`** Yeah, he did that one.
-
-**`00:09.360:`** I don't even know why I would care about Softimage.
-
-**`00:09.360:`** Not that he didn't probably didn't have plenty of things that he actually did need to render, but
-
-**`00:09.360:`** Don't put me on the spot like that because I'm the guy who asked the questions.
-
-**`00:09.440:`** But find the ladder that you want to climb and
-
-**`00:09.440:`** And I hated it at first.
-
-**`00:09.440:`** So I put it down for a few months, and then
-
-**`00:09.440:`** Very, very valuable tic tacs.
-
-**`00:09.440:`** Yes.
-
-**`00:09.440:`** Right.
-
-**`00:09.440:`** We have been promised something when it came to computers.
-
-**`00:09.520:`** I mean,
-
-**`00:09.520:`** So whatever oh, yeah, me too.
-
-**`00:09.520:`** Cause I need
-
-**`00:09.520:`** I'll say this: I'm working so much less, I can produce three hours of podcasts a week.
-
-**`00:09.520:`** It's just the cream does rise to the top.
-
-**`00:09.520:`** Yeah.
-
-**`00:09.520:`** Darren, we will talk again.
-
-**`00:09.600:`** So you've cut on Avid.
-
-**`00:09.600:`** Take care, and we will be back then.
-
-**`00:09.680:`** How would you classify that experience for you?
-
-**`00:09.680:`** Right.
-
-**`00:09.680:`** You know, this is like a joke.
-
-**`00:09.680:`** Can you let me add that thing?
-
-**`00:09.760:`** And they've since stopped it.
-
-**`00:09.760:`** And the guys that
-
-**`00:09.760:`** What are the pros and cons on those two fronts?
-
-**`00:09.760:`** He's got a lot of people looking at his work.
-
-**`00:09.840:`** Okay, so now from an edit.
-
-**`00:09.840:`** Oh, we pay you enough that you can buy your own edit system?
-
-**`00:09.840:`** Right.
-
-**`00:09.920:`** Like even the Fargo T V show is now
-
-**`00:09.920:`** Right.
-
-**`00:09.920:`** I mean, I guess there was that
-
-**`00:09.920:`** I love having those conversations with people now.
-
-**`00:09.920:`** There's obviously stuff about the cloud.
-
-**`00:09.920:`** Gotcha, gotcha.
-
-**`00:09.920:`** And those particular files.
-
-**`00:10.000:`** Were you a
-
-**`00:10.080:`** You know, just fine.
-
-**`00:10.080:`** Right.
-
-**`00:10.080:`** And so it's been upgraded.
-
-**`00:10.080:`** Interesting.
-
-**`00:10.160:`** Okay.
-
-**`00:10.160:`** He does the interviewing.
-
-**`00:10.240:`** Okay?
-
-**`00:10.240:`** com is my email address.
-
-**`00:10.240:`** So it that was still work, though.
-
-**`00:10.240:`** I knew you mentioned Funny or Die.
-
-**`00:10.320:`** What was your logic there?
-
-**`00:10.320:`** Because of the size of the tape.
-
-**`00:10.320:`** And
-
-**`00:10.320:`** 1 completely different again.
-
-**`00:10.400:`** So that's kind of
-
-**`00:10.400:`** Oh, yeah, yeah, yeah.
-
-**`00:10.400:`** I won't say the exact words of what he said to me.
-
-**`00:10.400:`** That's ultimately.
-
-**`00:10.400:`** The feature requests that I would
-
-**`00:10.560:`** But there's a couple of tutorials coming about
-
-**`00:10.560:`** And like, I find that kind of stuff
-
-**`00:10.640:`** You might actually have to go backwards, cross over, and then go back up.
-
-**`00:10.640:`** And as far as editing,
-
-**`00:10.640:`** Right, right, right.
-
-**`00:10.640:`** As soon as that, you know, when I saw that
-
-**`00:10.720:`** We all know the people that are.
-
-**`00:10.720:`** Yeah.
-
-**`00:10.720:`** He also did Dragon Baby.
-
-**`00:10.720:`** Let me ask you one last question, Darren.
-
-**`00:10.720:`** Like if they just have a setting that allows you to, you know, do it anyway.
-
-**`00:10.800:`** I had to work on.
-
-**`00:10.880:`** And we, you know
-
-**`00:10.880:`** However, what I was referring to
-
-**`00:10.880:`** That you really do
-
-**`00:10.960:`** Now, Darren is a guy I met at NAB this year.
-
-**`00:10.960:`** And when you're standing at the bottom between the ladders,
-
-**`00:10.960:`** And
-
-**`00:10.960:`** Thank you so much for taking the time to chat tonight.
-
-**`00:11.040:`** com.
-
-**`00:11.120:`** The patented features of Final Cut 10?
-
-**`00:11.200:`** But what you were saying earlier about how
-
-**`00:11.200:`** I mean, I almost like.
-
-**`00:11.280:`** Well,
-
-**`00:11.280:`** Oh my goodness.
-
-**`00:11.280:`** I mean, it's still playing them back natively.
-
-**`00:11.280:`** Okay.
-
-**`00:11.360:`** I see what you're saying.
-
-**`00:11.440:`** Yeah, why, you know.
-
-**`00:11.440:`** He's actually quite good in it.
-
-**`00:11.440:`** Gotcha.
-
-**`00:11.520:`** I I have a lot of respect for people that do that all the time.
-
-**`00:11.520:`** But I'm just I'm the old guy in the room, so I'm telling you.
-
-**`00:11.520:`** I have been for a long time.
-
-**`00:11.520:`** Because the way that final cut
-
-**`00:11.520:`** Okay.
-
-**`00:11.600:`** Yeah, that was the only thing that could really
-
-**`00:11.680:`** But there are people that are
-
-**`00:11.680:`** Right.
-
-**`00:11.760:`** And I see this happen all the time where people
-
-**`00:11.760:`** Okay, he has.
-
-**`00:11.920:`** I was, you know, I was kind of
-
-**`00:11.920:`** I don't
-
-**`00:11.920:`** What does it do?
-
-**`00:12.000:`** Okay.
-
-**`00:12.000:`** Yeah, I mean,
-
-**`00:12.080:`** There are times when.
-
-**`00:12.080:`** So it's it's the feature that I would want is
-
-**`00:12.160:`** Mm-hmm.
-
-**`00:12.160:`** Yes.
-
-**`00:12.240:`** So you're offering y you're offering
-
-**`00:12.320:`** And by then, they had, you know, there's like, I think, two.
-
-**`00:12.480:`** Yeah, yeah, that was great.
-
-**`00:12.480:`** Which is.
-
-**`00:12.480:`** Until then, this is Final Kick Grill.
-
-**`00:12.560:`** Enough of that, let's move forward and
-
-**`00:12.560:`** Maybe uh maybe we need to rethink that.
-
-**`00:12.560:`** If you had the ability to sneak into
-
-**`00:12.800:`** I just.
-
-**`00:12.960:`** Oh yeah.
-
-**`00:13.120:`** And
-
-**`00:13.120:`** Oh yeah.
-
-**`00:13.120:`** It's just.
-
-**`00:13.280:`** And
-
-**`00:13.360:`** Damn it.
-
-**`00:13.440:`** I hope it came across okay.
-
-**`00:13.600:`** I like
-
-**`00:13.840:`** No.
-
-**`00:14.160:`** Yeah.
-
-**`00:14.480:`** I
-
-**`00:14.480:`** Later, later.
+**[`1:15:34.240`](https://cdn.fcp.cafe/grill/FCG041-Darren-Roark.mp3#t=4534.24)** I don't even know. It's Thursday night, Friday so this is the Friday show. We're gonna have another show for you Monday. Take care and we will be back then. Until then, this is Final Cut Grill. later.

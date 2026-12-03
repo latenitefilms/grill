@@ -20,1786 +20,415 @@ A great log will make your edit smoother. The problem is, no one ever bothers lo
 
 - [Chris Fenwick](http://chrisfenwick.com)
 - Philip Hodgetts - @ PhilipHodgetts
-- Philip Hodgetts - @twitter
+
+---
+
+## Sponsors
+
+- PremiumBeat
 
 ---
 
 ## Transcription
 
-**`00:00.001:`** So we built in a time machine.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** I mean really tapping these buttons is just really so very simple.
+**[`00:00.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=0.00)** hit this little button for this little magnify button. Hey, good morning, welcome to another episode of Final Cut Grill. This is 071. Good grief. With Philip Hodgetts. So, um, uh, Philip Hodgetts runs a company called Intelligent Assistance, and they have several products that date back to Final Cut 7 era, and they also have a new product.
 
-**`00:00.080:`** Gotta hit this little button for this little magnify button.
+**[`00:23.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=23.64)** Well, it's not really new, but they have a thing called lumberjack. And we're going to talk a lot about lumberjack. And I got to say that, before you go, oh, yeah, lumberjack, I know all about that. I've seen people talk about Lumberjack.
 
-**`00:00.080:`** And because that was why I put the blog together in the first place, was because I wanted to share what I was thinking about metadata amongst a lot of other things.
+**[`00:37.620`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=37.62)** I seen Philip himself live, demo, Lumberjack. And I think it, it, it, um, it suffers from being one of these things like you don't even know you need it yet, right? So it's like it, like I've said about Final 510, it solves problems you don't know you even have.
 
-**`00:00.080:`** Because quick look was the code was already working.
+**[`00:54.540`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=54.54)** And I think that, um, I think that this episode really bears a good listen to because I actually get to the point in it where I'm much more interested in lumberjack than I was. I thought it was very clever before, but now I'm starting to see other ways that I can actually use it in some of the types of things that we do.
 
-**`00:00.160:`** I don't know whether that's normal or not, but I I had my first edition of a sidecar file was in fact a l set of logs with a tape in a zip
+**[`01:16.680`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=76.68)** So I'm very interested in lumberjack. Let me just say that. Now, before we get going, I want to thank the people at Premium Beat for stepping up and choosing to sponsor this show, they've been very generous, and I'm very thankful that they believe in what we're doing to make this possible.
 
-**`00:00.160:`** A Ziploc bag, a very large Ziploc bag.
+**[`01:35.280`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=95.28)** So if you have not checked out Premium Beat, please, I'm going to ask you, just go listen. Just go listen to some music and the reason I like Premium B is that the music is very easy to cut to. It doesn't dominate.
 
-**`00:00.160:`** The problem is everybody has the access to it.
+**[`01:50.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=110.22)** It sounds great. It's great music. And, you know, I've heard people say, well, you know, it's kind of repetitive. I was like, eh, you need to listen more subtly. And frankly, I don't want music to be a featured event. I want it.
 
-**`00:00.160:`** I'm not an editor, but he edits his own pieces because he says, I can't find an editor that I trust.
+**[`02:06.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=126.42)** it's my underscore So anyway, I dig premium beat. I use premium beat. I used it before they were sponsoring the show and I'm just thankful that they're supporting supporting what we're doing. So let's go to the interview now with Philip Hodgetts from Intelligent Assistance.
 
-**`00:00.160:`** School teacher who reads tomorrow's lessons tonight and then teaches it in the morning.
+**[`02:26.940`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=146.94)** Hey, good morning, Philip. How you doing? I'm doing fine. Just be thankful it's not video chat.
 
-**`00:00.160:`** that surprisingly people knew who I was, at least in that community.
+**[`02:33.660`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=153.66)** Yeah, no kidding.
 
-**`00:00.160:`** The unfortunate thing was that Media One hundred is a hardware focused company or was in those days, and Apple is a software focused company largely.
+**[`02:37.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=157.20)** Well, that was good. That was the 1st goal of my interview. I got to tell you, I don't know why, but I'm actually nervous to talk to you. Why? I don't know. You know, I've been following you for so long. And I don't know.
 
-**`00:00.160:`** like Final Cut Pro Classic, it really is just built on these old QuickTime frameworks or application programming interfaces.
+**[`02:49.080`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=169.08)** I just, it's, it's kind of weird, but I, I, one of my goals was I wanted to get you to do one of your big Philip Hodgetts's laughs and I kind of got that already. So we're good, we're doing good. Everything's going good.
 
-**`00:00.160:`** No, they were all done in Wired Sprite animation, so they were incredibly small.
+**[`02:57.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=177.60)** Okay, good. Go, one achieved.
 
-**`00:00.160:`** business model for QuickTime within Apple.
+**[`03:00.300`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=180.30)** So anyway, and it's still not even 10 in the morning. Yeah, there you go. I think one of the things that I've always appreciated about you and I've watched you now for a long time is you've always seen, you've always had the ability to like see through the fog of what is coming and kind of do that Gretzky thing where you get to where the puck is going to go.
 
-**`00:00.160:`** a couple of years ago and started to do a sixty four bit overlay called the QT kit.
+**[`03:25.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=205.38)** And when you 1st started talking about Final Cut 10 and the whole metadated thing, I don't know, I know that you, you're the one person I know that has a shorter commute than me.
 
-**`00:00.160:`** So these are the low level frameworks.
+**[`03:37.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=217.02)** And I know that, and you know, we've talked before in the past and you said, oh, yeah, I don't really have time to listen to a lot of podcasts. So I know you don't hear this. I've mentioned you many times on this show.
 
-**`00:00.160:`** So all that interactive stuff has gone in into oh, I should have should have got this clear in my head before I started the sentence.
+**[`03:46.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=226.14)** And, um, in your uh, talking about, um, when you 1st started talking about AV Foundation. I was reading that, I was like, I don't get this. What's going on? And when you started talking about metadata. I was like, oh, good grief, can you give it a rest, but you were so right on.
 
-**`00:00.160:`** They're all based on Quartz Composer.
+**[`04:01.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=241.38)** You were so absolutely right on. And it, I don't know. I've always appreciated that about you. The funny thing about the metadata. side of things is that I don't really recall when I started talking about metadata as being important. I would imagine you could go back in your blog, but I know, but then he goes back before that, even, because that was why I put the blog together in the 1st place was because I wanted to share what I was thinking about metadata amongst a lot of other things.
 
-**`00:00.160:`** added metadata, which is human intervention.
+**[`04:28.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=268.14)** But it just always seemed to me. I was always one of these people that logged meticulously right back from the 1st day I overshot anything. I don't know whether that's normal or not, but I had in my 1st edition of a sidecar file, was, in fact, a set of logs with a tape in a zip, a Ziploc bag, a very large Ziploc bag.
 
-**`00:00.160:`** Well, I don't know.
+**[`04:48.540`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=288.54)** That was my 1st instance of a side car. Yeah, absolutely. I mean, I could, you know, that's that's best practices that I think that, you know, and this is actually just the trend in the in the business, when you, you know, to borrow the term and I hate it, but it does make sense. When you democratize the technology and you give it, you give everybody the access to it, the problem is, is everybody has the access to it.
 
-**`00:00.160:`** If you've done any of those things and put a name on it, then you've entered metadata.
+**[`05:13.560`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=313.56)** That's true. I mean, this is up both the +and an negative thing. And I've been talking about this democratization, or more importantly, or to me, I think it's just simply a switch to where video production per se becomes another form of literacy.
 
-**`00:00.160:`** So we have this spectrum.
+**[`05:28.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=328.02)** And as with traditional reading, writing literacy, Most people read and write. Most people do not make their primary profession from their ability to read and write, but go back, you know, 150 years, and it was very possible for somebody to make a very good profession out of the fact that they could read and write.
 
-**`00:00.160:`** too far down the rabbit hole, every edit that we do do is really a set of transform uh metadata to transform those original clips into something finished.
+**[`05:45.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=345.12)** Even slaves back in the Roman times were often the ones that could read and write because the slave owner was too busy. So I think that we are seeing a world where everybody produces video just to show their family, as part of a report, for all sorts of reasons.
 
-**`00:00.160:`** And in production, most people think about source metadata as this technical stuff from the camera, and that's great.
+**[`06:03.780`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=363.78)** So that's why we have, so many sales, along linear editing software, when the Department of Labor and Statistics says there's only 255000 professional film and TV editors in the country. So there's some distance between what's a professional film and TV editor and how do we sell a 1000000 seats of final cut pro 10.
 
-**`00:00.160:`** I generally tend to make it.
+**[`06:22.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=382.38)** Yeah, no, and I totally agree with what you're saying. As a matter of fact, I had a episode of a few months ago with a friend of mine who, unfortunately, has since passed away, but one of the things that he talked about, you know, he's an interest, he was a, Gordon Fleming, good friend.
 
-**`00:00.160:`** Magic happens and it's back in Final Cut Pro, fully logged.
+**[`06:41.580`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=401.58)** Gordon had talked about how, you know, he was not an editor. He's a corporate, you know, uh, worldwide sales manager, vice president, whatever I can't remember his title was. But he was in sales. And he talked about exactly what you're saying, that the ability to push some files around and, you know, make a short sample of what he needs his staff to be able to do.
 
-**`00:00.160:`** and folder for the keyword collection for the other keywords.
+**[`07:08.100`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=428.10)** That was part of his literacy. Exactly. He was saying exactly what you're saying. And it is true that, you know, Apple has done that. You know, I, um, just Friday's episode was with a guy named Kat, uh, Chad Kukahiko, and he's, he's one of the guys that run, we make movies down there in, in LA.
 
-**`00:00.160:`** that Merriam Webster has redefined the word literally to include figuratively.
+**[`07:30.180`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=450.18)** And he said he goes, I'm a director. I'm not an editor, but he edits his own pieces because he says, I can't find an editor that I trust. And that can be a problem too. I mean, and people stay with software and workflows that, let us say, are not state of the art because they're proven and because it's the preferred workflow of somebody that they trust.
 
-**`00:00.160:`** is that it's creating markers of a fixed time duration split around the moment you hit the button.
+**[`07:50.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=470.64)** Yeah, exactly. Anyway, so you came from Australia. And I think like the early 2000, 2001, How did you get to the States? I bought a modem to join the medium 100 email list. Right. And I think that's where I think that's where you and I 1st crossed paths back in the media 100 days.
 
-**`00:00.160:`** the simple little things.
+**[`08:10.440`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=490.44)** Very likely. And so, and there's a direct line between buying that mode and becoming part of that community, discovering that an early adopter who shares information they learnt last week, this week, is perceived as being somewhat smarter than the average. So I managed to manage to fool a lot of people that I knew what I was talking about because I listened to a lot of other people who collectively knew what we were talking about.
 
-**`00:00.160:`** Discussion.
+**[`08:32.520`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=512.52)** It's like a schoolteacher who reads tomorrow's lessons tonight and then teaches it in the morning. I have taught teachers teaching video production one week ahead of their class, yes. Wow. But that was that was high school, so that was probably not so serious.
 
-**`00:00.160:`** that have assistance.
+**[`08:47.280`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=527.28)** But you were only a week ahead of them. Exactly. So, and when did you move to the States? Well, yeah, so it became that community. It started to, 1998 was the 1st year I came to NAB and discovered that surprisingly, people knew who I was, at least in that community. And we started producing training products for Final Cut Classic.
 
-**`00:00.160:`** You know, it's interesting.
+**[`09:07.560`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=547.56)** We were the 2nd product out behind DV Creators, and we got ahead a distributor and we decided that in 2001 that the distributor shipment wasn't really working out. They were really only interested in one of our products. So we came over for 4 weeks in February of 2001 and I got back to Australia, I think, sometime in 2003.
 
-**`00:00.160:`** Straight away within two minutes, instead of having to spend half a day or a day logging and then start then find your piece your logged material and make a string out.
+**[`09:30.180`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=570.18)** Oh, really? You can't, whoa, whoa, whoa. You came for 4 weeks and didn't leave for 2 years? Something like that, yes.
 
-**`00:00.160:`** do that creative work that the editor is paid for instead of you know the drudgery work my whole my whole focus we know with with credit with the f editor um
+**[`09:39.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=579.00)** Turns out there's a funny phenomenon about Americans in general. And that is if you go out, step outside the country, you disappear into foreign and you kind of, and you kind of almost don't exist. Yeah, we call it dragons be there. Yeah.
 
-**`00:00.160:`** If you're there as an editor, you're being paid presumably for your creative and storytelling skills, not your ability to select clips and go synchronize.
+**[`09:54.480`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=594.48)** something like that. So every time we were in the United States, things would move forward. And every time we were out of the United States, things would not move forward, even on things that were handled by phone and email, I found it a very interesting phenomena.
 
-**`00:00.160:`** It's not been submitted to the store yet, but will be when Greg gets back from Australia.
+**[`10:05.880`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=605.88)** So because we were here, certain opportunities arose, to do the Boris Red, intelligent assistance, for example, existence, for example. Those sort of things arose because we're here. So we, you know, renewed a visa, business visa, renewed a business visa, and then decided to change it to a more permanent category.
 
-**`00:00.160:`** So for example, you're a cameraman, you're on a tripod, your phone is sitting on the table down the front and the speaker just finished about 30 seconds of the best wisdom you've ever had.
+**[`10:25.800`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=625.80)** Very cool. Yeah, no, I remember you from the media 100 days as well, because that's how I got to hear. And don't you think Final Cut Pro 10 reminds you of Media 100?
 
-**`00:00.160:`** Final Cut Pro 10.
+**[`10:37.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=637.86)** Ah, wow, that's an interesting question.
 
-**`00:00.160:`** Perhaps individualized version.
+**[`10:42.480`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=642.48)** Oh, it doesn't, but why do youth say it does? The way that you can use Media 100 and it's big appeal was the simplicity of the approach, you know, almost anybody could grab Media 100 ingest material, put it out in a timeline, send it to After Effects, and then send it back out to a take.
 
-**`00:00.160:`** or system.
+**[`11:01.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=661.38)** Yeah, do you remember the Media 100 ads, fire your editor? Exactly. I did a comparison between a videography article that... See, that's all fading now. Somebody did. The founder. Yeah, the founder of John Molinari. Oh, Meet you 100. Oh, yeah. And then when and almost exactly the same speech when Steve Jobs introduced the iMac DV and iMovie and they were both talking about this democratization, having the editing tools on the desktop.
 
-**`00:00.160:`** It's very, very cool.
+**[`11:31.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=691.26)** The unfortunate thing was that Media 100 is a hardware focus company or was in those days. And Apple is a software focus company largely. Yeah. Now, it's very true that that is what happened. Let's talk about, if you don't mind, I'd like to hear it straight from the horse's mouth, you know, the significance of the change from Quick Time to AV Foundation.
 
-**`00:00.160:`** It's a thing that's going to keep me going for the next 20 years.
+**[`11:58.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=718.86)** For most people, the transition is going to be fairly seamless because we're talking about things that largely are under the hood in the operating system. People do tend to think of quick time as that player, but the player was probably the least important part of quick time, and the player alone would, if you took the player and put it onto a system without quick time, then the player would do nothing because like Final Cut Pro Classic, it really is just built on these old quick time frameworks or application programming interfaces, people may have heard the term API.
 
-**`00:00.160:`** About metadata, and he's been a very clear, he's had a very clear view of it all along, and it's been very informative to watch him and to listen to him.
+**[`12:30.960`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=750.96)** It just, it's a, it's a great thing because it's, well, let's Apple do all the really hard work and the developer to sit on top of that and use the results very nicely. Now, the thing about quick time is that it's now a little over 20 years old, and you may have noticed a few changes in computers over that time, just a couple. I don't know.
 
-**`00:00.160:`** I'm going to be there.
+**[`12:49.320`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=769.32)** I'm not really sure what you're talking about And so the, the, all-encompassing multimedia framework that was quick time and there was so much more to quick time than almost everybody ever, ever um, explored. I mean, you could do the whole empty set of transitions was built into quick time, or 133 of them.
 
-**`00:00.160:`** And I got to say, you know, and I've said it on the show, that there have been times when I'm like, yeah, Philip, give it up But but he was he was right on all along and I appreciate uh I personally very much appreciate what he's done uh for our community.
+**[`13:07.920`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=787.92)** There were filters. Wide Sprite, so what built our 1st intelligent assistance. When you have a 20, a 100 megabyte hard drive. You can't put 250 megabytes of quick time movies on there for a training product. Now, they were all done in Wide Sprite animation.
 
-**`00:00.240:`** Several products that date back to Funnel Cut 7 era.
+**[`13:22.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=802.38)** So they were incredibly small. We put 3.5 hours of training in something like 3.5 megabytes. Wow. Yeah, it's ridiculously small. But most of that is not being used anymore. I mean, the interactive components of QuickTime were never really used to their full extent.
 
-**`00:00.240:`** How are you doing?
+**[`13:38.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=818.64)** I think largely because there was no business model for quick time within Apple. So time marches forward and we made an attempt to bring 32 bit quick time. Also, honestly, C API into the modern era a couple of years ago and started to do a 64 bit overlay called the QT kit. But QT kit was itself deprecated at the last WWDC, and deprecated means do not write new code against this framework because at some point it will go away.
 
-**`00:00.240:`** for stepping up and choosing to sponsor this show.
+**[`14:04.680`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=844.68)** Exactly. The MOV format is not going away. But a lot of the old codex that we use will lose access to those. AV Foundation, on the other hand, started on the phone. They show the QuickTime logo on the phone, but there's never been any media playback using QuickTime code on iOS.
 
-**`00:00.240:`** it sounds great.
+**[`14:23.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=863.22)** And it seems that there was a point where QTKit was being developed, then there was a big hiatus and we saw the starting of playback of media on early versions of the iPhone and iOS. And that framework was called AV Foundation in the early versions, it was very, very sparse.
 
-**`00:00.240:`** Well, that was good.
+**[`14:42.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=882.42)** AV Foundation itself is built directly onto Core Media and Core Animation and Core Audio. So these are the low-level frameworks. And that's, truthfully, that's largely where Final Cut Pro 10 is written. AV Foundation is a higher level framework for developers to use, but if you want real serious control of your performance, you have to step down into the lower level and write more code yourself.
 
-**`00:00.240:`** And when you started talking about metadata, I was like, oh, good grief.
+**[`15:06.180`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=906.18)** But now AV Foundation for Media Playback provides some very excellent tools for developers where we developed, Greg developed an app for our lumberjack system ecosystem called Backlogger, so that you can log existing footage. And it's a very simple app, because all, you know, for media playback, you simply call a, I think it's called AVKit, which provides you with a very simple configurable program, player that the programmer gets for like writing 3 lines of code.
 
-**`00:00.240:`** most people do not make their primary profession from their re ability to read and write, but go back 150 years and it was very possible for somebody to make a very good profession out of the fact that they could read and write.
+**[`15:34.560`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=934.56)** Right. Um, I want to talk about your apps in a second, but so, so the primary thing that we're seeing as users is we're seeing this change, I, I, I've explained it to people, and probably wrong, that, you know, like, for example, QuickTime 7 is very much built on QuickTime, but QuickTime 10 is the beginning of sort of the AV Foundation cooks, correct?
 
-**`00:00.240:`** for all sorts of reasons.
+**[`16:01.320`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=961.32)** Correct. Although it's had a kind of check in history. The 1st release of QuickTime Player 10 was still built on QuickTime, likely on TTKit, with a little direct call to the GPU for HT 64 encoded playback. So it was kind of a move towards the future, but wasn't, and it wasn't until Mavericks that the Quick Time Player 10 started to become a more fully featured player and built on AV Foundation.
 
-**`00:00.240:`** So there's some distance between what's a professional film and TV editor and how do we sell a million seats of Final Cut Pro 10.
+**[`16:27.360`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=987.36)** Now, is this why we're starting to see more and more things not work in quick look in the in the OS? No, the quick look thing, like not showing quick look for AVIs, which it did in previous versions, is a deliberate decision on Apple's part to screw us over so that we will start to transfer everything into the new modern going forward formats because support for AVI playback in quick time will go away at some point in the future.
 
-**`00:00.240:`** Very likely.
+**[`16:53.700`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1013.70)** We don't know when, but at probably not the next OS release, but maybe the release after or the release after that. These things will stop, will go away. So the removing of those things from quick lock. It's purely to direct people and push people into that direction. Because Quick Look, the code was already working.
 
-**`00:00.240:`** Yeah, something like that.
+**[`17:11.760`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1031.76)** That's interesting. I was having a conversation with Kevin Monaghan from Adobe and I won't go too much into it because I'm sure I'm probably not supposed to talk about it, but whatever. And he was he was saying that it was, you know, we got to talking about how interesting it is that certain things are not in quick look. And I think it's, and again, in case people don't know, and I, and I know that I've taught people this recently.
 
-**`00:00.240:`** Because we were here, certain opportunities arose to do the Boris Redd intelligent assistance assistant, for example.
+**[`17:36.780`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1056.78)** Quick Look is where you select a piece of media and just hit your space bar. And if it's a movie file, it'll start playing. If it's a still image, it will just open up and show it to you. Um, I tell you one thing that's actually really cool if you're not into the whole, you know, aperture light room thing, is you can open up, you know, 20, 30, 40 still images in quick look. There's actually a little button, then you click that, and you can see thumbnails of all the things you just opened.
 
-**`00:00.240:`** could grab Media 100, ingest material, put it out in a timeline, send it to After Effects, and then send it back out to a tablet.
+**[`18:03.540`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1083.54)** There's a lot of ways to use Quick Look. Um, very interesting. So you think it's very significant that the things that are not showing up in Quick Look now very well may drop support in the future. Absolutely. I mean, not very much made.
 
-**`00:00.240:`** fire your editor.
+**[`18:20.940`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1100.94)** The support will go away in the future. It just when it will go away is the only thing we don't know. So, like, for example, and I'm going to, I'm just going to double check this while we're sitting here because that's, that's the way I can save you a little time.
 
-**`00:00.240:`** People do tend to think of QuickTime as that player, but the player was probably the least important part of QuickTime.
+**[`18:33.540`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1113.54)** The only things that will work going forward. MOV with H 264 or MOV with ProRES. That's it. That's it. So no AVIs. No AVIs, no animation Codec. God, no. And no Codex from 3rd parties. At this point, AV Foundation Codexer only can only be added by Apple.
 
-**`00:00.240:`** Now the thing about QuickTime is that it's now a little over twenty years old, and you may have noticed a few changes in computers over that time.
+**[`18:56.820`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1136.82)** Hmm. So there's no way that somebody... I'm sorry. I've talked over you. I'm sorry. No, I'm famous for talking over people. What do you think of that as a developer and a user? It happens. I mean, change changes inevitable. Long said, the only consonant is change.
 
-**`00:00.240:`** When you have a 20-mega 100-megabyte hard drive, you can't put 250 megabytes of QuickTime movies on there for a training product.
+**[`19:15.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1155.12)** So, you know, get used to the fact that things that you rely on tools like QuickTime player 7 that I still rely on every day are eventually going to go away. We'll find other alternatives. We'll, you know, we'll convert media. With Mavericks, Apple introduced a new feature for Quicktime Player 10 that if you open one of these legacy MOV codex, it will automatically convert it to a modern codec.
 
-**`00:00.240:`** And it seems that there was a point where QTKit was being developed, then there was a big hiatus and we saw the found the starting of playback of media on the early versions of the iPhone and iOS.
+**[`19:40.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1180.14)** Um, and that was a new framework added simply for that transitional purpose. So I think we got to take it very seriously. If you've got MOV with anything but MPEG 4 or H264 in it, or you've got anything other than MPEG 4s and MOVs with prores or H264, plan a transition strategy because you will need it not necessarily tomorrow, but you will need it sometime.
 
-**`00:00.240:`** with a little direct call to the GPU for H.
+**[`20:05.040`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1205.04)** Very interesting. I did not realize that. I mean, I have noticed. You know, I make a lot of animation Kodec movies that I kick out of After Effects and laying in my final cut 10 timelines. So I should probably start moving that stuff to Pro Res 4 by 4, huh?
 
-**`00:00.240:`** the QuickTime Player 10 started to become a more fully featured player and built on AV Foundation.
+**[`20:20.460`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1220.46)** In fact, if you opened one of those animation files into QuickTime Player 10 today, it would automatically convert it to a pro race 4 by four. interesting. Man, I, you know, part of the reason why I love doing the shows. I learn stuff every day.
 
-**`00:00.240:`** Modern going forward formats because support for AVI playback in QuickTime will go away at some point in the future.
+**[`20:34.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1234.26)** I was worried I used to love with the digital production buzz and before that DV guys is because you'd learn so much. Yeah, absolutely. Absolutely. Now that was weird. I just tried to open an animation Kodak movie, and what I thought was Quick Time 10, and an old gray soundtrack pro interface just opened.
 
-**`00:00.240:`** Quick look, and I think it's and again, in case people don't know, and I know that I've taught people this recently, quick look is where you select a piece of media and just hit your spacebar.
+**[`20:54.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1254.00)** Something is hijacked, the... I have no idea what just happened. Don't say, close that. Good grief. MP4, open with QuickTime Player. Yeah, there we go. So it's it's transcoding it right now is what you say. Yeah. Interesting. Wow. Okay, so that's AV Foundation.
 
-**`00:00.240:`** open up twenty, thirty, forty still images in QuickLook.
+**[`21:15.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1275.12)** Definitely the future. And another thing, like as a real life editor, what you, as a real life editor. What we're seeing is that, to me, one of the biggest benefits is I can actually take a frame from my timeline in QuickTime 10.
 
-**`00:00.240:`** Very interesting.
+**[`21:31.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1291.20)** I can export that as a frame. And when I fold that back down into my edit, I can, if I want to, and yes, there's other ways to do this, but I can, if I need to, make that a match frame edit. Because the gamma doesn't get all jacked up like it did in Quake Time 7.
 
-**`00:00.240:`** So I should probably start moving that stuff to ProRes four by four, huh?
+**[`21:47.580`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1307.58)** That's true. The, the, the, the color management support in AV Foundation is, is, well, it's, it's there from the, from the start. Well, no, it was in QuickTime Player, and if you stayed within Apple's ecosystem and only Apple's ecosystem with the right preferences set, the gamma wood match.
 
-**`00:00.240:`** Old gray Soundtrack Pro interface just opened.
+**[`22:04.740`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1324.74)** But if you went to premiere or something like that, premiere did not support Quick Times color management. Um, color sync. That the term, right? The other thing that's the other thing that's happened too is a lot of what was in quick time has gone into other parts of the operating system.
 
-**`00:00.240:`** And when I fold that back down into my edit, I can, if I want to, and yes, there's other ways to do this, but I can, if I need to, make that a match frame edit.
+**[`22:18.900`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1338.90)** So all that interactive stuff has gone into, Oh, I should have should have got this clear in my head before I started the sentence. Um, It's, it's, it's the part of the operating system, courts composer, courts composer. Right. And so that's that's a modern way of doing interactivity for apps and that's the foundation of all of the noise industries and ripple training effects for Final Cut Pro 10.
 
-**`00:00.240:`** Well, it's there from the s from the start, whereas well, no, it was in QuickTime Player and if you stayed within Apple's ecosystem and only Apple's ecosystem with the right preferences set, the the gamma would match.
+**[`22:43.740`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1363.74)** They're all based on courts composer. Yes, yes, yes. Actually, you know, I had, um, I had Nicholas Bond from FX Factory on the show a few weeks ago, and we talked about that. Yeah. Great guy. Yeah, I missed him like 3 times at NAB and I finally, we were finally able to chat a few weeks ago.
 
-**`00:00.240:`** But if you went to Premiere or something like that, Premiere did not support QuickTime's color management, color sync.
+**[`23:03.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1383.42)** All right, then the next thing that I want to talk about is the metadata story, because again, the reason your name comes up all the time in this show is when I try to explain to people that, you know, if you know what you're doing, and if you are looking toward the future, metadata is a huge part of that.
 
-**`00:00.240:`** Quartz Composer, Quartz Composer.
+**[`23:22.800`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1402.80)** You cannot deny that, you know, video and film production today is totally different than it was even 5 years ago. Yep. And, um, like you said, the 1st sidecar file you ever created was a piece of paper in a baggie with a tape.
 
-**`00:00.240:`** The metadata story.
+**[`23:37.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1417.86)** Yep exactly.
 
-**`00:00.240:`** metadata is a huge part of that.
+**[`23:40.920`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1420.92)** And luckily, we have computers now that are keeping some of that information for us. Indeed, indeed. And this is, I think, where intelligent assistant has done so well because you guys are really taking advantage of some of those things and some of the products that you're dealing with.
 
-**`00:00.240:`** Yep.
+**[`24:00.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1440.06)** Yes, yeah. There is a common theme about in all of our apps, about the metadata, either translating it between apps or reporting it or using metadata, say, to merge clips and to promote IXM or metadata into something that's readable. So yes, they're all focused about metadata and almost nobody knows truly what meditator is. And it's not complicated.
 
-**`00:00.240:`** There is a common theme about in all of our apps about the um about metadata, either translating it between apps or reporting it or
+**[`24:22.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1462.86)** The classic explanation is as unhelpful as it possibly can be, and then that is, metadata is data about data, and that's about as helpful as an accountant. Well, I don't know. Sometimes accounts are very helpful, but yes, I understand. Well, it can be accurate without necessarily being helpful.
 
-**`00:00.240:`** you know, serial number, the in the red footage, the the color settings and everything is all part of the metadata.
+**[`24:42.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1482.00)** Most people, the easiest way for most people to understand metadata is log notes. If you've been making log notes or applying keyword ranges in Final Car Pro 10 or making subclips in classic NLEs, If you've done any of those things and put a name on it, then you've invented metadata.
 
-**`00:00.240:`** common.
+**[`24:58.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1498.26)** Now, a lot of metadata comes free. I mean, the source metadata from the camera. So the information about the codec, when it was recorded, what the camera was, you know, serial number, the in the red footage, the color settings and everything is all part of the metadata.
 
-**`00:00.240:`** And a motion classic motion project in the old motion was both a motion XML file, but it was also a QuickTime movie file with a QuickTime interpreter.
+**[`25:11.700`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1511.70)** Um, and that's what I call source metadata, but what we would mostly know as um, as log notes would be what I'd call added metadata in my spectrum of 6 kinds of metadata. I... There's 6 kinds of metadata? I, I, yes, in, in the sort of schema that I, that I've, um, I've sort of generated for myself.
 
-**`00:00.240:`** It was really just a set of instructions to transform the source media into the final result.
+**[`25:31.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1531.26)** Yeah, there are six. There's the source metadata that comes from the camera, added metadata, which is, with human intervention, derived metadata, which is Google, say, for example, taking a GPS cordon and telling you what business is at that location, that would be derived metadata.
 
-**`00:00.240:`** More concise, hopefully, story.
+**[`25:46.440`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1546.44)** Inferred metadata would be that if you knew the location was a church and it was a Saturday afternoon. You could probably reasonably infer that this was a wedding, um, and you could then imply any, was it a wedding algorithm or processing that might be necessary?
 
-**`00:00.240:`** based on that source information.
+**[`26:03.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1563.00)** And they're the foremost common. And that were the 4 that I came up with 1st. And then I realized over time that in fact, there were 2 slightly more esoteric. Oh, um, um, a computer generated transcript would be would be derived metadata as well, whereas a human and a transcript would be would be added metadata.
 
-**`00:00.240:`** Is they're thinking about that, you know, what do I need to do to log this?
+**[`26:20.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1580.22)** So we have this spectrum. The other 2 are what I originally call something like visibly obvious but invisible to the computer metadata. And that's useful metadata like science inside the photograph or dates on the photograph or the fact that people are wearing certain clothing in a certain location.
 
-**`00:00.240:`** the Philip Hodgett's Let's Log Everything method, we must hold on to this.
+**[`26:38.880`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1598.88)** So you can use that metadata to correlate with other metadata and build a bigger picture. Like correlating your foursquare check-ins with your tweets and your Facebook updates to spy on you and stalk you. Okay. By my records there's one more. There's one more and that is transform metadata.
 
-**`00:00.240:`** Yeah.
+**[`27:00.240`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1620.24)** That is metadated that takes the source, whatever, and transforms it into something. Most obvious would be a flat image with a color lookup table. So the transformed result is the color lookup table. But we can really go back to things like a motion project, an emotion classic motion project in the old motion, was both a motion XML file, but it was also a quick time movie file with a quick time interpreter.
 
-**`00:00.240:`** which is where I generally track the content of an interview or something like that.
+**[`27:24.180`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1644.18)** So, in fact, it was really just a set of instructions to transform the source media into the final result. And technically, if you really want to go down this path a little too far down the rabbit hole, every edit that we do is really a set of transform metadata to transform those original clips into something finished.
 
-**`00:00.240:`** lumber yard application going with the theme because a lumberjack is a logger, so the logging theme is kept up with the lumber yard application.
+**[`27:41.160`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1661.16)** Yeah, no absolutely. I mean, that is what we do is we reorganize ones and zeros to tell a different, more concise, hopefully, story. Yeah, yeah. So that's my that's my spectrum of metadata. and that's the way I think we will find them very useful.
 
-**`00:00.240:`** you gave us the name in the Lumberyard logging interface, why wouldn't we use it into a title when we come to Final Cut 3?
+**[`27:55.320`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1675.32)** At the moment, we're really focused on source metadata, and in production, most people think about source metadata as the technical stuff from the camera, and that's great. That can be used to automate workflows, based on parameters will automatically transcode it to other things or move it to here based on that source information.
 
-**`00:00.240:`** Remembering, of course, that we we use a very simple title, but if you go into the Timeline Index, Select All Titles, and just drag a new design of your own choosing on top of those titles, you will replace them and update them to your design instantly.
+**[`28:11.460`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1691.46)** But as editors, it's really the derived, inferred, but added metadata that will become important. Yeah, I think the added is where is where most people stop, is they're thinking about that. You know, what do I need to do to log this? I mean, so often, you know, and this is where the Philip Hodgetts, let's log everything, um, method, we must hold on to this.
 
-**`00:00.240:`** Yeah, I love the timeline index.
+**[`28:38.580`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1718.58)** And I think that unfortunately, more and more people are foregoing the concept of logging while you're shooting. I mean, I can't tell you how many times I will get a card of data. and they'll say, yeah, just go to the last take.
 
-**`00:00.240:`** Instead of checking that checkbox on and off, I would have to go send an in point, an out point, command K, type the first couple of letters, or use the keyboard shortcut for the keyword range that I wanted to apply.
+**[`28:54.900`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1734.90)** Yeah. You know? And it's like, uh, yeah, maybe, but I'd like to know where the 3rd take started because I might want to pull that one word out and fly it in because you mush mouth the word in there. Can you just tell me where that started?
 
-**`00:00.240:`** it's only when I tried to I went back to to try and use Final Card after using Lumberjack I realized just just how easy and simple Lumberjack is.
+**[`29:10.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1750.02)** Well, it's before this one. Well, thank you. Yeah. Brilliant, you are. Marky broadcasting just did a survey. You may have seen that publicized around the place, short survey for winning a whole bunch of apps, including a year subscription to Lumberjack. And in that, one of the questions that we had asked was whether or not people used any sort of on location or real-time logging while they were shooting, and it was like 2% or 3% of people out of the 1000 respondents did actually do any on location logging.
 
-**`00:00.240:`** And of course, because we don't get this accurate every single time, as I learnt in the field myself, we have an offset inside the lumber yard interface.
+**[`29:45.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1785.06)** It's astonishing. And I think... Well, there haven't been there haven't been any good tools for it. I mean, pen and paper for on location logging is a solution, but the chances of that paperwork actually getting to the editor are somewhat remote. The fact that the editor assistant can actually read them would be bothered to read them and we've bothered to enter that metadata instead of just starting from scratch themselves.
 
-**`00:00.240:`** the time of log the logging time is matching the shoot time.
+**[`30:09.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1809.06)** I think is a reason why people haven't done this. And it's not until we get modern tours like lumberjack system or prelude live logger, that really there is a way for people to log things electronically for non-scripted. I mean, we've had movies late and the like for scripted for some time.
 
-**`00:00.240:`** I couldn't keep up with what was happening in real time.
+**[`30:24.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1824.60)** But for non-script, there haven't been any really good logging solutions until, you know, quite recently. Okay, so let's talk about, you mentioned, uh, uh, what did you just mentioned, uh, in the Final Cut world, was it producer's best friend? I just mentioned lumberjack system, but we have a lumberjack.
 
-**`00:00.240:`** or thirty seconds ago or ten seconds ago.
+**[`30:41.400`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1841.40)** Yeah, yeah, yeah. No, that's what I meant to say. So walk me through if you want. Walk me through how, and I realize this is a very visual thing, but let's talk about it at, at a, the 30,000 foot view, how, how lumberjack works for the 10 people that haven't seen you demo it somewhere.
 
-**`00:00.240:`** Turns out that then they were to hook it up with the camera by time of day.
+**[`31:01.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1861.86)** We still there's only 10 people.
 
-**`00:00.240:`** then we'll just put that metadata on the entire media file, the whole file.
+**[`31:06.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1866.06)** Essentially, lumberjack system lets you log on the location by simply tapping checkboxes on and off. It's that very, very simple process. You tap a checkbox on for who's on camera when they leave camera, you turn it off again. Somebody else comes on camera, you turn the checkbox on.
 
-**`00:00.240:`** Sequence or a string out.
+**[`31:22.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1882.20)** Likewise, for locations, for activities, and we have a column called other keywords, which is where I generally track the content of an interview or something like that. So it's in operation, it's a very, very simple tool. Just tapping checkboxes on and off.
 
-**`00:00.240:`** I kind of think we've done a better job than Adobe, but I could be a little biased.
+**[`31:37.680`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1897.68)** It really doesn't get any simpler than that. What happens then is that the media gets back to the editor into Final Cut 10, they export an XML to our lumber yard application, going to the theme, because, you know, a lumberjack is a logger.
 
-**`00:00.240:`** Anything that helps people get their their logging done earlier and easier.
+**[`31:51.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1911.06)** So the logging theme is kept up with the lumber yard. I hate to admit this, but it took me a long time to figure that out. I'm a little surprised about that. But I mean, not just with you, but a lot of people don't really get that pun straight up.
 
-**`00:00.240:`** And I thought, what would happen if I said throw all of this into one multi-clip?
+**[`32:06.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1926.12)** So I generally tend to make sense. It's very important to say it out loud. I think there are many times when we end up being more too smart for our audience on occasion. Yeah, there's a funny story behind that, but that's for another time.
 
-**`00:00.240:`** Yep, although Final Cut is smart enough to know that if you don't give it a camera an angle, if it's the same camera name, it will use that instead.
+**[`32:21.900`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1941.90)** So you open up the XML of your event in from Final Cup Protein into the lumber yard application, and you choose the event logs out of the online database, and magic happens, and it's back in Final Cut Pro, fully logged folders for locations, folders for the keyword collections for people, folder for the keyword collection of activities, and folder for the keyword collection for the other keywords.
 
-**`00:00.240:`** It's a very small percentage.
+**[`32:46.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1966.20)** Now, if that's all we did, and I think that's pretty amazing because you can have fully logged footage less than 2 minutes after you finish ingesting. literally. I mean, I'm not, that's 120 seconds. I'm not using literally as figuratively. I mean less than 2 minutes after you finish ingesting.
 
-**`00:00.240:`** First cuts, you know, the all of these is to take get rid of that drudge work as much as possible and let the computer do that.
+**[`33:02.400`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1982.40)** 3 or 4 if you have to make multi-clips. Did you see just recently, I think it was this week. There was a news story that Miriam Webster has redefined the word literally to include figuratively? That's why I made the point. Because so many people in pop culture are using it wrong.
 
-**`00:00.240:`** Definitely.
+**[`33:19.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=1999.86)** Anyway. Go check your dictionary people. So we can also do one extra thing. One of this piece of the lumber yard magical lumbar system magic is that there are simple checkboxes in the lumber yard interface. And so you can take the, um, the material, the log ranges, and we can make a string out of those logged keywords.
 
-**`00:00.240:`** Gonna have great.
+**[`33:39.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2019.00)** So if you've got a documentary and you want to pull out all the keywords from all of your interviews and into ones into one string out, right, which is not really an edit, it's just a rough string out, but it's the sort of thing that an editor would do.
 
-**`00:00.240:`** And he has recently moved his video business.
+**[`33:52.800`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2032.80)** Well, we do that for you. And every time somebody comes on camera, we put a lower 3rd because, hey, metadator, you gave us the name in the lumberyard logging interface, why wouldn't we use it into a title when we come to Final Cut 3?
 
-**`00:00.240:`** you know, why why ruin a good day at the beach with editing, I know, but still Or or in my case, why ruin a good edit session by going to the beach?
+**[`34:04.500`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2044.50)** That way the editor doesn't have to guess on the spelling of that name or who's on camera? Well, and it's actually making a lower 3rd using the title tool. Yes. Oh, grief. Yep. Remembering, of course, that we use a very simple title, but if you go into the timeline index, select all titles and just rag a new design of your own choosing on top of those titles, you'll replace them and update them to your design instantly.
 
-**`00:00.240:`** Oh, we need the highlights of today for tomorrow morning.
+**[`34:29.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2069.22)** I love the timeline index. Yeah. Oh yeah, yeah. And producer's best friend is just a timeline index on steroids. Right. So, and and the interesting thing about lumberjack, and it's the, um, you'd have heard me say right from the very get go that I've never come across a better logging tool than Final Cut Pro 10.
 
-**`00:00.240:`** run it through Lumberyard.
+**[`34:48.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2088.06)** And for the last 2 years, I haven't logged anything seriously in Final Cut Pro 10. I've just been using lumberjack on the shoot. Circumstances came about that I needed to log material that was already had already been shot and not locked. And I realized that compared with lumberjack, um, Final Cup Proteins locking was quite clumsy.
 
-**`00:00.240:`** Yeah, yeah.
+**[`35:10.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2110.26)** Yeah. Instead of checking that checkbox on and off, I would have to go at an endpoint, an outpoint, command K, type the 1st couple of letters or use the keyboard shortcut for the keyboard range that I wanted to apply. It's about 5 steps versus one.
 
-**`00:00.240:`** Absolutely.
+**[`35:25.800`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2125.80)** Right. So, so we built an app to log already shot footage, which I thought was impossible, and I thought would be better done in Final Car. It's only when I tried to, I went back to, to try and use Final Cut after using lumberjack.
 
-**`00:00.240:`** Correct.
+**[`35:38.880`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2138.88)** I realized just how easy and simple lumberjack is. And how, excuse me, again, I might be just being the dumb guy in the room. It's lumberjacked. does lumberjack have to work with time coded media? No, no, that's that's the nice thing about it.
 
-**`00:00.240:`** There's no real reason why that you can't be logging it, particularly if it's a conference, which is not exactly the most active work for a camera person.
+**[`35:55.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2155.26)** I have to admit, this is an idea I stole from Adobe's on location, now dead on location tool. No, we coordinate by time of day. The great thing about digital files is that they all have a creation timestamp on them that we can access.
 
-**`00:00.240:`** If an assistant coach or one of the team, the kids that want to hang around with the team but aren't actually on the team, they have that logged.
+**[`36:09.060`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2169.06)** And of course, metadata? Absolutely. Yeah. And real-time logging is in real time. So we have this commonality of time of day. And of course, because we don't get this accurate every single time, as I learnt in the field myself. We have an offset inside the lumber yard interface, so you can change, you can offset to match a strong recommendation that the 1st shot of the day is of the logging interface, so that the time of the logging time is matching the shoot time, so you can see any offset.
 
-**`00:00.240:`** Well, immediately the coach can have a string out of all the plays by a particular player or all the instances of a particular play in timelines ready for review, again, almost within two minutes of ingesting the material.
+**[`36:39.840`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2199.84)** I've had to set up to a 99 hour offset on the shoot that I did not do, but I edited.
 
-**`00:00.240:`** Phew, just in time.
+**[`36:47.820`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2207.82)** I was gonna ask how much you can offset for it. It looks like this one thing in the user interface here. I'm looking at it says like it's 120 seconds, but you can do more than that if you need to. In the logging interface, that's the back timer in the logging interface.
 
-**`00:00.240:`** I suspect largely because they use that in their workflow every day, whereas I don't.
+**[`37:00.660`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2220.66)** In the lumberyard merging application, you can actually set the offset between the media logs, the media times and the log times up to 100 hours. But the feature that you're talking about is this very 1st very, very, very 1st day I used lumberjack to log.
 
-**`00:00.240:`** Greg and I don't use.
+**[`37:15.840`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2235.84)** I realized that I couldn't keep up with what was happening in real time. Somebody would come on a shot. I may not notice for a couple of seconds, I'd have to add their name. So I realized that we needed the ability to log in the past.
 
-**`00:00.240:`** the genesis of that particular tool, the Sequence Clip Reporter, was an internal tool that Greg created for his own use because it was hard to read the XML back into real data.
+**[`37:28.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2248.26)** So we built in a time machine. And so you can just go back in time 30 seconds or 40 up to 2 minutes and say, right, I'm going to log this keyword from 2 minutes ago or 30 seconds ago or 10 seconds ago.
 
-**`00:00.240:`** So fast forward three years, ten to seven is now our most profitable product ever.
+**[`37:40.860`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2260.86)** I habitually say in 102nd mode, so I've got 10 seconds of thinking time before I have to turn a keyword on or off.
 
-**`00:00.240:`** We don't really know why people are buying it.
+**[`37:48.360`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2268.36)** Very cool. I did not realize you were using time of day for that. brilliant. Yeah, it's, it, yeah, like I said, I totally stole the idea from Adobe. When I saw a demonstration of on location and they were, they were logging stuff without connection to the camera and it turns out that then they would hook it up with the camera by time of day.
 
-**`00:00.240:`** And we've spent a lot of effort on both 7 to 10 and 10 to 7 to support Adobe's slightly quirky version of Final Cut 7 XML.
+**[`38:05.580`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2285.58)** They were doing it relatively simply. They were just, they were saying, well, if there's a common media time with the time we make this log, then we'll just put that metadator on the entire media file, whole file. And that's, that is the problem I find with most of these logging tools, is that they don't really provide you with ranges in the media.
 
-**`00:00.240:`** a point in somebody's life where they go, click, this is I this is it, and it's very apparent.
+**[`38:22.440`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2302.44)** And if I had a criticism for prelude life logger, is that it's creating markers of a fixed time duration, split around the moment you hit the button, so everything is a 42nd or a 62nd sequence or a string out, well, if you do a string out, you've got string outs of 4 seconds.
 
-**`00:00.240:`** create the thing you've wanted all this time.
+**[`38:37.440`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2317.44)** you haven't got string out of real-time ranges that associate with action. So I kind of think we've done a better job than Adobe, but I could be a little biased. You might be, but I think you're right. I mean, let's face it.
 
-**`00:00.240:`** All right, Philip, thanks a lot for your time.
+**[`38:50.820`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2330.82)** I love what Adobe's doing and anything that helps people get their logging done earlier and easier. I'm a big fan of that. So from that respect, I am a fan of Pregude Live Logger and Prelude. Right. Yeah, I'm totally, I'm way more interested in lumberjack now.
 
-**`00:00.240:`** I would appreciate that.
+**[`39:07.980`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2347.98)** Very cool. Yeah, it's it is really, it's it's so terrific to be able to come back from a shoot. simple little things. Like my friend Marlon, Marlon, does some cooking shows for her from time to time. So for Thanksgiving, I chocked 2 cameras and an H one for record audio, and I thought, what would happen if I said, throw all of this into one multi-clip?
 
-**`00:00.240:`** Appendage to the United States, uh Canada.
+**[`39:33.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2373.42)** It was shot, shot, you know, segments were shot every, you know, as the action progressed, and then there was a 2 hour break while I went home. There was 5 hours and a 5.5 hours of material, Final Cut Pro made that into a multicam in about 4 minutes.
 
-**`00:00.320:`** I before you go, oh yeah, Lumberjack, I know all about that.
+**[`39:51.000`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2391.00)** So, so you're you're taking, you, uh, I actually did a tutorial about this. I actually learned about this on when I was at NAB. You do want to you want to give things a camera angle and sort and sort by the camera angle, so everything that's camera angle A will be on one track in the multicam editor, right?
 
-**`00:00.320:`** Like I've said about Fanal Khaten, it solves problems you don't know you even have.
+**[`40:11.040`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2411.04)** Yep, although Final Cut is smart enough to know that if you don't give it a camera, an angle, if it's the same camera name, it will use that instead. Okay. So you have all that. then you have your 2nd angle. Yep, and then your audio.
 
-**`00:00.320:`** I'm very interested in Lumberjack.
+**[`40:23.700`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2423.70)** Yeah, I'm actually, there's a, if you go to lumberjack systems.com under the user stories, there is an example of exactly this discussion. That is an example. Well, you send you then send that to Lumberyard because we support multi-clips. and you come back with a timeline that is just the string outs of the good parts of the edit in as multi-clips in sequence.
 
-**`00:00.320:`** A featured event.
+**[`40:46.800`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2446.80)** Wow. Now I can start editing. Now I can start doing the thing that I'm paid as an editor to do. Well, not paid in this case, but... You know, it's interesting. I got a tweet a while back from somebody who listens to the show.
 
-**`00:00.320:`** The funny thing about the metadata side of things is that I don't really recall when I started talking about metadata as being important.
+**[`40:59.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2459.64)** And frankly, I love the fact that anybody listens at all. So thank you people for listening, but I'm always amazed at the number of people that I hear who say, oh, I don't use Final Cut. I don't even have a Mac, but I listen.
 
-**`00:00.320:`** that the ability to push some files around and make a short sample of what he needs his staff to be able to do, that was part of his literacy.
+**[`41:13.080`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2473.08)** I'm always interested by that. But one guy said to me, he goes, you know what? You keep going on and on about all these things that make the assistant editor's life easier.
 
-**`00:00.320:`** let's say not state of the art because they're proven and because it's the preferred workflow of somebody that they trust.
+**[`41:27.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2487.60)** And he says, I don't care. I'm an editor. I'm like, wow, okay, so you're kind of lucky that you get to work that way, but I think most people don't. Yeah, well, Apple say there are there are at least a 1000000 seats or a 1000000 sales, a Final Cut Pro, 10. As I referenced earlier, there are less than 25 and a half 1000 professional film and TV editors in the country and probably fewer than half of those have any assistance.
 
-**`00:00.320:`** So and when did you move to the States?
+**[`41:52.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2512.20)** Right. You know, we're really talking about the sort of people who are working on fairly major motion pictures or high-end television that have assistance. And relatively speaking to the incredibly large number of people who are using non-linear editing as part of their work life.
 
-**`00:00.320:`** So we came over for four weeks in February of 2001, and I got back to Australia, I think, sometime in 2003.
+**[`42:06.900`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2526.90)** It's a very small percentage. And so really it's not so much that we're making the assistance life easier because in the most case, there is no assistant. The editor is the assistant. It's the editor that does the merging of clips. the editor that does the synchronizing.
 
-**`00:00.320:`** Very cool.
+**[`42:20.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2540.22)** unless you're on that really high end production. It is the editor that's doing the work. And in that case, you know, having, having something like lumberjack that lets you get editing straight away within 2 minutes instead of having to spend half a day or a day logging and then start, then find your piece, your, your log material and make a string out, to me, that, the biggest benefit of that is that you have more time to do that creative work that the editor is paid for instead of, you know, the drudgery work.
 
-**`00:00.320:`** See, that's all fading now.
+**[`42:45.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2565.42)** My whole, my whole focus, you know, with, with predator, with, um, 1st cuts, you know, the, all of these is to take get rid of that drudge work as much as possible and let the computer do that. They're very good at boring, repetitive work, whereas humans are not so good at boring, competitive work, particularly creative editors.
 
-**`00:00.320:`** And then when and the sa almost exactly the same speech when Steve Jobs introduced the iMac D V and iMovie, and they were both talking about this democratization, having the editing tools on the desktop.
+**[`43:03.360`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2583.36)** I mean, if you're there as an editor, you're being paid presumably for your creative and storytelling skills, not your ability to select clips and go synchronize. Yeah, yeah, yeah, yeah. Definitely. I love that. Yeah, I'm going to have to give this a try.
 
-**`00:00.320:`** No, it's very true that is what happened.
+**[`43:17.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2597.64)** I have a client that I think that this would work quite well on. going to have to. And I also love the numbers that you're talking about. You know, a 1000000 copies of Final Cut have been sold. That's what they announced it.
 
-**`00:00.320:`** For most people, the transition is going to be fairly seamless because we're talking about things that largely are under the hood in the operating system.
+**[`43:30.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2610.60)** That's what they announced NAB. But they also, you know, wink, wink, nudge, nudge. We know you're installing those on more than one computer. Okay. Presumably. And then there's the amazing, ridiculous government numbers that come out every year. And frankly, I look at those numbers.
 
-**`00:00.320:`** It just it's a it's a great thing because it lets Apple do all the really hard work and the developer to sit on top of that and use the results very nicely.
+**[`43:50.760`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2630.76)** I'm like, wow, can people live on that much money?
 
-**`00:00.320:`** And that framework was called AV Foundation.
+**[`43:54.780`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2634.78)** Really? Where do all these editors live?
 
-**`00:00.320:`** Correct, although it's had a kind of checkered history.
+**[`43:59.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2639.64)** Well, I mean, of course, the future is those editors will live in low, in low price locations, and we will all work remotely using Adobe anywhere or avid everywhere. and their sphere product. I mean, and that will automatically go to the lowest price territory.
 
-**`00:00.320:`** at probably not the next OS release, but maybe the release after or the release after that, these things will stop, will go away.
+**[`44:17.820`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2657.82)** So, you know, you set your farm up in Montana or move to India. Mumbai. Yeah exactly. Yep. And because that's where it will happen. You know, Montana or Mumbai. once producers get used to not working in the same room and I already know a lot of my friends who edit and do motion graphics who've never met their clients physically.
 
-**`00:00.320:`** That's the way it's going to be.
+**[`44:40.440`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2680.44)** Then once the infrastructure is there, why would, say, NBC fly a couple of 100 editors and support personnel to the Olympic Village du Jour, when they can stay in their own home and work on the same project without any additional expense to NBC?
 
-**`00:00.320:`** Now that was weird.
+**[`45:02.220`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2702.22)** Exactly. Let me ask you about that. Much bigger thing. I was just joking earlier about you're the one person I know with a shorter commute than me. You work out of your house, correct? Correct, yes. Do you, uh, a good friend of mine, Carl Olson, who was on episode one of this show, and I used to be on his show, was just tweeting some photos of his new office space over the, uh, yesterday, and he has recently moved his, his video business.
 
-**`00:00.320:`** MP4 open with QuickTime Player.
+**[`45:29.880`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2729.88)** He has a couple of businesses, but he moved his video business out of the house. And he and I were talking about it and he said he missed the camaraderie of working with other people. Do you uh, do you ever feel like you're getting a little cabin fever?
 
-**`00:00.320:`** Okay, so that's A V Foundation.
+**[`45:45.420`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2745.42)** Not really because I get out of the of the apartment slash office a lot, but I also work with my husband. So, you know, Greg and I are both working together. So if we need to talk or we need to um, consult with another colleague about an opinion on something, well, we have that right available to us.
 
-**`00:00.320:`** Yeah, I missed him like three times at NAB, and we were finally able to chat a few weeks ago.
+**[`46:04.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2764.02)** So, and we do take advantage of the fact that Burbank is a really great walking town, and so we can walk down to a restaurant on the rare times we eat out, or just go for a walk to get out of the apartment.
 
-**`00:00.320:`** And luckily, we have computers now that are keeping some of that information for us.
+**[`46:16.500`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2776.50)** Right, right. Yeah, no, it's, uh, you know, I, as an editor, you know, I work in a small facility, we have, you know, 3 or 4 suites, and and I very much thrive on the ability to walk down the hall and go, hey, can you come look at this?
 
-**`00:00.320:`** Taking advantage of some of those things and some of the products that you're dealing with.
+**[`46:30.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2790.60)** I want another set of eyes on this. But, you know, we also have that with the internet. Yeah, it's an interesting, it's an interesting discussion to have, and I don't know that there's a short answer, and I think that different people see, you know, see the problem or see the experience differently.
 
-**`00:00.320:`** It's astonishing.
+**[`46:48.840`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2808.84)** You know? Oh, indeed. Definitely to think about. I think just that an editor has the opportunity to be somewhere other than a fairly expensive dedicated space with a lot of fairly expensive ancillary equipment. That is incredibly freeing and a real change. Now, you can't finish, you know, on a laptop on the beach because we should calibrate it.
 
-**`00:00.320:`** that really there is a way for people to log things electronically for non-scripted.
+**[`47:15.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2835.12)** But for editorial work, you know, why ruin a good day at the beach with editing, I know, but still. Or, or in my case, why ruin a good edit session while going to the beach, but... Yeah, right. Oh funny. Okay, so what else is new that you'd like to talk about?
 
-**`00:00.320:`** And I realize this is a very visual thing, but let's talk about at a the 30,000-foot view, how Lumberjack works for the 10 people that haven't seen you demo it somewhere.
+**[`47:36.360`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2856.36)** I'm very happy we had. I had this conversation with Lumberjack. I've seen you demo it in person. I've seen other people talk about it. and I actually learned something, so this was very fruitful. What people might realize is just how broad the application for lumberjack is.
 
-**`00:00.320:`** Okay, so let's talk about you mentioned what did you just mention in the Final Cut World?
+**[`47:52.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2872.14)** It's not just for reality and documentary. Imagine that you're a confidence videographer, for example, and you have that inevitable, oh, we need the highlights of today for tomorrow morning. Yep. Well, with lumberjack, iOS lager, we have, it's not been submitted to the store yet, but will be when Greg gets back from Australia.
 
-**`00:00.320:`** Literally.
+**[`48:10.920`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2890.92)** We have a version that works on the iPhone and we have just implemented, we took out our star rating and we've implemented favorite and rejected to a better match Final Cut Pro 10. So for example, you're a cameraman, you're on a tripod, your phone is sitting on the table down the front, and the speaker just finished about 30 seconds of the best wisdom you've ever had.
 
-**`00:00.320:`** The material, the log ranges, and we can make a string out of those logged keywords.
+**[`48:31.260`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2911.26)** You've got your backlogger set in 30 seconds. You just tap favorite and it's done. I mean, we've just logged a 32nd range of favorited material and Greg's adding to Lumberyard the ability to do a string out of favorites. So ingest all your material, run it through lumberyard.
 
-**`00:00.320:`** And into one string out, which is not really an edit, it's just a rough string out, but it's the sort of thing that an editor would do.
+**[`48:48.480`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2928.48)** Now you've got the favorites from the entire day from all the sessions that were shot in one string out ready for you to do the magic and it's only 615 at night. It's not 3 AM. Yeah, yeah. And not only that, you can you could give this app, I presume, to your client and say, look, when they say something important, hit this button.
 
-**`00:00.320:`** Yeah.
+**[`49:09.120`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2949.12)** absolutely. Absolutely. Any number of people can concurrently log the same material. Oh, brilliant. Because the way Lumberjack works is it's going to the cloud? Is that correct? Correct. The iOS logger logs it locally to the iOS device initially. So you can, that was largely so we had a way of logging when the internet is not handy because apparently it's not ubiquitous everywhere in the world.
 
-**`00:00.320:`** And I realized that compared with Lumberjack, Final Cut Pro Tens logging was quite clumsy.
+**[`49:36.480`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2976.48)** So, so, yeah, so it logs locally and then updates to the cloud at the end. The online logger updates progressively as you shoot.
 
-**`00:00.320:`** No, no, that's the nice thing about it.
+**[`49:47.640`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=2987.64)** Brilliant. Wow. Okay. This actually, this is something that I deal with all the time. Um, quite often. I be like at a conference. And although I'm doing mostly like a candid module that plays at the end of the event. A lot of times, more and more, people want to integrate in sound bites from the from the main stage.
 
-**`00:00.320:`** Metadata, absolutely.
+**[`50:10.920`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3010.92)** Plus, of course, if you log, the content. You can provide a whole lot of additional value at the end in subject-based edits for almost no effort. Right. Right. If you can, if you have somebody that can keep track of that. And it's not hard.
 
-**`00:00.320:`** There was five hours and five point five hours of material.
+**[`50:27.660`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3027.66)** I mean, really tapping these buttons is just really so very simple. Yeah, if you're carrying a camera on your shoulder, no, you can't do that. If you've got a boom arm that you're supporting, no, you can't, that's not right. But if your camera's on a tripod, there's no real reason why that you can't be logging it, if it's, particularly if it's a conference, which is not exactly the most active work for a camera person.
 
-**`00:00.320:`** you want to give things a camera angle and sort and sort by the camera angle so everything that's camera angle A will be on one track in the multicam editor, right?
+**[`50:54.540`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3054.54)** Yeah. And again, lumberjacking sports. So you shoot, there are a lot of high school even shoot their their practice sessions. Well, if an assistant coach or one of the team, the kids that want to hang around with the team but aren't actually on the team, they have that logged.
 
-**`00:00.320:`** Yep.
+**[`51:10.980`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3070.98)** Well, immediately the coach can have a string out of all the plays by a particular player or all the instances of a particular play in timelines ready for review. Again, almost within 2 minutes of ingesting the material. Yeah. No, I mean there's 1000000s of things.
 
-**`00:00.320:`** In the same room, and I already know a lot of my friends who edit and do motion graphics who've never met their clients physically.
+**[`51:26.460`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3086.46)** Even on the website here, you have, for worship, for education, medical, legal, there's plenty of ways to use this. Yeah, and to me, it brings together, lumberjack brings together everything that I've worked on. It brings together the metadata and the this idea of moving it earlier in the process and using that metadata to create something that helps the editor in the string outs and the logging.
 
-**`00:00.320:`** are both working together.
+**[`51:49.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3109.14)** So to me, to me, it's, it's, it's really exciting because I think this is the, the thing that I have spent my life waiting to do, or as I like to say it, I finally worked out what I want to be when I grow up.
 
-**`00:00.320:`** take advantage of the fact that Burbank is a really great walking town.
+**[`52:01.500`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3121.50)** Just in time. Yeah, yeah, I mean, I'm almost 60. So I guess I should probably work it out by now.
 
-**`00:00.320:`** Yeah, no, it's uh you know, I as an editor, you know, I work in a small facility.
+**[`52:09.480`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3129.48)** Okay, so now that's only a number. I mean, in my head I'm still 24. Exactly, right, right, right. So I noticed, I think one of the most impressive things that I saw at NEB was Michael Garber's Sink and Link demo.
 
-**`00:00.320:`** a short answer.
+**[`52:25.560`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3145.56)** Yeah, I've totally stopped demonstrating sync and link because Sam Misman and Michael Garber both demonstrated much, much better than I do. I suspect largely because they use that in their workflow every day, whereas I don't. Right, right. Sometimes it's it's funny because a lot of the tools that we've got are tools that Greg and I don't use.
 
-**`00:00.320:`** Favorite, and it's done.
+**[`52:44.940`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3164.94)** I mean, I have never been in a position where I need a change list. as have probably 99% of those 1000000 people, 99.99% of those 1000000 people. Right. But I'll cut 10 users. But we make the change to this tool that makes Final Cut 10 work on a movie and Premier Pro as well, just by the way, the same algorithm just with a different set of in and out.
 
-**`00:00.320:`** Yeah.
+**[`53:05.760`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3185.76)** These, these are tools that Greg and I don't, don't use sync and link likewise. I mean, producer's best friend we do use because we generate reports for ourselves. In fact, the genesis of that particular tool, a sequence clip reporter, was an internal tool that Greg created for his own use because it was hard to read the XML back into real data.
 
-**`00:00.320:`** And same as 10-7.
+**[`53:25.140`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3205.14)** Right. And same as 10 to 7. 10 to 7 was until the Greek created very early when we 1st got access to the XML in Final Cut Pro 10. It was in the initial beta, it was Final Cut 10 XML out only.
 
-**`00:00.320:`** We got some insight from the survey that was just completed.
+**[`53:39.300`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3219.30)** So in order to get some experience, Greg built a very crude version of 10 to 7. Um, Not realizing that 10 to 7 and he didn't even think it was a product that would be worth selling, nobody, why would anyone want to go from 10 back to 7?
 
-**`00:00.320:`** in their own ways for good reason.
+**[`53:52.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3232.02)** Everyone, we all know why everyone wants to go from 7 up to 10, but nobody. why would anyone? So fast forward 3 years, 10 to 7 is now our most profitable product ever. Really? I had no idea. And the sad thing is, we don't really know why people are buying it.
 
-**`00:00.320:`** Anyway, Philip, thanks so much for taking the time to do this.
+**[`54:08.460`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3248.46)** Well, I wonder, you know, what would be really interesting if you could, if you could pull those people and say, honestly, how often do you use it? We got some insight from the survey that was just completed. We do think a lot of it is to get back into the adobe world and we spent a lot of effort on both 7 to 10 and 10 to 7 to support Adobe's slightly quirky version, a final cut 7 XML.
 
-**`00:00.320:`** Thank you.
+**[`54:33.180`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3273.18)** Perhaps individualized version. Adobe have tended to have taken the Final Cut 7 XML and extended it in their own ways for good reason. So we make we have spent a lot of extra effort to make sure we support that as near as we can.
 
-**`00:00.320:`** Yeah, actually real quick, I noticed that.
+**[`54:48.780`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3288.78)** But, of course, media is not always compatible between the apps and we can't do much with that. Yeah, not at all. Anyway, Philip, thanks so much for taking the time to do this. I really appreciate it. And I guess my skittish nerves were unwarranted.
 
-**`00:00.320:`** I don't know about all over the world.
+**[`55:05.280`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3305.28)** This was very pleasurable. Thank you. I'm so glad I didn't scare you. If people want to find out more about intelligent assistants and follow you. How do they find you on the internet? Um, my blog is where I do my my scatterbrain thinking that's at philiphodricks.com.
 
-**`00:00.320:`** Or you're potentially listening to this on Monday, August 11th.
+**[`55:22.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3322.02)** I'm very creative on that. Intelligent Assistance. taligentassistance.com and lumberjack system is at lumberjacksystem.com. Yeah, actually real quick, I noticed that why, why, why did you decide to make lumberjackets on URL? Um, we actually made it its own company. It's complete, it has a completely separate identity from intelligent assistance.
 
-**`00:00.320:`** So that's it.
+**[`55:42.780`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3342.78)** Intelligent assistance because of history, has more than just Greg and I involved. And they wouldn't, you know, the other partners were not involved in the development of lumberjack. And it's it's different. Lumberjack system doesn't really fit with the range of products that we have in intelligent assistance.
 
-**`00:00.400:`** They were sponsoring the show, and I'm just thankful that they're supporting what we're doing.
+**[`56:01.380`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3361.38)** Translation and reporting and other tools. Intelligent assistance makes tools for final cut, 7, Final Cut Pro 10, and for Premier Pro, whereas Lumberjack system is purely a Final Cut Pro 10, focused application or system. It just ultimately made more sense to split it up.
 
-**`00:00.400:`** good friend.
+**[`56:20.040`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3380.04)** Interesting. Yeah, I'm going to have, I'm going to have to give it a try. It's very, very cool. It is very very cool. All right, I know. I may be immodest in saying that, but I'm so excited about it. As I said, it's a thing that's going to keep me going for the next 20 years.
 
-**`00:00.400:`** Worldwide sales manager, vice president, whatever I can't remember his title was.
+**[`56:35.700`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3395.70)** It comes, it totally comes out in your passion and it's really interesting when you find a point in somebody's life where they go, click. This is I, this is it. And it's very apparent. So you can tell that you are passionate about the logging process and you've been finally being able to create the thing you've wanted all this time.
 
-**`00:00.400:`** Wow.
+**[`56:55.200`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3415.20)** absolutely. The thing that I needed, like all good software, comes out of a personal need. Yep, that's it. All right, Phil. Thanks a lot for your time. thank you So there you have it, Philip Hodgetts. You know, I've said before in the past, he really is kind of, what am I calling this episode, the king of metadata?
 
-**`00:00.400:`** The MOV format is not going away, so but a lot of the old codecs that we use will lose access to those.
+**[`57:14.520`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3434.52)** He was the 1st one that made me really start thinking about metadata. And he's been a very clear, he's had a very clear view of it all along. And it's been very informative to watch him and to listen to him. And I got to say, you know, and I've said it on the show, that there have been times where I'm like, huh, yeah, Philip, give it up, but he was he was right on all along, and I appreciate, I personally very much appreciate what he's done for our community.
 
-**`00:00.400:`** thing like not showing quick look for AVIs which it did in previous versions is a deliberate decision on Apple's part to screw us over so that we will start to transfer everything into the new
+**[`57:44.940`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3464.94)** So that's it. That's another episode. Coming up later in the week, we're going to talk to Adam Pariso, and Adam is an interesting guy. He works for an airline up in up in Texas, not Texas. the other the other big appendage to the United States, Canada.
 
-**`00:00.400:`** That's it.
+**[`58:02.340`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3482.34)** He works for an airline up in Canada, and he gets to travel all over the world shooting, I don't know, about all over the world. He travels a lot and he shoots stories for their airline. So you'll hear all about that on Friday.
 
-**`00:00.400:`** or you've got anything other than MPEG fours and MOVs with ProRes or H.
+**[`58:16.020`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3496.02)** So that's it. Oh, actually, one last thing. Today is Monday. Okay, I got to get some dates here. Let me get my calendar out here. Uh, da, da. Okay, so here's the low down. You're listening to this on Monday, uh, or you're potentially listening to this on Monday, August 11th.
 
-**`00:00.400:`** Man, I you know, I part of the reason why I love doing the shows, I learn stuff every day.
+**[`58:37.560`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3517.56)** On the 14th, this coming Thursday, I have been invited to be a part of the Final Cut 10 virtual users group. And that's hosted by Pixel Corps, with Alex Lindsay and Mark Spencer and Steve Martin are going to be there. I'm going to be there.
 
-**`00:00.400:`** as blog notes would be what I'd call added metadata in my spectrum of six kinds of metadata.
+**[`59:00.600`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3540.60)** I'm a little confused as to who the other guests are going to be, but I've been asked to come and participate and I'm very excited to do that. Please log on, find it. I'm sure it's findable. I don't know exactly what time it is.
 
-**`00:00.400:`** Okay.
+**[`59:14.100`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3554.10)** I think it's something like 6 p.m. Pacific time on Thursday, August 14th. Um, So, please check that out. And send a little message. They have a great little message thing. So I would appreciate that. So that's it. We'll be back later in the week.
 
-**`00:00.400:`** to correlate with other metadata and build a bigger picture.
-
-**`00:00.400:`** Very cool.
-
-**`00:00.400:`** That makes the assistant editor's life easier.
-
-**`00:00.400:`** As I've referenced earlier, there are less than twenty five and five thousand professional film and T V editors in the country and probably fewer than half of those have any assistants.
-
-**`00:00.400:`** ridiculous government numbers that come out every year.
-
-**`00:00.400:`** Exactly.
-
-**`00:00.400:`** Do you a good friend of mine, Carl Olson, who was on episode one of this show, and I used to be on his show, was just tweeting some photos of his new office space over the yesterday.
-
-**`00:00.400:`** Do you ever feel like you're getting a little cabin fever?
-
-**`00:00.400:`** Yeah, right.
-
-**`00:00.400:`** It's really exciting because I think this is the thing that I have spent my life waiting to do.
-
-**`00:00.400:`** Yeah, and to me it brings together Lumberjack brings together everything that I've worked on.
-
-**`00:00.400:`** So um that's it.
-
-**`00:00.480:`** With Philip Hodgets.
-
-**`00:00.480:`** And I think it it it suffers from being one of these things like you don't even know you need it yet, right?
-
-**`00:00.480:`** I actually get to the point in it where I'm much more interested in Lumberjack than I was.
-
-**`00:00.480:`** So anyway.
-
-**`00:00.480:`** Even slaves back in the Roman times were often the ones that could read and write because the slave owner was too busy.
-
-**`00:00.480:`** So I think that we are seeing a world where everybody produces video just to show their family, as part of a report.
-
-**`00:00.480:`** Friday's episode was with a guy named Cat Chad Kukuhiko, and he's one of the guys that run We Make Movies down there in LA.
-
-**`00:00.480:`** And we go had a distributor and we decided that in two thousand one that the distributor should wasn't really working out.
-
-**`00:00.480:`** Oh really?
-
-**`00:00.480:`** Those sort of things arose because we were here.
-
-**`00:00.480:`** explored.
-
-**`00:00.480:`** I think it's called A V Kit, which provides you with a very simple configurable program player that the programmer gets for writing three lines of code.
-
-**`00:00.480:`** More and more things not work in quick look in the in the OS?
-
-**`00:00.480:`** we'll find other alternatives.
-
-**`00:00.480:`** using metadata, say, to merge clips and to promote IXM or metadata into something that's readable.
-
-**`00:00.480:`** Most people the easiest way for most people to understand metadata is log notes.
-
-**`00:00.480:`** More and more people are foregoing the concept of logging while you're shooting.
-
-**`00:00.480:`** On location or real-time logging while they were shooting.
-
-**`00:00.480:`** It really doesn't get any simpler than that.
-
-**`00:00.480:`** Wow, and it's actually making a a lower third using the title tool?
-
-**`00:00.480:`** In the logging interface, that's the back time in the logging interface.
-
-**`00:00.480:`** And then your audio.
-
-**`00:00.480:`** Unless you're on that really high-end production, it is the editor that's doing the work.
-
-**`00:00.480:`** then it and then once the infrastructure is there, why would, say, NBC fly a couple of hundred editors and support personnel to the Olympic Village Dujour?
-
-**`00:00.480:`** Right, right.
-
-**`00:00.480:`** Not realizing that 10 to 7 and he didn't even think it was a product that would be worth selling.
-
-**`00:00.560:`** Seen, you've always had the ability to like see through the fog of what is coming and kind of do that Gretzky thing where you get to where the puck is going to go.
-
-**`00:00.560:`** In your talking about, when you first started talking about AV Foundation, I was reading that.
-
-**`00:00.560:`** I had a episode of a few months ago with a friend of mine who unfortunately has since passed away.
-
-**`00:00.560:`** The significance of the change from QuickTime to AV Foundation.
-
-**`00:00.560:`** framework for developers to use.
-
-**`00:00.560:`** That it was, you know, we got to talking about how interesting it is that certain things are not in
-
-**`00:00.560:`** And if it's a movie file, it'll start playing.
-
-**`00:00.560:`** Absolutely.
-
-**`00:00.560:`** Inferred metadata would be that if you knew the location was a church and it was a Saturday afternoon, you could probably reasonably infer that this was a wedding.
-
-**`00:00.560:`** So and the interesting thing about Lumberjack is that you'd have heard me say right from the very get-go that I've never come across a better logging tool than Final Cut Pro X.
-
-**`00:00.560:`** I don't even have a Mac, but I listen.
-
-**`00:00.560:`** Please log on, find it.
-
-**`00:00.640:`** And I don't know.
-
-**`00:00.640:`** And when you first started talking about Final Cut 10 and the whole metadata thing, I don't know I know that you you're the one person I know that has a shorter commute than me.
-
-**`00:00.640:`** video production per se becomes another form of literacy.
-
-**`00:00.640:`** And that is if you go out step outside the country, you disappear into foreign and you kind of almost don't exist.
-
-**`00:00.640:`** They they show the QuickTime logo on the phone, but there's never been any media playback using QuickTime code on on iOS.
-
-**`00:00.640:`** an app for our Lumberjack system ecosystem called Backlogger, so that you can log existing footage.
-
-**`00:00.640:`** It happens.
-
-**`00:00.640:`** get used to the fact that things that you rely on tools like QuickTime Player 7 that I still rely on every day are eventually going to go away.
-
-**`00:00.640:`** The classic explanation is as unhelpful as it possibly can be, in that that is metadata is data about data.
-
-**`00:00.640:`** in the sort of schema that I've that I've I've sort of generated for myself, yeah, there are six.
-
-**`00:00.640:`** And they were the four that I came up with first.
-
-**`00:00.640:`** Most obvious would be a flat image with a color lookup table.
-
-**`00:00.640:`** Yeah.
-
-**`00:00.640:`** Can you just tell me where that started?
-
-**`00:00.640:`** You may have seen that publicized around the place, a short survey for winning a whole bunch of apps, including a year's subscription to Lumberjack.
-
-**`00:00.640:`** I think it is a reason why people haven't done this.
-
-**`00:00.640:`** Process.
-
-**`00:00.640:`** So we can also do one extra thing, one of the pieces of the the lumber yard magic or the lumbery existing magic is that there are simple check boxes in the lumber yard interface and so you can take a s take the um
-
-**`00:00.640:`** It's about five steps versus one.
-
-**`00:00.640:`** And how excuse me, c again, I might be just being the dumb guy in the room.
-
-**`00:00.640:`** Yeah, I'm totally I'm way more interested in Lumberjack now.
-
-**`00:00.640:`** when they can stay in their own home and work on the same project without any additional expense to NBC.
-
-**`00:00.640:`** That is incredibly freeing and a real change.
-
-**`00:00.640:`** What people might realize is just how broad the application for Lumberjack is.
-
-**`00:00.640:`** Brilliant.
-
-**`00:00.640:`** Was Michael Garber's Sync and Link demo?
-
-**`00:00.640:`** These are tools that Greg and I don't use.
-
-**`00:00.720:`** is perceived as being somewhat smarter than the average.
-
-**`00:00.720:`** The way that you can use Media 100 and its big appeal was the simplicity of the approach.
-
-**`00:00.720:`** I want to talk about your apps in a second.
-
-**`00:00.720:`** is a solution, but the chances of that paperwork actually getting to the editor are somewhat remote.
-
-**`00:00.720:`** Wow.
-
-**`00:00.720:`** Yeah, well, Apple say there are at least a million seats or a million sales of Final Cut Pro 10.
-
-**`00:00.720:`** And their sphere products.
-
-**`00:00.720:`** I think just that an editor has the opportunity to be somewhere other than a fairly expensive, dedicated space with a lot of fairly expensive ancillary equipment.
-
-**`00:00.720:`** this idea of moving it earlier in the process and using that metadata to create something that helps the editor in the string outs and the logging.
-
-**`00:00.800:`** Just go listen.
-
-**`00:00.800:`** Because the gamma doesn't get all jacked up like it did in QuickTime seven.
-
-**`00:00.800:`** I don't know.
-
-**`00:00.800:`** No, we coordinate by time of day.
-
-**`00:00.800:`** The iOS logger logs it locally to the iOS device initially.
-
-**`00:00.800:`** No, I I mean there's millions of things.
-
-**`00:00.800:`** translation and reporting and other tools.
-
-**`00:00.880:`** Ah, wow, that's an interesting question.
-
-**`00:00.880:`** I I I've explained it to people, and probably wrong, that, you know, like for example, QuickTime seven is very much built on QuickTime, but QuickTime 10 is the beginning of sort of the AV Foundation hooks, correct?
-
-**`00:00.880:`** Very interesting.
-
-**`00:00.880:`** To me, one of the biggest benefits is I can actually take a frame from my timeline in QuickTime 10.
-
-**`00:00.880:`** I just mentioned Lumberdek System, but we have to do it.
-
-**`00:00.880:`** So you're taking you you I actually did a tutorial about this.
-
-**`00:00.880:`** So that so it logs locally and then updates to the cloud at the end.
-
-**`00:00.880:`** Final Cut 10 virtual users group.
-
-**`00:00.960:`** I'm doing fine.
-
-**`00:00.960:`** That was the first goal of my interview.
-
-**`00:00.960:`** Exactly.
-
-**`00:00.960:`** And like you said, the the first sidecar file you ever created was a piece of paper in a baggie with a tape.
-
-**`00:00.960:`** And by my records, there's one more.
-
-**`00:00.960:`** But the feature that you're talking about is the very first very, very, very first day I used Lumberjack to log, I realized that
-
-**`00:00.960:`** I got a tweet uh a while back uh from somebody who listens to the show.
-
-**`00:00.960:`** And although I'm doing mostly like a Candid's module that plays at the end of the event, a lot of times, more and more, people want to integrate in sound bites from the main stage.
-
-**`00:01.040:`** Yes.
-
-**`00:01.040:`** And this is actually just the trend in the business.
-
-**`00:01.040:`** And so and there's a direct line between buying that modem, becoming part of that community, discovering that an early adopter who shares information they learnt last week, this week
-
-**`00:01.040:`** Yeah, no, I I remember you from the Media One Hundred days as well because that's how I got to hear And don't you think Final Cut Pro 10 reminds you of Media One Hundred?
-
-**`00:01.040:`** So I should and no codecs from third parties.
-
-**`00:01.040:`** I'm a little surprised about that, but I mean not just with you, but for the a lot of people don't really get that pun straight up.
-
-**`00:01.040:`** I mean, I'm not that's one hundred and twenty seconds.
-
-**`00:01.040:`** There's a funny story behind that, but that's for another time.
-
-**`00:01.040:`** I did not realize you were using Time Meday for that.
-
-**`00:01.040:`** Okay, so now that's only a number.
-
-**`00:01.040:`** I'm so glad I didn't scare you.
-
-**`00:01.120:`** I don't know.
-
-**`00:01.120:`** So no A V I's No A V I's No Animation Codec.
-
-**`00:01.120:`** I was going to ask how much you can offset for it.
-
-**`00:01.120:`** And relatively speaking to the incredibly large number of people who are using nonlinear editing as part of their work life
-
-**`00:01.120:`** I'm very happy I had this conversation with Lumberjack.
-
-**`00:01.120:`** And not only that, you could give this app, I presume, to your client and say, look, when they say something important, hit this button.
-
-**`00:01.120:`** Yeah.
-
-**`00:01.120:`** But we make the changelist tool that makes Final Cut 10 work on a movie and Premiere Pro as well.
-
-**`00:01.200:`** I bought a modem to join the Media100 email list.
-
-**`00:01.200:`** I mean, you could do the whole SEMTI set of transitions was built into QuickTime, all hundred and thirty-three of them.
-
-**`00:01.200:`** But now AV Foundation for Media Playback provides some very excellent tools for developers where we developed Greg developed a
-
-**`00:01.200:`** Sometimes accounts are very helpful, but yes, I understand.
-
-**`00:01.200:`** The other two are what I originally called something like visibly obvious but invisible to the computer metadata.
-
-**`00:01.200:`** You know, and it's like, uh, yeah, maybe, but I'd like to know where the third take started because I might want to pull that one word out and fly it in because he mushmouthed the word in there.
-
-**`00:01.200:`** So you tap a checkbox on for who's on camera.
-
-**`00:01.200:`** Like my friend Marlon uh Marlon does some cooking shows for her from time to time.
-
-**`00:01.200:`** Yes, I'm actually there's a if you go to lumberjack systems.
-
-**`00:01.200:`** And I also love the numbers that you're talking about.
-
-**`00:01.200:`** And because that's where it will happen.
-
-**`00:01.200:`** But we also have that with the Internet.
-
-**`00:01.200:`** And I think the different people see the problem or see the experience differently.
-
-**`00:01.200:`** It has a completely separate identity from Intelligent Assistance.
-
-**`00:01.200:`** So please check that out and send a little message.
-
-**`00:01.280:`** You came whoa, whoa, whoa.
-
-**`00:01.280:`** Yeah, it's ridiculously small.
-
-**`00:01.280:`** I can save you a little time.
-
-**`00:01.280:`** And that's useful metadata like signs inside the photograph or dates on the photograph or the fact that people are wearing certain clothing in a certain location.
-
-**`00:01.280:`** It's very important to say it out loud.
-
-**`00:01.280:`** And for the last two years, I haven't logged anything seriously in Final Cut Pro ten.
-
-**`00:01.280:`** My blog is where I do my scatterbrain thinking.
-
-**`00:01.280:`** And it's different.
-
-**`00:01.360:`** Gordon had talked about how um you know he was not an editor.
-
-**`00:01.360:`** I did not realize that.
-
-**`00:01.360:`** I just tried to open an animation codec movie in what I thought was QuickTime 10 and an
-
-**`00:01.360:`** I love that.
-
-**`00:01.440:`** So that's why we have so many sales of non-linear editing software when the Department of Labor and Statistics says there's only twenty five and five thousand professional film and T V editors in the country.
-
-**`00:01.440:`** I mean, not very much made.
-
-**`00:01.440:`** I mean, change is inevitable.
-
-**`00:01.440:`** And I think there's a lot of.
-
-**`00:01.440:`** Let me ask you about that much bigger thing.
-
-**`00:01.520:`** I just, it's kind of weird.
-
-**`00:01.520:`** Exactly.
-
-**`00:01.520:`** And you could then imply any sort of wedding algorithm or processing that might be necessary.
-
-**`00:01.520:`** That's what they announced at NAB.
-
-**`00:01.520:`** Wow.
-
-**`00:01.520:`** Plus, of course, if you log the content, you can provide a whole lot of additional value at the end in subject based edits for almost no effort.
-
-**`00:01.520:`** I'm a little confused as to who the other guests are going to be, but I've been asked to come and participate, and I'm very excited to do that.
-
-**`00:01.600:`** I want it, it's my underscore.
-
-**`00:01.600:`** And it's still not even 10 in the morning.
-
-**`00:01.600:`** I'm not really sure what you're talking about.
-
-**`00:01.600:`** Because again, the reason your name comes up all the time in this show is when I try to explain to people that if you know what you're doing and if you are looking toward the future,
-
-**`00:01.600:`** Essentially, Lumberjack system lets you log on the location by simply tapping checkboxes on and off.
-
-**`00:01.600:`** Well, if you do a string out, you've got string outs of four seconds.
-
-**`00:01.600:`** Now I can start editing.
-
-**`00:01.600:`** Well, I mean, of course, the future is those editors will live in low price locations, and we will work all work remotely using Adobe Anywhere or Avid Everywhere.
-
-**`00:01.600:`** Absolutely.
-
-**`00:01.600:`** I mean, I have never been in a position where I need a change list, as have probably 99.
-
-**`00:01.600:`** He travels a lot and he shoots uh stories for their airline.
-
-**`00:01.600:`** That's another episode.
-
-**`00:01.680:`** Just go listen to some music.
-
-**`00:01.680:`** But that was that was high school, so that was probably not so serious.
-
-**`00:01.680:`** So every time we were in the United States, things would move forward, and every time we were out of the United States, things would not move forward, even on things that were handled by phone and email.
-
-**`00:01.680:`** Yeah, and we and real time logging is in real time.
-
-**`00:01.680:`** And so you can just go back in time 30 seconds or 40 up to two minutes and say, right, I'm going to log this keyword from two minutes ago.
-
-**`00:01.680:`** So that's it.
-
-**`00:01.760:`** That is the example.
-
-**`00:01.760:`** So if we need to talk or we need to consult with another colleague about an opinion on something, well, we have that right available to us.
-
-**`00:01.760:`** It is very, very cool.
-
-**`00:01.840:`** 10-7 was created very early when we first got access to the XML in
-
-**`00:01.920:`** It's great music.
-
-**`00:01.920:`** Because I did a comparison between um a videography article that uh
-
-**`00:01.920:`** So you think it's very significant that the things that are not showing up in Quick Look now very well may drop support in the future?
-
-**`00:01.920:`** Now you've got the favourites from the entire day from all the sessions that were shot in one string out ready for you to do the magic.
-
-**`00:02.000:`** And I know that we've talked before in the past, and you said, Oh, yeah, I don't really have time to listen to a lot of podcasts.
-
-**`00:02.000:`** He was saying exactly what you're saying.
-
-**`00:02.000:`** It was in the initial beta, it was Final Cut 10 XML out only.
-
-**`00:02.080:`** Just be thankful it's not video chat.
-
-**`00:02.080:`** We'll convert media.
-
-**`00:02.080:`** And that was a new framework added simply for that transitional purpose.
-
-**`00:02.080:`** Okay, this actually this is something that I deal with all the time.
-
-**`00:02.160:`** And then I realized over time that in fact, there are two slightly more esoteric oh, um a computer generated transcript would be would be derived metadata as well, whereas a human-added transcript would be would be added metadata.
-
-**`00:02.240:`** So Philip Hodgetts runs a company, owns a company called Intelligent Assistance, and they have
-
-**`00:02.240:`** And that's truthfully, that's largely where Final Cut Pro 10 is written.
-
-**`00:02.240:`** But as editors, it's really the derived, inferred, but all added metadata that will become important.
-
-**`00:02.240:`** And I have to admit, this is an idea I stole from Adobe's OnLocation, now dead on location tool.
-
-**`00:02.240:`** I habitually stay in ten second mode, so I've got ten seconds of thinking time before I have to turn a keyword on or off.
-
-**`00:02.320:`** Let me just say that.
-
-**`00:02.320:`** So time marches forward, and we made an attempt to bring thirty two bit QuickTime, also known as the C API, into the modern era.
-
-**`00:02.320:`** But if you want real serious control of your performance, you have to step down into the lower level and write more code yourself.
-
-**`00:02.320:`** The only things that will work going forward are MOV with H.
-
-**`00:02.320:`** Yeah, yeah.
-
-**`00:02.320:`** And so really it's not so much that we're making the assistant's life easier because in the most case there is no assistant.
-
-**`00:02.320:`** I mean, we've just logged a 30-second range of favorited material, and Greg's adding to Lumberyard the ability to do a string out of favorites.
-
-**`00:02.320:`** Why why lum why why did you decide to make Lumberjack its own URL?
-
-**`00:02.320:`** We'll be back later in the week.
-
-**`00:02.400:`** Well, it's before this one.
-
-**`00:02.400:`** Oh, funny.
-
-**`00:02.400:`** Yeah, yeah, I mean, I'm almost 60, so I guess I should probably work it out by now.
-
-**`00:02.480:`** Hey, uh, good morning.
-
-**`00:02.480:`** You came for four weeks and didn't leave for two years?
-
-**`00:02.480:`** The first release of QuickTime Player 10 was still built on QuickTime, largely on QTK.
-
-**`00:02.480:`** Ah, yes, yes, yes.
-
-**`00:02.480:`** It just ultimately made more sense to split it up.
-
-**`00:02.480:`** Absolutely.
-
-**`00:02.480:`** Thank you.
-
-**`00:02.480:`** Bef oh actually, one last thing.
-
-**`00:02.560:`** Somebody did.
-
-**`00:02.560:`** Definitely the future.
-
-**`00:02.560:`** Right.
-
-**`00:02.560:`** Oh, Lumberdeck.
-
-**`00:02.560:`** Well, you then send that to Lumberyard because we support multi-clips, and you come back with a timeline that is just the string-outs of the good parts of the edit in multi-clips in sequence.
-
-**`00:02.560:`** Even on the website here, you have for worship, for education, medical, legal.
-
-**`00:02.640:`** Somebody would come onto shot, I might not notice for a couple of seconds, I'd have to add their name.
-
-**`00:02.640:`** Uh coming up later in the week, we're gonna talk to uh Adam Pariso.
-
-**`00:02.720:`** So we renewed a visa business visa, renewed a business visa and then decided to change it to a more permanent category.
-
-**`00:02.720:`** I mean, I have noticed I make a lot of animation codec movies that I kick out of After Effects and lay into my Final Cut 10 timelines.
-
-**`00:02.720:`** You cannot deny that video and film production today is totally different than it was even five years ago.
-
-**`00:02.720:`** Yeah, oh yeah, yeah.
-
-**`00:02.720:`** The great thing about digital files is that they all have a creation time stamp on them that we can access.
-
-**`00:02.720:`** Again, lumberjack in sports.
-
-**`00:02.720:`** Um he works for a airline up in Canada and he gets to travel all over the world shooting uh
-
-**`00:02.800:`** Well, yes, so I became that community, started to 1998 was the first year I came to NAB and discovered that
-
-**`00:02.800:`** What happens then is that the m the media gets back to the editor into Final Cut 10, they export an XML to our
-
-**`00:02.800:`** Any number of people can concurrently log the same material.
-
-**`00:02.880:`** Derived metadata, which is Google, say, for example, taking a GPS coordinate and telling you what business is at that location.
-
-**`00:02.880:`** I'm not using literally as figuratively.
-
-**`00:02.880:`** And that will automatically go to the lowest priced territory.
-
-**`00:02.880:`** I mean, in my head, I'm still 24.
-
-**`00:02.960:`** Folders for out locations, folders for the keyword collections for people, folder for the keyword collection for activities.
-
-**`00:02.960:`** They were doing it relatively simply.
-
-**`00:02.960:`** Yeah, I'm going to have to give this a try.
-
-**`00:02.960:`** Now, you can't finish on a laptop on the beach because we should celebrate the monitor.
-
-**`00:03.040:`** But one of my goals was I wanted to get you to do one of your big Philip Hodgetts laughs, and I kind of got that already.
-
-**`00:03.040:`** Yeah, I know.
-
-**`00:03.040:`** But so the primary thing that we're seeing as users is we're seeing this change
-
-**`00:03.040:`** .
-
-**`00:03.040:`** Right.
-
-**`00:03.040:`** Final Cut Pro made that into a multicam in about four minutes.
-
-**`00:03.120:`** Can you give it a rest?
-
-**`00:03.120:`** Now I can start doing the thing that I'm paid as an editor to do.
-
-**`00:03.120:`** If you have somebody that can keep track of that.
-
-**`00:03.120:`** I'm sure it's findable.
-
-**`00:03.200:`** I got to tell you, I don't know why, but I'm actually nervous to talk to you.
-
-**`00:03.200:`** That's true.
-
-**`00:03.200:`** That's interesting.
-
-**`00:03.200:`** In the Lumberyard merging application, you can actually set the offset between the media logs, the media times and the log times up to 100 hours.
-
-**`00:03.280:`** So I managed to fool a lot of people that I knew what I was talking about because I listened to a lot of other people who collectively knew what we were talking about.
-
-**`00:03.280:`** And so that's a modern way of doing interactivity for apps, and that's the foundation of all of the noise industries and Ripple Training effects for Final Cut Pro 10.
-
-**`00:03.280:`** Well, there haven't been any good tools for it.
-
-**`00:03.280:`** Yeah, yeah, yeah.
-
-**`00:03.280:`** I think there are many times when we end up being more uh too smart for our our audience on occasion.
-
-**`00:03.280:`** It looks like though this one thing in the user interface here I'm looking at, it says like it's one hundred and twenty seconds, but you can do more than that if you need to.
-
-**`00:03.280:`** Adobe have tended to have taken the Final Cut 7 XML and extended it
-
-**`00:03.280:`** Okay, so here's the low down.
-
-**`00:03.360:`** If it's a still image, it will just open up and show it to you.
-
-**`00:03.360:`** That's brilliant.
-
-**`00:03.360:`** But they also, you know, wink, wink, nudge, nudge.
-
-**`00:03.360:`** He has a couple of businesses, but he moved his video business out of the house.
-
-**`00:03.360:`** Yep.
-
-**`00:03.360:`** Sync and link likewise.
-
-**`00:03.440:`** Welcome to another episode of Funnel Cut Grill.
-
-**`00:03.440:`** So, anyway, I dig premium beat.
-
-**`00:03.440:`** And you know, I've heard people say, well, you know, it's kind of repetitive and I was like, eh, y y you need to listen more more subtly.
-
-**`00:03.440:`** The support will go away in the future.
-
-**`00:03.440:`** So we make extra we have spent a lot of extra effort to make sure we support that as near as we can.
-
-**`00:03.520:`** They've been very generous, and I'm very thankful that they believe in what we're doing to make this possible.
-
-**`00:03.520:`** There you go.
-
-**`00:03.520:`** When they leave off camera, you turn it off again.
-
-**`00:03.520:`** Well, I wonder you know what would be really interesting if you could poll those people and say, honestly, how often do you use it?
-
-**`00:03.520:`** It totally comes out in your passion, and it's really interesting when you find.
-
-**`00:03.600:`** Now, before we get going, I want to thank the people at Premium Beat.
-
-**`00:03.600:`** And another thing, like as a real life editor, what you as a real life editor, what we're seeing is that
-
-**`00:03.600:`** So that's my spectrum of metadata.
-
-**`00:03.680:`** And we started producing training products for Final Cut Classic.
-
-**`00:03.680:`** And Producer's Best Friend is just a timeline index on steroids.
-
-**`00:03.680:`** You know, a million copies of Final Cut have been sold.
-
-**`00:03.680:`** Okay, so so what else is is uh new um that that you'd like to talk about?
-
-**`00:03.680:`** And Lumberjack's system doesn't really fit with the range of products that we have in Intelligent Assistance.
-
-**`00:03.760:`** And it was like 2% or 3% of people out of the thousand respondents did actually do any on-location logging.
-
-**`00:03.760:`** You haven't got string outs of real-time ranges that associate with action.
-
-**`00:03.760:`** Montana and Mumbai.
-
-**`00:03.760:`** Yeah.
-
-**`00:03.760:`** If people want to find out more about Intelligent Assistance and follow you, how do they find you on the Internet?
-
-**`00:03.840:`** And they also have a new product, well, it's not really new, but they have a thing called Lumberjack.
-
-**`00:03.840:`** But most of that is not being used anymore.
-
-**`00:03.840:`** In the early versions, it was very, very sparse.
-
-**`00:03.840:`** 264 encoded playback.
-
-**`00:03.840:`** Actually, you know, I had I had Nicholas Bond from FX Factory on the show a few weeks ago, and we talked about that.
-
-**`00:03.840:`** And that is the problem I find with most of these logging tools, is that there's no they don't really provide you with ranges in the media.
-
-**`00:03.840:`** I'm always interested by that.
-
-**`00:03.840:`** We have a version that works on the iPhone.
-
-**`00:03.840:`** That's at philiphodgetts.
-
-**`00:03.920:`** And I think that this episode really bears a good listen to because.
-
-**`00:03.920:`** And the reason I like Premium Beat is that the music is very easy to cut to.
-
-**`00:03.920:`** I mean, this is both a positive and a negative thing.
-
-**`00:03.920:`** I was having a conversation with Kevin Monaghan from Adobe, and I won't go too much into it because I'm sure I'm probably not supposed to talk about it, but whatever.
-
-**`00:03.920:`** So the transformed result is the color lookup table.
-
-**`00:03.920:`** Wow, thank you.
-
-**`00:03.920:`** And it's not until we get modern tools like Lumberjack System or Previewed Live Logger
-
-**`00:03.920:`** So you open up the XML of your event from Final Cut Pro Ten into the Lumber Yard application, and you choose the event logs out of the online database.
-
-**`00:03.920:`** And so we can walk down to a restaurant on the rare times we eat out or just go for a walk to get out of the out of the apartment.
-
-**`00:03.920:`** The thing that I needed, like all good software, it comes out of a personal need.
-
-**`00:04.000:`** We put three and a half hours of training in in in something like three and a half megabytes.
-
-**`00:04.000:`** No, that's what I meant to say.
-
-**`00:04.000:`** It's not just for reality and documentary.
-
-**`00:04.080:`** At this point, AV Foundation codecs are only can only be added by Apple.
-
-**`00:04.080:`** Well, with Lumberjack iOS logger, we have
-
-**`00:04.080:`** So you you shoot a lot of high school even shoot their their practice sessions.
-
-**`00:04.160:`** But you were so right on.
-
-**`00:04.160:`** Yeah, the founder of John Molinari of Meeting 100.
-
-**`00:04.160:`** Intelligent Assistance, because of history, has more than just Greg and I involved.
-
-**`00:04.240:`** When you to borrow the term and I hate it, but it does make sense.
-
-**`00:04.240:`** And as with traditional reading, writing literacy, most people read and write.
-
-**`00:04.240:`** I really appreciate it.
-
-**`00:04.320:`** That's true.
-
-**`00:04.320:`** Now a lot of metadata comes free.
-
-**`00:04.320:`** So we built an app to log already shot footage, which I thought was impossible, and I thought would be better done in Final Cut.
-
-**`00:04.320:`** You might be, but I think you're right.
-
-**`00:04.320:`** I've seen you demo it in person.
-
-**`00:04.320:`** So there you have it, Philip Hodgett.
-
-**`00:04.400:`** I'm sorry, I'm talking over people.
-
-**`00:04.400:`** They were just simp they were saying, well, if there's a common media time with the time we make this log
-
-**`00:04.400:`** Nobody why would anyone want to go from 10 back to 7?
-
-**`00:04.400:`** It today is Monday.
-
-**`00:04.480:`** There's one more, and that is transform metadata.
-
-**`00:04.480:`** Intelligent Assistance makes tools for Final Cut 7, Final Cut Pro 10 and for Premiere Pro, whereas Lumberjack System is purely a Final Cut Pro 10 focused application.
-
-**`00:04.560:`** That was my first instance of a sidecar buy with it.
-
-**`00:04.560:`** And it is true that Apple has done that.
-
-**`00:04.560:`** Let's talk about, if you don't mind, I'd like to hear it straight from the horse's mouth.
-
-**`00:04.560:`** Like correlating your Foursquare check ins with your tweets and your Facebook updates to spy on you and stalk you.
-
-**`00:04.560:`** I'm a big fan of that.
-
-**`00:04.560:`** And frankly, I love the fact that anybody listens at all.
-
-**`00:04.560:`** I mean, Producer's Best Friend we do use because we generate reports for ourselves.
-
-**`00:04.640:`** I have a I have a client that I think that this would work quite well on.
-
-**`00:04.720:`** I have taught teachers teaching video production one week ahead of their class, yes.
-
-**`00:04.720:`** But you were only a week ahead of them.
-
-**`00:04.720:`** I've long said the only constant is change.
-
-**`00:04.720:`** In fact, if you opened one of those animation files into QuickTime Player 10 today, it would automatically convert it to a ProRes 4x4.
-
-**`00:04.720:`** Something has hijacked the phone.
-
-**`00:04.720:`** Yeah.
-
-**`00:04.720:`** So if you've got a documentary and you want to pull out all the keywords from all of your interviews,
-
-**`00:04.720:`** Yeah, it's it it like I said, I I totally stole the idea from Adobe.
-
-**`00:04.720:`** It's very cool.
-
-**`00:04.720:`** So you can that was largely so we had a way of logging when the Internet is not handy because apparently it's not ubiquitous everywhere in the world.
-
-**`00:04.720:`** I don't know exactly what time it is.
-
-**`00:04.800:`** And so the the all-encompassing multimedia framework that was QuickTime, and there was so much more to QuickTime than almost everybody ever ever
-
-**`00:04.800:`** Well, it can be accurate without necessarily being helpful.
-
-**`00:04.800:`** So it it's in operation, it's a very, very simple tool.
-
-**`00:04.800:`** Exactly right, right, right.
-
-**`00:04.800:`** We do think a lot of it is to get back into the Adobe world.
-
-**`00:04.800:`** I may be immodest in saying that, but I'm so excited about it.
-
-**`00:04.800:`** On the 14th, this coming Thursday, I have been invited to be a part of the
-
-**`00:04.880:`** I was like, I used to love with the digital production bars and before that D V guys is because you'd learn so much.
-
-**`00:04.880:`** com under the user stories, there is an example of exactly this
-
-**`00:04.880:`** And in that case, having something like Lumberjack that lets you get editing
-
-**`00:04.960:`** 264 or MOV with ProRes.
-
-**`00:04.960:`** So you can see any offset.
-
-**`00:05.040:`** I've seen people talk about Lumberjack.
-
-**`00:05.040:`** There's actually a little button, and you click that and you can see thumbnails of all the things you just opened.
-
-**`00:05.040:`** Yeah, there we go.
-
-**`00:05.040:`** I mean less than two minutes after you finished ingesting.
-
-**`00:05.040:`** So everything is a four second or a six second
-
-**`00:05.040:`** It's once it is once producers start get used to not working
-
-**`00:05.040:`** Not really because I get out of the of the apartment slash office a lot, but but I also work with my husband.
-
-**`00:05.040:`** Right, right.
-
-**`00:05.120:`** That can be used to automate workflows.
-
-**`00:05.120:`** Really?
-
-**`00:05.120:`** com.
-
-**`00:05.200:`** Something like that, yes.
-
-**`00:05.200:`** two sixty four, plan a transition strategy because you will need it not necessarily tomorrow, but you will need it sometime.
-
-**`00:05.200:`** I there's six kinds of metadata?
-
-**`00:05.200:`** I mean, so often, you know, and this is where.
-
-**`00:05.200:`** Brilliant, you are.
-
-**`00:05.200:`** Thanks for listening.
-
-**`00:05.280:`** But he was in sales.
-
-**`00:05.280:`** And technically, if you really want to go down this path a little too f
-
-**`00:05.280:`** I mean, we've had Movie Slate and the like for scripted for some time, but for non-scripted, there haven't been any really good logging solutions until quite recently.
-
-**`00:05.280:`** Yes.
-
-**`00:05.360:`** I think one of the things that I've always appreciated about you, and I've watched you now for a long time, is you've always
-
-**`00:05.360:`** So in order to get some experience, Greg built a very crude version of 10 to 7.
-
-**`00:05.360:`** You're listening to this on Monday.
-
-**`00:05.440:`** Now, if that's all we did, and I think that's pretty amazing because you can have fully logged footage less than two minutes after you finish ingesting.
-
-**`00:05.440:`** And frankly, I look at those numbers, I'm like, wow, can people live on that much money?
-
-**`00:05.440:`** So set your farm up in Montana or move to India.
-
-**`00:05.440:`** If you're carrying a tri a camera on your shoulder, no, you can't do that.
-
-**`00:05.520:`** Right.
-
-**`00:05.520:`** But QtKit was itself deprecated at the last WWDC.
-
-**`00:05.520:`** I mean, pen and paper for on location logging.
-
-**`00:05.520:`** Somebody else comes on camera, you turn the checkbox on.
-
-**`00:05.520:`** I was just joking earlier about you're the one person I know with a shorter commute than me.
-
-**`00:05.520:`** We have, you know, three or four suites and and I very much thrive on the ability to walk down the hall and go, Hey, can you come look at this?
-
-**`00:05.520:`** And I guess my ner my skittish nerves were unwarranted.
-
-**`00:05.600:`** This is 071.
-
-**`00:05.600:`** With Mavericks, Apple introduced a new feature for QuickTime Player 10 that if you if you open one of these legacy MOV codecs, it will automatically convert it to a modern codec.
-
-**`00:05.600:`** So we have this commonality of time of day.
-
-**`00:05.600:`** So for Thanksgiving I shot two cameras and uh and an H one for rec audio.
-
-**`00:05.600:`** And he says, I don't care, I'm an editor.
-
-**`00:05.600:`** It brings together the metadata and the
-
-**`00:05.600:`** So you'll hear all about that on Friday.
-
-**`00:05.600:`** Okay, I got to get some dates here.
-
-**`00:05.680:`** So from that respect, I am a fan of Prelude Live Logger and Prelude.
-
-**`00:05.680:`** Very creative on that.
-
-**`00:05.680:`** And that's hosted by Pixel Core with Alex Lindsay and Mark Spencer and Steve Martin are going to be there.
-
-**`00:05.760:`** Yeah, exactly right.
-
-**`00:05.760:`** It's just when it will go away is the only thing we don't know.
-
-**`00:05.760:`** Indeed, indeed.
-
-**`00:05.760:`** There's the source metadata that comes from the camera
-
-**`00:05.760:`** It was shot shot you know, segments were shot every as pro the as the action progressed and then there was a two-hour break while I went home.
-
-**`00:05.760:`** Interesting.
-
-**`00:05.840:`** So I think we've got to take it very seriously.
-
-**`00:05.840:`** I've just been using Lumberjack on the shoot.
-
-**`00:05.840:`** Yeah, I've totally stopped demonstrating Sync and Link because Sam Missman and Michael Garber both demonstrate it much, much better than I do.
-
-**`00:05.840:`** Yeah.
-
-**`00:05.920:`** Yeah, no kidding.
-
-**`00:05.920:`** You were so absolutely right on.
-
-**`00:05.920:`** So it was kind of a a move towards the future, but wasn't and it wasn't until Mavericks that
-
-**`00:05.920:`** I mean, I can't tell you how many times I will get a card of data and they'll say, yeah, just go to the last take.
-
-**`00:05.920:`** I that's why I made the point yes.
-
-**`00:05.920:`** I actually learned about this on when I was at NAB.
-
-**`00:05.920:`** We know you're installing those on more than one computer.
-
-**`00:05.920:`** The online logger updates progressively as you shoot.
-
-**`00:06.000:`** I was like, I don't get this.
-
-**`00:06.000:`** I mean, the interactive components of QuickTime were never really used to their full extent, I think, largely because there was no
-
-**`00:06.000:`** There were filters, wired sprites, what built our first intelligent assistants.
-
-**`00:06.000:`** So you can tell that you are passionate about the logging process, and you've been finally been able to
-
-**`00:06.080:`** I'm sorry.
-
-**`00:06.080:`** The color management support in Avi Foundation is
-
-**`00:06.080:`** That way the editor doesn't have to guess on the spelling of that name or who's on camera.
-
-**`00:06.080:`** Good grief.
-
-**`00:06.080:`** Ah, brilliant.
-
-**`00:06.080:`** Just by the way, the same algorithm, just with a different set of in and out.
-
-**`00:06.160:`** And I've been talking about this democratization or more importantly, or to me, I think it's just simply a switch to where
-
-**`00:06.160:`** He's a corporate you know uh
-
-**`00:06.160:`** And I think that's where you and I first crossed paths back in the Media 100 days.
-
-**`00:06.160:`** And that's what I call source metadata, but what we would mostly know as
-
-**`00:06.160:`** I've seen other people talk about it, and I actually learned something.
-
-**`00:06.160:`** So I noticed I think one of the most impressive things that I saw at NAB
-
-**`00:06.240:`** They were really only interested in one of our products.
-
-**`00:06.240:`** So yes, they're all focused about metadata and almost nobody knows truly what metadata is, and it's not complicated.
-
-**`00:06.240:`** Well, not paid in this case, but.
-
-**`00:06.240:`** Quite often, I'll be like at a conference
-
-**`00:06.240:`** And it's not hard.
-
-**`00:06.240:`** Or as I like to say it, I finally worked out what I want to be when I grow up.
-
-**`00:06.320:`** So and that's the way I think we will find them very useful.
-
-**`00:06.320:`** It's an interesting discussion to have, and I don't know that there's a
-
-**`00:06.320:`** I had no idea.
-
-**`00:06.400:`** AV Foundation is a higher level
-
-**`00:06.400:`** Yes, yeah.
-
-**`00:06.400:`** Is Lumberjack does Lumberjack have to work with time coded media?
-
-**`00:06.400:`** Imagine that you're a conference videographer, for example, and you have that inevitable
-
-**`00:06.400:`** I think it's something like 6 p.
-
-**`00:06.400:`** Later, later.
-
-**`00:06.480:`** Now is this why we're starting to see
-
-**`00:06.480:`** So it's ma it's transcoding it right now, is what you said.
-
-**`00:06.480:`** So walk me through, if you want, walk me through how.
-
-**`00:06.480:`** And we have just implemented we took out our star rating and we've implemented Favorite and Rejected to better match Final Cut Pro 10.
-
-**`00:06.560:`** I use premium beat.
-
-**`00:06.560:`** I thought it was very clever before, but now I'm starting to see other ways that I can actually use it in some of the types of things that we do.
-
-**`00:06.560:`** And the player alone would, if you took the player and put it onto a system without QuickTime, then the player would do nothing because like
-
-**`00:06.560:`** So I realized that we needed the ability to log in the past.
-
-**`00:06.560:`** But one guy said to me, he goes, You know what?
-
-**`00:06.560:`** You know, I've said before in the past, he really is kind of, what am I calling this episode, the king of metadata.
-
-**`00:06.560:`** They have a great little message thing.
-
-**`00:06.640:`** And it's a very simple app because all for media playback, you simply call a
-
-**`00:06.640:`** No, I'm famous for talking over people.
-
-**`00:06.640:`** If you've been making log notes or applying keyword ranges in Final Cart Pro 10 or making subclips in classic NLEs
-
-**`00:06.640:`** And he and I were talking about it, and he said he missed the camaraderie of working with other people.
-
-**`00:06.640:`** Sometimes it's funny because a lot of the tools that we've got are tools that
-
-**`00:06.720:`** So, let's go to the interview now with Philip Hodgetts from Intelligent Assistance.
-
-**`00:06.720:`** Why?
-
-**`00:06.720:`** Almost anybody.
-
-**`00:06.720:`** Yeah, do you remember the Media 100 ads?
-
-**`00:06.720:`** AV Foundation, on the other hand, started on the phone.
-
-**`00:06.720:`** The fact that the editor or assistant can actually read them, would be bothered to read them and we bothered to enter that metadata instead of just starting from scratch themselves.
-
-**`00:06.720:`** Was it producer's best friend?
-
-**`00:06.720:`** I've had to set up to a 99 hour offset on the shoot that I did not do, but I had I edited.
-
-**`00:06.800:`** We don't know when, but
-
-**`00:06.800:`** But we can really go back to things like a motion project.
-
-**`00:06.800:`** They're very good at boring repetitive work, whereas humans are not so good at boring repetitive work, particularly creative editors.
-
-**`00:06.880:`** Yeah, absolutely.
-
-**`00:06.880:`** I have no idea what just happened.
-
-**`00:06.880:`** And this is, I think, where Intelligent Assistant has done so well because you guys are really
-
-**`00:06.880:`** I mean the source metadata from the camera, so the information about the codec, when it was recorded, what the camera was.
-
-**`00:06.880:`** Yeah, I'm going to have to give it a try.
-
-**`00:06.880:`** Let me get my calendar out here.
-
-**`00:06.960:`** So I know you don't hear this.
-
-**`00:06.960:`** But I d and it just always seemed to me I was always one of those people that logged um meticulously right back from the first day I ever shot anything.
-
-**`00:06.960:`** Yeah, exactly.
-
-**`00:06.960:`** It doesn't, but why do you say it does?
-
-**`00:06.960:`** Well, Marky Broadcasting just did a survey.
-
-**`00:06.960:`** Yeah, it is really it's so terrific to be able to come back from a shoot.
-
-**`00:07.040:`** No, the quick look
-
-**`00:07.120:`** What's going on?
-
-**`00:07.120:`** And that's about as helpful as an accountant.
-
-**`00:07.120:`** And uh Adam is an interesting guy.
-
-**`00:07.200:`** Good grief.
-
-**`00:07.200:`** Yeah, no, absolutely.
-
-**`00:07.200:`** And I think that unfortunately
-
-**`00:07.200:`** Right.
-
-**`00:07.280:`** I don't know.
-
-**`00:07.280:`** Oh, yeah.
-
-**`00:07.360:`** All right, then the next thing that I want to talk about is
-
-**`00:07.360:`** Based on parameters, we'll automatically transcode it to other things or move it to here.
-
-**`00:07.440:`** I've seen Philip himself live demo Lumberjack.
-
-**`00:07.440:`** Yeah, no, and I totally agree with what you're saying.
-
-**`00:07.440:`** And that can be a problem too.
-
-**`00:07.440:`** So the removing of those things from QuickLock is purely to direct people and push people into that direction.
-
-**`00:07.440:`** God no.
-
-**`00:07.440:`** That is metadata that takes the source, whatever, and transforms it into something.
-
-**`00:07.440:`** Yep.
-
-**`00:07.440:`** So thank you people for listening.
-
-**`00:07.440:`** Intelligent Assistance is at intelligentassistance.
-
-**`00:07.440:`** Yep, that's it.
-
-**`00:07.520:`** And he talked about exactly what you're saying that
-
-**`00:07.520:`** People may have heard the term API.
-
-**`00:07.520:`** Well, we do that for you.
-
-**`00:07.600:`** Anyway, so ho you came from Australia and I think like early two thousand, two thousand one.
-
-**`00:07.600:`** I'll tell you one thing that's actually really cool if you're not into the whole aperture lightroom thing is you can
-
-**`00:07.600:`** To me, the biggest benefit of that is that you have more time to
-
-**`00:07.680:`** But one of the things that he talked about, you know, he's an interest he was a v uh this is Gordon Fleming.
-
-**`00:07.680:`** AV Foundation itself is built directly onto core media and core animation and core audio.
-
-**`00:07.680:`** That's the term.
-
-**`00:07.680:`** Yep, exactly.
-
-**`00:07.680:`** I hate to admit this, but it took me a long time to figure that out.
-
-**`00:07.760:`** I used it before.
-
-**`00:07.760:`** I mean, I could, you know, that's best practices that I think that
-
-**`00:07.760:`** That's it.
-
-**`00:07.840:`** We were the second product out behind D V Creators.
-
-**`00:07.840:`** I can export that as a frame.
-
-**`00:07.840:`** Okay.
-
-**`00:07.840:`** There's plenty of ways to use this.
-
-**`00:07.840:`** Everyone we all know why everyone wants to go from 7 up to 10, but nobody why would anyone
-
-**`00:07.840:`** And the sad thing is
-
-**`00:07.840:`** But of course, media is not always compatible between the apps, and we can't do much with that.
-
-**`00:07.840:`** As I said, it's
-
-**`00:07.920:`** You know, I've been following you for so long.
-
-**`00:07.920:`** And I don't know.
-
-**`00:07.920:`** Yeah, we call it dragons be there.
-
-**`00:07.920:`** Because the way Lumberjack works is it's going to the cloud.
-
-**`00:08.000:`** If you've got MOV with anything but MPEG-4 or H.
-
-**`00:08.000:`** It's that very, very simple
-
-**`00:08.000:`** Yeah, yeah, yeah, yeah.
-
-**`00:08.000:`** In fact
-
-**`00:08.080:`** So we're good.
-
-**`00:08.080:`** They're the four most
-
-**`00:08.080:`** Likewise, for locations, for activities, and we have a column called Other Keywords.
-
-**`00:08.080:`** I'm like, wow, okay, so you're kind of lucky that you get to work that way, but I think most people don't.
-
-**`00:08.160:`** I mean, that is what we do, is we reorganize ones and zeros to tell a different
-
-**`00:08.160:`** Oh, indeed.
-
-**`00:08.160:`** And it's only 6.
-
-**`00:08.160:`** Well if
-
-**`00:08.160:`** Wiki made it its own company.
-
-**`00:08.240:`** And we're going to talk a lot about Lumberjack.
-
-**`00:08.240:`** Let's face it, I love what Adobe's doing.
-
-**`00:08.320:`** So it's like it
-
-**`00:08.400:`** Circumstances came about that I needed to log material that was already had already been shot and not logged.
-
-**`00:08.400:`** If you if you've got a boom arm that you're supporting, no, you can't that's not right.
-
-**`00:08.480:`** I've mentioned you many times on this show.
-
-**`00:08.480:`** Me too.
-
-**`00:08.480:`** So you can change you can offset to match.
-
-**`00:08.480:`** So you have all that.
-
-**`00:08.560:`** We're doing good.
-
-**`00:08.560:`** What do you think of that as a developer and a user?
-
-**`00:08.560:`** It was when I saw a demonstration of on location and they were they were logging stuff without connection to the camera and
-
-**`00:08.560:`** The editor is the assistant.
-
-**`00:08.640:`** To me, it's
-
-**`00:08.720:`** It's just I've always appreciated that about you.
-
-**`00:08.720:`** And every time somebody comes on camera, we put a lower third because, hey, metadata
-
-**`00:08.720:`** And the other partners were not involved in the development of Lumberjack.
-
-**`00:08.800:`** Yeah.
-
-**`00:08.800:`** Three if you three or four if you have to make multi-clips.
-
-**`00:08.800:`** Because so many people in pop culture are using it wrong.
-
-**`00:08.800:`** Okay.
-
-**`00:08.800:`** 99% of those million people.
-
-**`00:08.800:`** m.
-
-**`00:08.880:`** Wow.
-
-**`00:08.880:`** So like for example, and I'm just going to double check this while we're sitting here because it's
-
-**`00:08.960:`** Right.
-
-**`00:08.960:`** Pacific time on Thursday, august fourteenth.
-
-**`00:08.960:`** He has he works for an airline up in up in uh Texas uh not Texas, uh the other the other big
-
-**`00:09.040:`** It doesn't dominate.
-
-**`00:09.040:`** Everything's going away.
-
-**`00:09.040:`** At the moment, we're really focused on source metadata.
-
-**`00:09.040:`** But I'm always amazed at the number of people that I hear who say, Oh, I don't use Final Cut.
-
-**`00:09.120:`** And deprecated means do not write new code against this framework because at some point it will go away.
-
-**`00:09.120:`** Don't save, close that.
-
-**`00:09.120:`** The other thing that's happened too is a lot of what was in QuickTime has gone into other parts of the operating system.
-
-**`00:09.120:`** Just tapping check boxes on and off.
-
-**`00:09.200:`** When you democratize the technology and you give everybody the access to it,
-
-**`00:09.200:`** Right.
-
-**`00:09.200:`** Definitely to think about.
-
-**`00:09.280:`** I would imagine you could go back in your blog, but you have to be able to do that.
-
-**`00:09.280:`** It's the part of the operating system
-
-**`00:09.280:`** And in that, one of the questions that we had asked was whether or not people used any sort of
-
-**`00:09.280:`** Presumably.
-
-**`00:09.280:`** But for editorial work,
-
-**`00:09.280:`** 15 at night.
-
-**`00:09.360:`** You do want to
-
-**`00:09.360:`** You keep going on and on about all these things.
-
-**`00:09.440:`** Turns out there's a there's a funny phenomenon about about uh Americans j in general.
-
-**`00:09.520:`** Yeah, I think the added is what is where most people stop.
-
-**`00:09.600:`** Yeah.
-
-**`00:09.600:`** We're really talking about the sort of people who are working on fairly major motion pictures or high end television.
-
-**`00:09.680:`** And people stay with software and workflows that.
-
-**`00:09.680:`** There's a lot of ways to use QuickLook.
-
-**`00:09.680:`** Yeah, absolutely.
-
-**`00:09.680:`** com and Lumberjack System is at LumberjackSystem.
-
-**`00:09.920:`** And frankly, I don't want music to be
-
-**`00:09.920:`** Then you have your second angle.
-
-**`00:10.000:`** Interesting.
-
-**`00:10.160:`** And I got to say that
-
-**`00:10.160:`** So if you have not checked out Premium Beat, please, I'm going to ask you
-
-**`00:10.160:`** Goal one achieved.
-
-**`00:10.240:`** Right.
-
-**`00:10.240:`** Mumbai, yeah, exactly.
-
-**`00:10.240:`** You work out of your house, correct?
-
-**`00:10.320:`** I found it a very interesting phenomenon.
-
-**`00:10.320:`** So you can use that metadata to
-
-**`00:10.320:`** It's the editor that does the merging of clips.
-
-**`00:10.320:`** So ingest all your material.
-
-**`00:10.400:`** As a matter of fact,
-
-**`00:10.400:`** So and we do
-
-**`00:10.400:`** Right, right.
-
-**`00:10.400:`** It's not 3 a.
-
-**`00:10.480:`** So in fact
-
-**`00:10.480:`** Right.
-
-**`00:10.480:`** This was very pleasurable.
-
-**`00:10.560:`** That would be derived metadata.
-
-**`00:10.640:`** And he said, He goes, I'm a director.
-
-**`00:10.640:`** A strong recommendation that the first shot of the day is of the logging interface so that
-
-**`00:10.640:`** Right.
-
-**`00:10.720:`** So this was very fruitful.
-
-**`00:10.800:`** Wow.
-
-**`00:10.960:`** You've got your backlogger set in 30 seconds, you just tap
-
-**`00:10.960:`** But I've got 10 users.
-
-**`00:11.040:`** Good grief.
-
-**`00:11.040:`** And then there's the amazing
-
-**`00:11.120:`** Absolutely.
-
-**`00:11.200:`** And
-
-**`00:11.200:`** 264 in it
-
-**`00:11.280:`** And if I had a criticism for Prelude Life Logger,
-
-**`00:11.280:`** Really?
-
-**`00:11.360:`** Yeah, great guy.
-
-**`00:11.440:`** I know, but it goes back before that even.
-
-**`00:11.440:`** Did you see just recently, I think it was this week, there was a news story.
-
-**`00:11.440:`** m.
-
-**`00:11.520:`** And he was saying
-
-**`00:11.520:`** But
-
-**`00:11.520:`** Anyway, go check your dictionary, people.
-
-**`00:11.600:`** Is that correct?
-
-**`00:11.840:`** So Greg and I
-
-**`00:11.920:`** com.
-
-**`00:12.000:`** Correct, yes.
-
-**`00:12.160:`** Where where do all these editors live?
-
-**`00:12.240:`** Interesting.
-
-**`00:12.320:`** I wish there was only 10 people.
-
-**`00:12.320:`** Yeah, no, not at all.
-
-**`00:12.400:`** It's the editor that does the synchronizing.
-
-**`00:12.560:`** Do you
-
-**`00:12.560:`** But if your camera is on a tripod
-
-**`00:12.880:`** How did you get to the States?
-
-**`00:12.960:`** He was the first one that made me really start thinking.
-
-**`00:13.120:`** I want another set of eyes on this.
-
-**`00:13.360:`** Right.
-
-**`00:13.440:`** I mean
-
-**`00:13.760:`** Yep.
-
-**`00:14.160:`** Hey, good morning, Philip.
-
-**`00:14.160:`** Exactly.
-
-**`00:14.400:`** So
+**[`59:35.700`](https://cdn.fcp.cafe/grill/FCG071-Philip-Hodgetts.mp3#t=3575.70)** Thanks for listening. Later, later.

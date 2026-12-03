@@ -23,2580 +23,510 @@ Every Friday Thomas Leroux spends every friday sitting at a table in Patty Bolen
 
 ---
 
+## Sponsors
+
+- PremiumBeat
+
+---
+
 ## Transcription
 
-**`00:00.001:`** He's a great guy.
+This transcript was generated from the episode audio. Select a timestamp to listen from that point.
 
-**`00:00.001:`** And then I get this tweet.
+**[`00:01.440`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1.44)** I have to hit this button for some reason. There's the zoom out full control. If I don't hit that, I can't see my waveform. Hey, uh, good morning, good afternoon, good evening, whatever time you're listening to. this. This is another episode of the Final Cut Grill.
 
-**`00:00.080:`** One, two, four.
+**[`00:14.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=14.04)** Episode 057. First of all, I want to say thank thank you to everybody who downloaded episode 56. 56 was a, essentially a repeat of 50, a 45 with my, with my friend Gordon Fleming. And believe me, I understand the technology repeats in the podcast world or ridiculous and whatnot.
 
-**`00:00.160:`** But ultimately, it's like me sitting here in front of a microphone.
+**[`00:35.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=35.88)** But I just wanted to say something special about my friend who passed away, Gordon, who, um, He was a great friend. I, I, think I said that last episode, but I just want to, um, I want to say thank you for, um, indulging me in the ability to, to do that.
 
-**`00:00.160:`** From Thomas LaRue.
+**[`00:53.640`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=53.64)** Um, I know that, you know, this is, podcasting is an interesting thing. You know, I mean, many, many people download and listen to this show, but ultimately it's like me sitting here in front of a microphone and anyway, I just want to thank everybody for indulging me.
 
-**`00:00.160:`** So I was like, oh, geez, I hope this works out well for him because I don't want the public shame or whatever.
+**[`01:07.980`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=67.98)** And, um, if you haven't heard episode 45 or episode uh, 56, um, Gordon was a great mind, and uh, the world is a little bit um, duller because he's not here. So I would encourage you to listen to what he had to say.
 
-**`00:00.160:`** Even built a bunch of assets.
+**[`01:24.960`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=84.96)** He's a great guy. So now let's move on. Episode 57. This is, um, we are calling this Friday office in the pub. Um, so a couple of a couple of nights ago, several nights ago now, I guess. I read a tweet, or I had a I got a tweet, a DM maybe.
 
-**`00:00.160:`** Some knobs here.
+**[`01:42.720`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=102.72)** I can think it was a public tweet from Thomas Leroux. Now, Thomas lives up in Ottawa, up in Canada, and he's, it's like one of these things. It's like, you know, here I am. I do all this time and I spend all this time encouraging people to like give Final Cut a try.
 
-**`00:00.160:`** Website that they have promised.
+**[`01:56.520`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=116.52)** And then I get this tweet. It's something like, I could look it up, but I won't. Something like, hey, I'm going to give Final Cut 10 a try on my 1st job. Hope it goes well. It's all your, basically, he was saying, it's all your fault, Fenwick.
 
-**`00:00.160:`** What do you do, John Thomas?
+**[`02:08.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=128.70)** So I was like, oh, geez, I hope this works out well for me because I don't want the public shame or whatever. So, I caught up with him later in the week. He said he had a very short turnaround, and he said not only did it go very well, but he was ahead of schedule, and he even built a bunch of assets.
 
-**`00:00.160:`** Uh then my first foray into non-linear was a VLAB motion on an Amiga 3000 and then a Toaster Flyer.
+**[`02:25.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=145.14)** Anyway, he's going to tell all that story. Um, it's it's a great interview. But as it turned out, Thomas is more than just an editor. He actually, up in Ottawa. He started his own McIntosh users group. He had some name for it.
 
-**`00:00.160:`** And I was like, ah, it keeps aborting on the capture.
+**[`02:39.480`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=159.48)** I can't remember what it was. They're in Ottawa. And he is a hardcore backup nerd. And I got to say that there's a lot to be learned from this discussion just about some backup strategies and some of the things that Thomas is doing.
 
-**`00:00.160:`** He says, if you have two displays, I'm thinking, yes, I do have two displays.
+**[`02:57.180`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=177.18)** So stay tuned for that. It's really good. Once again, I want to thank our friends at Premium Beat, they have been very generous in supporting this show and I ask you from the bottom of my heart that you go give them a try.
 
-**`00:00.160:`** And it's easy.
+**[`03:12.420`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=192.42)** Even if you don't purchase anything. Please, I don't want to, I don't want to talk to anybody who said, oh yeah, I've never looked at that. Just go look at it. Go listen to some of the most popular. you know, you can sort by most popular.
 
-**`00:00.160:`** While I was doing some stuff near the end, I'm like, okay, I'm going to have to add a couple of keyboard shortcuts here because I was exporting stills, and there's no straightforward way to export stills.
+**[`03:25.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=205.14)** You can sort by most recent. That's actually very interesting if you want to get like the more recent songs. But there's all kinds of ways to search through their stuff. And, you know, we're really looking forward to the new website that they have promised.
 
-**`00:00.160:`** Yeah, that color board sucks.
+**[`03:39.300`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=219.30)** I hope, again, sorry guys, I hope that wasn't proprietary, that I wasn't supposed to say that. But anyway, I know they're putting a lot of work and passion into that. So, um, Anyway, let's go to the interview with um, Thomas Leroux up there in Ottawa, Canada.
 
-**`00:00.160:`** So I thought you were going to say, let's talk about color grading, that you didn't that you were having problems with the color board versus the color grading.
+**[`03:55.260`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=235.26)** This is called Friday Office in the pub. You'll see why.
 
-**`00:00.160:`** So I'm going to play Devil's Advocate.
+**[`04:00.540`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=240.54)** Hello, hello. Hello, hello, how are you? Oh very good. Thomas, right? Yep that's me. You can call me Tom. So what's the W for? Um, it's William. William Thomas. I have a funny, uh, Let me think, I got to turn some jobs here.
 
-**`00:00.160:`** I keep forgetting that there's a lot of guides, not as much as what Keynote has.
+**[`04:17.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=257.04)** Hello? Hello? That might be better. Okay. Helmet coming across? Okay. Yes, yes. It's all just gain stages here. Um, so, uh, a couple years ago, I I was in a car accident, I kind of crushed my foot, and for 3 months, I was in in a boot and in crutches and stuff like that.
 
-**`00:00.160:`** And I exactly and I wanted to d I dissolved them in at a rate of ten frames and I wanted to delay them.
+**[`04:40.620`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=280.62)** And, um, And one particular time I was, um, I had to be basically shuttled to one of my clients up in, up in San Francisco. Okay. And, uh, at the end of the day, I hobbled out to the, um, curb, and I was sitting on a, on a, on a planter, and I have my, my backpack that has my laptop in it sitting next to me.
 
-**`00:00.160:`** Of a brand new, you've played with it a little.
+**[`05:05.460`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=305.46)** I'm like, I got crutches. I got this big boot. And, uh, this kind of homeless looking sort of scary thug guy. comes over and he's standing there and he's looking down at me. And he looks at my bag. He looks at my crutches.
 
-**`00:00.160:`** You know, it's like, did somebody not say, hey, that's a really stupid idea.
+**[`05:26.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=326.22)** He looks at my boot. And he looks back at my bag.
 
-**`00:00.160:`** And apply metadata so that if one of the dancers says, Do you have any footage of me from?
+**[`05:32.640`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=332.64)** And I look him in the eye and I go, what's your name? He goes, huh? Like what's your name? And he goes, uh, JT. Like, what's JT stand for? He goes, John Thomas.
 
-**`00:00.160:`** Right.
+**[`05:48.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=348.60)** And, and, uh, and I totally threw him off his game. He was like a split 2nd from grabbing my bag and running, you know? And I looked at him, I go, what do you do, John Thomas? And he's just like, dude, I didn't want to be your friend.
 
-**`00:00.160:`** Is this available on the App Store by any chance?
+**[`06:04.020`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=364.02)** I just wanted to rip you off, you know? Right. And so all of a sudden I got this new friend and I, and I pat my hand on the curb next to me, you know, that I'm sitting on this planter. I go, sit down, let's chat.
 
-**`00:00.160:`** I figured and as quiet as I can make it, the better.
+**[`06:17.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=377.04)** Next thing you know. We're like lifelong friends and he's not going to steal my bag. So the word of advice is if you look like you're going to get robbed, make friends first.
 
-**`00:00.160:`** With all the sync issues and yeah, yeah.
+**[`06:30.240`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=390.24)** So, uh, Tom, you, um, you've been listening to the show. I see your name pop up mentioning stuff about the show. And you tweeted something the other day and you said, okay, I'm going all in. I'm gonna, you know, I'm gonna do this job in Final Cut 10.
 
-**`00:00.160:`** Grabs it, renames it according to some data inside the PDF file, and then copies it into my Dropbox into the appropriate spot.
+**[`06:49.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=409.14)** So, um, it seemed like you were kind of trying something new. How much exposure or how much have you actually done in Final Cut 10? Because I'm getting I'm getting the vibe. You're like a brand new. I'm dipping my toes in the water guy.
 
-**`00:00.160:`** Uh, drives, uh, I don't think I only have one drive maybe that's under 30 that's still being used.
+**[`07:02.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=422.40)** So I did toy around. I think I did a small, like a, I just, you know, did a quick video for a friend that was nothing, nothing special. flip the video upside down and put some credits on it with final cut, 10.
 
-**`00:00.160:`** Tutorials on the website, ChrisFenric.
+**[`07:13.860`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=433.86)** just to see and that was okay. Um, this project was basically it's a large, uh, dance recycle that takes place in Ottawa for the Belladance community. So they really want their stuff as fast as I can make it. Wait, wait, wait, hold on.
 
-**`00:00.160:`** Drive, you're going to have to attach it to your computer quickly.
+**[`07:29.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=449.16)** You're saying in Ottawa, there's a belly dance community. There are belly dance communities all over the place. Tourism is going to blow up now. go ahead To Ottawa, tourism and auto is already blowing up. It's the capital city of Canada and there's tons of stuff going on all the time.
 
-**`00:00.160:`** I work out of a pub.
+**[`07:44.100`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=464.10)** Okay. So it's full of tourists. I mean, I'm the typical I'm the typical American who knows like, okay, Canada is sort of like our attic. We know there's cool stuff up there, but we barely ever go and you know, poke around.
 
-**`00:00.160:`** You said you work at home, and then you said I work out of a pub.
+**[`08:01.380`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=481.38)** Well, when you asked if I was in Toronto, I was like, why does everyone in the states think that Toronto is the only place people live? Well, I'll tell you why I thought Toronto, because I actually, my family lineage goes through Canada somehow to get to the states.
 
-**`00:00.160:`** Tom, we should wrap this up.
+**[`08:15.420`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=495.42)** I know that like my great-grandfather owned a business in Toronto on front street. Was his name Bob? Because I know him. I'm not, hey, I did not do that joke with you. I wasn't doing that. know there's a few of you out there.
 
-**`00:00.160:`** In classic.
+**[`08:27.480`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=507.48)** Anyway, okay, so you're in Ottawa Capitol. Wow, I learned something new. Let's talk about federal cut then.
 
-**`00:00.160:`** I very much appreciate it.
+**[`08:34.440`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=514.44)** So, yeah, basically, I've been listening to the podcast for... I've listened to every single episode. I don't remember exactly when I started listening to it. We'd have to dig back in time, but it probably was in January. apologize. That's a lot. That's a lot of time commitment.
 
-**`00:00.240:`** That Thomas is doing.
+**[`08:50.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=530.70)** Sorry about that. No, no, I walk a lot. And that's when I listen to podcasts is usually when I do an on-site, I'll take off and go, you know, uh, Some of my clients are like 10, 15 kilometers away. So my reward for dealing with people for long periods of time is a walk back.
 
-**`00:00.240:`** the more recent songs.
+**[`09:07.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=547.20)** So I get to listen to them. I get to listen to podcasts or audiobooks and it's just that time to decompress and think about what I've just done. It's like, okay, what do I have to do after this? And I kind of build that into my schedule.
 
-**`00:00.240:`** And I and I pat my hand on the curb next to me.
+**[`09:17.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=557.16)** Otherwise, I won't get any exercise ever. So I'm a walker. So yes, I've blown through all of the episodes and I think a lot of us in post-production, we're at that point where it's like, okay, we have to pick. We've been living in Final Cut classic for a long time and we just don't know.
 
-**`00:00.240:`** So it seemed like you were kind of trying something new.
+**[`09:32.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=572.40)** It's like, ah, do I go back to avid? Do I take the jump to premiere, do it? Where do I go? And I figured, what the heck? 300 bucks. I'll give it a shot. Right. And so to me, I'm a, I work best under pressure. And there's nothing more pressure, you know, that creates more pressure than an event that basically has to be turned around as fast as possible.
 
-**`00:00.240:`** Family lineage goes through Canada somehow to get to the States.
+**[`09:55.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=595.56)** And, you know, in the mail. So I knew that, when starting this project, if it wasn't going to work out, I knew I could still jump back to 7 and have it done with one day being over. So I would be done tomorrow as opposed to early this morning.
 
-**`00:00.240:`** Because I know him.
+**[`10:10.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=610.80)** Right. So I would still be able to get into the mail in time for people to get it on Monday. Gotcha. So now you said, you've given me a few clues about your background here because you use the phrase, um, Final Cut classic that tells me you've been listening to me for a while because I think I'm the one who coined that term.
 
-**`00:00.240:`** And I figured, what the heck?
+**[`10:27.300`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=627.30)** You probably are, yes. You, you, um, you mentioned go back to avid. So I'm assuming you have a history with avid in your past, and looking at you on video, and yes, this is an audio podcast, you know, you're a face for video.
 
-**`00:00.240:`** So, I would still be able to get it into the mail in time for people to get it on Monday.
+**[`10:44.100`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=644.10)** There you go. There you go. But and then you also said jump to premiere. So I'm guessing you've used Avid in the past, but you also are a final user. You've got to be 15 years into this business, yeah? I will be, uh, next year, I will have been doing this for 20 years.
 
-**`00:00.240:`** You know, you're a face for video, there you go, there you go.
+**[`11:01.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=661.56)** Oh, okay. Very good. Good guess. Yeah, so these are just, you know, you do enough of these conversations and you and you pick up on things. It's like, that's right. I am not a clairvoyant. I just, I'm an idiot who talks to editors all the time.
 
-**`00:00.240:`** You've used Avid in the past, but you also are a final cut user.
+**[`11:13.320`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=673.32)** Okay, so you used to have it in the 90s maybe?
 
-**`00:00.240:`** I also used Premiere, which I think was like version two or version three.
+**[`11:18.180`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=678.18)** Yeah, it was the late 90s. I mean, I started off on tape to tape. Um, I had a, at one point a Commodore 64 is a character generator. I did some of that. I did some of that. scary. Did some of that?
 
-**`00:00.240:`** And this guy comes out and he goes, make sure your capture window is on your primary display.
+**[`11:28.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=688.80)** I, uh, then my 1st foray into nonlinear was a V-Lab motion on an Amiga 3000 and then a toaster flyer. Yeah, I did some flyer stuff. That was a that was an amazing editor with a horrible tear. It was it was an amazing piece of technology for the for the time.
 
-**`00:00.240:`** Yeah, I mean, let's face it, I mean, we saw our audio brethren getting deeper and deeper into Pro Tools, and we thought, hey, how come I can't do video on a computer?
+**[`11:47.640`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=707.64)** Yeah. I worked with something called a raptor. I remember, Raptor. Who made the Raptor? I honestly don't remember. I used it for like a week or two. Okay. And actually, at that point, I also used premiere, which I think was like version 2 or version 3.
 
-**`00:00.240:`** And I'm like, okay, maybe he's a little clairvoyant.
+**[`12:03.960`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=723.96)** Right. And that was a nightmare. But everything back then was a nightmare. Yeah, I mean, let's face it. I mean, we saw our audio brethren getting deeper and deeper into pro tools and we thought, hey, how come I can't do video on a computer?
 
-**`00:00.240:`** So I went back to the classic and just, you know, happily.
+**[`12:18.720`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=738.72)** Well, the reason we can't, is our hard drives are slow and our files are big. when we started doing it, we could just barely do it. I mean, I remember when I 1st started playing with premiere, it was like, I think it was 3 or four.
 
-**`00:00.240:`** And for me, the best way to learn is to just jump in and start using it.
+**[`12:33.780`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=753.78)** And, um, I was on AOL at the time and there was like chat rooms for premiere and I was like, I couldn't get the thing to capture. I couldn't get the thing to capture. And I was like, ah, it keeps a boarding on the caption.
 
-**`00:00.240:`** Production like?
+**[`12:45.540`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=765.54)** What's going on? So I go to the AOL chat room. You know, this is like 93 or something like that. So I get four, whatever. And I type in the thing and I'm like, hey, it aborts on capture, blah, blah, blah. What's going on?
 
-**`00:00.240:`** Yeah, you know, Blu-ray is what did Steve Jobs call it?
+**[`12:57.360`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=777.36)** And this guy comes out and he goes, make sure your capture window is on your primary display. He says, if you have 2 displays, I'm thinking, yes, I do have 2 displays. He says, make sure your capture window is on the primary display, not the secondary display, because if it's on the secondary, it'll crash every time.
 
-**`00:00.240:`** And I'm like, yep, that's fine.
+**[`13:17.460`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=797.46)** And I'm like, okay, maybe he's a little clairvoyant. I looked at it and I was like, oh, yeah, it is on the secondary display. Hmm, okay. So I dragged the caption window off and it put on the other display. Sure enough, it starts capturing just fine.
 
-**`00:00.240:`** Yeah, I'm just saying it's an annual thing.
+**[`13:31.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=811.92)** And, and I, and I look at the posting and the guy's, the guy's name is, um, R, you blah, blah, blah, something like that, whatever. So the next time I boot premiere, I notice the number one name in the, you know, made by, you know, the credits for the, is Randy Eubelos.
 
-**`00:00.240:`** To use any accent you want.
+**[`13:53.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=833.70)** So so Randy Ubelos, who I have dubbed many times the the godfather of desktop video, not digital video per se, but desktop video, who wrote early premiere, who went to macromedia, who created Final Cut Pro, and then, well, they called it final draft, not draft.
 
-**`00:00.240:`** And it's funny because if you read, if you watch some of the tutorials, they're all about clicking.
+**[`14:14.340`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=854.34)** I can't remember what they called it, 1st take or something like that. And then Apple bought the whole team and they created Final Cut, one through 7, and then he went and he did aperture, and then he came back and he did Final Cut 10.
 
-**`00:00.240:`** Okay, you've probably had access to maybe a 7D or a 5D or a T3, 4, 5, 6i, whatever they are now.
+**[`14:26.520`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=866.52)** anyway. So I got a personal note from Randy Ubelos, my ridiculous claim to fame, and now he won't talk to me at all because they're not allowed to. Anyway, wow. Let's talk about a sidetrack story. Sorry about that. So we were talking about... You start playing the rat hole song here?
 
-**`00:00.240:`** I used to have to like hit him over the head to say, dude, you're missing a great keyboard shortcut here.
+**[`14:42.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=882.60)** Yeah, exactly. Well, that's enough about me. Let's talk about you. What do you think about me? Now, uh, that Midler. First of all, thank you for doing the podcast. Oh, I was joking when I said that, but no, no, in all seriousness.
 
-**`00:00.240:`** You don't probably don't need to use in the simplest of edits, you'll never have to use the um uh uh the guy, I'm drawing a blank.
+**[`14:56.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=896.16)** you for doing it. listening to the past 51... You are episode... six. 56. Okay, maybe a few episodes behind then, so... It's gonna be a long weekend. So anyway, yeah. I learned I learned every episode I learned something. And frankly, the episode that went live earlier today, we were recording this on June 13th.
 
-**`00:00.240:`** I mean, it means I don't have an excuse to go do something else for a while, but I'll take, you know.
+**[`15:23.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=923.58)** Oh no, Friday the 13th. Full moon, crazy. It was all about proxies with Thomas Carter Grove and Thomas Grove Carter, sorry. And, you know, I learned stuff from everyone. So, um, so you have some of that history. When, uh, you, did you mess around with 10-0 at all with Final Cut 10?
 
-**`00:00.240:`** bullet points and you know it's it's a great video tool, although the new keynote has some real serious problems with it, but that's a whole other story.
+**[`15:48.780`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=948.78)** I downloaded it maybe a month or 2 after it came out. Right. And that was I was looking at it to try for a project, um, a web series as, uh, that was starting in post-production. So this is like, uh, mid late 2012, I guess.
 
-**`00:00.240:`** So I could, you know, push, make it brighter, make it darker.
+**[`16:05.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=965.82)** Okay. We finally finished post on that and it's out now, thank goodness. And it just wasn't, it didn't make sense to me. I looked at it, it's like, nothing, nothing looks the way it should. I don't have time to figure this out.
 
-**`00:00.240:`** How does that look?
+**[`16:19.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=979.80)** So I went back to the classic and just, you know, happily and then I was like, okay, he's kind of convinced me to give it a shot. I, you know, watched a bunch of YouTube videos and it's like, okay, I think I can figure this out.
 
-**`00:00.240:`** Cool.
+**[`16:30.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=990.60)** And for me, the best way to learn is to just jump in and start using it. Right. I've just decided I'm going to try and make you say the word out as much as I can because that's your one Canadian tell. I'm kidding Out, out.
 
-**`00:00.240:`** I don't know why they went and renamed everything.
+**[`16:41.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1001.88)** Yeah. You guys don't realize it's you do have an accent when you say it. Anyway, I'm teasing. So you have an accent too there. I don't think so. No, I talk completely normal. That's right. You keep saying that. You know, it's funny.
 
-**`00:00.240:`** Well, and it I did think about it today when I was out walking, and I was like, maybe they did that so that it was a bit more of a clean delineation between classic and 10.
+**[`16:56.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1016.58)** One of my clients, he's from, well, he's been, he's lived in England, South Africa and Australia. Oh, so he's got a mishmash. Oh, so he and his buddy, who's also from like Manchester, this is Gordon and Anton. Actually, Gordon was a guest on the show, if you, Gordon, Gordon Fleming.
 
-**`00:00.240:`** You know who I'm talk.
+**[`17:15.000`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1035.00)** He's one of my clients who's been playing with Final Cat. Yes, yes, yes, yes, yes. Okay, I remember that episode. Those guys can you give them any queue, any prompt you want to say to use any accent you want. You say, you know, South London, Kiwi, uh, outback, you know, just, you know, any dialect you want, they'll nail it except for this.
 
-**`00:00.240:`** Absolutely.
+**[`17:40.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1060.92)** Any U.S. accent and they just fall apart. They can't do it. I mean, you can even do, you know, deep south, you know, Brooklyn, you know, anything you want and they're like, yeah, I can't do that. It's really funny. Anyway, so rat hole number two.
 
-**`00:00.240:`** Age like if I was a guy that did nothing but these house tours, I might organize my life totally different.
+**[`17:58.440`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1078.44)** Um, so you decided to give this one. Let's talk about the thing that you just edited, because you, like you said, you had a very short turnaround on it. What was the production like? The production was a shoot Tuesday night. Okay. Um, and today's Friday.
 
-**`00:00.240:`** libraries.
+**[`18:14.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1094.88)** So basically ingested late Tuesday night, edited Wednesday and part of Thursday. Part of Thursday was out. From there, I dumped it to, you know, exported, made up the DVDs, exported and burned the DVDs and dropped them in the mail this morning. So a very tight timeline for everything for shooting, editing everything.
 
-**`00:00.240:`** Not keywords, not clips, but to the project level at least.
+**[`18:37.680`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1117.68)** Totally. And I was even a really good test. And I was even teasing you the other day. I said, hey, you want to talk on the show? And you're like, no, I'm working. I go, well, as soon as you're done, when you when you deliver, let's let's talk.
 
-**`00:00.240:`** listening to what people are saying, and they're adding features rapidly.
+**[`18:47.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1127.22)** Um, and uh, HD. Yeah, it's all HD. Okay, so HD, but then you got to dumb it down to standard death. That's right. For the DC. No one's crazy. Blu-ray for some reason. Yeah, you know, Blu-ray, what did Steve Jobs call it?
 
-**`00:00.240:`** And it'll tell you you have 110 gigs of render files, and it gives you a very easy option.
+**[`19:01.980`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1141.98)** A big bag of hurt or a whole world of hurt? Well, that's essentially it because some of the dancers will ask for digital copy. like high definition versions so that they can post to YouTube. And like, yep, that's fine. And I can export it and do it that way, but no one wants a Blu-ray.
 
-**`00:00.240:`** Here's this wealth management video.
+**[`19:16.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1156.14)** Right. It's kind of funny. Well, because they're expensive to make, and they take time, and the, the, my production for... And yet a lot of people still want the DVD, correct? I know. Oh, absolutely. That's I go because they want me there.
 
-**`00:00.240:`** Allow you to dig into OS level things and nuke things like your virtual disk images and things like that.
+**[`19:31.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1171.56)** I've been working with the community for 19 years. It's a real, it's a real honor to be trusted with that material. Cool. Okay, so really quick turnaround. Sounds like you've done this production many times in the past. This is the 33rd show I've shot.
 
-**`00:00.240:`** That is a full height five and a quarter.
+**[`19:50.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1190.22)** Oh, so okay, you said you've been, so you've only been editing for about 20? Yeah, so there's 2 a year of this of this particular guy. Okay. Yeah. Yeah. I'm just assuming it's an annual thing. It's like what? Yeah, it's twice a year.
 
-**`00:00.240:`** Tom is sitting down and his head is spinning around like Linda Blair in the Exodus trying to look around the room because he's literally surrounded by hard drives apparently.
+**[`20:04.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1204.14)** Once in the, I guess we're summer, spring, late spring, and once in just before Christmas. Okay, okay. So, um, so that's a that's actually a good barometer too, because this is a production you know really well. That's right. That's why I was willing to give it a shot.
 
-**`00:00.240:`** Replace this drive, pick up another drive, slop it in, and it's in read-only mode for a while, and then you're back up and running.
+**[`20:19.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1219.80)** Yeah, you were probably thinking, ah, I could pull this off because you knew you knew you weren't going to get a curveball thrown at you. I mean, if you've done 33 of these, you probably, now, I had asked you earlier, um, uh, some of this was multi-cam.
 
-**`00:00.240:`** Obviously, you're passionate about this, and those are the people that you want to talk to.
+**[`20:37.260`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1237.26)** When I heard you say belly dancer, immediately, I'm thinking, okay, it's probably some sort of a recital. It's probably 2 or 3 cameras, multi-cam. I can see totally see the attraction there, but you said it wasn't all multicam. No, what else? It's predominantly, it's shot in one camera, and that's just because there's only one of me, and I cannot run 2 cameras myself.
 
-**`00:00.240:`** And you can choose where to put it.
+**[`20:56.940`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1256.94)** You're not applying yourself. Tom? Pardon me? You're not applying yourself. There's limits. I've been experimenting with trying some other things. It's like, okay, I, you know, I may roll another camera next time just and try it. Right. Um, basically near the end, I will abandon the main camera and go down with my 70 and shoot down low, uh, for the finale and that I intercut with no problem.
 
-**`00:00.240:`** You know, one dot version back just in case for Final Cut Classic.
+**[`21:25.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1285.20)** So that was pretty cool. You know, I was very impressed with the multicam. That was another thing. I was like, oh, man, multican, this is not, and it's funny because if you read, if you watch one of the tutorials, they're all about clicking.
 
-**`00:00.240:`** If there's a fire, I can just jump back and go into classic, boot into 10.
+**[`21:34.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1294.20)** I'm like, seriously, you press one, two, three. And you're done. It's like 3 fingers and one, nope, back to two. one, back to two. And it's easy. Don't click nothing. Put your fingers on the damn keyboard. Yeah, I think the people that gravitate toward the keyboard are probably people that have some sort of live, you know, background.
 
-**`00:00.240:`** Four copies.
+**[`21:52.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1312.20)** I was having this discussion with somebody the other day. I can't remember who it was, and we were talking about how, and I am doing giant air quotes on our audio podcast here, the kids of today. I mean, if you've had access, listen, you've been doing this for 5 years, okay?
 
-**`00:00.240:`** Okay.
+**[`22:07.380`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1327.38)** You've probably had access to maybe a 70 or a 5D or, you know, a T3, four, five, 6I, whatever they are now. So you've had these really amazing cameras and you've had access to any number of video editors. And you've never, you, I mean, you're only exposure to a video production switcher is watching the Death of the Death Star in Star Wars when, you know, they're, right?
 
-**`00:00.240:`** I would prefer to watch folders and move that.
+**[`22:34.680`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1354.68)** They use that old grass 1600 prop. Yeah, with the fader bar, right? So like that, that might be their only exposure to seeing a production switcher. So, yeah, I mean, I think I think of some of the some of the best editors I know, my friend Steve Miller, who was on the show several episodes ago, the premiere editor, I mean, that guy, I used to have to like hit him over the head to say, dude, you're missing a great keyboard shortcut here.
 
-**`00:00.240:`** Super nerd.
+**[`23:06.300`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1386.30)** Because he was a mouser, and he's a great editor. have no complaint, but he's a total mouser. I, I, I know a lot of mousers, and I'm just like, it's so much faster to have a real keyboard just to use your keyboard.
 
-**`00:00.240:`** I don't know if you listened to Digital Cinema Cafe, but Alex McLean is going to be starting a new show.
+**[`23:17.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1397.22)** Learned your shortcuts. And I was actually, while I was doing some stuff near the end. I was like, okay, I'm going to have to add a couple of keyboard shortcuts here because I was at, I was doing, I was exporting stills and there's no straightforward way to export stills in 5 foot 10.
 
-**`00:00.240:`** But basically, it's all about stuff like this.
+**[`23:29.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1409.40)** Yeah, you, well, it's in the share. You have to add it as an, as a location to export 2 and then... Do you have to add it still? I thought it was one of the defaults, no? Well, it's you have to go into the preferences and then add it into the export menu.
 
-**`00:00.240:`** Every single drive, when I buy one, I write a number on it.
+**[`23:42.180`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1422.18)** So I'm going to add a keyboard shortcut for that because I exported 33 of them. Oh gee, yeah. And, you know, in seven, you would just, you know, shift N, you know, toss into it, toss on the side, shift N, toss, shift N, toss, select all, export as PNG, go, and it would just do it.
 
-**`00:00.240:`** Yeah, I have an ESA card in there now, which is why I have three of these things hanging off because I chew hard drive space like crazy.
+**[`23:58.020`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1438.02)** So it was literally, you know, once you had the collection, it was done. Yeah, yeah. So there, there was no, I couldn't find a simple way to do it in 10. So that was a little annoying, but I will keyboard shortcut my way out of that later.
 
-**`00:00.240:`** The people on the far left, all they do is throw up their hands, roll their eyes and go, Oh my goodness, I don't have that much time.
+**[`24:09.420`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1449.42)** Yeah, I think I think your, your, you've caught onto something that is very important, that there are a lot of, there's a lot of functionality in Final Cut 10 that isn't hardwired. And it really is, you know, I mean, I think I've talked about this, that it is a tool that is designed for everyone, but it doesn't exclude the pros.
 
-**`00:00.240:`** on your chest that says, don't do this.
+**[`24:36.120`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1476.12)** It just asks us to, you know, like slide open the a few more panels, you know, like you don't need to ever use the timeline index, but slide it open and you have a whole bunch of power. You don't, you probably don't need to use the, in the simplest of edits, you'll never have to use the, um, uh, uh, the, um, guy, I'm drawing a blank.
 
-**`00:00.240:`** And at that point, I'm pretty safe.
+**[`24:58.500`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1498.50)** The upper right hand corner is the good grief. I feel like an idiot. The inspector? Yeah, the inspector. Duh. Okay. You know, in the simplest of edits, you may not have to use the inspector, but slide it open and good grief, you have tons of power in there.
 
-**`00:00.240:`** If you've lost data, then you understand.
+**[`25:14.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1514.22)** So it's it's kind of one of those things. It's like, it's very simple in the beginning, and then we slide over all the panels, and it's like, okay, now I have a real tool in front of me. And then take I tend to leave that open.
 
-**`00:00.240:`** Okay.
+**[`25:24.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1524.60)** Oh, yeah, I mean, I do too. Don't get me wrong. I will say that a lot of people have been noticing that if you're having sluggishness in the timeline, closing the inspector can make things run smoother. Okay. But then to take that metaphor one step further about a an accessible tool that has hidden power, it's the keyboard shortcuts.
 
-**`00:00.240:`** And you know, random people show up because people of Ottawa that I know know that I'm there, so they'll just show up for lunch and we'll sit around.
+**[`25:49.680`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1549.68)** When you start when you start delving into the keyboard shortcuts that aren't hardwired, you go, wow, there's a lot of cool stuff in here. And we've talked about some of them on the show. One of them, I got from Ben Consoli was being able to toggle all of the color correction.
 
-**`00:00.240:`** Okay, so what's the name of the pub in case I ever find myself in Ottawa on a Friday?
+**[`26:06.720`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1566.72)** on and off. That's keyboard shortcut a bowl, even though it's not hardwired yet. So when you're doing color grading and color correction, you can like tink, tink, tink, tink, you can toggle it on and off without having to slide a bunch of panels and stuff.
 
-**`00:00.240:`** As this constant, ever-present reminder of why backup is so important.
+**[`26:22.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1582.20)** So let's talk about color grading. Okay. Well, so, you know, you do the shoot and then you color grade it because that's what you do. Because you can make it look better. Well, exactly because I can't. And it's part of my work, it was, I was trying to duplicate my, found a classic workflow.
 
-**`00:00.240:`** Touching to read all these comments on the iTunes store.
+**[`26:38.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1598.40)** Okay. Um, so basically, you know, okay, I got to color grade this puppy and then it's, okay, so open up the color and I'm like, holy geez. And again, the fact that I can be playing while making changes, holy cow. Yeah, that is nice.
 
-**`00:00.240:`** Yes, the next project, the next client project will probably be in Final Cut 10 as well.
+**[`26:52.980`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1612.98)** Like, that is really, really nice. It's pretty spectacular. know. It is. I was very, very impressed with that. And It's an interesting, it's just really nice to see some of these these changes in software. I mean, the background rendering. Holy cow, what a nice thing.
 
-**`00:00.320:`** Episode 057.
+**[`27:11.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1631.16)** Yeah. I mean, it means I don't have an excuse to go do something else for a while, but I'll tell you. Oh, I got to render. No you really don't. Well, exactly. So, so I thought you were going to say, let's talk about color grading that you didn't, that you were having problems with the color board versus the color. No, I had almost no problems at all.
 
-**`00:00.320:`** are ridiculous and what not.
+**[`27:33.120`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1653.12)** I mean, other than, no, clicking around going, okay, how does this work? And then, okay, okay, click. Okay. Oh, there's the waveforms click. Okay. Okay, I get it. Okay, so let me ask you then. So I'm going to play devil's advocate. I'm like, you know, a hardcore premier, avid, you know, classic user, and you're telling me, oh, yeah, I just did this thing in Final Cut 10 over the weekend.
 
-**`00:00.320:`** An editor.
+**[`27:56.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1676.04)** And one of the things I'm going to say to you is like, yeah, that colorboard sucks. Explain it to me how you how you got around using it. How I got around using it. Well, let's see, that was, um... What did you, what did you learn by, by doing a whole piece using the colorboard as opposed to the, the good old, uh, three-way color corrector?
 
-**`00:00.320:`** At the end of the day, I hobbled out to the curb and I was sitting on a on a on a planter and I have my
+**[`28:19.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1699.14)** Um, pros and cons. In general, I think it was faster, I think. Um, including the the fact that I didn't know what I was doing initially. Well, you know, there's the flailing around, and that was something I've noticed throughout Final Cut. So there's a, you know, there's a lot of flailing around trying to figure out things and, you know, the, uh, one of the things, well, I'm going to dot, dot, let's put, okay.
 
-**`00:00.320:`** three months I was in in a boot and in crutches and stuff like that.
+**[`28:41.520`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1721.52)** Don't mind me. I'm rat holing in my head as I speak.
 
-**`00:00.320:`** We're like lifelong friends, and he's not gonna steal my bag.
+**[`28:48.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1728.60)** Sorry, my dog's moving. The, um, Yeah, the colorboard was actually really straightforward to figure out. Um, I, I'm just trying to think of what would be negative about it. I mean, I would like to be able to push things onto 2 monitors nicely and a little more, be a bit more, you know, rerange the windows, but everyone's been asking for that.
 
-**`00:00.320:`** So, I get to listen to podcasts or audiobooks, and it's just that time to decompress and think about what I've just done.
+**[`29:08.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1748.22)** Right, yeah. I'm not going to ask for that. But I have a question for you. Sure. Um, I was using the nudge a lot. Okay. So comma and period to nudge things over a few frames back and forth? Yes. And I could nudge 2 frames, but not three.
 
-**`00:00.320:`** You used the phrase Final Cut Classic.
+**[`29:25.500`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1765.50)** Three frames, whatever I was nudging would vanish.
 
-**`00:00.320:`** And when we started doing it, we could just barely do it.
+**[`29:30.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1770.60)** know. So what I did, what I did was nudge, nudge, click, nudge, nudge, click, nudge, click. And I was like, this is a really weird behavior. I've never seen that. Now, let me, I'm gonna assume you were using pretty big, pretty large clips, possibly, because you're doing whole dance action.
 
-**`00:00.320:`** One through seven, and then he went and he did Aperture, and then he came back and he did final ten.
+**[`29:47.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1787.88)** Actually, for that section, that was actually for the DVD intro, so that the entire thing is 30 seconds long. So I was pushing around very short clips, like 5 seconds at most.
 
-**`00:00.320:`** So you have some of that history.
+**[`29:59.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1799.70)** Okay, I'm going to say I've never seen anything like that. That's what I that's what I figured. That's what I did. I did a Brady Bunch 9 by box today. Okay. And, uh, you know, I, I, it's, it was kind of cool because I, I, I keep forgetting that there's a lot of guides, not as much as what Keynote has.
 
-**`00:00.320:`** Well, he's been he's lived in England, South Africa and Australia.
+**[`30:20.940`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1820.94)** I don't know if you ever use Keynote, but I have, yeah. The guides and Keynote are spectacular, and I want to see more of those in Final Cut 10. Peanut was a real good way to cheat if you need to make lower thirds in a big hurry.
 
-**`00:00.320:`** You know, anything you want.
+**[`30:32.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1832.82)** Oh, yeah. yeah, yeah, yeah. I mean, I have whole tutorials on my website about using keynote for bullet points and, you know, it's a great video tool, although the new keynote has some real serious problems with it, but that's a whole new story.
 
-**`00:00.320:`** From there, I dumped it to, you know, exported, made up the DVDs, exported, and burned the DVDs, and dropped them in the mail this morning.
+**[`30:44.940`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1844.94)** Yeah. Um, But, uh, you know, on my Brady Bunch thing, I decided, oh, I'm going to have them dissolve in, you know, like one, two, three, four, five, six, seven, eight, nine. And I know exactly what you're talking about. And I wanted to, I dissolved them in at a rate of 10 frames and I wanted to delay them.
 
-**`00:00.320:`** You knew you weren't going to get a curveball thrown at you.
+**[`31:04.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1864.56)** And I know this for a fact, because I did it. I delayed each one by 4 frames. So it just went... And I just went one, two, three, four, and I de-selected a track and I did. So you select one through eight.
 
-**`00:00.320:`** I may roll another camera next time just and try it.
+**[`31:17.760`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1877.76)** Okay? And then you go, uh, what is it? Period. One, two, three, four, and then you option click number eight. So now you have one through 7 selected. Period. One, two, three, four, you option click number seven, one, two, three, four, option click number six.
 
-**`00:00.320:`** Down low for the finale, and that I intercut with no problem.
+**[`31:32.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1892.40)** And so you periodically de-select one and the whole... okay? So I know you can nudge more than 2 clicks. I would love to know what's going on. very puzzled as to the behavior. And I was like, maybe I'll push it over to my laptop to try because normally I'm on my Mac Pro and that's where I was editing.
 
-**`00:00.320:`** We were talking about how and I am doing giant air quotes on our audio podcast here, the kids of today.
+**[`31:48.240`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1908.24)** like, it's a really funny thing. I was like, I don't have time to try it on my laptop. Um, I will try that maybe tonight when I do some other stuff. Yeah, that's there's got to be something... There's a bug somewhere. Yeah, something.
 
-**`00:00.320:`** I think of some of the best editors I know.
+**[`32:01.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1921.20)** Don't know what it is. Um, okay, so, uh, so the nudging worked, uh, the nudging didn't work okay. Very, very peculiar. We'll figure that out. I will say, as per request, and I know you've heard this, report those things. Oh, no, absolutely, absolutely.
 
-**`00:00.320:`** But it doesn't exclude the pros.
+**[`32:21.000`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1941.00)** I'm a consummate bug reporter. Okay, cool. Developers know me. Good. Good, good, good. So, um, so you got through the color. I think one of the things that I that I talk with people that are complaining about the colorboard is I tell them that, although you might want the three-way color corrector, and frankly, we all do, the three-way color creature was really good.
 
-**`00:00.320:`** In Five 10.
+**[`32:44.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1964.16)** There's something about the math in your head, of adding a color, by pushing a puck up or pulling down. So, you know, you can look at something and now and go, okay, I want to go a little minus yellow or a little minus green.
 
-**`00:00.320:`** Well, it's you have to go into the preferences and then add it into the export menu.
+**[`33:03.960`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1983.96)** And yes, you can do that in a color wheel just by going to the complimentary color. But it's a little easier to look at it and say, oh, that's too yellow. So I'm going to pull the, I'm going to just pull the yellow down.
 
-**`00:00.320:`** Okay.
+**[`33:17.460`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=1997.46)** I mean, I opened it up. I look at it and I'm like, okay, well, try, you know, just start moving things to see what happens. Right. That's the simplest way to figure it out, is start sliding things around. And, you know, it's like, oh, okay, this is the master control on the left.
 
-**`00:00.320:`** You go, wow, there's a lot of cool stuff in here.
+**[`33:28.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2008.92)** So I could, you know, push, make it brighter, make it darker. So, okay, bring me down the dark, bring up, you know, bring down the dark, bring up the middles a little bit. You know, just to correct and then, okay, well, how does that look?
 
-**`00:00.320:`** Well, exactly, because I can.
+**[`33:39.360`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2019.36)** That looks good. Look it over there. Yeah, okay, it looks fine. So move on to the next shot. And then it was, in one case, I just sent, you know, copy, paste across all of the sequences to get close and then, you know, go and change a few that need changing.
 
-**`00:00.320:`** Okay, okay, click.
+**[`33:52.620`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2032.62)** But no, it was a very fast process. Um, The long I guess the short of it is, is the entire production, including redoing a whole bunch of assets. Um, because I read, I did a new, new intro in motion 5 so that it would slide, so I had, I now have generators in Final Cut 10.
 
-**`00:00.320:`** So let's talk about color grading.
+**[`34:12.900`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2052.90)** isn't that cool? So it's very cool. Um, you know, editable, you know, custom lower thirds for everything. All of that's taking, you know, so same amount of time, didn't know what I was doing, had to generate new assets. same time. So next time we'll be faster.
 
-**`00:00.320:`** And again, the fact that I can be playing while making changes, holy cow.
+**[`34:27.660`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2067.66)** Kind of looking forward. I was going to say, looking forward to doing the one at Christmas this year? A little, actually. It's, um, it, it's, I was very, uh, I was very surprised. I kind of thought, okay, I'm going to lose sleep.
 
-**`00:00.320:`** And I could nudge two frames, but not three three frames whatever I was nudging would vanish
+**[`34:40.020`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2080.02)** I'm going to be working like a crazy person, trying, you know, flailing around, trying to figure things out. And it's like, oh, I heard something about chapter markers being weird. And there is something weird about the chapter markers, but the titles didn't carry over.
 
-**`00:00.320:`** So I was pushing around very short clips, like five seconds at most.
+**[`34:52.980`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2092.98)** So I had to copy and paste them. No big deal Titles of the chapter markers didn't carry over from where to where? From so when you export your video out of 10. Yeah. Mark click chapter markers. chapter markers went, but they were all blank.
 
-**`00:00.320:`** And I just went one, two, three, four, and I deselected a track and I did so so you you select one through eight, okay, and then you go
+**[`35:11.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2111.40)** Uh, I do this once a month for one of my clients and it worked and it works fine flawlessly. Okay. Um, I'm very... There might be something funky with my machine then.
 
-**`00:00.320:`** And so you periodically deselect one and they'll hold it.
+**[`35:23.100`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2123.10)** Well, out of curiosity, what machine are you cutting on? It's a Mac Pro 2009, I forget. Okay. So it's I mean, it's a little dated. And I know that.
 
-**`00:00.320:`** So the nudging worked oh the nudging didn't work okay.
+**[`35:38.100`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2138.10)** I've, you know, I've been eyeing the new one. I got to play with one and I'm like, oh, man.
 
-**`00:00.320:`** is I tell them that although you might want the three-way color corrector, and frankly, we all do, the three-way color corrector was really good, there's something about
+**[`35:44.340`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2144.34)** There goes 7 grand.
 
-**`00:00.320:`** Close and then you know go and change a few that needed changing, right?
+**[`35:47.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2147.40)** Maybe eight. Yeah, I know. I know. Yeah, well that's the thing. You know. Yeah, I do. yeah. Yeah, because every time we buy machines, we buy them in in groups, you know, and you know, I get 2 or 3 of those. Ugh, ugh.
 
-**`00:00.320:`** From so when you export your video out of 10, mark click chapter markers.
+**[`36:02.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2162.40)** Yeah, no, I'm just, I'm just one guy, so I'm not buying for a team. No, no. And you're probably better off for it. So, um, so what were some other things that were either like uh, stumbling blocks or revelations that you ran into?
 
-**`00:00.320:`** And there is something weird about the chapter markers, but the titles didn't carry over.
+**[`36:17.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2177.40)** And again, this is the viewpoint of a brand new, you've played with it a little. This is your 1st, you know, client deliverable. 1st real project. Sure. I guess one of the things that drove me the most crazy about it was the, I like making sequences.
 
-**`00:00.320:`** So it's a little dated.
+**[`36:34.380`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2194.38)** Okay. I'm, you know, I will happily make, I'm just thinking to the last one. There's probably 6 versions of sequences. So I'll get to a milestone. Okay, this is, I'm, you know, this is my fine. this is the rough, done. New version, you know, duplicate and keep going.
 
-**`00:00.320:`** Yeah, I do, yeah.
+**[`36:50.640`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2210.64)** Yeah, I work the same way. Exactly. I like having that safety in it. And I know that there's some kind of rolling thing that I can go back. I don't understand it. I don't, I would if it works, I would like to be able to label them and say, this is, this is the rough cut.
 
-**`00:00.320:`** So what were some other things that were either like stumbling blocks or revelations that you ran into?
+**[`37:05.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2225.82)** This is the fine cut. This is the color, you know, right. To be able to mark them as something that I can identify with. Right. Um, and, you know, the fact that sequences are now called, um, What are they called now? Project. Events. Project.
 
-**`00:00.320:`** Exactly.
+**[`37:21.960`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2241.96)** Projects, events. I don't know why they went and renamed everything. Well, it's confusing to people, you know? And I'll get over it after I've done a few more projects. get used to it. But I just can't imagine the mindset that was going on in Infinite Loop where they said, hey, let's rename everything.
 
-**`00:00.320:`** I don't like, I would, if it works, I would like to be able to label them and say, this is the rough cut, this is the fine cut, this is the color, you know, right, to be able to mark them as something that I can identify with.
+**[`37:40.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2260.56)** And somebody went, yeah, okay. You know, it's like, did not, did somebody not say, hey, that's a really stupid idea. People are not gonna like this. Well, and I did think about it today when I was walking. I was like, maybe they did that so that it was a bit more of a clean delineation between classic and tent.
 
-**`00:00.320:`** But I just can't imagine the the mindset that was going on in Infinite Loop where they said, Hey, let's rename everything.
+**[`38:00.060`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2280.06)** Is it, this is a, no, actually, I will say, and I, uh, I, I apologize if this is a malicious trouble. No, you know who I'm talking, the person I'm, I'm quoting here, probably didn't want me to say this, but essentially, the theory was that the data that is contained in a project file is more than what an old timeline was.
 
-**`00:00.320:`** The theory was that the data that is contained in a project file is more than what an old timeline was.
+**[`38:32.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2312.58)** And therefore, it was determined that it needed to be called something different. I think the fallacy was that they used term that was already being used. Now, technically there wasn't a thing called a project, but we all called our Final Cut 10 document for the job we were working on, our project file.
 
-**`00:00.320:`** Well, and honestly, I will get over it, and I'm sure other people will too.
+**[`38:56.340`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2336.34)** absolutely. So I think somebody, I think somebody should have put their foot down more and said, yeah, that's kind of dumb. That's stupid, but, you know, so much of stuff of life is driven by fear. So somebody was afraid to say that was a dumb idea.
 
-**`00:00.320:`** And in there are a bunch of smart collections.
+**[`39:10.860`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2350.86)** Well, and honestly, I will get over it, and I'm sure other people will too. But you know how I get over it? I created a folder in my in my library and in my stock setup, it's called sequences. And in there are a bunch of smart collections, and one of them is, I think I do call it projects.
 
-**`00:00.320:`** All of these events inside all of these shows in one big giant library.
+**[`39:32.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2372.16)** I think I gave in. I called the dang thing projects. anyway. Whatever. So, yeah, I mean, just rename the smart collection. So anyway, I have a smart collection that finds all my projects. No, and that's actually some of the metadata stuff is something that, in this particular case, I didn't have time to do, but it's the kind of thing that now that the project is done, I can go back and apply metadata so that if one of the dancers says, do you have any footage of me from, then I just open them up, here you go.
 
-**`00:00.320:`** Library Manager.
+**[`39:56.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2396.82)** Yeah. So then it's a, I have to decide whether I'm going to include all of these events inside, or all of these shows in one big giant library. Yeah, I don't think I would. Well, neither do I. I like discrete backupable things.
 
-**`00:00.320:`** you know you're you're going to organize everything differently but I think by and large for at least for me you know I have a library per let's put it this way one library for every invoice
+**[`40:13.020`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2413.02)** Right, right. From experience, the, um, you know, I've talked about the house tours that we do here at the place I work at. And we keep a separate library for each one of the houses. There are some some kind of library kung fu.
 
-**`00:00.320:`** You know, because people are constantly running out of hard drive space, especially with MacBook errors.
+**[`40:30.900`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2430.90)** I really got to do that tutorial about how to share things between libraries.
 
-**`00:00.320:`** They will send you after you've bought it, they will send you the non-App Store version, which can dig into the parts of the OS that sandboxing won't allow.
+**[`40:37.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2437.92)** So, you know, when you have like, uh, common assets that you want to use multiple times, there's ways to get around that. But, um, you know, I think I think the real question is, is the system that you're working on. Actually, this is something I've never talked about.
 
-**`00:00.320:`** Yeah, because there's two versions of the app.
+**[`40:56.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2456.88)** So if you have a like if I was a guy that did nothing but these house tours, I might organize my life totally different. Oh, probably. But the house tours that we do, that's one small facet of all of the clientele that we have.
 
-**`00:00.320:`** Are you familiar with the program Daisy Disk?
+**[`41:13.500`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2473.50)** So I think that, you know, if, you know, if you're a guy that just has, you know, one, you know, it's, it's your job, you know, like, you know, you're going to organize everything differently. But I think by and large for, at least for me, you know, I have a library per, let's put it this way.
 
-**`00:00.320:`** Which sometimes when you're trying to boot someone's machine in a desperate situation, that will do it.
+**[`41:32.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2492.40)** One library for every invoice. Yeah, that's probably how I'm going to do it. Right. But it sure would be nice if there was some way to take a step back and search through all libraries. Well, I'm sure there's a way, but... I'm going to lie.
 
-**`00:00.320:`** Yeah, it's a br for ten bucks.
+**[`41:51.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2511.60)** I'm going to give a free plug here to the Final Cut library manager. Have you used this plug-in from Arctic White? No, I have not. a new user to find it. It's actually not a plug-in. It's an app. It's called Final Cut Library Manager and it's from a company called Arctic Whiteness, I think.
 
-**`00:00.320:`** So and though I turned uh I turned my Mac Pro off, so all those are turned off.
+**[`42:09.120`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2529.12)** And I have been in contact recently with, and I'm going to feel bad because I can't remember your name, but I'm going to look it up here, from Tim at Arctic Whiteness. And he was asking if I wanted to, you know, rep or not rep.
 
-**`00:00.320:`** Every Friday now since, well, probably going on 11 or 12 years, I work out of a pub on Fridays.
+**[`42:27.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2547.60)** I don't know, some, help him sell his his his app because it's a great app. So what it is, is you run this app, and every time you launch it or mount a drive, okay, that has Final Cut 10 projects or libraries on it, it sniffs it.
 
-**`00:00.320:`** Wow, you are hardcore.
+**[`42:45.840`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2565.84)** It sniffs it and it shows all your libraries and now it's totally searchable. Even if the drive is unmounted, I will see. It maintains a list. It maintains the list and it shows me the stuff that's unmounted. So I can go, oh, that's on this drive.
 
-**`00:00.320:`** And the Drobos themselves are backed up as well.
+**[`43:05.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2585.04)** Okay. And I believe, let me double check here because I haven't actually looked into this. So I can twirl down the library and see the events that are in it and I can twirl those down and see all of the projects that are in it.
 
-**`00:00.320:`** It's not keeping any media that's in the library.
+**[`43:23.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2603.58)** So I can, I can, it's searchable down to the project level. Not keywords, not clips, but to the project level, at least. Right. So it's not exactly what you're saying. Right. It might it might not be too hard to actually have it.
 
-**`00:00.320:`** Okay, well that's where my Final Cut classic documents live.
+**[`43:40.260`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2620.26)** to write something that would open the library, look inside the library, find all of the keywords and assign them as tags. Huh? That's clever. to the file and then search it that way. So I will say this about Timothy Antarctic Whiteness in the Final Head Library Manager.
 
-**`00:00.320:`** So in the Preferences of Final Cut, I believe it's the general tab, but I'm actually booting the application here.
+**[`43:55.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2635.56)** This program is only a couple of months old and it's already on like version 2.03 or something like that. These guys are obviously listening to what people are saying and they're adding features rabidly. And I bet you it is within their power to give another level deep of information, beyond just the projects that are in it.
 
-**`00:00.320:`** So you can take your library information there.
+**[`44:20.160`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2660.16)** So, you know, they might be able to do that because it's really, it's really just the metadata. you know, I don't need any of the media, obviously. Absolutely, yeah. Very cool Yeah, so you should check that one out. It's I think it's cheap.
 
-**`00:00.320:`** Now do you copy?
+**[`44:32.280`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2672.28)** It's like 10 or 11 bucks. And so far, I'm not making any off of that. But it's, it's, it has amazing, you know, search capabilities. Oh, and then the other thing it does is you can look at a library, and it'll tell you you have 110 gigs of render files, and it gives you a very easy option.
 
-**`00:00.320:`** So for stuff that's shot on 7Ds and other DSLRs, that I make my routine for that is I make a disk image of each compact flashcard.
+**[`44:56.460`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2696.46)** Like, for example, I'm looking at one of my projects here. Here's this wealth management video, and I can click on this and it says, if I hit the delete button now, I will delete 116 gigabytes of just render files. And I'm gonna do it right now.
 
-**`00:00.320:`** Right.
+**[`45:11.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2711.82)** Boom. Yep, did it, because those are easy to regenerate. I just, I just saved 110 gigs on my drive. Are you familiar with the program Daisy Disk? Daisy Disk, no. $10 app that will search your hard drive. It produces this really nice pie chart of what's chewing up your hard drive space and allows you to go in and delete things.
 
-**`00:00.320:`** Yeah, well, and it was just again, that was this is the first time I'm doing something with Funal Cuttend.
+**[`45:33.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2733.60)** I talk about this app. Oh, I've seen this. Yes, yes. Yeah. I talked about this about every 3 months at the local Mac user group that we run and, uh, you know, because people are constantly running out of hard drive space, especially with with MacBook Airs.
 
-**`00:00.320:`** Very smart.
+**[`45:48.000`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2748.00)** And it's like, here's your solution. spend 10 bucks, run this. It's fast. It works brilliantly. Is this available on the App Store by any chance? It is on the App Store. I love stuff on the App Store. Oh, me too. And if I remember correctly, if you email them, they will send you after you've bought it, they will send you the non-app store version, which can dig into the parts of the OS that sandboxing won't allow.
 
-**`00:00.320:`** So, yeah, for backing up the Drobos, I use a bunch of terminal commands.
+**[`46:11.340`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2771.34)** Oh, interesting. Yeah, because there's 2 versions of the app. There's the sandbox version, which runs out of the App Store, which can only mess with your stuff and then there's the version that they sell on their store that will allow you to dig into OS level things and nuke things like your virtual disk images and things like that.
 
-**`00:00.320:`** There you go.
+**[`46:29.640`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2789.64)** Wow. Which sometimes when you're when you're trying to boot someone's machine in a desperate situation, that will do it. Yeah, yeah. Okay, that's a that's a good one. Daisy Disk. Yeah, it's a for 10 bucks. I think it's $10. It's a brilliant app.
 
-**`00:00.320:`** But no, absolutely.
+**[`46:44.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2804.88)** Also available in the Mac App Store. Awesome. So, yeah, this is turning into a Mac user group episode here. What other great utilities do you use? Um Well, the people at Bimugg are going to laugh because our Mac user group is I'm a very hardcore backup person.
 
-**`00:00.320:`** I can pick, I can go to the bank and be a week behind where I was.
+**[`47:05.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2825.88)** Okay. And the reason why.
 
-**`00:00.320:`** And it sounds like it was a total success.
+**[`47:10.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2830.80)** For those of you on, not on video, I'm holding up a 7 platter. I don't know if you can see that. Yeah, that's cool. That is a hard drive that died on me. So this drive made me crazy about backups. So is that is that an old school like full height, 5 and a quarter?
 
-**`00:00.320:`** You know what?
+**[`47:27.960`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2847.96)** That is a full height, 5 and a quarter? Uh, that is 6 or 7 platters, uh, when that thing turned on, it took forever to spin up? That is a 50 pin scuzzy drive that was connected to... How many megabytes was it?
 
-**`00:00.320:`** So, anyway, backup.
+**[`47:42.420`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2862.42)** That was 750, 760 megabytes. That's probably about... about 3 grand. It was a pile of money at the time, and when it died, there was no way to back it up. And yeah, ever since then, you know, I am surrounded by Drobos.
 
-**`00:00.320:`** And so I started looking at it and it's like, oh, geez, good grief.
+**[`47:59.760`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2879.76)** I have 4 drobos around me right now. Ah, the Drobo. Yeah. So big fan of Drobos. Have you have you ever had a Drobo disk die on you and have to regenerate it? Um, actually, um, Yes. I've had one... Okay, so you got to see this.
 
-**`00:00.320:`** And he stands up and his head goes out of frame and he reaches up to a shelf up above his desk and he pulls down the prop that we mentioned, this seven platter full height.
+**[`48:19.440`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2899.44)** Unfortunately, this isn't a video podcast because Tom is sitting down and his head is spinning around like Linda Blair in the exit. trying to look around the room because he's literally surrounded by hard drives, apparently. Well, there's a there's a 5 bay over here and there's there's 24s and a 5 down there.
 
-**`00:00.400:`** I have my backpack that has my laptop in it sitting next to me.
+**[`48:38.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2918.82)** Okay. So, and the, I turned, I turned my Mac Pro off, so all those are turned off. That's why I was like, give me a minute when I when we were talking before. I was like, give me a few minutes to shut everything down.
 
-**`00:00.400:`** Please, I don't want to talk to anybody who has said, Oh, yeah, I've never looked at that.
+**[`48:47.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2927.70)** So because they make a, they don't make a huge amount of noise, but I figured, and as quiet as I can make it, the better. Yeah, I would say that, yeah, no, 95% of the time my Pegasus R6 is on, but I do notice when I turn it off, the room does sound a little different.
 
-**`00:00.400:`** Classic for a long time, and we just don't know.
+**[`49:03.420`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2943.42)** I don't know if it translates on the podcast, but I don't think so. I know something that works with the sand in their office, and that sounds like a vacuum cleaner running. Okay, so you're a huge backup fan. You're using huge backup.
 
-**`00:00.400:`** Go back to Avid.
+**[`49:16.800`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2956.80)** So what software do you use? I know you're using the drobos for hardware. What are you using for software? What's your favorite? For software? The one I recommend the most is an app called Super Duper. Okay. Um, uh, it's a relatively inexpensive.
 
-**`00:00.400:`** I will be uh next year I will have been doing this for twenty years.
+**[`49:28.680`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2968.68)** You can use it for free, and it will do a whole bootable copy of your hard drive. Like this. Right. So once a week I make bootable copies of every drive of my Mac Pro and my wife's laptop and every Friday now since, well, probably going on 11 or 12 years, I work out of a pub on Fridays.
 
-**`00:00.400:`** Editors all the time.
+**[`49:49.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=2989.14)** So part of my routine for that is I go to the bank, drop off 2 hard drives, take 2 hard drives out, and bring those back. Wow, you are hardcore. Oh, yeah, unless a comet or an asteroid hits the city? I'm back up.
 
-**`00:00.400:`** The number one name in the, you know, made by, you know, the credits for the, is Randy Eubelos.
+**[`50:02.100`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3002.10)** And if one does, I have other problems and probably don't care. And the Drobos themselves are backed up as well. They're also backed up off site because single. I don't want a single point of failure. When drives have died in them, you know, a light pops on and it says, replace this drive, pick up another drive, slop it in, and it's in read only mode for a while, and then you're back, you're back up and running.
 
-**`00:00.400:`** Ridiculous claim to fame, and now he won't talk to me at all because they're not allowed to.
+**[`50:25.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3025.56)** So it's... I'm going to pick your brain a little bit because I will say that, um, knock on wood, uh, my IKEA wood desk here. I do not have, I'm not backed up well. So, um, I want to, I want to get, uh, you've thrown out some stuff, super duper, bank vaults, drobo.
 
-**`00:00.400:`** I downloaded it maybe a month or two after it came out.
+**[`50:48.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3048.60)** I want to kind of break it down for the next few minutes because obviously you're passionate about this and those are the people that you want to talk to. And this has nothing to do with Final Cut 10. Oh, that's not true.
 
-**`00:00.400:`** I don't think so.
+**[`51:01.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3061.14)** No, think if you think about it, you got to have your act together. You have to figure out next is how do I back up my phone? I've got 10 projects. Oh, well, let's do that. Let's do that briefly real quick here.
 
-**`00:00.400:`** Uh edited Wednesday and part of Thursday.
+**[`51:11.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3071.58)** I can actually answer you a question. So in the preferences of Final Cut, I believe it's the general tab, and I'm actually booting the application here, I'm not going to. Yeah, I will talk you through it and this is an audio podcast.
 
-**`00:00.400:`** Literally, once you had the collection, it was done.
+**[`51:26.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3086.70)** So when you go into the preferences of Final Cut, I believe under the general, yes, under the general tab, in the preferences, there's a makeup of something, library backup location, and you can choose where to put it. Now, I've talked to a lot of people that say that they choose their drop box, and they put their backups there.
 
-**`00:00.400:`** that's it that's keyboard short cuttable, even though it's not hardwired yet.
+**[`51:48.000`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3108.00)** Now, it's important to remember that this is just, it's not keeping any media that's in the library. It's just the map for rebuilding everything. Okay. Well, that's where my final cut, classic documents live. They live inside a dropbox folder. Okay. So it's the similar strategy.
 
-**`00:00.400:`** I did a Brady Bunch nine by box today.
+**[`52:07.320`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3127.32)** So, you can take your library information there. Now, you're going to have to have your media also, and there here in comes, you know, probably something like Super Duper and the Drobos. So how do you how do you Super Duper doesn't back up my my media drives?
 
-**`00:00.400:`** Keynote was a real good way to cheat if you needed to make the lower thirds in a big hurry.
+**[`52:24.240`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3144.24)** Super duper is to back up my boot system drives. Okay. That's right. And that's, um, well, here's here's the thing is, for example, on both my laptop and my Mac Pro, I have a bootable 10106 partition. So that if anything goes horrendously wrong with, um, upgrading an OS, because I typically run, you know, one dot version back just in case, uh, for Final Cut classic.
 
-**`00:00.400:`** Six versions of sequences.
+**[`52:47.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3167.88)** I have a 106 install that has classic and nothing else. So if there's a fire, I can just jump back and go into classic boot and to 106, because that's 106 is where classic likes to live. Right, that's true, yeah. After that, it got weird.
 
-**`00:00.400:`** Is it no, this is a no actually I will say and I I apologize if this is a malicious trouble.
+**[`53:00.780`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3180.78)** Yep. So with all the sink issues. And yeah, yeah. Precisely, exactly. So it's like, I have that. And I have that as a disk image that sits on a drobo. So if I need to, I can pick that up and bring it to another machine, no problem.
 
-**`00:00.400:`** the house tours that we do, that's one small facet of all of the clientele that we have.
+**[`53:12.300`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3192.30)** Okay. So how are you backing up your media? Like, for example, on the belly dance video, How many copies of the media do you have at this moment right now? Right now, right now. Right now? Four. Are you kidding me? Good night.
 
-**`00:00.400:`** So what it is, is you run this app and every time you launch it or mount a drive that has Final Faten projects or libraries on it, it sniffs it.
+**[`53:27.120`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3207.12)** Okay, so walk me through, walk me through how it starts and how you got to 4 copies. Well, it was actually it was actually just kind of by accident. Okay. So it's always by accident, folks. Um, So I imported everything. Oh, actually, let's talk about, I saw a video tutorial about making camera archives.
 
-**`00:00.400:`** I will see it maintains a list.
+**[`53:50.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3230.82)** And I did a camera archive and it didn't work. So I just went and just, yeah, I was like, seriously, you're gonna do this? So then I was like, you know what? I'll just take a step back and I'll just do a direct import straight into the, straight into the Final Cut library and that worked like a, that worked like champ.
 
-**`00:00.400:`** Absolutely, yeah.
+**[`54:05.460`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3245.46)** Right, okay. So that's a, I will go look at that later. Do you copy your media before you start importing it and do you have multiple copies before you start bringing it in to Final Fat? So, for stuff that's shot on uh, 7 D's and um, other DSLRs, that I make, uh, my routine for that is like a disk image of each compact flashcard.
 
-**`00:00.400:`** Ah, the Drobo.
+**[`54:26.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3266.70)** Okay. The combat, that disk image, because that's an immutable copy of it. That gets saved onto a drive and then that goes, it goes, I have my local drives and my Mac Pro, so I've got my 4 drives in there. It gets copied there and then there's a script that watches, oh, great program called Hazel, which watch folders and move that.
 
-**`00:00.400:`** Well for software, the one I recommend the most is an app called SuperDuper.
+**[`54:43.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3283.56)** Yeah, Hazel Hazel is a serious time saver. Because you can tell it to watch a folder and whenever something goes into this folder, do something. So for example, it watches my downloads folder for, say, my cell phone bill. When my cell phone bill comes in and, you know, I download it off the website.
 
-**`00:00.400:`** Like this.
+**[`54:59.880`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3299.88)** It goes into my downloads folder. There a hazel rule that watches in there, grabs it, renames it, according to some data inside the PDF file, and then copies it into my dropbox into the appropriate spot. And I have a similar rule for media. Super nerd.
 
-**`00:00.400:`** I believe under the general yes, under the general tab in the preferences, there's library backup location.
+**[`55:13.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3313.20)** Hey, look, you started this. I want to have you on, I don't know if you've heard, um, I don't know if you listen to Digital Cinema Cafe, but, um, Alex MacLean is going to be starting a new show. I'm not I'm not not going to say the name of it because we've been keeping that, but basically it's all about stuff like this.
 
-**`00:00.400:`** So for example, it watches my downloads folder for, say, my cell phone bill.
+**[`55:34.260`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3334.26)** And I think you're, it's gonna, it's gonna be a video show and I think you're gonna totally dig it. So keep an eye out. I think I think that's going to start in the next month or 2 or something. Okay, I can talk about this kind of stuff till the cows come home.
 
-**`00:00.400:`** In 10 years, let's just have a look.
+**[`55:46.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3346.92)** He would love to check. with you. Okay, so I interrupt you on what Hazel does for you. Right. So Hazel watches a folder that I, you know, if there's a disk image that appears here, grab it, and copy it over to one of the Drobos.
 
-**`00:00.400:`** So it's a time saving thing.
+**[`56:00.900`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3360.90)** So that happens magically. I don't even have to lift a finger, which is the best kind of backup is that it just happens. So, um, and the other 2 copies were just me duplicating it across 2 other drives as a, I don't trust Final Cut 10 yet, so I'm just going to copy this here, copy this here, just so that if anything explodes, I've, again, I've got something quick to fall back to.
 
-**`00:00.400:`** Absolutely.
+**[`56:22.380`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3382.38)** I call that I call that a time. Yeah, I call that a caveman backup. It's like not a whole lot of technology. Here's one. Now I got two. move on. Yep. Well, and it was just, again, that was, this is the 1st time I'm doing something with Final Cut.
 
-**`00:00.400:`** Well, that was fine.
+**[`56:36.120`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3396.12)** I'm like, okay, I'm going to be extra cautious with how I handle everything. Very smart. Well, until I feel comfortable with it, I'm not going to trust it. And it's like so far, okay, it's I'm pretty pleased with it. Um, So yeah, for backing up the drobos, um, I use a bunch of terminal commands, and it's basically show me what's new on the drive since the state, copy this to another drive.
 
-**`00:00.400:`** At the very least, you have to think of the signal path of your data.
+**[`56:58.260`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3418.26)** Because I have, um, Let's see. I actually have a spreadsheet for hard drives.
 
-**`00:00.400:`** You know, and and especially when you're dealing with camera masters, you know, like you know, you had an instant bad
+**[`57:06.540`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3426.54)** Um, let's see here. So every single hard drive that comes in, as I roll away. I'm getting schooled. Yep, I got that. Has a number on it. I don't see you can see that number. 51. Yeah, so that's hard drive number 51.
 
-**`00:00.400:`** So, and I don't use them.
+**[`57:23.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3443.40)** Um, the spreadsheet right now goes up to 89.
 
-**`00:00.400:`** Smoother.
+**[`57:28.320`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3448.32)** So basically, I will send you a link to the blog post about this, but so basically, I record every single drive when I buy one, I write a number on it. I record the brand, the model number, the serial number, how big it is, the purchase date where I bought it, and when the warranty expires.
 
-**`00:00.480:`** Gordon was a great mind, and the world is a little bit duller because he's not here.
+**[`57:43.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3463.14)** Super nerd. love it. When you have that many hard drives, you know, one fails. I just look it up in the spreadsheet. Oh, okay, that's still in warranty. off it goes to RMA and I got a new drive. So it's a it's a time saving thing.
 
-**`00:00.480:`** So anyway, let's go to the interview with Thomas LaRue up there in Ottawa, Canada.
+**[`57:58.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3478.14)** It takes a little bit of time each time you buy a drive. It takes me about a minute to do it. How many times, how many drives in the last 10 years have you had to send back for RMA? In 10 years?
 
-**`00:00.480:`** Hello, hello.
+**[`58:09.480`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3489.48)** Let's have a look. Oh good night. He's gonna search the database. It's just a numbers file, dude. It's just a numbers file. One, two, three, four. Four that I can see. Wow. Okay, I will say in, I've worked it here at Slide.
 
-**`00:00.480:`** So, Tom, you've been listening to the show.
+**[`58:27.840`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3507.84)** There's a bunch of drives that have been that aren't in use anymore. Uh, drives, uh, I don't think only have one drive, maybe, that's under 30 that's still being used. So I have about 50 drives in circulation right now. Gotcha. Okay. So in the 7 years that I've worked here at Slice, Uh, we have accumulated, uh, I think my latest backup drive number is 126.
 
-**`00:00.480:`** And you tweeted something the other day and you said, Okay, I'm going all in.
+**[`58:54.480`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3534.48)** All bear drives, just like you were holding up. You know, we were talking about bear drives. And again, if, and anybody who knows me has heard me talk about using bear drives. I have tutorials on the website, chrisfenrick.com, all about it. You know, you can't be afraid if you turn it over and see that green circuit board.
 
-**`00:00.480:`** So, yes, I've blown through all of the episodes, and I think a lot of us in post-production are at that point where it's like, okay, we have to pick.
+**[`59:12.360`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3552.36)** If that bothers you, this is not, this is not for you. But if you don't mind seeing that circuit board. My whole thing is this is the cheapest way to make copies of all of your data. Absolutely So what do you use?
 
-**`00:00.480:`** And there's nothing more pressure that creates more pressure than an event that basically has to be turned around as fast as possible and in the mail.
+**[`59:26.220`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3566.22)** I'm just curious, what do you use as a cradle or a caddy for those bear drives? So if you have this drive, you're going to have to attach it to your computer quickly and okay, so you have one of the vertical toaster things.
 
-**`00:00.480:`** Final draft, not draft.
+**[`59:39.060`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3579.06)** Yeah, I have 3 of these actually. Right. So I've actually, I actually had some problems with those unmounting, and I've gone to more of a flat tray. I can't remember the brand. I think I've posted it at some point. But yeah, there are any number of them.
 
-**`00:00.480:`** So Randy Eubelos, who I have dubbed many times the godfather of desktop video, not digital video per se, but desktop video.
+**[`59:58.320`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3598.32)** And now with the advent of USB three. I mean, you buy a flat tray and it's like 30 bucks, 35 bucks. There you go. Yeah, now you're putting USB 3 card, so in your Mac Pro. Exactly. So that's, um, yeah, I have an e-sided card in there now, which is why I have 3 of these things hanging off because I, I, I have 2 hard drive space, like crazy.
 
-**`00:00.480:`** Well, that's enough about me.
+**[`1:00:20.760`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3620.76)** so. Well, yeah, you're packing everything up 4 times. Well, that was a... Oh, fine. Unusual case. Tom, I am I'm teasing you only slightly, but frankly, I think that everybody has, there's a lesson to be learned in the topic of backing up that, I think this is what happens.
 
-**`00:00.480:`** Gordon Fleming.
+**[`1:00:42.600`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3642.60)** This is what happens. There is a continuum of of reaction that people have toward the topic of backing up. On the far left, it's like, I don't have time for that. And on the far right is you. And the people on the far left, when they hear Mr. I got 4 Drobos, and I'm backing up my Drobos, the people on the far left, all they do is throw up their hands, roll their eyes and go, oh my goodness, I don't have that much time.
 
-**`00:00.480:`** A very tight timeline for everything.
+**[`1:01:15.360`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3675.36)** I'm okay with losing a few files. But the people on the far ride, you, who has the prop of your old old time 700 megabyte 7 platter disc, as a reminder, it's like, it's like getting a tattoo on your chest that says, you know, don't do this.
 
-**`00:00.480:`** Okay, so really quick turnaround.
+**[`1:01:34.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3694.92)** You know, it is your reminder of that time you lost that precious data. So I think that I think that there is a safe place to be in the middle. But frankly, um, the, the, the topic of backup isn't discussed enough. And you have to, at the very least, you have to think of the signal path of your data signal path.
 
-**`00:00.480:`** I can see totally see the attraction there.
+**[`1:01:59.580`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3719.58)** It's kind of a bad term, but the, you know, the journey that your data makes and say, you know, is it safe at this point? Is it double safe at this point? What you don't want to do is move data to a point where it's not any safer, you know, and and especially when you're dealing with camera masters.
 
-**`00:00.480:`** But slide it open, and good grief, you have tons of power in there.
+**[`1:02:19.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3739.14)** You know, like, you know, you had an instant bad reaction to the camera archive, because the 1st one you tried didn't work. Which then triggered the, okay, I'm going to proceed with extortion. It's going to be another 20 years before you try and use a camera archive.
 
-**`00:00.480:`** Initially, well, you know, there's the flailing around, and that was something I've noticed throughout Final Cut is.
+**[`1:02:37.200`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3757.20)** And yet, and yet there's plenty of... with something that doesn't matter. Okay. But there's a lot of people that are, you know, that swear by that. So and I don't use them. I keep track of my data. I split my data. The minute it comes off the 1st card and we make 2 copies of it.
 
-**`00:00.480:`** So you got through the color.
+**[`1:02:53.820`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3773.82)** One goes on the work drive and one goes on a drive that's on the shelf. And at that point, I'm pretty safe, you know? Um, uh, I don't have a perfect backup strategy, knock on my IKEA desk again. Um, and I am going to look into Hazel.
 
-**`00:00.480:`** The math in your head of adding a color by pushing a puck up or
+**[`1:03:12.000`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3792.00)** And what was the other thing you said you use? Super duper? Super duper. Yeah. I know I'm familiar with Super Duper. You know, in my, the way I boil it down is there's 2 kinds of people. There are people who will lose data and there are people who have lost data.
 
-**`00:00.480:`** And therefore, it was determined that it needed to be called something different.
+**[`1:03:29.400`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3809.40)** Right. You're somewhere most people are somewhere in the middle of that. And if you've lost data, then you understand if you've lost important, I mean, it's one thing to lose a bunch of pictures of your dog. Sorry, it's rocket. But it's another thing to lose 3 years of work.
 
-**`00:00.480:`** Now technically there wasn't a thing called a project, but we all called our Final Cut 10 document for the job we were working on our project file.
+**[`1:03:43.920`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3823.92)** Yeah. And, you know, that losing 3 years of work that's still relevant is, if you don't have a backup to it, I mean, that's why I have a backup outside of the house. Um, you know, I work from home. So I like the idea of knowing that if something bad were to happen here, if someone broke and stole my stuff or a fire, that I, if all of my gear was destroyed, I can pick, I can go to the bank and be a week behind where I was.
 
-**`00:00.480:`** Whatever.
+**[`1:04:10.140`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3850.14)** That's awesome Um, and I mean, I have a routine. I have a very fixed routine for Fridays. It's a, I work out of a pub. That's that's the treat for being self-employed. Um, So you mentioned this pub twice. I am confused. You said you work at home and then you said, I work out of a pub.
 
-**`00:00.480:`** So I want to get you've thrown out some stuff, Super Duper, Bank Vault, Drobo.
+**[`1:04:28.680`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3868.68)** Explain that? So every Friday, I grab my laptop and I go do paperwork or write, you know, anything that I can do while sitting in a pub. Okay. I've been going to this. I have a table that's kind of out of the way and the entire, I mean, the staff don't even call it by its number.
 
-**`00:00.480:`** Four that I can see.
+**[`1:04:42.780`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3882.78)** They just, that's Tom's table. And, you know, random people show up because people of Ottawa that I know know that I'm there, so they'll just show up for lunch and we'll sit around. Other people will show up with laptops and we'll just work quietly.
 
-**`00:00.480:`** that I've worked here at Slice.
+**[`1:04:55.980`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3895.98)** Okay, so what's the name of the pub in case I ever find myself in Ottawa on a Friday? It's called Patty Bolins. If you're in Ottawa in any daily week, I'll happily pop in and give you the grand tour. Very cool. Tom, we should wrap this up.
 
-**`00:00.480:`** In the topic of backing up, that I think this is what happens.
+**[`1:05:08.700`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3908.70)** I really appreciate doing this. It was, it's very interesting to talk to people that are just getting their feet wet. And it sounds like it sounds like it was a, it was a total success. Do you have plans for the next project that you want to do in Final Fit 10?
 
-**`00:00.480:`** But the people on the far right, you, who has the prop of your old-time 700-megabyte seven-platter disc as a reminder, it's like getting a tattoo.
+**[`1:05:22.740`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3922.74)** Yes, the next project. next client project will probably be in Final Cut 10 as well. Very. to the people who are like me who are like, I don't know about this. Do you want give it a shot because I was I was expecting things to catch on fire and explode and they didn't.
 
-**`00:00.480:`** Reaction to the camera archive because it the first one you tried didn't work.
+**[`1:05:38.280`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3938.28)** Um, it survived me just flailing around until just clicking on things until I figured it out. So it's only going to get faster. The fact that I was able to recreate a whole bunch of assets in the same time that it took me to do the entire project normally in classic.
 
-**`00:00.480:`** And what was the other thing you said you use?
+**[`1:05:53.040`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3953.04)** I was like, okay, this is, I mean, you said it before that, you know, this is a bank machine that gives out 120 instead of 100. Exactly. Yeah, yeah, yeah. It's very, I'm, it's very true. I'm very very impressed with this. Very cool.
 
-**`00:00.480:`** So it's only going to get faster.
+**[`1:06:06.540`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3966.54)** Yep. Tom, thanks for your time and you know, we'll have to do this again sometime, all right? Sure. All right, you've been grilled. Okay, Thomas, thank you so much. much to learn about backups. I'm very interested in looking into this hazel watch folder, trick slash gimmick.
 
-**`00:00.480:`** Much to learn about backups.
+**[`1:06:28.080`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=3988.08)** Definitely worth looking into some of that stuff. And, and, you know, besides the fact that his edit finished on time, he was even able to make some motion templates that presumably going to make the next time that he does this dance recital, go even smoother.
 
-**`00:00.480:`** And besides the fact that his edit finished on time, he was even able to make some motion templates that presumably are going to make the next time that he does this dance recital go even
+**[`1:06:45.840`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4005.84)** So, um, what a pleasure to like find people like this and then you start scratching away at the surface and you realize, uh, you know, he's like this hardcore, you know, backup person. And you guys didn't get to see it. But during the interview, he stood up and we were actually doing this as a video chat, but I just recorded the sound, obviously, and he stands up and, you know, his head goes out of frame and he reaches up to a shelf up above his desk and he pulls down the prop that we mentioned this 7 platter full height.
 
-**`00:00.560:`** He was a great friend.
+**[`1:07:17.520`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4037.52)** It had been a full height drive, but he had taken it out of its shell as this constant, ever-present reminder of why backup is so important. Just a crazy story. He said, you know, it changed my career when I lost 2 years of development work on a game.
 
-**`00:00.560:`** And I got to say that there's a lot to be learned from this discussion just about some backup strategies and some of the things that
+**[`1:07:33.180`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4053.18)** So anyway, backup very, very important. Thanks again for listening. Very much appreciate you guys tuning in every week. Please tell your friends. Go to the iTunes and leave a comment. I got to say, um, I found out the other day, I can't remember if I've mentioned this before and if I have, I apologize, but I found out through my friend Carl Olson.
 
-**`00:00.560:`** Helmet coming across?
+**[`1:07:52.740`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4072.74)** I was telling him that, you know, it was so touching to read all these comments on the iTunes store and he says to me, he goes, oh, so have you read some of the, the, the ones from other stores? I go, what are you talking about?
 
-**`00:00.560:`** So I did toy around.
+**[`1:08:04.560`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4084.56)** And he goes, well, you're just seeing the U.S. comments. I'm like, what? And so I started looking at it. It's like, oh, geez, good grief. I seen, you know, now I now, now I know. There's all these comments from all these other countries too.
 
-**`00:00.560:`** So, they really want their stuff as fast as I can make it.
+**[`1:08:16.740`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4096.74)** So very touching. I very much appreciate it. So thanks for listening. Thanks for tuning in. Tell your friends, leave the comments and thanks for supporting our good friends at Premium Beat. That's it for this episode. We'll be back at the end of the weekend with another episode.
 
-**`00:00.560:`** So, yeah, basically, I've been listening to the podcast for I've listened to every single episode.
-
-**`00:00.560:`** Some of my clients are like 10-15 kilometers away, so my reward for dealing with people for long periods of time is a walk back.
-
-**`00:00.560:`** When starting this project, if it wasn't going to work out, I knew I could still jump back to seven and have it done with one day being over.
-
-**`00:00.560:`** I had a, at one point, a Commodore 64 as a character generator.
-
-**`00:00.560:`** And it just wasn't, it didn't make sense to me.
-
-**`00:00.560:`** I've been working with the community for 19 years.
-
-**`00:00.560:`** The upper right-hand corner is the good grief, I feel like an idiot.
-
-**`00:00.560:`** And it's an interesting, it's just really nice to see some of these changes in software.
-
-**`00:00.560:`** Pros and cons?
-
-**`00:00.560:`** But I have a question for you.
-
-**`00:00.560:`** I would love to know what very puzzled this is the behavior.
-
-**`00:00.560:`** Same time.
-
-**`00:00.560:`** The long of I guess the short of it is, is the entire production, including redoing a whole bunch of assets.
-
-**`00:00.560:`** Yeah, that's probably how I'm going to do it.
-
-**`00:00.560:`** It sniffs it and it shows all your libraries, and now it's totally searchable.
-
-**`00:00.560:`** The events that are in it, and I can twirl those down and see all of the projects that are in it.
-
-**`00:00.560:`** That's clever.
-
-**`00:00.560:`** So I imported everything.
-
-**`00:00.560:`** So Hazel watches a folder that I took, you know, if there's a disk image that appears here, grab it and copy it over to one of the Drobos.
-
-**`00:00.560:`** So and the other two copies were just me duplicating it across two other drives as a I don't trust Final Cut 10 yet, so I'm just gonna copy this here, copy this here, just so that if anything explodes, I've again, I've got something quick to fall back to.
-
-**`00:00.560:`** If that bothers you, this is not for you.
-
-**`00:00.560:`** So I've actually I actually had some problems with those unmounting and I've gone to more of a flat a flat tray
-
-**`00:00.560:`** Of reaction that people have toward the topic of backing up.
-
-**`00:00.640:`** This kind of homeless looking, sort of, scary thug guy comes over and he's standing there and he's looking down at me and he looks at my bag.
-
-**`00:00.640:`** This project was basically it's a large dance recital that takes place in Ottawa for the Bella Dance community.
-
-**`00:00.640:`** It's full of tourists.
-
-**`00:00.640:`** And I was on AOL at the time and there was like chat rooms for Premiere, and I was like, I couldn't get the thing to capture.
-
-**`00:00.640:`** Oh, so okay, you said you've been so you've only been editing for about 20?
-
-**`00:00.640:`** And you've had access to any number of video editors, and you've never
-
-**`00:00.640:`** Shift N, you know, toss into a it toss on the side, shift N, toss, shift N, toss, select all, export as PNG go, and it would just do it.
-
-**`00:00.640:`** One of the things, well, I'm going to dot dot.
-
-**`00:00.640:`** But on my Brady Bunch thing, I decided, oh, I'm going to have them dissolve in, you know, like one, two, three, four, five, six, seven, eight, nine.
-
-**`00:00.640:`** What is it?
-
-**`00:00.640:`** But it's a little easier to look at it and say, oh, that's too yellow.
-
-**`00:00.640:`** So when you have like common assets that you want to use multiple times, there's ways to get around that.
-
-**`00:00.640:`** Okay.
-
-**`00:00.640:`** Boom.
-
-**`00:00.640:`** So this drive made me crazy about backups.
-
-**`00:00.640:`** It was a pile of money at the time.
-
-**`00:00.640:`** And the reason why is for those of you on not on video, I'm holding up a seven-platter.
-
-**`00:00.640:`** So, how are you backing up your media?
-
-**`00:00.640:`** Well, here's the thing is, for example, on both my laptop and my Mac Pro, I have a bootable 10.
-
-**`00:00.640:`** So I just went and just, yeah, I was like, seriously, you're going to do this?
-
-**`00:00.640:`** Okay, I can talk about this kind of stuff till the cows come home.
-
-**`00:00.640:`** Super nerd.
-
-**`00:00.640:`** You know, I work from home.
-
-**`00:00.720:`** Very generous in supporting this show.
-
-**`00:00.720:`** And I totally threw him off his game.
-
-**`00:00.720:`** Ottawa.
-
-**`00:00.720:`** who wrote Early Premiere, who went to Macromedia, who created Final Cut Pro, and then well, they called it
-
-**`00:00.720:`** you've caught on to something that is very important, that there are a lot of there's a lot of functionality in Final Cut 10 that isn't hardwired.
-
-**`00:00.720:`** It's the keyboard shortcuts.
-
-**`00:00.720:`** This program is only a couple of months old and it's already on like version 2.
-
-**`00:00.720:`** That is probably a fifty pin SCSI drive that was connected to And how many megabytes was it?
-
-**`00:00.720:`** I don't know if it translates on the podcast, but I don't think so.
-
-**`00:00.720:`** Okay, so you're a huge backup fan.
-
-**`00:00.720:`** Knock on wood, my IKEA wood desk here.
-
-**`00:00.720:`** And I can't remember the brand.
-
-**`00:00.720:`** I've been going to this.
-
-**`00:00.720:`** You know, he's like this hardcore, you know, backup person.
-
-**`00:00.800:`** He looks at my crutches.
-
-**`00:00.800:`** Sorry, my dog's moving.
-
-**`00:00.800:`** Pretty large clips, possibly, because you're doing whole dance numbers.
-
-**`00:00.800:`** Pulling down.
-
-**`00:00.800:`** And I have been in contact recently with, and I'm going to feel bad because I can't remember your name, but I'm going to look it up here, from Tim.
-
-**`00:00.800:`** To write something that would open the library, look inside the library, find all of the keywords, and assign them as tags.
-
-**`00:00.800:`** Well, there's a five bay over here, and there's two fours and a five down there.
-
-**`00:00.800:`** Give it a shot because I was expecting things to catch on fire and explode, and they didn't.
-
-**`00:00.800:`** Tom, thanks for your time.
-
-**`00:00.880:`** So a couple of nights ago, several nights ago now I guess I read a tweet or I had a I got a I got a tweet, a DM maybe.
-
-**`00:00.880:`** JT.
-
-**`00:00.880:`** I remember Raptor.
-
-**`00:00.880:`** I don't click nothing.
-
-**`00:00.880:`** Report those things.
-
-**`00:00.880:`** So, yeah, I mean, just rename the smart collection.
-
-**`00:00.880:`** Yes, I've had one.
-
-**`00:00.880:`** You've got to have your activities.
-
-**`00:00.880:`** the journey that your data makes and say, is it safe at this point?
-
-**`00:00.880:`** And that losing three years of work that's that's still relevant is if you don't have a backup to it.
-
-**`00:00.880:`** Right, right.
-
-**`00:00.880:`** Later, later.
-
-**`00:00.960:`** That's a lot of February.
-
-**`00:00.960:`** Some of this was multi-cam.
-
-**`00:00.960:`** I know a lot of mousers, and I'm just like, it's so much faster to have a real keyboard, just to use your keyboard, learned your shortcuts.
-
-**`00:00.960:`** I do this once a month for one of my clients, and it works fine flawlessly.
-
-**`00:00.960:`** There are some kind of library kung fu.
-
-**`00:00.960:`** At Arctic Whiteness, and he was asking if I wanted to, you know, rep or not rep, I don't know, somebody help him sell his his app because it's a great app.
-
-**`00:01.040:`** And I look at the posting and the guy's the guy's name is um R yubala blah blah something like that, whatever.
-
-**`00:01.040:`** Mid-late 2012, I guess.
-
-**`00:01.040:`** I'm kidding.
-
-**`00:01.040:`** I mean, your only exposure to a video production switcher is watching the death of the death star in Star Wars when, you know, they're right, they use that old grass 1600 prop.
-
-**`00:01.040:`** I mean, I opened it up, I look at it, and I'm like, okay, we'll try, you know, just start moving things to see what happens.
-
-**`00:01.040:`** I like having that safety in it.
-
-**`00:01.040:`** Beyond just the projects that are in it.
-
-**`00:01.040:`** Well, it was actually just kind of by accident.
-
-**`00:01.040:`** I found out the other day, I can't remember if I've mentioned this before, and if I have, I apologize.
-
-**`00:01.120:`** It's something like uh I could look it up, but I won't.
-
-**`00:01.120:`** And I look him in the eye and I go, What's your name?
-
-**`00:01.120:`** And HD?
-
-**`00:01.120:`** So that's actually a good barometer, too, because this is a production you know really well.
-
-**`00:01.120:`** You're not applying yourself, Tom.
-
-**`00:01.120:`** And it really is, you know, I mean, I think I've talked about this, that it is a tool that is designed for everyone.
-
-**`00:01.120:`** So I think somebody should have put their foot down more and said, yeah, that's kind of dumb.
-
-**`00:01.120:`** All bear drives, just like you were holding up.
-
-**`00:01.120:`** And yet there's plenty of.
-
-**`00:01.200:`** with my friend Gordon Fleming.
-
-**`00:01.200:`** So stay tuned for that.
-
-**`00:01.200:`** I'm not hey, I did not do that joke with you.
-
-**`00:01.200:`** So anyway, yeah, I learn every episode I learn something.
-
-**`00:01.200:`** So, what I did, what I did was nudge, nudge, click, nudge, nudge, click, nudge, nudge, click.
-
-**`00:01.200:`** Period.
-
-**`00:01.200:`** Yeah, no, I'm just one guy, so I'm not buying for a team.
-
-**`00:01.200:`** Well, out of curiosity, what machine are you cutting on?
-
-**`00:01.200:`** I like making sequences.
-
-**`00:01.200:`** Right.
-
-**`00:01.200:`** That disk image, because that's an immutable copy of it.
-
-**`00:01.200:`** Let's see.
-
-**`00:01.200:`** Yeah, now you're putting USB USB 3 cards in your Mac pack.
-
-**`00:01.280:`** He actually, up in Ottawa, he started his own Macintosh users group.
-
-**`00:01.280:`** I'm just trying to think of what would be negative about it.
-
-**`00:01.280:`** There goes seven grand.
-
-**`00:01.280:`** Well, I'm I'm sure there's a way, but
-
-**`00:01.280:`** And I believe, let me double check here because I haven't actually looked into this.
-
-**`00:01.280:`** What other great utilities do you use?
-
-**`00:01.280:`** Are you kidding me?
-
-**`00:01.280:`** So, what a pleasure to like find people like this, and then you start scratching away at the surface, and you realize
-
-**`00:01.360:`** I know that this is a podcasting is an interesting thing.
-
-**`00:01.360:`** Now, Thomas lives up in Ottawa, up in Canada, and he's it's like one of these things.
-
-**`00:01.360:`** Tourism in Ottawa is already blowing up.
-
-**`00:01.360:`** It was an amazing piece of technology for the time.
-
-**`00:01.360:`** Listening to the past 51 years.
-
-**`00:01.360:`** Yeah, well, it's in the shape of the location to export to.
-
-**`00:01.360:`** I will try that maybe tomorrow when I do some other stuff.
-
-**`00:01.360:`** Isn't that cool?
-
-**`00:01.360:`** I think the real question is: is the system that you're working on?
-
-**`00:01.360:`** To the file, and then search it that way.
-
-**`00:01.360:`** I talk about this app.
-
-**`00:01.360:`** The spreadsheet right now goes up to 89.
-
-**`00:01.360:`** So, what do you use?
-
-**`00:01.360:`** As like, okay, this is I mean, you've said it before that, you know, this is a bank machine that gives out 120 instead of 100.
-
-**`00:01.440:`** Well, when you asked if I was in Toronto, I was like, why does everyone in the States think that Toronto is the only place people live?
-
-**`00:01.440:`** He's the guy, one of my clients who's been playing with Final Castle.
-
-**`00:01.440:`** That might be their only exposure to seeing a b a production switcher.
-
-**`00:01.440:`** And the fact that sequences are now called now?
-
-**`00:01.440:`** That's the treat for being self-employed.
-
-**`00:01.520:`** So now let's move on.
-
-**`00:01.520:`** No, I talk completely normal.
-
-**`00:01.520:`** And they're like, Yeah, I can't do that.
-
-**`00:01.520:`** And I can export it and do it that way.
-
-**`00:01.520:`** As I roll away, I'm getting schooled.
-
-**`00:01.520:`** I really appreciate doing this.
-
-**`00:01.600:`** It's 300 bucks.
-
-**`00:01.600:`** Okay, so you used Avid in the 90s, maybe?
-
-**`00:01.600:`** But then to take that metaphor one step further about an accessible tool that has hidden power
-
-**`00:01.600:`** What did you learn by doing a whole piece using the color board as opposed to the good old three-way color corrector?
-
-**`00:01.600:`** Pulling down.
-
-**`00:01.600:`** That looks good.
-
-**`00:01.600:`** So next time will be faster.
-
-**`00:01.600:`** But frankly, the topic of backup isn't discussed enough.
-
-**`00:01.600:`** I have a table that's kind of out of the way and the entire I mean, the staff don't even call it by its number.
-
-**`00:01.680:`** I hope again, sorry guys, I hope that wasn't proprietary, that I wasn't supposed to say that.
-
-**`00:01.680:`** Out.
-
-**`00:01.680:`** The production was a shoot Tuesday night.
-
-**`00:01.680:`** 1, 2, 3, 4.
-
-**`00:01.760:`** I have to hit this button for some reason.
-
-**`00:01.760:`** I go, what's JT stand for?
-
-**`00:01.760:`** Hello, hello.
-
-**`00:01.760:`** Let's talk about you.
-
-**`00:01.760:`** And yet a lot of people still want the DVD, correct?
-
-**`00:01.760:`** And it's part of my workflow.
-
-**`00:01.760:`** Have you used this plugin from Arctic Whiteness?
-
-**`00:01.760:`** But it has amazing search capabilities.
-
-**`00:01.760:`** I think it's ten dollars.
-
-**`00:01.760:`** So once a week, I make bootable copies of every drive of my Mac Pro and my wife's laptop.
-
-**`00:01.760:`** Well, until I feel comfortable with it, I'm not going to trust it.
-
-**`00:01.840:`** Any US accent, and they just fall apart.
-
-**`00:01.840:`** Very cool.
-
-**`00:01.840:`** So I like the idea of knowing that if something bad were to happen here, if someone broke in, stole my stuff or a fire, that if all of my gear was destroyed.
-
-**`00:01.840:`** The fact that I was able to recreate a whole bunch of assets in the same time that it took me to do the entire project normally
-
-**`00:01.840:`** Very, very important.
-
-**`00:01.920:`** I think I said that last episode, but I just want to say thank you for indulging me in the ability to do that.
-
-**`00:01.920:`** Okay.
-
-**`00:01.920:`** Who made the Raptor?
-
-**`00:01.920:`** I put your fingers on the damn keyboard.
-
-**`00:01.920:`** Yeah, because every time we buy machines we buy them in in groups, you know, and you I need two or three of those.
-
-**`00:01.920:`** Yeah, I don't know.
-
-**`00:01.920:`** Yep, did it.
-
-**`00:01.920:`** What I have to figure out next is how do I back up my Final Cut 10 projects?
-
-**`00:01.920:`** Wow.
-
-**`00:01.920:`** I think I've posted it at some point.
-
-**`00:01.920:`** If you've lost important, I mean, it's one thing to lose a bunch of pictures of your dog.
-
-**`00:02.000:`** But um there's all kinds of ways to search through their stuff and uh you know we're really looking forward to um the new uh
-
-**`00:02.000:`** And he's just like, dude, I didn't want to be your friend.
-
-**`00:02.000:`** I'm like, you know, a hardcore premiere, avid, you know, classic user.
-
-**`00:02.000:`** So it's very cool.
-
-**`00:02.000:`** Now, I've talked to a lot of people that say that they choose their Dropbox and they put their backups there.
-
-**`00:02.000:`** Superduper doesn't back up my media drives.
-
-**`00:02.000:`** I keep track of my data.
-
-**`00:02.080:`** Anyway, he's going to tell all that story.
-
-**`00:02.080:`** I can't remember what they called it, first take or something like that.
-
-**`00:02.080:`** Out.
-
-**`00:02.080:`** You can say, you know, South London, Dublin, Kiwi, Outback, you know, ju you know, any dialect you want, they'll nail it, except for this.
-
-**`00:02.080:`** Okay, oh, there's the waveforms click.
-
-**`00:02.080:`** Right.
-
-**`00:02.080:`** And when it died, there was no way to back it up.
-
-**`00:02.080:`** I call that a caveman backup.
-
-**`00:02.080:`** Oh, I will try it again with something that doesn't matter.
-
-**`00:02.080:`** So, thanks for listening.
-
-**`00:02.160:`** When it uh you did you mess around with 10 O at all, with Final Cut 10?
-
-**`00:02.160:`** Explain it to me how you got around using it.
-
-**`00:02.160:`** Sure.
-
-**`00:02.160:`** It's a little dated.
-
-**`00:02.160:`** The person I'm quoting here probably doesn't want me to say this, but essentially.
-
-**`00:02.160:`** There's the sandbox version, which runs out of the app store, which can only mess with your stuff.
-
-**`00:02.160:`** Exact precisely, exactly.
-
-**`00:02.160:`** Oh, actually, let's talk about.
-
-**`00:02.160:`** Hey, look, you started this.
-
-**`00:02.160:`** I'm just curious, what do you use as a cradle or a caddy for those bare drives?
-
-**`00:02.240:`** Oh, yeah, I mean, I do too.
-
-**`00:02.240:`** Yeah, Hazel is a serious time saver because you can tell it to watch a folder.
-
-**`00:02.320:`** Hello.
-
-**`00:02.320:`** That's a lot of time commitment.
-
-**`00:02.320:`** What's going on?
-
-**`00:02.320:`** I think one of the things that I talk with people that are complaining about the color board
-
-**`00:02.320:`** And I know that there's some kind of rolling thing that I can go back.
-
-**`00:02.320:`** Yep, so big fan of Drobos.
-
-**`00:02.320:`** And we'll have to do this again sometime, all right?
-
-**`00:02.400:`** I think I did a small, like a I just did a quick video for a friend that was nothing special.
-
-**`00:02.400:`** I'll give it a shot.
-
-**`00:02.400:`** Sounds like you've done this production many times in the past.
-
-**`00:02.400:`** The um yeah, the color board was actually really straightforward to figure out.
-
-**`00:02.400:`** From experience, the um you know, I've talked about the house tours that we do here at at the place I work at.
-
-**`00:02.400:`** Oh, I've seen this.
-
-**`00:02.400:`** And the people on the far left, when they hear Mr.
-
-**`00:02.480:`** Um but I just wanted to say something special about my friend who passed away, Gordon, who um
-
-**`00:02.480:`** It's really good.
-
-**`00:02.480:`** How are you?
-
-**`00:02.480:`** He was like a split second from grabbing my bag and running, you know?
-
-**`00:02.480:`** So I'm assuming you have a history with Avid in your past, and looking at you on video, and yes, this is an audio podcast.
-
-**`00:02.480:`** It's like, what?
-
-**`00:02.480:`** But you said it wasn't all multicam.
-
-**`00:02.480:`** Look it over there.
-
-**`00:02.480:`** I was very surprised.
-
-**`00:02.480:`** It maintains the list and it shows me the stuff that's unmounted.
-
-**`00:02.480:`** They're also backed up off site because single I don't want a single point of failure.
-
-**`00:02.480:`** Good night.
-
-**`00:02.480:`** Do you copy your media before you start importing it?
-
-**`00:02.480:`** I love it.
-
-**`00:02.560:`** Yeah.
-
-**`00:02.560:`** It just asks us to, you know, like slide open the a few more panels.
-
-**`00:02.560:`** Okay.
-
-**`00:02.560:`** So you can look at something and now and go, okay, I want to go a little minus yellow or a little minus green.
-
-**`00:02.560:`** Yeah, so you should check that one out.
-
-**`00:02.560:`** com, all about it.
-
-**`00:02.560:`** The way I boil it down is there's two kinds of people.
-
-**`00:02.640:`** First of all, I want to say thank you to everybody who downloaded episode 56.
-
-**`00:02.640:`** What do you think about me?
-
-**`00:02.640:`** It was all about proxies with Thomas Carter Grove and Thomas Grove Carter, sorry.
-
-**`00:02.640:`** So, okay, bring down the darks, bring up, you know, bring down the darks, bring up the middles a little bit, you know, just
-
-**`00:02.640:`** And I can click on this.
-
-**`00:02.640:`** It is on the App Store.
-
-**`00:02.640:`** It's a brilliant app.
-
-**`00:02.640:`** You're using so what software do you use?
-
-**`00:02.720:`** Let's put okay.
-
-**`00:02.720:`** Well, it's confusing to people, you know.
-
-**`00:02.720:`** I actually have a spreadsheet for hard drives.
-
-**`00:02.720:`** I'm very interested in looking into this Hazel watch folder trick/slash gimmick.
-
-**`00:02.800:`** Episode 57.
-
-**`00:02.800:`** Shooting, editing, everything.
-
-**`00:02.800:`** When I heard you say belly dancer, immediately I'm thinking, okay, it's probably some sort of a recital, it's probably two or three cameras, multicam.
-
-**`00:02.800:`** Oh, no, absolutely.
-
-**`00:02.800:`** So I'll get to a milestone.
-
-**`00:02.800:`** That is six or seven platters.
-
-**`00:02.800:`** Oh, yeah, unless a comet or an asteroid hits the city, I'm backed up.
-
-**`00:02.880:`** And believe me, I understand the technology repeats in the podcast world.
-
-**`00:02.880:`** That tells me you've been listening to me for a while because I think I'm the one who coined that term.
-
-**`00:02.880:`** And then you option click number 8.
-
-**`00:02.880:`** And I was like, maybe I'll push it over to my laptop to try, because normally I'm on my Mac Pro, and that's where I was editing.
-
-**`00:02.880:`** Kind of looking forward to I was going to say you're looking forward to doing the one at Christmas this year?
-
-**`00:02.880:`** DaisyDisk, no.
-
-**`00:02.880:`** Okay, I will say in I've worked it here at Sports.
-
-**`00:02.960:`** It's like, ah, do I go back to Avid?
-
-**`00:02.960:`** But no one wants a Blu-ray.
-
-**`00:02.960:`** And we've talked about some of them on the show.
-
-**`00:02.960:`** This is your first, you know, client deliverable.
-
-**`00:02.960:`** He says, okay, so you got to see this.
-
-**`00:02.960:`** Like, for example, on the belly dance video, how many copies of the media do you have at this moment, right now?
-
-**`00:02.960:`** And I think you're it's gonna it's gonna be a video show, and I think you're gonna totally dig it.
-
-**`00:03.040:`** And I ask you from the bottom of my heart that you go give them a try.
-
-**`00:03.040:`** You know, that I'm sitting on this planter.
-
-**`00:03.040:`** So I go to the AOL chat room.
-
-**`00:03.040:`** You guys don't realize it's you do have an accent when you say it.
-
-**`00:03.040:`** And I'm like, seriously?
-
-**`00:03.040:`** In general, I think it was faster, I think.
-
-**`00:03.040:`** So, anyway, I have a smart collection that finds all my projects.
-
-**`00:03.040:`** Because those are easy to regenerate.
-
-**`00:03.040:`** Thanks again for listening.
-
-**`00:03.120:`** Yeah.
-
-**`00:03.120:`** Yeah, I would say that ninety five percent of the time my Pegasus R six is on, but I do notice when I turn it off, the room does sound a little different.
-
-**`00:03.120:`** Okay, so walk me through how it starts and how you got to four.
-
-**`00:03.120:`** I've seen, you know, now I now, now I know.
-
-**`00:03.120:`** Thanks for tuning in.
-
-**`00:03.200:`** Oh, very good.
-
-**`00:03.200:`** It's the capital city of Canada, and there's tons of stuff going on all the time.
-
-**`00:03.200:`** I honestly don't remember.
-
-**`00:03.200:`** Right.
-
-**`00:03.200:`** Very, very peculiar.
-
-**`00:03.200:`** Yeah, okay, it looks fine.
-
-**`00:03.200:`** Okay.
-
-**`00:03.200:`** Oh, good night.
-
-**`00:03.280:`** And anyway, I just want to thank everybody for indulging me.
-
-**`00:03.280:`** Hello.
-
-**`00:03.280:`** I'm the typical American who knows, like, okay, Canada is sort of like our attic.
-
-**`00:03.280:`** He says, make sure your capture window is on the primary display and not the secondary display, because if it's on the secondary, it'll crash every time.
-
-**`00:03.280:`** Absolutely.
-
-**`00:03.280:`** I was trying to duplicate my Found Classic workflow.
-
-**`00:03.280:`** And he says to me, He goes, Oh, so have you read some of the the ones from other stores?
-
-**`00:03.360:`** And then I was like, okay, he's kind of convinced me to give it a shot.
-
-**`00:03.360:`** It's really funny.
-
-**`00:03.360:`** So they might be able to do that because it's really just the metadata.
-
-**`00:03.360:`** It takes a little bit of time each time you buy a drive.
-
-**`00:03.360:`** We have accumulated I think my latest backup drive number is one twenty six.
-
-**`00:03.360:`** You know, we were talking about bear drives.
-
-**`00:03.440:`** Um something like, Hey, I'm gonna give Funnel Cut Ten a a try on my first job.
-
-**`00:03.440:`** Okay.
-
-**`00:03.440:`** Yeah, it's all HD.
-
-**`00:03.440:`** Pardon me?
-
-**`00:03.440:`** I mean, I would like to be able to push things onto two monitors nicely and a little more be a bit more, you know, rearrange the windows, but everyone's been asking for that.
-
-**`00:03.440:`** And I know that.
-
-**`00:03.440:`** Yes, yes.
-
-**`00:03.440:`** I record the brand, the model number, the serial number, how big it is, the purchase date, where I bought it, and when the warranty expires.
-
-**`00:03.520:`** He goes, John Thomas.
-
-**`00:03.520:`** Yes.
-
-**`00:03.520:`** Sorry about that.
-
-**`00:03.520:`** Right.
-
-**`00:03.520:`** I've just decided I'm going to try and make you say the word out as much as I can because that's your one Canadian tell.
-
-**`00:03.520:`** Yeah, it's twice a year.
-
-**`00:03.520:`** That's right.
-
-**`00:03.520:`** So I will say this about Timothy and Arctic Whiteness and the Funnelhead Library Manager.
-
-**`00:03.520:`** They live inside a Dropbox folder.
-
-**`00:03.520:`** When you have that many hard drives, you know, you one fails.
-
-**`00:03.600:`** And um at one particular time I was um I had to be sh basically shuttled to one of my clients up in up in San Francisco.
-
-**`00:03.600:`** I looked at it and it's like, nothing looks the way it should.
-
-**`00:03.600:`** So it's like I have that and I have that as a disk image that sits on a Drobo, so if I need to, I can pick that up and bring it to another machine, no problem.
-
-**`00:03.600:`** It's like not a whole lot of technology.
-
-**`00:03.600:`** You know, you can't be afraid if you turn it over and see that green circuit board, ah, right away.
-
-**`00:03.600:`** And okay, so you have one of the vertical toaster things.
-
-**`00:03.600:`** Superduper.
-
-**`00:03.680:`** He looks at my boot.
-
-**`00:03.680:`** Wait, wait, wait, hold on.
-
-**`00:03.680:`** Gotcha.
-
-**`00:03.680:`** Woohoo!
-
-**`00:03.680:`** No, that middler.
-
-**`00:03.680:`** A big bag of hurt or a whole world of hurt.
-
-**`00:03.680:`** So there was no, I couldn't find a simple way to do it in 10.
-
-**`00:03.680:`** I was using the nudge a lot.
-
-**`00:03.680:`** No, no, and and you're and you're probably better off for it.
-
-**`00:03.680:`** Well, you know how I get over it?
-
-**`00:03.680:`** It's just the map for rebuilding everything.
-
-**`00:03.680:`** Explain that.
-
-**`00:03.760:`** How much exposure or how much have you actually done in Final Cut 10?
-
-**`00:03.760:`** I looked at it and I was like, oh yeah, it is on the secondary display.
-
-**`00:03.760:`** You are episode 56.
-
-**`00:03.760:`** That's right.
-
-**`00:03.760:`** When you start delving into the keyboard shortcuts that aren't hardwired
-
-**`00:03.760:`** Don't get me wrong.
-
-**`00:03.760:`** I kind of thought, okay, I'm going to lose sleep.
-
-**`00:03.760:`** And it says if I hit the delete button now, I will delete 116 gigabytes of just render files.
-
-**`00:03.760:`** That's why I was like, give me a minute when I when we were talking before, I was like, give me a few minutes to shut everything down.
-
-**`00:03.760:`** No, Tom, I'm teasing you only slightly, but frankly, I think that everybody has, there's a lesson to be learned.
-
-**`00:03.760:`** It's very interesting to talk to people that are just getting their feet wet.
-
-**`00:03.840:`** Right.
-
-**`00:03.840:`** Well, so you know, you do the shoot and then you color grade it because that's what you do.
-
-**`00:03.840:`** Cool.
-
-**`00:03.840:`** I do not have.
-
-**`00:03.840:`** I split my data the minute it comes off the the first card, and we make two copies of it.
-
-**`00:03.920:`** And one of them is called I think I do call it projects.
-
-**`00:03.920:`** Now, you're going to have to have your media also, and therein comes probably something like Super Duper and the Drobos.
-
-**`00:03.920:`** That gets saved onto a drive, and then that goes it goes.
-
-**`00:03.920:`** Tell your friends, leave the comments, and thanks for supporting our good friends at Premium Beat.
-
-**`00:04.000:`** I know that, like, my great-grandfather owned a business in Toronto on Front Street.
-
-**`00:04.000:`** I mean, I remember I remember when I first started playing with Premiere, it was like I think it was three or four.
-
-**`00:04.000:`** Um part of Thursday was out and
-
-**`00:04.000:`** I mean, if you've done 33 of these, you probably.
-
-**`00:04.000:`** Right.
-
-**`00:04.000:`** Don't mind me.
-
-**`00:04.000:`** You know, editable lower, you know, custom lower thirds for everything.
-
-**`00:04.000:`** It's I think it's cheap, it's like 10 or 11 bucks.
-
-**`00:04.000:`** 6, because that's 10.
-
-**`00:04.080:`** This is, we are calling this Friday Office in the Pub.
-
-**`00:04.080:`** There's the zoom out full control.
-
-**`00:04.080:`** Once again, I want to thank our friends at Premium Beat.
-
-**`00:04.080:`** Yes.
-
-**`00:04.080:`** You're not applying yourself.
-
-**`00:04.080:`** You press one, two, three.
-
-**`00:04.080:`** Okay, okay, I get it.
-
-**`00:04.080:`** Okay, this is, I'm, you know, this is my fine.
-
-**`00:04.080:`** I love stuff on the App Store.
-
-**`00:04.080:`** So is that an old school like full height five and a quarter?
-
-**`00:04.080:`** He's going to search the database.
-
-**`00:04.080:`** That's awesome.
-
-**`00:04.160:`** So the word of advice is if you look like you're gonna get robbed, make friends first.
-
-**`00:04.160:`** So it's predominantly it's shot on one camera, and that's just because there's only one of me, and I cannot run two cameras myself.
-
-**`00:04.160:`** So it's kind of one of those things.
-
-**`00:04.160:`** But no, it was a very fast process.
-
-**`00:04.160:`** Okay.
-
-**`00:04.160:`** He would love to chat with you.
-
-**`00:04.160:`** But if you don't mind seeing that circuit board, my whole thing is this is the cheapest way to make copies of all of your data.
-
-**`00:04.240:`** He goes, Huh?
-
-**`00:04.240:`** Well, no, no, I walk a lot, and that's when I listen to podcasts.
-
-**`00:04.240:`** I don't know if you ever used Keynote, but I have, yeah.
-
-**`00:04.240:`** But it sure would be nice if there was some way to take a step back and search through all.
-
-**`00:04.240:`** Yep, I got that.
-
-**`00:04.320:`** I got crutches.
-
-**`00:04.320:`** I did some of that.
-
-**`00:04.320:`** And that was a nightmare.
-
-**`00:04.320:`** You keep saying that.
-
-**`00:04.320:`** Oh, so he's got a mishmash.
-
-**`00:04.320:`** Yes, yes, yes, yes, yes.
-
-**`00:04.320:`** Anyway, so rat hole number two.
-
-**`00:04.320:`** Totally.
-
-**`00:04.320:`** We'll figure that out.
-
-**`00:04.320:`** I have not.
-
-**`00:04.320:`** Yeah.
-
-**`00:04.320:`** Okay.
-
-**`00:04.320:`** Do you have plans for the next project that you want to do in Final Cat 10?
-
-**`00:04.400:`** And so to me, I'm a I work best under pressure.
-
-**`00:04.400:`** So, now you've given me a few clues about your background here because.
-
-**`00:04.400:`** I used it for like a week or two.
-
-**`00:04.400:`** We finally finished posting on that and it's out now, thank goodness.
-
-**`00:04.400:`** Yeah, I think the people that gravitate toward the keyboard are probably people that have some sort of live background.
-
-**`00:04.400:`** Maybe eight.
-
-**`00:04.400:`** Then I just open them up, here you go.
-
-**`00:04.400:`** And it's like, here's your solution: spend 10 bucks, run this.
-
-**`00:04.400:`** Superduper.
-
-**`00:04.400:`** So every Friday, I grab my laptop and I go do paperwork or write, you know, anything that I can do while sitting in a pub.
-
-**`00:04.400:`** And you guys didn't get to see it, but during the interview, he stood up, and we were actually doing this as a video chat, but I just recorded the sound, obviously.
-
-**`00:04.480:`** Oh, okay.
-
-**`00:04.480:`** There's a, you know, there's a lot of flailing around trying to figure out things, and you know, the
-
-**`00:04.480:`** Very good.
-
-**`00:04.480:`** Also available in the Mac App Store.
-
-**`00:04.480:`** I want to have you on.
-
-**`00:04.480:`** And it's like, so far, okay, it's I'm pretty pleased with it.
-
-**`00:04.480:`** On the far left, it's like, I don't have time for that.
-
-**`00:04.480:`** Very cool.
-
-**`00:04.560:`** I wasn't doing that.
-
-**`00:04.560:`** Right.
-
-**`00:04.560:`** Okay, so HD, but then you got to dumb it down to standard def for the Devon.
-
-**`00:04.560:`** I will happily make.
-
-**`00:04.560:`** I saw a video tutorial about making camera archives.
-
-**`00:04.560:`** And it's basically show me what's new on the drive since the state, copy this to another drive.
-
-**`00:04.640:`** Thomas, right?
-
-**`00:04.640:`** I go, Sit down, let's chat.
-
-**`00:04.640:`** Do I go?
-
-**`00:04.640:`** And then you also said jump to premiere.
-
-**`00:04.640:`** You've got to be 15 years into this business, yeah?
-
-**`00:04.640:`** And then Apple bought the whole team and they created Final Cut.
-
-**`00:04.640:`** They can't do it.
-
-**`00:04.640:`** Oh, yeah, yeah, yeah, yeah.
-
-**`00:04.640:`** I'm a consummate bug reporter.
-
-**`00:04.640:`** So move on to the next shot.
-
-**`00:04.640:`** I'm a news user to Final Cut.
-
-**`00:04.640:`** Okay.
-
-**`00:04.640:`** And this has nothing to do with Final Cut 10.
-
-**`00:04.640:`** So it's always by accident, folks.
-
-**`00:04.720:`** And I was really good tasks.
-
-**`00:04.720:`** My friend Steve Miller, who was on the show several episodes ago, the premier editor.
-
-**`00:04.720:`** One of them I got from Ben Consoli was being able to toggle all of the color correction on and off.
-
-**`00:04.720:`** And yeah, ever since then, you know, I am surrounded by Drobos.
-
-**`00:04.720:`** I know someone that works with a sand in their office, and that sounds like a vacuum cleaner running.
-
-**`00:04.720:`** It is your reminder of that time you lost that precious data.
-
-**`00:04.720:`** There are people who will lose data, and there are people who have lost data.
-
-**`00:04.800:`** You know, this is like 93 or something like that.
-
-**`00:04.800:`** Oh, well, let's do that briefly real quick here.
-
-**`00:04.800:`** So then I was like, you know what?
-
-**`00:04.880:`** It's all just gain stages here.
-
-**`00:04.880:`** Right.
-
-**`00:04.880:`** I'm rat holing in my head as I speak.
-
-**`00:04.880:`** So now you have 1 through 7 selected.
-
-**`00:04.880:`** I really got to do that tutorial about how to share things between libraries.
-
-**`00:04.880:`** Right.
-
-**`00:04.880:`** I have a 10.
-
-**`00:04.880:`** But there's a lot of people that are, you know, that swear by that.
-
-**`00:04.880:`** Very much appreciate you guys tuning in every week.
-
-**`00:04.960:`** Anyway, wow.
-
-**`00:04.960:`** Once in the, I guess we're summer, spring, late spring, and once in just before Christmas.
-
-**`00:04.960:`** When my cell phone bill comes in, and I download it off the website, it goes into my downloads folder.
-
-**`00:04.960:`** And again, if and anybody who knows me has heard me talk about using bear drives, I have, I have.
-
-**`00:04.960:`** But yeah, there are any number of them.
-
-**`00:04.960:`** Signal path.
-
-**`00:04.960:`** I don't have a perfect backup strategy, knock on my IKEA desk again.
-
-**`00:04.960:`** It's called Patty Bolands.
-
-**`00:05.040:`** I got this big boot.
-
-**`00:05.040:`** I just wanted to rip you off, you know?
-
-**`00:05.040:`** You're saying in Ottawa there's a belly dance community?
-
-**`00:05.040:`** Very good.
-
-**`00:05.040:`** So I'm going to add a keyboard shortcut for that because I exported 33 of them.
-
-**`00:05.040:`** And I'll get over it after I've done a few more projects.
-
-**`00:05.040:`** Have you ever had a Drobo disc die on you and have to regenerate it?
-
-**`00:05.040:`** Unfortunately, this isn't a video podcast.
-
-**`00:05.040:`** 6 is where classic likes to live.
-
-**`00:05.120:`** I mean, many, many people download and listen to this show.
-
-**`00:05.120:`** I see your name pop up mentioning stuff about the show.
-
-**`00:05.120:`** It's a real honor to be trusted with that material.
-
-**`00:05.120:`** So yeah, I I mean I think
-
-**`00:05.120:`** It's a Mac Pro 2008 or 2009, I forget.
-
-**`00:05.120:`** 03 or something like that.
-
-**`00:05.120:`** $10 app that will search your hard drive.
-
-**`00:05.120:`** I talk about this about every three months at the local Mac user group that we run.
-
-**`00:05.200:`** It's kind of funny.
-
-**`00:05.200:`** This is the 33rd show I've shot.
-
-**`00:05.200:`** So that was pretty cool.
-
-**`00:05.200:`** And I was like, this is really weird behavior.
-
-**`00:05.200:`** I'm like, okay, I'm going to be extra cautious with how I handle everything.
-
-**`00:05.200:`** Yeah.
-
-**`00:05.280:`** Do I take the jump to Premiere?
-
-**`00:05.280:`** I know.
-
-**`00:05.280:`** For that section, that was actually for the DVD intro, so that the entire thing is 30 seconds long.
-
-**`00:05.280:`** And I bet you it is within their power to give another level deep of information.
-
-**`00:05.360:`** He had some name for it, I can't remember what it was.
-
-**`00:05.360:`** Just go look at it.
-
-**`00:05.360:`** I did some of that.
-
-**`00:05.360:`** Okay, I remember that episode.
-
-**`00:05.360:`** Exactly.
-
-**`00:05.360:`** I will say that a lot of people have been noticing that if you're having sluggishness in the timeline, closing the inspector can make things run smoother.
-
-**`00:05.360:`** Okay.
-
-**`00:05.360:`** So I know you can nudge more than two clicks.
-
-**`00:05.360:`** There's got to be something.
-
-**`00:05.360:`** So I'm going to just pull the yellow down.
-
-**`00:05.360:`** I know you're using the Drobos for hardware.
-
-**`00:05.360:`** So basically, I will send you a link to the blog post about this.
-
-**`00:05.360:`** It takes me about a minute to do it.
-
-**`00:05.360:`** But I found out through my friend Carl Olson, I was telling him that, you know, it was so
-
-**`00:05.440:`** It's a great interview.
-
-**`00:05.440:`** So I can twirl down the library and see
-
-**`00:05.440:`** So it's not exactly what you're saying.
-
-**`00:05.440:`** Oh, me too.
-
-**`00:05.440:`** Superduper is to back up my boot drives.
-
-**`00:05.440:`** And do you have multiple copies before you start bringing it into Final Fat?
-
-**`00:05.440:`** This is what happens.
-
-**`00:05.440:`** I know I'm familiar with Super Duper.
-
-**`00:05.440:`** So you mentioned this pub twice.
-
-**`00:05.520:`** Like, what's your name?
-
-**`00:05.520:`** And frankly, the episode that went live earlier today, we're recording this on June 13th.
-
-**`00:05.520:`** Yeah, so there's two a year of this of this particular.
-
-**`00:05.520:`** Basically, near the end, I will abandon the main camera and go down with my 7D and shoot.
-
-**`00:05.520:`** I will say, as per request, and I know you've heard this.
-
-**`00:05.520:`** People are not going to like this.
-
-**`00:05.520:`** 6 install that has classic and nothing else.
-
-**`00:05.600:`** Okay.
-
-**`00:05.600:`** When that thing turned on, it took forever to spin up.
-
-**`00:05.600:`** Exactly.
-
-**`00:05.680:`** Oh, absolutely.
-
-**`00:05.680:`** Sorry, it's Rocket.
-
-**`00:05.680:`** Sure.
-
-**`00:05.760:`** Yeah, that's me.
-
-**`00:05.760:`** And I and I looked at him, I go
-
-**`00:05.760:`** Good guess.
-
-**`00:05.760:`** And that was I was looking at it to try for a project, a web series that I was that was starting in post-production.
-
-**`00:05.760:`** And three.
-
-**`00:05.760:`** It's kind of a bad term, but the
-
-**`00:05.760:`** To the people who are like me, who are like, I don't know about this.
-
-**`00:05.840:`** That might be better.
-
-**`00:05.840:`** So he and his buddy, who's also from like Manchester, uh this is Gordon Anton.
-
-**`00:05.840:`** Do you have to add it still?
-
-**`00:05.840:`** So I think that, you know, if you're a guy that just has one, it's your job, you know, like I
-
-**`00:05.840:`** Oh, and then the other thing it does is you can look at a library.
-
-**`00:05.840:`** It's a relatively inexpensive you can use it for free, and it will do a whole bootable copy of your hard drive.
-
-**`00:05.840:`** Here's one.
-
-**`00:05.840:`** Is it double safe at this point?
-
-**`00:05.840:`** There's all these comments from all these other countries, too.
-
-**`00:05.920:`** I know there's a few of you up there.
-
-**`00:05.920:`** And then, okay, so let me ask you then.
-
-**`00:05.920:`** I just saved 110 gigs on my drive.
-
-**`00:05.920:`** Okay, so it's the similar strategy.
-
-**`00:05.920:`** I'll just take a step back and I'll just do a direct import straight into the straight into the Final Cut library.
-
-**`00:05.920:`** Has a number on it.
-
-**`00:05.920:`** Just a crazy story.
-
-**`00:06.000:`** If I don't hit that, I can't see my waveform.
-
-**`00:06.000:`** Because he was a mouser and he's a great editor.
-
-**`00:06.000:`** And, you know, I it's it was kind of cool because I I
-
-**`00:06.000:`** I mean, I have whole tutorials on my website about using Keynote for
-
-**`00:06.000:`** And then it was, in one case, I just said, you know, copy and paste across all of the sequences to get
-
-**`00:06.000:`** Yeah.
-
-**`00:06.000:`** Well, the people at BuyMug are going to laugh at our Mac user group.
-
-**`00:06.080:`** It was scary.
-
-**`00:06.080:`** Okay.
-
-**`00:06.080:`** Well, that's essentially it, because some of the dancers will ask for digital copy, like high-definition versions, so that they can post to YouTube.
-
-**`00:06.080:`** So when you're doing color grading and color correction, you can like tink, tink, tink, tink, you can toggle it on and off without having to slide a bunch of panels and stuff.
-
-**`00:06.160:`** It's like, you know, here I am, I do all this time and I spend all this time encouraging people to like give Final Cut a try.
-
-**`00:06.160:`** And he looks back at my bag.
-
-**`00:06.160:`** But anyway, I know they're putting a lot of work and passion into that.
-
-**`00:06.160:`** Well, first of all, thank you for doing the podcast.
-
-**`00:06.160:`** The inspector?
-
-**`00:06.160:`** It's like it's very simple in the beginning, and then we slide over all the panels, and it's like, okay, now I have a real tool in front of me.
-
-**`00:06.160:`** Right.
-
-**`00:06.160:`** First real project.
-
-**`00:06.160:`** This is the rough, done.
-
-**`00:06.160:`** It's actually not a plugin, it's an app.
-
-**`00:06.160:`** They just that's Tom's table.
-
-**`00:06.240:`** So um I caught up with him later in the week.
-
-**`00:06.240:`** It's like, okay, what do I have to do after this?
-
-**`00:06.240:`** Anyway, so I got a personal note from Randy Eubelos.
-
-**`00:06.240:`** Anyway, I'm teasing.
-
-**`00:06.240:`** There's limits.
-
-**`00:06.240:`** So that was a little annoying, but I will keyboard shortcut my way out of that later.
-
-**`00:06.240:`** I created a folder in my library and in my setup.
-
-**`00:06.240:`** Yeah, yeah.
-
-**`00:06.240:`** That was seven hundred and fifty, seven hundred and sixty megabytes.
-
-**`00:06.240:`** I'm not backed up well.
-
-**`00:06.240:`** Okay, so I interrupt you on what Hazel does for you.
-
-**`00:06.320:`** Go listen to some of the most popular.
-
-**`00:06.320:`** That's I go because they want me there.
-
-**`00:06.320:`** Done.
-
-**`00:06.320:`** Yeah.
-
-**`00:06.320:`** Okay, cool.
-
-**`00:06.320:`** I think the fallacy was that they used a term that was already being used.
-
-**`00:06.320:`** Even if the drive is unmounted.
-
-**`00:06.320:`** All right.
-
-**`00:06.400:`** Yeah, so these are just uh you know, you you do enough of these conversations and you and you pick up on things.
-
-**`00:06.400:`** I mean, you could even do, you know, Deep South, you know, Brooklyn.
-
-**`00:06.400:`** And I was even teasing you the other day.
-
-**`00:06.400:`** Okay.
-
-**`00:06.400:`** I'm going to be working like a crazy person, flailing around, trying to figure things out.
-
-**`00:06.400:`** I don't know if you heard.
-
-**`00:06.400:`** Now I got two.
-
-**`00:06.400:`** I just look it up in the spreadsheet.
-
-**`00:06.400:`** So that's
-
-**`00:06.400:`** And I mean, I have a routine.
-
-**`00:06.480:`** You can call me Tom.
-
-**`00:06.480:`** Yeah, it was the late 90s.
-
-**`00:06.480:`** I don't have time to figure this out.
-
-**`00:06.480:`** Well, because they're expensive to make and they take time.
-
-**`00:06.480:`** How I got around using it.
-
-**`00:06.480:`** Okay, I'm going to say I've never seen anything like that.
-
-**`00:06.480:`** And if I remember correctly, if you email them.
-
-**`00:06.480:`** So okay, so I'm gonna pick your brain a little bit because I will say that
-
-**`00:06.480:`** 6 partition.
-
-**`00:06.480:`** Yeah, I have three of these actually, right.
-
-**`00:06.480:`** And now, with the advent of USB 3, I mean, you buy a flat tray and it's like 30 bucks, 35 bucks.
-
-**`00:06.480:`** I got four Drobos and I'm backing up my Drobos.
-
-**`00:06.560:`** I worked with something called a Raptor.
-
-**`00:06.560:`** Those guys can, you give them any cue, any prompt you want to say, to speak.
-
-**`00:06.560:`** Now, I had asked you earlier.
-
-**`00:06.560:`** So I had to copy and paste them.
-
-**`00:06.560:`** Wow.
-
-**`00:06.560:`** And I have a similar rule for media.
-
-**`00:06.560:`** Exactly.
-
-**`00:06.640:`** Do I, where do I go?
-
-**`00:06.640:`** And actually, at that point.
-
-**`00:06.640:`** Okay.
-
-**`00:06.640:`** Oh, you gotta render it.
-
-**`00:06.640:`** That's the simplest way to figure it out: start sliding things around.
-
-**`00:06.640:`** I don't understand it.
-
-**`00:06.640:`** So I have about 50 drives in circulation right now.
-
-**`00:06.640:`** You've been grilled.
-
-**`00:06.720:`** I did some of that.
-
-**`00:06.720:`** You know, it's funny.
-
-**`00:06.720:`** And today's Friday.
-
-**`00:06.720:`** I was very impressed with the multi-cam.
-
-**`00:06.720:`** The guides in Keynote are spectacular, and I want to see more of those in Final Cut 10.
-
-**`00:06.720:`** I've been eyeing the new one.
-
-**`00:06.720:`** I know.
-
-**`00:06.720:`** Projects.
-
-**`00:06.720:`** So part of my routine for that is I go to the bank, drop off two hard drives, take two hard drives out and bring those back.
-
-**`00:06.720:`** I don't know if you can see that number.
-
-**`00:06.720:`** If you're in Ottawa on any day of the week, I'll happily pop in and give you the grand tour.
-
-**`00:06.800:`** But as it turned out, Thomas is more than just.
-
-**`00:06.800:`** It's like three fingers and one, no, back to two.
-
-**`00:06.800:`** That is nice.
-
-**`00:06.800:`** These guys are obviously
-
-**`00:06.800:`** Which then triggered the okay, I'm going to proceed with it's going to be another 20 years before you try and use a camera archive.
-
-**`00:06.880:`** So I'm guessing
-
-**`00:06.880:`** You know, like you don't need to ever use the Timeline Index, but slide it open and you have a whole bunch of power.
-
-**`00:06.880:`** So comma and period to nudge things over a few frames back and forth.
-
-**`00:06.880:`** Developers know me.
-
-**`00:06.880:`** Yeah, I don't think I would.
-
-**`00:06.880:`** So I can go, oh, that's on this drive.
-
-**`00:06.880:`** And then there's the version that they sell on their store that will
-
-**`00:06.880:`** Let's see here.
-
-**`00:06.880:`** There is a continuum of
-
-**`00:06.880:`** Yeah, yeah.
-
-**`00:06.960:`** 56 was essentially a repeat of 50 45.
-
-**`00:06.960:`** We've been living in Final Cut.
-
-**`00:06.960:`** But everything back then was a nightmare.
-
-**`00:06.960:`** Including the fact that I didn't know what I was doing.
-
-**`00:06.960:`** And you're telling me, oh, yeah, I just did this thing in Final Claude 10 over the weekend.
-
-**`00:06.960:`** A little actually.
-
-**`00:06.960:`** Okay.
-
-**`00:06.960:`** Oh, yeah, but surely.
-
-**`00:06.960:`** I'm not going to.
-
-**`00:06.960:`** It's just a numbers file, dude.
-
-**`00:06.960:`** But there's a bunch of drives that have been that aren't in use anymore.
-
-**`00:07.040:`** And um if you haven't heard episode forty-five or episode uh fifty-six, um
-
-**`00:07.040:`** That's right.
-
-**`00:07.040:`** Yeah, the inspector.
-
-**`00:07.040:`** Um I
-
-**`00:07.040:`** I'
-
-**`00:07.040:`** And again, this is the viewpoint of a
-
-**`00:07.040:`** I'm just thinking to the last one.
-
-**`00:07.040:`** Yeah.
-
-**`00:07.040:`** Okay.
-
-**`00:07.040:`** What are you using for software?
-
-**`00:07.040:`** When drives have died in them, a light pops on and it says
-
-**`00:07.040:`** Right.
-
-**`00:07.040:`** Other people will show up with laptops and we'll just work quietly.
-
-**`00:07.120:`** I'm going to do this job in Final Cut 10.
-
-**`00:07.120:`** You probably are, yes.
-
-**`00:07.120:`** I, you know, watched a bunch of YouTube videos and it's like, okay, I think I can figure this out.
-
-**`00:07.120:`** Sure.
-
-**`00:07.120:`** That's stupid.
-
-**`00:07.200:`** So you decided to give this one.
-
-**`00:07.200:`** I thought it was one of the defaults, no?
-
-**`00:07.200:`** I mean, the background rendering.
-
-**`00:07.200:`** Period.
-
-**`00:07.200:`** There's a bug somewhere.
-
-**`00:07.200:`** The chapter markers went, but they were all blank.
-
-**`00:07.200:`** All of that's taking, you know, so same amount of time.
-
-**`00:07.200:`** No, and that's actually some of the metadata stuff is something that in this particular case, I didn't have time to do, but it's the kind of thing that now that the project is done, I can go back.
-
-**`00:07.200:`** Okay, that's a good one.
-
-**`00:07.200:`** Awesome.
-
-**`00:07.280:`** And uh
-
-**`00:07.280:`** Okay.
-
-**`00:07.280:`** I don't remember exactly when I started listening to it.
-
-**`00:07.280:`** Is usually when I do an on-site, I'll take off and go, you know.
-
-**`00:07.280:`** I mean, if you've had access, let's say you've been doing this for five years.
-
-**`00:07.280:`** I know.
-
-**`00:07.280:`** So, um
-
-**`00:07.280:`** Events.
-
-**`00:07.360:`** So what what's the W for?
-
-**`00:07.360:`** Yeah.
-
-**`00:07.360:`** Mm, okay.
-
-**`00:07.360:`** Never seen that now.
-
-**`00:07.360:`** That's true.
-
-**`00:07.440:`** They're in Ottawa.
-
-**`00:07.440:`** And he goes,
-
-**`00:07.440:`** Well, I'll tell you why I thought Toronto, because I actually, my.
-
-**`00:07.440:`** So I get four, whatever.
-
-**`00:07.440:`** So
-
-**`00:07.440:`** And I was actually
-
-**`00:07.440:`** To correct an end, okay, oh
-
-**`00:07.440:`** Oh, probably.
-
-**`00:07.440:`** So that happens magically.
-
-**`00:07.440:`** I'm confused.
-
-**`00:07.440:`** It survived me just flailing around until just clicking on things until I figured it out.
-
-**`00:07.520:`** They have been
-
-**`00:07.520:`** Anyway, okay, so you're in Ottawa capital.
-
-**`00:07.520:`** Sequence.
-
-**`00:07.520:`** And so far, I'm not making any off of that.
-
-**`00:07.520:`** It's fast, it works brilliantly.
-
-**`00:07.520:`** So keep an eye out.
-
-**`00:07.520:`** He said, you know, it changed my career when I lost two years of development work on a game.
-
-**`00:07.600:`** So then it's a I have to decide whether I'm going to include
-
-**`00:07.600:`** Actually, this is something I've never talked about.
-
-**`00:07.600:`** So, if you have this
-
-**`00:07.680:`** So a couple of years ago, I was in a car accident and I kind of crushed my foot.
-
-**`00:07.680:`** I mean, I started off on tape-to-tape.
-
-**`00:07.680:`** So basically, you know, okay, I got to color grade this puppy.
-
-**`00:07.680:`** Yeah.
-
-**`00:07.680:`** Yeah.
-
-**`00:07.680:`** 1, 2, 3, 4.
-
-**`00:07.680:`** I guess one of the things that drove me the most crazy about it was the
-
-**`00:07.680:`** It produces this really nice pie chart of what's chewing up your hard drive space and allows you to go in and delete things.
-
-**`00:07.680:`** So because they make a they don't make a huge amount of noise, but
-
-**`00:07.680:`** And whenever something goes into this folder, do something.
-
-**`00:07.680:`** Oh, okay, that's still in warranty.
-
-**`00:07.680:`** I mean, that's why I have a backup outside of the house
-
-**`00:07.760:`** Hope it goes well.
-
-**`00:07.760:`** Okay.
-
-**`00:07.760:`** I said, Hey, you want to talk on the show?
-
-**`00:07.760:`** Cool.
-
-**`00:07.760:`** Well, let's see.
-
-**`00:07.760:`** Yeah, well, that's the thing.
-
-**`00:07.760:`** Ugh, uh
-
-**`00:07.840:`** Hey, uh, good morning, good afternoon, good evening, whatever time you're listening to this.
-
-**`00:07.840:`** Right.
-
-**`00:07.840:`** So you have an accent too there.
-
-**`00:07.840:`** Duh.
-
-**`00:07.840:`** So yeah, this is turning into a Mac user group episode here.
-
-**`00:07.840:`** And
-
-**`00:07.840:`** Yeah.
-
-**`00:07.840:`** So that if anything goes horrendously wrong with upgrading an OS, because I typically run
-
-**`00:07.840:`** Move on.
-
-**`00:07.920:`** So I would encourage you to listen to what he had to say.
-
-**`00:07.920:`** Just flip the video upside down and put some credits on it with Final Cut, 10, just to see.
-
-**`00:07.920:`** Was his name Bob?
-
-**`00:07.920:`** So basically, ingested late Tuesday night.
-
-**`00:07.920:`** So you've had these really amazing cameras.
-
-**`00:07.920:`** No, you really don't.
-
-**`00:07.920:`** No, I had almost no problems at all.
-
-**`00:07.920:`** I'm like, it's a really funny thing.
-
-**`00:07.920:`** No big deal.
-
-**`00:07.920:`** I'm very there might be something funky with my machine then.
-
-**`00:07.920:`** So if
-
-**`00:07.920:`** I have my local drives in my Mac Pro, so I've got my four drives in there, it gets copied there, and then there's a script that watches, oh, great program called Hazel.
-
-**`00:07.920:`** I'm okay with losing a few files.
-
-**`00:07.920:`** So I think that there is a safe place to be in the middle.
-
-**`00:07.920:`** But it's another thing to lose three years of work.
-
-**`00:07.920:`** I have a very fixed routine for Fridays.
-
-**`00:07.920:`** Please tell your friends, go to the iTunes and leave a comment.
-
-**`00:08.000:`** Because I'm getting I'm getting the vibe.
-
-**`00:08.000:`** Yeah, I actually I did some flyer stuff.
-
-**`00:08.000:`** Let's talk about a sidetrack story.
-
-**`00:08.000:`** 56.
-
-**`00:08.000:`** Like that is really, really nice.
-
-**`00:08.000:`** Because I did a new intro in motion five so that it would slide.
-
-**`00:08.000:`** New version, you know, duplicate and keep going.
-
-**`00:08.000:`** But so much of stuff of life is driven by fear.
-
-**`00:08.000:`** I don't need any of the media, obviously.
-
-**`00:08.000:`** And if one does, I have other problems and probably don't care.
-
-**`00:08.000:`** Yes, I I will talk you through it.
-
-**`00:08.000:`** 51.
-
-**`00:08.080:`** I got to play with one, and I'm like, oh, man.
-
-**`00:08.160:`** So.
-
-**`00:08.160:`** There are belly dance communities all over the place.
-
-**`00:08.160:`** He says
-
-**`00:08.160:`** Yeah.
-
-**`00:08.160:`** One of my clients, he's from
-
-**`00:08.160:`** That was another thing.
-
-**`00:08.160:`** Oh, interesting.
-
-**`00:08.160:`** Now, it's important to remember that this is just
-
-**`00:08.160:`** After that, it got weird.
-
-**`00:08.160:`** Right now, right now, right now?
-
-**`00:08.160:`** So basically, I record.
-
-**`00:08.160:`** How many drives in the last 10 years have you had to send back for Armay?
-
-**`00:08.160:`** And on the far right is you.
-
-**`00:08.160:`** What you don't want to do is move data to a point where it's not any safer.
-
-**`00:08.160:`** That's very, I'm, it's very true.
-
-**`00:08.240:`** So every single hard drive that comes in
-
-**`00:08.240:`** So, well, yeah, you're packing everything up four times.
-
-**`00:08.320:`** And and uh
-
-**`00:08.320:`** And you know, you can sort by most popular, you can sort by most recent.
-
-**`00:08.320:`** And so all of a sudden, I got this new friend.
-
-**`00:08.320:`** Next thing you know.
-
-**`00:08.320:`** And
-
-**`00:08.320:`** I couldn't get the thing to capture.
-
-**`00:08.320:`** Oh, I was joking when I said that.
-
-**`00:08.320:`** I've no complaint, but he's a total mouser.
-
-**`00:08.320:`** That was.
-
-**`00:08.320:`** Yeah, something.
-
-**`00:08.320:`** I'll get used to it.
-
-**`00:08.320:`** I go, Wha what are you talking about?
-
-**`00:08.400:`** Okay.
-
-**`00:08.400:`** Because you can make it look better.
-
-**`00:08.400:`** Let me I'm gonna assume you were using pretty big
-
-**`00:08.400:`** I think I gave in.
-
-**`00:08.400:`** Like, for example, I'm looking at one of my projects here.
-
-**`00:08.400:`** Okay.
-
-**`00:08.480:`** Even if you don't purchase anything.
-
-**`00:08.480:`** And I kind of build that into my schedule.
-
-**`00:08.480:`** And I know this for a fact because I did it.
-
-**`00:08.480:`** There's probably.
-
-**`00:08.480:`** And somebody went, Yeah, okay.
-
-**`00:08.480:`** It's called Final Cut Library Manager, and it's from a company called Arctic Whiteness, I think.
-
-**`00:08.480:`** It's just a numbers file.
-
-**`00:08.560:`** And the product my production for
-
-**`00:08.560:`** So I can, I can, it's searchable down to the project level.
-
-**`00:08.560:`** Right.
-
-**`00:08.560:`** Daisy Disc.
-
-**`00:08.560:`** Okay, Thomas, thank you so much.
-
-**`00:08.640:`** I've been experimenting with trying some other things.
-
-**`00:08.640:`** I was like, oh man, multi-cam, this is not.
-
-**`00:08.640:`** So it was.
-
-**`00:08.640:`** You option click number 7, 1, 2, 3, 4, option click number 6.
-
-**`00:08.640:`** Projects, events.
-
-**`00:08.640:`** So very touching.
-
-**`00:08.720:`** It's all your basically he was saying, It's all your fault, Fenwick.
-
-**`00:08.720:`** This is called Friday Office in the Pub.
-
-**`00:08.720:`** And I you know, I learned stuff from everyone.
-
-**`00:08.720:`** Oh, gee.
-
-**`00:08.720:`** Well, neither do I.
-
-**`00:08.720:`** I want to kind of break it down for the next few minutes because
-
-**`00:08.800:`** He said he had a very short turnaround and he said not only did it go very well, but he was ahead of schedule and he
-
-**`00:08.800:`** So I drag the caption window off and it put on the other display.
-
-**`00:08.800:`** Let's talk about the thing that you just edited because you, like you said, you had a very short turnaround on it.
-
-**`00:08.800:`** Holy cow, what a nice thing.
-
-**`00:08.800:`** Good, good, good, good.
-
-**`00:08.800:`** But
-
-**`00:08.800:`** That's right.
-
-**`00:08.800:`** There's a Hazel roll that watches in there.
-
-**`00:08.880:`** And he is a hardcore backup nerd.
-
-**`00:08.880:`** So.
-
-**`00:08.880:`** You know, in the simplest of edits, you may not have to use the inspector.
-
-**`00:08.880:`** No, think if you think about it.
-
-**`00:08.880:`** I don't even have to lift a finger, which is the best kind of backup.
-
-**`00:08.880:`** One goes onto the work drive and one goes on a drive that's on the shelf.
-
-**`00:08.960:`** Don't know what it is.
-
-**`00:08.960:`** Titles of the chapter markers didn't carry over from where to where.
-
-**`00:08.960:`** I don't know if you can see that.
-
-**`00:09.040:`** We know there's cool stuff up there, but we barely ever go and poke around.
-
-**`00:09.040:`** Okay.
-
-**`00:09.040:`** You know.
-
-**`00:09.040:`** Yeah, so that's hard drive number 51.
-
-**`00:09.120:`** And you're like, No, I'm working.
-
-**`00:09.120:`** Yep.
-
-**`00:09.200:`** Um, it's William.
-
-**`00:09.200:`** Okay, yeah.
-
-**`00:09.200:`** I have four Drobos around me right now.
-
-**`00:09.280:`** You mentioned.
-
-**`00:09.280:`** Yeah.
-
-**`00:09.280:`** I was like, I don't have time to try it on my laptop.
-
-**`00:09.280:`** And
-
-**`00:09.280:`** Yeah.
-
-**`00:09.280:`** I'm not going to say the name of it because we've been keeping that.
-
-**`00:09.360:`** And I type in the thing, and I'm like, hey, it aborts on capture, blah, blah, blah.
-
-**`00:09.360:`** My
-
-**`00:09.360:`** Okay, I may be a few episodes behind then.
-
-**`00:09.360:`** Yeah, you were probably thinking, ah, I could pull this off because you knew
-
-**`00:09.360:`** I can actually answer you a question.
-
-**`00:09.360:`** And that's.
-
-**`00:09.440:`** We have to dig back in time, but it probably was in January.
-
-**`00:09.440:`** And, you know, it's like, oh, okay, this is the master control on the left.
-
-**`00:09.440:`** I like discrete
-
-**`00:09.440:`** Gotcha.
-
-**`00:09.520:`** I can think it was a public tweet.
-
-**`00:09.520:`** And in seven, you would just, you know.
-
-**`00:09.520:`** I called the dang thing projects.
-
-**`00:09.520:`** I think that's gonna start in the next month or two or something.
-
-**`00:09.600:`** You're like a brand new.
-
-**`00:09.600:`** So I would be done tomorrow as opposed to early this morning.
-
-**`00:09.600:`** Well, the reason we can't is our hard drives are slow and our files are big.
-
-**`00:09.600:`** No, one, back to two.
-
-**`00:09.600:`** It's pretty spectacular now.
-
-**`00:09.600:`** I mean, other than clicking around going, okay, how does this work?
-
-**`00:09.600:`** So if you have
-
-**`00:09.600:`** It might not be too hard to actually have it.
-
-**`00:09.680:`** So.
-
-**`00:09.680:`** One, two, three, four.
-
-**`00:09.680:`** And he goes, Well, you're just seeing the US comments.
-
-**`00:09.760:`** Wow, I learned something new.
-
-**`00:09.760:`** Okay.
-
-**`00:09.760:`** And this is an audio podcast.
-
-**`00:09.760:`** That's it for this episode.
-
-**`00:09.840:`** And yes, you can do that in a color wheel just by going to the complementary color.
-
-**`00:09.840:`** Yeah, I worked the same way.
-
-**`00:09.840:`** Because I have
-
-**`00:09.920:`** Sorry about that.
-
-**`00:09.920:`** Um, actually, um
-
-**`00:09.920:`** I can, that's cool.
-
-**`00:10.000:`** Yep.
-
-**`00:10.080:`** It's otherwise, I won't get any exercise ever.
-
-**`00:10.080:`** Okay.
-
-**`00:10.080:`** Off it goes to RMA, and I got a new drive.
-
-**`00:10.080:`** Okay, so in the seven years.
-
-**`00:10.080:`** It's a.
-
-**`00:10.160:`** Okay, tourism is going to blow up now.
-
-**`00:10.160:`** So the next time I boot Premiere, I notice
-
-**`00:10.240:`** I go, Well, as soon as you're done, when you deliver, let's talk.
-
-**`00:10.240:`** And it's like, oh, I heard something about chapter markers being weird.
-
-**`00:10.240:`** And that worked like a champ.
-
-**`00:10.320:`** Didn't know what I was doing, had to generate new assets.
-
-**`00:10.320:`** And we keep a separate library for each one of the houses.
-
-**`00:10.400:`** And then it's okay.
-
-**`00:10.400:`** I delayed each one by four frames, so it just went
-
-**`00:10.480:`** William Thomas.
-
-**`00:10.480:`** So we were talking about.
-
-**`00:10.480:`** Well, exactly.
-
-**`00:10.480:`** That's what I figured.
-
-**`00:10.480:`** I'm a very hardcore backup person.
-
-**`00:10.480:`** And I did a camera archive, and it didn't work.
-
-**`00:10.560:`** Well, no, no, in all seriousness, thank you for doing it.
-
-**`00:10.560:`** Okay.
-
-**`00:10.560:`** I was having this discussion with somebody the other day.
-
-**`00:10.640:`** Most people are somewhere in the middle of that.
-
-**`00:10.720:`** I'm dipping my toes in the water guy.
-
-**`00:10.720:`** I mean, that guy
-
-**`00:10.720:`** Very cool.
-
-**`00:10.720:`** Definitely worth looking into some of that stuff.
-
-**`00:10.800:`** Uh actually Gordon was a guest on the show.
-
-**`00:10.800:`** That is a hard drive that died on me.
-
-**`00:10.880:`** So I'm not going to ask for that.
-
-**`00:10.880:`** Okay, so
-
-**`00:10.880:`** Okay.
-
-**`00:10.880:`** We'll be back at the end of the weekend with another episode of Final Cut Christm
-
-**`00:10.960:`** You'll see why.
-
-**`00:10.960:`** So I knew that
-
-**`00:10.960:`** Yes.
-
-**`00:11.040:`** It's like I'm not a clairvoyant.
-
-**`00:11.040:`** We're talking about playing the rat hole song here.
-
-**`00:11.040:`** So open up the color.
-
-**`00:11.040:`** And I'm going to do it right now.
-
-**`00:11.040:`** I gotta say.
-
-**`00:11.120:`** Let's talk about Federal Cut then.
-
-**`00:11.120:`** I'm very, very impressed with this.
-
-**`00:11.120:`** It had been a full height drive, but he had taken it out of its shell.
-
-**`00:11.200:`** It's like, okay, I, you know.
-
-**`00:11.200:`** Yeah.
-
-**`00:11.360:`** I think you're
-
-**`00:11.360:`** That's probably about three grand.
-
-**`00:11.440:`** And I'm one of the things I'm going to say to you is like
-
-**`00:11.440:`** That's what I figured.
-
-**`00:11.520:`** Oh, boy.
-
-**`00:11.520:`** It is.
-
-**`00:11.600:`** This is another episode of the Final Cut Grill.
-
-**`00:11.600:`** I have a funny uh let me think, I gotta turn
-
-**`00:11.600:`** That was an amazing editor with a horrible tear.
-
-**`00:11.600:`** Anyway.
-
-**`00:11.680:`** That's actually very interesting if you want to get like
-
-**`00:11.680:`** So, um
-
-**`00:11.680:`** And I am going to look into Hazel.
-
-**`00:11.760:`** Yeah.
-
-**`00:11.760:`** So.
-
-**`00:11.840:`** Yeah, with the fader bar, right?
-
-**`00:11.920:`** Okay.
-
-**`00:11.920:`** So somebody was afraid to say that was a dumb idea.
-
-**`00:11.920:`** Yeah.
-
-**`00:12.000:`** And I'm like, holy geez.
-
-**`00:12.080:`** Go ahead.
-
-**`00:12.080:`** Oh no, Friday the 13th.
-
-**`00:12.080:`** It's called Sequences.
-
-**`00:12.080:`** So when you go into the preferences of Final Cut,
-
-**`00:12.240:`** Right.
-
-**`00:12.320:`** So, I'm a walker.
-
-**`00:12.320:`** Right.
-
-**`00:12.320:`** I can't remember who it was.
-
-**`00:12.320:`** I was very, very impressed with that.
-
-**`00:12.320:`** So I now have generators.
-
-**`00:12.320:`** I'm like, What?
-
-**`00:12.400:`** And for
-
-**`00:12.400:`** It's going to be a long weekend.
-
-**`00:12.400:`** And I did.
-
-**`00:12.480:`** And uh
-
-**`00:12.480:`** And that was okay.
-
-**`00:12.480:`** I apologize.
-
-**`00:12.560:`** Sure enough, it starts capturing just fine.
-
-**`00:12.560:`** If you uh Gordon uh
-
-**`00:12.640:`** Okay.
-
-**`00:12.720:`** Right.
-
-**`00:12.800:`** It just happens.
-
-**`00:12.880:`** Yeah, exactly.
-
-**`00:12.960:`** So this is like
-
-**`00:12.960:`** Okay.
-
-**`00:13.040:`** I just I'm an idiot who talks
-
-**`00:13.040:`** What's going on?
-
-**`00:13.440:`** Full moon.
-
-**`00:13.440:`** Very cool.
-
-**`00:13.680:`** So, like, that.
-
-**`00:13.840:`** What was the pro
-
-**`00:14.080:`** Crazy.
+**[`1:08:32.520`](https://cdn.fcp.cafe/grill/FCG057-Thomas-Leroux.mp3#t=4112.52)** of Final Cut Grill. Later later.
