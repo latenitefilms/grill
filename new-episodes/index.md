@@ -6,6 +6,12 @@ You can also listen in a podcast app using the [Final Cut Grill RSS feed](https:
 
 ---
 
+## Episodes 231–240
+
+- <span id="fcg-231-command-post-v3-and-more---chris-hocking"></span>[FCG-231: Command Post V.3 and More - Chris Hocking](<231 to 240/episode-231.md>)
+
+---
+
 ## Episodes 221–230
 
 - <span id="fcg-230-fcp-13-finally-here---dylan-rafael-and-brad"></span>[FCG-230: FCP 13, Finally here - Dylan, Rafael and Brad](<221 to 230/episode-230.md>)

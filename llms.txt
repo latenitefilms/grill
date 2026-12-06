@@ -55,6 +55,10 @@
 - [FCG-229: It still does what I need - Alister Robbie](https://grill.fcp.cafe/new-episodes/221-to-230/episode-229.md): Alister Robbie remembers getting his hands on Final Cut before its public release. He and Chris discuss why he still edits with it, what draws him to DaVinci Resolve for color grading, and where 32-bit float audio fits into his workflow.
 - [FCG-230: FCP 13, Finally here - Dylan, Rafael and Brad](https://grill.fcp.cafe/new-episodes/221-to-230/episode-230.md): Dylan Bates, Rafael Ludwig, and Brad Olsen join Chris to compare first impressions of Final Cut Pro 13. The four editors discuss what the release offers and whether the subscription makes sense for their work.
 
+### 231 to 240
+
+- [FCG-231: Command Post V.3 and More - Chris Hocking](https://grill.fcp.cafe/new-episodes/231-to-240/episode-231.md): Chris Hocking joins the show to talk about Command Post version 3, the insane USB bus powering 73 devices on a single Mac Studio, control surfaces,
+
 ## Audio Episodes
 
 ### 1 to 10
